@@ -41,7 +41,9 @@ languageCode = "en-IN" # EN: 'en-IN', NL: 'nl-NL'
 
 #ignoreFiles = ['nl/oebps/books/[^De Verbannen Familie | ^De Pluizenaars | ^_index.md]']
 summaryLength = 20
-paginate = 10
+
+[pagination]
+  pagerSize = 10
 
 # This does not apply to SECTION pages, unfortunately
 [permalinks]

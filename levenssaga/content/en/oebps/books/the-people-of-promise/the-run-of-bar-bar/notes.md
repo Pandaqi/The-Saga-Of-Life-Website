@@ -21,23 +21,23 @@ The Amori represent the Romans, and Amor their capital of Rome. This story takes
 
 The Barbarians are, as the story remarks, a far too general term for what is actually a diverse collection of tribes. The most well-known are the Germanic tribes, from whom _Germany_ received its name.
 
-The Romans and Barbarians weren't necessarily friends. But the Barbarians were _numerous_. They basically walked all over Europe, traveling everywhere they wanted, taking in new territory (and being a threat) at all times.
+The Romans and Barbarians weren't necessarily friends. But the Barbarians were _numerous_. They basically walked all over Europe, traveling everywhere they wanted, occupying new territory (and being a threat) at all times.
 
 At the same time, the Barbarians had almost no laws or structure. They had no large cities. They did not gather money or resources, or trade at a large scale. They lived more simply and tried to stick to the natural lifestyle of old. (The example from the story, in which they _forced_ people to only stay on the same plot of land for short periods, is how certain tribes really worked.)
 
 So what did the Romans do? They _hired_ Barbarians to fight against the other Barbarians!
 
-For a while, the Huns (Hens) were they're kind of "police" outside of the empire. They paid them to keep the _other_ barbarians at bay. This probably helped the Huns grow large and dangerous in the first place ...
+For a while, the Huns (Hens) were their kind of "police" outside of the empire. They paid them to keep the _other_ barbarians at bay. This probably helped the Huns grow large and dangerous in the first place ...
 
-... until the Hunts decided enough was enough and turned on the Romans. By now, they were so powerful that they were a large factor in the downfall of the Roman empire.
+... until the Huns decided enough was enough and turned on the Romans. By now, they were so powerful that they were a large factor in the downfall of the Roman empire.
 
-The word Barbarian is thus not necessarily "correct". The Greeks used it first---because they came in contact with these tribes first---merely to say "those who do not speak our language". Then it changed into a general term for "foreigner" or "those not from here". And over the years, it snuck into our language as "those who are uncivilized or live without structure or law".
+The word Barbarian is thus not necessarily "correct". Ancient Greece used it first---because they came into contact with these tribes first---merely to say "those who do not speak our language". Then it changed into a general term for "foreigner" or "those not from here". And over the years, it snuck into our language as "those who are uncivilized or live without structure or law".
 
 Which is only partially true. The fact those Germanic tribes survived for so long, and were so influential, and kind of "won" in the end ... reveals they were doing something right. Their life was "tougher" in the sense that they didn't have the certainty, luxury or comfort that the Roman empire had.
 
 But this story is all about the question whether that was a good or a bad thing.
 
-It, hopefully, makes you realize the fact that all our rules (written into law or cultural) are by definition _made up_. And whether you agree or not. Wearing clothes is a choice, not a law of the universe. The idea that you may only have a single partner is a choice, not a certainty. Laws about justice, equality or punishment for those we deem wrong---no matter how well intentioned---is a _choice_.
+It, hopefully, makes you realize the fact that all our rules (written into law or cultural) are by definition _made up_. And makes you think about whether you agree or not. Wearing clothes is a choice, not a law of the universe. The idea that you may only have a single partner is a choice, not a certainty. Laws about justice, equality or punishment for those we deem wrong---no matter how well intentioned---is a _choice_.
 
 The entire idea of "civilization" can only exist if we think about what "lack of civilization" means, and vice versa.
 
@@ -73,7 +73,7 @@ _Especially_ a story about civilization, made-up rules, whether culture is good 
 
 I did add those narrator paragraphs---as each Saga story does---to balance the tone. Additionally, this is one of the reasons the Saga tells fantasy stories with animal characters: to create distance. (It's much easier to say someone is naked when, well, it just means you're looking at the fur of a regular wolf. If this story was about _humans_, such statements/scenes would be treated differently.)
 
-At the same time, this story is still extremely _mild_. Who studies history will immediately learn that the river of humanity is colored the deepest red and floods time and time again. Our history and what humans did to other humans is dark, grim, and terrible, to say the least. This story is still one with talking animals, with jokes and magic, and I _hope_ to find a balance that way.
+At the same time, this story is still extremely _mild_. They who study history will immediately learn that the river of humanity is colored the deepest red and floods time and time again. Our history and what humans did to other humans is dark, grim, and terrible, to say the least. This story is still one with talking animals, with jokes and magic, and I _hope_ to find a balance that way.
 
 A balance that will eventually lead us to a world in which everyone has _true_ freedom of speech. A world in which stories can be about anything, people are allowed to think and say anything, to think for themselves and make their own decisions. In which we hide nothing for children or adults, boys or girls.
 

@@ -63,7 +63,7 @@ In other words, heat energy is a constant battle to keep in your grasp, whatever
 To make this a little more fantastical, I introduced ideas like the firebirds. They actually take in (fire) heat and convert that energy into something else themselves.
 
 ## Greece & City States
-When I invented the Saga of Life, I was ~11 years old. At the time, I was one of those kids who read encyclopedia for fun, and I thought I had a pretty good grasp on general history and biology. This has been proven a major, arrogant oversight ;)
+When I invented the Saga of Life, I was ~11 years old. At the time, I was one of those kids who read an encyclopedia for fun, and I thought I had a pretty good grasp on general history and biology. This has been proven a major, arrogant oversight ;)
 
 As I grew up, as I came back to the Saga with adult eyes and actually wrote the next cycles, I realized many initial assumptions and worldbuilding of mine didn't fit reality _at all_.
 
@@ -87,6 +87,8 @@ My younger self thought Greece had it all figured out. Now I know they had figur
 
 
 
+<!---
+
 ## @TODO: Revisions
 
 **General:** Lose some words. 
@@ -101,7 +103,7 @@ IN CONCLUSION. Chiefclouds + "Firebird blaming" gone, some simpler language, mai
 * Can I use the firebirds as a metaphor? 
 * Can I use some magical property of the entire forest as a metaphor? => For example, Tresmo is a representation of the entire forest. When individual trees start _shaking/falling/vibrating_, the entire forest heats up. => YES, THIS IS WHY FIRES SUDDENLY START OR EXTINGUISH. It has to do with trees shaking throughout the forest, heating up the entire thing. Though having Tresmo comment about feeling hotter when more trees are falling is also crucial here.
 
-**General:** rewrite to have it make sense that "mostly tusk-wearing characters (includes Prebuha??) settle around Tresmo and become the Trusks"? But they should also be a MONARCHY somehow, so does Prebuha actually change her mind and say "giving everyone equal voice doesn't work, I'm grabbing total leadership as monarch myself"??
+**General:** rewrite to have it make sense that "mostly tusk-wearing characters (includes Prebuha??) settle around Tresmo and become the Trusks"? But they should also be a MONARCHY somehow, so does Prebuha actually change her mind and say "giving everyone equal voice doesn't work, I'm grabbing total leadership as monarch myself---a benevolent dictator"??
 
 **General:** It's called _Forest of the Fallen_ because so many tiny fires have been here before, causing thunderstrikes and fallen trees. These created natural _firebreaks_. Mention this specifically! There are many spots of ash, spots already plucked bare, and the fires automatically end when they go there? => Yes, this can remove any wishy-washy explanation about Alix being around or gaps in firewall or whatever.
 
@@ -120,10 +122,13 @@ IN CONCLUSION. Chiefclouds + "Firebird blaming" gone, some simpler language, mai
 		* And this makes more sense if we CLEARLY set up the customers of Dilova to be "loyal" to other godchildren/another throne, such as Eeris. 
 	* **Possible better endings Prebuha:** She goes to search for one of those seeds/children of Tresmo, to build civilization there. OR she (or Permiox? Anyone?) stays behind to care for Tresmo and keep them company forever?
 * Dilova perhaps one more hesitation, one more interaction with Permiox.
-* Alix perhaps one more loving moment with Feria to really _show_ how why they'd want to freeze that.
+* Alix perhaps one more loving moment with Feria to really _show_ why he'd want to freeze that.
 
 **Chapter 6 (?):** Maybe set up the Jagu leader's name + origin of Pricecats better and earlier here? (Now it suddenly arrives in chapter 9, when they have a weirdly calm discussion while pursued by fire.)
 
 **Chapter 6:** Change the "hauling water" to the only technique they know to combat fire: they smash it with large objects, and sometimes, it extinguishes. They don't know why. It works often enough at the moment. => Maybe even a specific _dear reader_ moment about that? "They just discovered something on accident and saw it worked in practice. They didn't know why, which meant they couldn't make further discoveries."?
 => Same thing with the "remove oxygen" from Alix. They don't KNOW THIS YET. He only knows that cutting off fire works, like "cutting off an animal from the fresh air". That's why he makes those tools, that's what Feria sees. But why is that? No clue.
-=> AS WELL AS (**earlier chapter**) asking Clouds to rain for them. They wouldn't know, or would _Tresmo_ alone (being a tree) smart enough to know?
+=> AS WELL AS (**earlier chapter**) asking Clouds to rain for them. They wouldn't know, or would _Tresmo_ alone (being a tree) be smart enough to know?
+
+
+---->

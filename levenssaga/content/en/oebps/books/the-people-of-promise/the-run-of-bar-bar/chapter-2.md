@@ -42,7 +42,7 @@ All jaws dropped. It was true: they had slowly given up their traveling ways, li
 
 "_The Cuckoo King_," Bar-Bar mumbled. "_The Mindless Monarch_. That's what they call him. Everyone knows it, but you let it happen."
 
-"What were we supposed to do?" Wolfar yelled. "He is the rightful king. Chosen by the people when his mind still worked. There is no ... lawful away to get rid of our father. It is as I've spoken."
+"What were we supposed to do?" Wolfar yelled. "He is the rightful king. Chosen by the people when his mind still worked. There is no ... lawful way to get rid of our father. It is as I've spoken."
 
 "And thus we come here," Wodrik said, more bored than nervous. "We agree that the king's mad leadership can only destroy the beautiful Amori now."
 
@@ -88,7 +88,7 @@ The rat slumped. This meeting would have been the best gossip he ever spread.
 
 "Ah well," he said, finding new parchment to write down what happened. "I will just modify the story a bit. You all saw _four_ strangers, right? Who asked you to kill Wolfar?"
 
-More and more members of the Grapi tribes streamed into the tent, asking for explanation.
+More and more members of the Grapi tribes streamed into the tent, asking for an explanation.
 
 Bar-Bar looked pained. "Outrageous. Also the best chance we have."
 

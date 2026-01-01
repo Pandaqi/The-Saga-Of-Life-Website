@@ -121,6 +121,8 @@ This is why the sun works. Or, rather, why our entire ecosystem and planet are a
 
 And now you also know why the sun is _very hot_. Because of its high temperature, it automatically emits light, and that's what arrives on Earth as sunlight about 8 minutes later.
 
+
+<!---
 ## @TODO: Revisions
 
 **Ch1:** Also mention Crassus' fire police thing? Feels like that should be mentioned in chapter 1 though, when Augostos is mentioned, because _he_ created the Vigiles.
@@ -157,3 +159,4 @@ And now you also know why the sun is _very hot_. Because of its high temperature
 **Maybe:** Mostly hammer on the perspective of the Tree, seeing this _again and again and again_, the cycle of betrayal and killing for power just never ends.
 
 **Maybe:** The sources all state Aggrippina murdered him---but have it revealed at the end that it was probably just malaria/fever (Febris; the God of Fever)
+--->

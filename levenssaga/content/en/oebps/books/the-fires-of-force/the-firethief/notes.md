@@ -103,14 +103,14 @@ That's how I made the decision to basically have the gods back off. They see the
 I think this is far more interesting. It allowed me to plan more interesting stories and events in the future of _The First Conflict_. Because an entire time period devoted to stories with mindless action sequences and battles was _not_ a great idea.
 
 
-
+<!---
 ## @TODO: Notes/Revisions
 
 **General:** change narration for chameleon to RANDOMLY use CAPITALIZED words!
 
 **General:** where can we save a few hundred words??
 
-**Somewhere:** Can I briefly add/demonstrate the more _involved_ explanation of Gravity, of the weak forces inside all particles with mess, somewhere?
+**Somewhere:** Can I briefly add/demonstrate the more _involved_ explanation of Gravity, of the weak forces inside all particles with mass, somewhere?
 
 **Somewhere**: They have some saying about people being "dull" or "passionless/lifeless", which is inspired by Tresmo => "That person is fire-caged" or "The eye of Tresmo not be jealous of them." => They apply this to those people whose passion has been stolen by Alix (and/or for whom it doesn't return)
 
@@ -118,10 +118,12 @@ I think this is far more interesting. It allowed me to plan more interesting sto
 
 **Near start:** THE RHINO JEWELER. Set them up to clearly only do work for money and riches and status. They were one of the "influential" people in Amor that way. => Yes, they must be clearly motivated by THANKS and REWARDS and STATUS. Otherwise the ending really doesn't make much sense.
 
-**Chapter 2? 5?** Have Ruby state that they can't leave Amor. The walls are all guarded, and always fighting, so the entire Rescue Squad hasn't been able to leave the city basically since they were born.
+**Chapter 2? 5?** Have Ruby state that they can't leave Amor. The walls are all guarded, and they're always fighting there, so the entire Rescue Squad hasn't been able to leave the city basically since they were born.
 * This fits her idea of wanting to be "free", like the city is a jail. It also gives them a strong reason to END the war, to uplift restrictions at the walls.
 * Also have her state something like "Negotiations never improved anyone's life." and show her as clearly impatient, rushing into _big_ missions hoping for _big_ results far too soon.
 
 **Ending**: make sure it all makes sense and is easy to follow. It feels like it's hopping all over the place now, while at the same time giving slightly too little attention to major events like Alix' Death.
 
 @NOTE (Ch1): The fourth casualty is hidden by Ruby here, because it is Ardex, whom she greatly admires and has secret meetings with.
+
+--->

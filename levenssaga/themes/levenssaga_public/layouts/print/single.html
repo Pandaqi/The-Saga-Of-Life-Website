@@ -9,7 +9,7 @@
 
     <!-- Specific styles for the PDF creation -->
     {{ $opts := dict "transpiler" "dartsass" "targetPath" "css/style_print.css" }}
-    {{ $print_style := resources.Get "sass/pdf.scss" | toCSS $opts | minify }}
+    {{ $print_style := resources.Get "sass/pdf.scss" | css.Sass $opts | minify }}
     <link href="{{ $print_style.RelPermalink }}" rel="stylesheet" type="text/css">
 
     <!--- minify stops the AutoPrintHandler from working, so I just removed that as it was buggy anyway --->

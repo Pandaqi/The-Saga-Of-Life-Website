@@ -48,7 +48,7 @@
 <!-- Critical stylesheet + font preconnect -->
 {{ $sass := resources.Get "/sass/critical.scss" }}
 {{ $options := (dict "targetPath" "/css/critical.css" "outputStyle" "compressed" "transpiler" "dartsass") }}
-{{ $crit_style := $sass | resources.ToCSS $options }}
+{{ $crit_style := $sass | css.Sass $options }}
 <link rel="stylesheet" href="{{ $crit_style.RelPermalink }}" />
 
 <link rel="preconnect" href="https://fonts.googleapis.com">

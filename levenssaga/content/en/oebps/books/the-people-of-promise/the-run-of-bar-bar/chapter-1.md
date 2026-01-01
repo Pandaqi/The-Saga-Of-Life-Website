@@ -6,15 +6,15 @@ Himnib the Bear-Shepherd was about to leave the city of Amor, when the gate fell
 
 A message from the king.
 
-The gatekeeper, a wolf, quickly read it and frowned. "_All soldiers are commanded to leave the gate immediately and come to the palace. Leave behind one of you to ... shoot anyone within a hundred steps of the wall._"
+The gatekeeper, a wolf, quickly read it and frowned. "_All soldiers are commanded to leave the gate immediately and come to the palace. Leave behind one of you to ... shoot anyone within a hundred paces of the wall._"
 
 He dropped the parchment in disbelief. The messenger pointed at a forgotten sentence near the bottom.
 
 "_Oh, and all creatures with red fur must be attacked and spit on._"
 
-A long row of animals crowded the gate with the intent to enter or exit Amor. Upon hearing the king's commands, they cautiously stepped back, away from the wall. The quadrupeds among them didn't even know what _a hundred steps_ was supposed to mean, so they ran away as far as possible.
+A long row of animals crowded the gate with the intent to enter or exit Amor. Upon hearing the king's commands, they cautiously stepped back, away from the wall. The quadrupeds among them didn't even know what _a hundred paces_ was supposed to mean, so they ran away as far as possible.
 
-The handful of animals with a red fur decided to hide behind barrels.
+The handful of animals with red fur decided to hide behind barrels.
 
 The soldiers sighed and locked everything down.
 
@@ -54,9 +54,9 @@ Himnib shook his head at the absurdity---and tripped over a hamster he didn't se
 
 That word again. _Barbarian_. Were they even talking to him?
 
-He ignored it and walked on, but the hamster blocked his path, at the risk of his own life.
+He ignored it and walked on. The hamster blocked his path, risking his own life in doing so.
 
-"Evade arrest. An infringement of regulation 5.2.3, that will be a fierce punishment. Yes, yes, nothing escapes Ginsea---the royal lawyer!"
+"Evading arrest, are we? An infringement of regulation 5.2.3, that will be a fierce punishment. Yes, yes, nothing escapes Ginsea---the royal lawyer!"
 
 The hamster whistled to two wolf soldiers nearby. Himnib had underestimated Ginsea's power, for the soldiers listened and had him in metal pawcuffs only heartbeats later.
 
@@ -64,7 +64,7 @@ The hamster whistled to two wolf soldiers nearby. Himnib had underestimated Gins
 
 Ginsea coughed. "Your sheep have _repeatedly_ walked on the terrain of others and eaten the food of others. You are in possession of magical objects, which is forbidden in Amor. Must I continue, barbarian?"
 
-"Well, my apologies. I won't happen---"
+"Well, my apologies. It won't happen---"
 
 One of the wolves chuckled.
 
@@ -80,13 +80,13 @@ Himnib had traveled much of the world with his herd. He'd come across his fair s
 
 "Is this necessary? Such a small offense? What is the penalty? Say _sorry_ twice?"
 
-"Something like that," he whispered back. "But if we don't punish the small things, animals will start breaking _more_ laws, and more, until we stop punishing the big things too. It would be barbarian! Chaos! A bit like ... well, like _you_. And so I've spoken."
+"Something like that," he whispered back. "But if we don't punish the small things, animals will start breaking _more_ laws, and more, until we stop punishing the big things too. It would be barbaric! Chaos! A bit like ... well, like _you_. And so I've spoken."
 
 Himnib stood before the judge, the cuffs around his front paws locked to a pole. Sunlight entered through tiny holes in the ceiling. The raised stands around him were empty, but held not even a crumb of dust.
 
-Ginsea told about the seven tiny regulations that Himnib had _technically_ broken. He even turned the bad singing of Behdiël into a "disruption of public order". Fine. As long as they didn't touch his sheep.
+Ginsea spoke about the seven tiny regulations that Himnib had _technically_ broken. He even turned the bad singing of Behdiël into a "disruption of public order". Fine. As long as they didn't touch his sheep.
 
-"Ginsea," the judge said with frustration, "go and waste the time of someone else. I deem Himnib completely innocent and---"
+"Ginsea," the judge said with frustration, "go and waste someone else's time. I deem Himnib completely innocent and---"
 
 The small hamster made himself tall, which still wasn't intimidating in any way. "Dumbfounded! I am dumbfounded! A judge is supposed to---"
 
@@ -116,7 +116,7 @@ The soldiers pushed him out of the room. He wanted to comfort his sheep and tell
 
 "_Forgotten?_"
 
-Ginsea searched judge Wolfar, who had already walked away to a table filled with food and wine.
+Ginsea searched for judge Wolfar, who had already walked away to a table filled with food and wine.
 
 "This is an outrage!" he yelled. "This is not the intent of our laws!"
 

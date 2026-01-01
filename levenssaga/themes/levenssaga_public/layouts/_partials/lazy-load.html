@@ -23,7 +23,7 @@
 {{ if not .Site.Params.debugCriticalStyle }}  
   {{- $sass := resources.Get "/sass/style.scss" -}}
   {{- $options := (dict "targetPath" "/css/style.css" "outputStyle" "compressed" "transpiler" "dartsass") -}}
-  {{- $general_style := $sass | resources.ToCSS $options | fingerprint -}}
+  {{- $general_style := $sass | css.Sass $options | fingerprint -}}
   <script async defer>
     const head = document.getElementsByTagName("head")[0];
     let cssLink = document.createElement("link");

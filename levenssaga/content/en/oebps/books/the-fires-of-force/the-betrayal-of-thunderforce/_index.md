@@ -8,23 +8,23 @@ book: true
 timeperiod: "The Companionship"
 cycle: "The Fires of Force"
 bundle: "thunderkings-dragonwings"
-character: []
+character: ["Tresmo", "Gulios Kaisar", "Emperor Augostos", "Emperor Klaudios", "Emperor Kaligull", "Gatagrip", "Sinnika", "Empero"]
 prequel: []
-refers: []
-happens: []
-godlink: []
-genre: []
-teaches: []
+refers: ["Death Gulios Kaisar", "Amor", "Commonfolk", "Elite", "Consul", "Senate", "Amor Republic", "Amor Empire", "Plot of the Three Daggers", "Consul Krispos", "Casbrita", "Ape Lord", "Magic of Longlife", "Krystianism", "Vigiles", "Toxotes", "Curse of the Leaky Buckets", "Port Ossia", "Gigants"]
+happens: ["Death Klaudios", "Death Empero", "Great Fire of Amor", "Death Gatagrip", "Death Sinnika", "Lane of Living Torches"]
+godlink: ["Sinnika"]
+genre: ["Active", "Sad", "Society", "Power", "Discovery", "Educational", "Science", "History", "Crime"]
+teaches: ["Roman Emperors", "Emperor Nero", "Historical Bias", "Light Energy", "Light Waves"]
 
-blurb: "A boy, far too young, feels the fire to become the best Amori emperor ever. Controlled by his mad mother, hated by common folk. He believes an Alchemist's instructions provide answers; they believe another fatal betrayal is overdue."
+blurb: "A boy, far too young, feels the fire to become the best Amori emperor ever. Controlled by his mad mother, loved by Commonfolk, hated by Elite. He believes an Alchemist's instructions provide answers; the Elite believe another fatal betrayal is overdue."
 
 timeline:
   - yearstart: -50
     yearend: 55
 
 readability:
-  - words: 123
-    lines: 456
+  - words: 16625
+    lines: 1457
     score: 7
 
 ---
@@ -45,4 +45,4 @@ How can you keep your riches small and say no?
 
 He means well, they write later, but was a monster clutching fame,
 
-Behold the story of the betrayal, behold public enemy _Nero_
+Behold the story of the betrayal, behold public enemy _Empero_
