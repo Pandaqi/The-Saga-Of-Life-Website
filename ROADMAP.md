@@ -1,6 +1,14 @@
-# Essential
+# Roadmap / To-Do
 
 These to-dos are next on the list, as soon as possible.
+
+## Physical Books
+
+**This is the most important one.** To earn some money from the project, and get wider reach, I should start turning these stories into physical books.
+
+* [x] Design a reusable template / style for all book covers.
+* [ ] Turn into automated system that takes in a bundle and spits out the book
+* [ ] Publish each final bundle through bookstores (paperback + ebook)
 
 ## Metadata
 
@@ -19,7 +27,7 @@ Add more accurate **teaches** to the first several stories. (I often forgot to d
 * Add simple buttons that modify the URL parameters.
 * Read those in JavaScript, use them to determine which part of the full story list to grab.
 
-# Optional / Future
+## Optional / Future
 
 These to-dos are not essential or must wait on future improvements.
 
@@ -49,3 +57,5 @@ Test the usage of **Seamless-M4T** (or whatever superseded it in the meantime).
 * Or check out the HuggingFace version.
 * They don't use the term _translation_, but **inference**. If you know that, it's easy to read the instructions. (Install Python stuff, provide the right parameters.)
 * This can be done _locally_ on the _CPU_, if really needed.
+
+**Experiment FAILED. Don't use AI for translation ever :p** It's bad, it removed entire paragraphs willy-nilly, etcetera. I write the stories in English by default anyway now.
