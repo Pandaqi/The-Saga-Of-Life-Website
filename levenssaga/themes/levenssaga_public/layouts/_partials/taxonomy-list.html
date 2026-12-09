@@ -13,15 +13,13 @@
     {{ $all_pages = $main_page.Pages }}
   {{ end }}
 
-  <!-- $page := $.context.Site.GetPage (printf "/%s/%s" $taxonomy_key $name) -->
-    
   {{ range $idx, $page := $all_pages }}
     {{ with $page }}
       {{ if $count_items }}
         {{ $num_items := len .Pages }}
-        <li><a href={{ .RelPermalink }}>{{ .Title }} <span class="metadata-item-count">({{ $num_items }})</span></a></li>
+        <li><a href="{{ .RelPermalink }}" class="btn">{{ .Title }} <span class="metadata-item-count">({{ $num_items }})</span></a></li>
       {{ else }}
-        <li><a href={{ .RelPermalink }}>{{ .Title }}</a></li>
+        <li><a href="{{ .RelPermalink }}" class="btn">{{ .Title }}</a></li>
       {{ end }}
     {{ end }}
     {{ if ge $idx $threshold }}{{ break }}{{ end }}
@@ -29,6 +27,6 @@
 
   {{ if $add_overview_link }}
     {{ $overview_link := printf "/%s/%s" $lang $taxonomy_key }}
-    <li><a href="{{ $overview_link }}"><em>&raquo; {{ i18n "read-all" }}</em></a></li>
+    <li><a href="{{ $overview_link }}" class="btn"><em>&raquo; {{ i18n "read-all" }}</em></a></li>
   {{ end }}
 </ul>

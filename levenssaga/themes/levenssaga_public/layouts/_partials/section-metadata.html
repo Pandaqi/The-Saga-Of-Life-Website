@@ -1,6 +1,6 @@
 {{ $class := or .class "" }}
 
-<aside class="section-metadata {{ $class }}">
+<aside class="section-metadata flex font-bold gap-sm items-center content-center {{ $class }}">
 
   <!-- type is chapter, story or taxonomy -->
   {{ $type := or .type "story" }}
@@ -9,14 +9,14 @@
 
   {{ $icon_name := partial "func/get-shared-id.html" (dict "context" .context "type" "story") }}
   {{ if eq $type "template" }}{{ $icon_name = "the-banished-siblings" }}{{ $type = "story" }}{{ end }}
-  {{ partial "story-icon.html" (dict "size" "small" "class" "inversion-disabled" "value" $icon_name "pagefind" true) }}
+  {{ partial "story-icon.html" (dict "size" "small" "class" "inversion-disabled" "value" $icon_name) }}
 
   {{ $book_title := .context.CurrentSection.Title }}
   {{ $book_title_transformed := $book_title | upper }}
   {{ if eq .usage "link" }}
-    <a href="{{ .context.CurrentSection.RelPermalink }}" data-pagefind-meta="story" class="story-name">{{ $book_title_transformed }}</a>
+    <a href="{{ .context.CurrentSection.RelPermalink }}" class="story-name">{{ $book_title_transformed }}</a>
   {{ else if eq .usage "print" }}
-    <span data-pagefind-meta="story" class="story-name">{{ $book_title_transformed }}</span>
+    <span class="story-name">{{ $book_title_transformed }}</span>
   {{ end }}
 
   {{ if eq $type "story" }}
@@ -29,5 +29,5 @@
   {{ if $add_navigation }}
     {{ partial "article-navigation-pure.html" (dict "context" .context "type" "hoofdstuk") }}
   {{ end }}
-    
+
 </aside>

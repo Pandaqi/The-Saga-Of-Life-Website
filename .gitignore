@@ -2,3 +2,11 @@ public/
 .vscode/
 private/
 build/
+.DS_Store
+Thumbs.db
+
+# Hugo build artifacts and caches (never commit these)
+levenssaga/.hugo_build.lock
+levenssaga/resources/
+levenssaga/public/
+pagefind/

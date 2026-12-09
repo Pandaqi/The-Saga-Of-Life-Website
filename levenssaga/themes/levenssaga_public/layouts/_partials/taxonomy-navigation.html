@@ -18,9 +18,9 @@
 {{ $next_page_text := i18n "next-page" }}
 {{ $next_page_text_not := i18n "next-page-not" }}
 
-<nav class="article-navigation block-center child-links-as-buttons">
+<nav class="article-navigation max-w-content mx-auto">
   {{ if $has_prev }}
-    <a href="{{ $prev_url }}" class="prev" id="prev-chapter">{{ $prev_page_text }} &laquo;</a>
+    <a href="{{ $prev_url }}" class="btn prev p-xl my-xl font-size-base" id="prev-chapter">{{ $prev_page_text }} &laquo;</a>
   {{ else }}
     <div class="prev-disabled">{{ $prev_page_text_not }} :(</div>
   {{ end }}
@@ -28,7 +28,7 @@
   <span class="middle-message">{{ $middle_message }}</span>
 
   {{ if $has_next }}
-    <a href="{{ $next_url }}" class="next" id="next-chapter">&raquo; {{ $next_page_text }}</a>
+    <a href="{{ $next_url }}" class="btn next p-xl my-xl font-size-base" id="next-chapter">&raquo; {{ $next_page_text }}</a>
   {{ else }}
     <div class="next-disabled">{{ $next_page_text_not }} :(</div>
   {{ end }}

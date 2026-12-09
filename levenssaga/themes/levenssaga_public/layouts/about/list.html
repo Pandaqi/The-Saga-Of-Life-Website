@@ -1,11 +1,10 @@
 {{ define "main" }}
-  <article class="reader-container">
+  <article class="reader-container mx-auto max-w-page">
     <header>
       <h1>{{ .Title }}</h1>
     </header>
-    <div class="reader">
+    <div class="reader max-w-content">
       {{ .Content }}
     </div>
   </article>
 {{ end }}
-

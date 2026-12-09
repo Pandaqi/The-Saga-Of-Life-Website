@@ -1,6 +1,6 @@
 baseURL = ""
 DefaultContentLanguage = "nl"
-languageCode = "nl-Nl"
+locale = "nl-NL"
 title = "De Levenssaga"
 theme = "epub"
 author = "Tiamo Pastoor"

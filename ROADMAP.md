@@ -12,20 +12,7 @@ These to-dos are next on the list, as soon as possible.
 
 ## Metadata
 
-**REMOVE OEBPS.** Remove that folder, it's useless now. Remove the stuff for automatic EPUB creation; I have better and cleaner methods now, and it's all just wasting space.
-
-**BUNDLES**: Add sub-folders per _cycle_ for these too, to prevent that folder becoming an unorganized mess over time.
-
 Add more accurate **teaches** to the first several stories. (I often forgot to do this at the start, though many of them do not teach a specific historic event anyway.)
-
-**CHARACTERS:** Create a _page_ for the major characters. (A file in `characters` containing backstory, with the species and other info as YAML metadata.)
-* I've already placed a list of characters in the _notes_ of almost all stories.
-* Just cut them there and paste them in the unique character pages.
-* This would **also help** reduce the number of "one-off" characters and lead to more reuse and connections between stories.
-
-**PAGINATION** for the bookshelf.
-* Add simple buttons that modify the URL parameters.
-* Read those in JavaScript, use them to determine which part of the full story list to grab.
 
 ## Optional / Future
 

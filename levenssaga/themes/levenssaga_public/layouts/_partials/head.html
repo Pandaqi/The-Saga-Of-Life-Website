@@ -1,55 +1,155 @@
+{{- $lang := .Language.Lang -}}
+{{- $site_title := .Site.Title -}}
+{{- $author := .Site.Params.author -}}
+{{- $tagline := .Site.Params.tagline | default (i18n "site-tagline") -}}
+
+{{- $page_title := "" -}}
+{{- if .IsHome -}}
+  {{- $page_title = printf "%s — %s" $site_title $tagline -}}
+{{- else -}}
+  {{- $title := .Title -}}
+  {{- $section_title := .CurrentSection.Title -}}
+  {{- $title_array := slice -}}
+  {{- if $title -}}
+    {{- $title_array = $title_array | append $title -}}
+  {{- end -}}
+  {{- if ne $title $section_title -}}
+    {{- $title_array = $title_array | append $section_title -}}
+  {{- end -}}
+  {{- if and (ne $title $site_title) (ne $section_title $site_title) -}}
+    {{- $title_array = $title_array | append $site_title -}}
+  {{- end -}}
+  {{- $page_title = trim (delimit $title_array " | ") " " -}}
+  {{- if not $page_title -}}
+    {{- $page_title = $site_title -}}
+  {{- end -}}
+{{- end -}}
+
+{{- $description := "" -}}
+{{- with .Description -}}{{- $description = . -}}{{- end -}}
+{{- if not $description -}}{{- with .Params.blurb -}}{{- $description = . -}}{{- end -}}{{- end -}}
+{{- if not $description -}}
+  {{- if and .IsPage .Summary -}}
+    {{- $description = .Summary -}}
+  {{- end -}}
+{{- end -}}
+{{- if not $description -}}
+  {{- $description = .Site.Params.description -}}
+{{- end -}}
+{{- $description = $description | plainify | replaceRE `\s+` " " | chomp | truncate 160 -}}
+
+{{- $og_image := .Site.Params.ogImage | default "/pwa_icons/favicon-512.png" | absURL -}}
+{{- $is_chapter := partial "func/test-if-chapter.html" . -}}
+{{- $is_book := or .Params.book false -}}
+{{- $noindex := or .Params.noindex (eq .Kind "404") (in (slice "search" "translatehelp" "bookshelf") .Section) (eq .Type "print") -}}
 
 <meta charset="utf-8">
-<meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ $page_title }}</title>
 
-<!-- Title (TO DO: could this ever be simplified?) -->
-<title>
-  {{ block "title" . }}
-    {{ $title := .Params.Title }}
-    {{ $section_title := .CurrentSection.Title }}
-    {{ $site_title := .Site.Title }}
+<meta name="description" content="{{ $description }}">
+<meta name="author" content="{{ $author }}">
 
-    {{ $title_array := slice }}
+<!-- Icons and install metadata -->
+<link rel="icon" type="image/png" sizes="64x64" href="/oebps/marketing/levenssaga_logo_color_detail_favicon.png">
+<link rel="shortcut icon" type="image/png" href="/oebps/marketing/levenssaga_logo_color_detail_favicon.png">
+<link rel="apple-touch-icon" sizes="192x192" href="/pwa_icons/favicon-192.png">
+<link rel="manifest" href="/manifest.{{ $lang }}.webmanifest">
+<meta name="theme-color" content="#f0c992">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="{{ .Site.Title }}">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 
-    {{ if $title }}
-      {{ $title_array = $title_array | append $title }}
-    {{ end }}
-    
-    {{ if ne $title $section_title }}
-      {{ $title_array = $title_array | append $section_title }}
-    {{ end }}
-    
-    {{ if and (ne $title $site_title) (ne $section_title $site_title) }}
-      {{ $title_array = $title_array | append $site_title }}
-    {{ else }}
-      {{ $title_array = $title_array | append "Home" }}
-    {{ end }}
+<!-- Canonical and translations -->
+<link rel="canonical" href="{{ .Permalink }}">
+{{- range .AllTranslations }}
+<link rel="alternate" hreflang="{{ .Language.Lang }}" href="{{ .Permalink }}">
+{{- end }}
+{{- $xdefault := . }}
+{{- range .AllTranslations }}
+  {{- if eq .Language.Lang "en" }}{{ $xdefault = . }}{{ end }}
+{{- end }}
+<link rel="alternate" hreflang="x-default" href="{{ $xdefault.Permalink }}">
 
-    {{ trim (delimit $title_array " | ") " " }}
-  {{ end }}
-</title>
+{{ if $noindex }}<meta name="robots" content="noindex, follow">{{ end }}
 
-<!-- Basics -->
-<meta name="viewport" content="width=device-width,minimum-scale=1">
-<meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{if .IsPage}}{{ .Summary }}{{ else }}{{ with .Site.Params.description }}{{ . }}{{ end }}{{ end }}{{ end }}">
-<link rel="icon" type="image/x-icon" href="/oebps/marketing/levenssaga_logo_color_detail_favicon.png">
+<!-- Social sharing -->
+<meta property="og:type" content="{{ if .IsHome }}website{{ else if $is_book }}book{{ else if .IsPage }}article{{ else }}website{{ end }}">
+<meta property="og:site_name" content="{{ $site_title }}">
+<meta property="og:title" content="{{ $page_title }}">
+<meta property="og:description" content="{{ $description }}">
+<meta property="og:url" content="{{ .Permalink }}">
+<meta property="og:locale" content="{{ $lang }}">
+{{- range .AllTranslations }}
+  {{- if ne .Language.Lang $lang }}
+<meta property="og:locale:alternate" content="{{ .Language.Lang }}">
+  {{- end }}
+{{- end }}
+<meta property="og:image" content="{{ $og_image }}">
+<meta property="og:image:width" content="512">
+<meta property="og:image:height" content="512">
+<meta property="og:image:alt" content="{{ $site_title }}">
+{{- if and .IsPage (not .Date.IsZero) }}
+<meta property="article:published_time" content="{{ .Date.Format "2006-01-02T15:04:05Z07:00" }}">
+<meta property="article:author" content="{{ $author }}">
+{{- end }}
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="{{ $page_title }}">
+<meta name="twitter:description" content="{{ $description }}">
+<meta name="twitter:image" content="{{ $og_image }}">
 
-<!-- Canonical URL based on language (the English main domain is the only correct one) -->
-{{ $page_lang := .Page.Lang }}
-{{ $canonical := printf "https://thesagaoflife.com%s" .RelPermalink }}
-<link rel="canonical" href="{{ $canonical }}" data-lang="{{ $page_lang }}">
+<!-- Structured data -->
+{{- $person := dict "@type" "Person" "name" $author "url" "https://tiamopastoor.com" -}}
+{{- $site_url := .Site.Home.Permalink -}}
+{{- $graph := slice -}}
+{{- $website := dict "@type" "WebSite" "@id" (printf "%s#website" $site_url) "name" $site_title "alternateName" $tagline "url" $site_url "description" .Site.Params.description "inLanguage" $lang "publisher" $person -}}
+{{- if .IsHome -}}
+  {{- $search_target := printf "%ssearch/?query={search_term_string}" $site_url -}}
+  {{- $action := dict "@type" "SearchAction" "target" (dict "@type" "EntryPoint" "urlTemplate" $search_target) "query-input" "required name=search_term_string" -}}
+  {{- $website = merge $website (dict "potentialAction" $action) -}}
+{{- end -}}
+{{- $graph = $graph | append $website -}}
 
-<!-- Progressive Web App essentials -->
-<link rel="manifest" href="/manifest.webmanifest">
-<meta name="mobile-web-app-capable" content="yes" />
-<meta name="apple-mobile-web-app-title" content="De Levenssaga" />
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+{{- if not .IsHome -}}
+  {{- $crumbs := slice (dict "@type" "ListItem" "position" 1 "name" $site_title "item" $site_url) -}}
+  {{- $position := 1 -}}
+  {{- if ne .CurrentSection.Title $site_title -}}
+    {{- $position = add $position 1 -}}
+    {{- $crumbs = $crumbs | append (dict "@type" "ListItem" "position" $position "name" .CurrentSection.Title "item" .CurrentSection.Permalink) -}}
+  {{- end -}}
+  {{- if ne .Title .CurrentSection.Title -}}
+    {{- $position = add $position 1 -}}
+    {{- $crumbs = $crumbs | append (dict "@type" "ListItem" "position" $position "name" .Title "item" .Permalink) -}}
+  {{- end -}}
+  {{- $graph = $graph | append (dict "@type" "BreadcrumbList" "itemListElement" $crumbs) -}}
+{{- end -}}
 
-<!-- Critical stylesheet + font preconnect -->
-{{ $sass := resources.Get "/sass/critical.scss" }}
-{{ $options := (dict "targetPath" "/css/critical.css" "outputStyle" "compressed" "transpiler" "dartsass") }}
-{{ $crit_style := $sass | css.Sass $options }}
-<link rel="stylesheet" href="{{ $crit_style.RelPermalink }}" />
+{{- $page_schema := dict "@type" "WebPage" "name" $page_title "description" $description "url" .Permalink "inLanguage" $lang -}}
+{{- if .IsHome -}}
+  {{- $page_schema = dict "@type" "WebPage" "name" $site_title "description" .Site.Params.description "url" .Permalink "inLanguage" $lang "isPartOf" (dict "@id" (printf "%s#website" $site_url)) -}}
+{{- else if $is_book -}}
+  {{- $page_schema = dict "@type" "Book" "name" .Title "description" $description "url" .Permalink "inLanguage" $lang "author" $person "datePublished" (.Date.Format "2006-01-02") "isPartOf" (dict "@type" "BookSeries" "name" $site_title "url" $site_url) -}}
+{{- else if $is_chapter -}}
+  {{- $book_schema := dict "@type" "Book" "name" .CurrentSection.Title "url" .CurrentSection.Permalink -}}
+  {{- $page_schema = dict "@type" "Article" "headline" .Title "description" $description "url" .Permalink "inLanguage" $lang "author" $person "mainEntityOfPage" .Permalink "isPartOf" $book_schema -}}
+  {{- if not .Date.IsZero -}}
+    {{- $page_schema = merge $page_schema (dict "datePublished" (.Date.Format "2006-01-02")) -}}
+  {{- end -}}
+{{- else if in (slice "taxonomy" "term") .Kind -}}
+  {{- $page_schema = dict "@type" "CollectionPage" "name" .Title "description" $description "url" .Permalink "inLanguage" $lang "isPartOf" (dict "@type" "WebSite" "name" $site_title "url" $site_url) -}}
+{{- end -}}
+{{- $graph = $graph | append $page_schema }}
+<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@graph" $graph | jsonify }}</script>
 
+<!-- Styles and fonts -->
+{{- $sass := resources.Get "sass/style.scss" -}}
+{{- $options := dict "targetPath" "css/style.css" "outputStyle" "compressed" "transpiler" "dartsass" -}}
+{{- $style := $sass | css.Sass $options | fingerprint -}}
+<link rel="stylesheet" href="{{ $style.RelPermalink }}">
+<link rel="preload" href="/css/GentiumBookPlus.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/css/GentiumBookPlus-Bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/css/GentiumBookPlus-Italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/css/camelot_caps.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

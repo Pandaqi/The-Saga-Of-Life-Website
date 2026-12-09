@@ -1,30 +1,30 @@
 {{ define "main" }}
   {{ $loading_text := i18n "loading" }}
   {{ $shelf_text := (i18n "bookshelf" (dict "Count" 1)) | humanize }}
-  <h1 class="center drop-cap">{{ $shelf_text }}</h1>
-  <p class="overview-message" style="margin-bottom:6.0em;">
+  <h1 class="text-center drop-cap">{{ $shelf_text }}</h1>
+  <p class="max-w-content mx-auto mb-12xl">
     {{ i18n "bookshelf-instruction" | safeHTML }}
   </p>
 
   <a name="stories-progress" class="invisible-link"></a>
-  <h2 class="center drop-cap">{{ i18n "bookshelf-reading" }}</h2>
-  <ul class="summary-container remove-standard-list-type" id="stories-progress">
+  <h2 class="text-center drop-cap">{{ i18n "bookshelf-reading" }}</h2>
+  <ul class="summary-grid" id="stories-progress">
     <li><em>{{ $loading_text }}</em></li>
   </ul>
 
   <a name="stories-unread" class="invisible-link"></a>
-  <h2 class="center drop-cap">{{ i18n "bookshelf-unread" }}</h2>
-  <ul class="summary-container remove-standard-list-type" id="stories-unread">
+  <h2 class="text-center drop-cap">{{ i18n "bookshelf-unread" }}</h2>
+  <ul class="summary-grid" id="stories-unread">
     <li><em>{{ $loading_text }}</em></li>
   </ul>
 
   <a name="stories-read" class="invisible-link"></a>
-  <h2 class="center drop-cap">{{ i18n "bookshelf-read" }}</h2>
-  <ul class="summary-container remove-standard-list-type" id="stories-read">
+  <h2 class="text-center drop-cap">{{ i18n "bookshelf-read" }}</h2>
+  <ul class="summary-grid" id="stories-read">
     <li><em>{{ $loading_text }}</em></li>
   </ul>
 
-  <span style="display:none;" id="hidden-bookshelf-metadata">
+  <span hidden id="hidden-bookshelf-metadata">
     {{ $stories := partial "func/get-flat-story-list.html" . }}
     {{ range $stories }}
       {{ $id := .Params.uniqueID }}

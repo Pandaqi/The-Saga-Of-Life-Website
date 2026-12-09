@@ -1,12 +1,12 @@
 <ul>
   {{ $timeperiods := .Site.Params.timeperiodList }}
-  {{range $key, $value := $timeperiods }} 
+  {{range $key, $value := $timeperiods }}
     {{ $url := printf "/timeperiod/%s" ($value | urlize) }}
     {{ $page := $.Site.GetPage $url }}
     {{ with $page }}
       {{ $icon_name := partial "func/get-shared-id.html" (dict "context" . "type" "timeperiod") }}
       <li>
-        <a href="{{ .RelPermalink }}" class="flex-btn">
+        <a href="{{ .RelPermalink }}" class="btn flex-btn">
           {{ partial "story-icon.html" (dict "type" "timeperiod" "value" $icon_name) }}
           <span>{{ add $key 1 }}. {{ $value }}</span>
         </a>

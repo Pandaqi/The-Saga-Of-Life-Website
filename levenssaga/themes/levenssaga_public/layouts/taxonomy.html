@@ -5,12 +5,13 @@
   {{ $content := .Content }}
 
   {{ with $content }}
-  <div class="overview-message" style="font-size: 0.75em; line-height: 125%; margin-bottom: 4em;">
+  <div class="max-w-content mx-auto font-size-s line-height-snug mb-10xl">
     {{ . }}
   </div>
   {{ end }}
 
-  <h2 class="center">{{ i18n "results" }}</h2>
+  <h1 class="sr-only">{{ $title }}</h1>
+  <h2 class="text-center">{{ i18n "results" }}</h2>
   
   {{ $lang := .Language.Lang }}
   {{ $page_type := .Data.Plural }}
@@ -22,7 +23,7 @@
     {{ $start_date = time.Format "2 January, 2006" .Date }}
   {{ end }}
 
-  <p class="overview-message">
+  <p class="max-w-content mx-auto">
     {{ if $is_specific_option }}
       {{ if eq $page_type "character" }}
         {{ (i18n "taxonomy-character" $title) | safeHTML }}
@@ -33,9 +34,11 @@
         {{ $bundle_url := $bundle_page.RelPermalink }}
         {{ if (and $bundle_url $bundle_page) }}
           {{ $bundle_url := or $bundle_page.Params.purchaseURL "" }}
-          {{ $bundle_message := "taxonomy-bundle-coming" }}
-          {{ if $bundle_url }}{{ $bundle_message = "taxonomy-bundle-link" }}{{ end }}
-          {{ (i18n $bundle_message $bundle_url) | safeHTML }}
+          {{ if $bundle_url }}
+            {{ (i18n "taxonomy-bundle-link" $bundle_url) | safeHTML }}
+          {{ else }}
+            {{ i18n "taxonomy-bundle-coming" }}
+          {{ end }}
         {{ else }}
           {{ i18n "taxonomy-bundle-coming" }}
         {{ end }}
@@ -69,7 +72,7 @@
     {{ end }}
   </p>
 
-  <nav class="summary-container">
+  <nav class="summary-grid">
     {{ $word_count := 0 }}
     {{ $story_count := 0 }}
     {{ range .Paginator.Pages.Reverse }}
@@ -87,7 +90,7 @@
   {{ partial "taxonomy-navigation.html" . }}
 
   {{ if $is_specific_option }}
-    <aside class="taxonomy-metadata block-center">
+    <aside class="taxonomy-metadata max-w-content mx-auto">
       <p>{{ $story_count }} {{ i18n "story" (dict "Count" 2) }}, {{ $word_count | lang.FormatNumberCustom 0 }} {{ i18n "word" (dict "Count" 2) }}.</p>
     </aside>
   {{ end }}

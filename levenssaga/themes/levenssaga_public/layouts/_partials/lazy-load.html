@@ -1,6 +1,6 @@
 <!-- Build & Bundle the whole JavaScript powering the website -->
-{{ $js := resources.Get "/js/main.ts" | js.Build "/js/bundle.min.js" | minify }}
-<script async defer src="{{ $js.RelPermalink }}"></script>
+{{ $js := resources.Get "/js/main.ts" | js.Build "/js/bundle.min.js" | minify | fingerprint }}
+<script defer src="{{ $js.RelPermalink }}"></script>
 
 <!-- PWA -->
 <script async defer>
@@ -18,20 +18,3 @@
     });
   }
 </script>
-
-<!-- Deferred loading of all (remaining) styles -->
-{{ if not .Site.Params.debugCriticalStyle }}  
-  {{- $sass := resources.Get "/sass/style.scss" -}}
-  {{- $options := (dict "targetPath" "/css/style.css" "outputStyle" "compressed" "transpiler" "dartsass") -}}
-  {{- $general_style := $sass | css.Sass $options | fingerprint -}}
-  <script async defer>
-    const head = document.getElementsByTagName("head")[0];
-    let cssLink = document.createElement("link");
-
-    cssLink.rel = "stylesheet";
-    cssLink.href = "{{ $general_style.RelPermalink }}";
-    cssLink.type = "text/css";
-
-    head.appendChild(cssLink);
-  </script>
-{{ end }}

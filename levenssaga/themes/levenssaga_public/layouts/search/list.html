@@ -1,39 +1,47 @@
 {{ define "main" }}
-  <!-- testing PageFind -->
-  <link href="/pagefind/pagefind-ui.css" rel="stylesheet">
-  <script src="/pagefind/pagefind-ui.js" type="text/javascript"></script>
-  <div id="search"></div>
-  <script>
-    const urlString = window.location.href;
-    const paramString = urlString.split('?')[1];
-    const queryString = new URLSearchParams(paramString);
+  {{ $client := site.SearchClient }}
+  {{ if and $client (not hugo.IsDevelopment) }}{{ $client = $client | minify | fingerprint }}{{ end }}
 
-    // this allows instantly querying stuff from URL
-    let searchQuery = null;
-    for (let pair of queryString.entries()) 
-    {
-      if(pair[0] != "query") { continue; }
-      searchQuery = pair[1];
-      break;
-    }
+  {{ $icons := dict }}
+  {{ range partialCached "func/get-flat-story-list.html" . }}
+    {{ $icon_name := partial "func/get-shared-id.html" (dict "context" . "type" "story") }}
+    {{ $icon := partial "func/get-icon-url.html" (dict "type" "story" "title" $icon_name) }}
+    {{ $icons = merge $icons (dict .RelPermalink $icon) }}
+  {{ end }}
 
-    window.addEventListener('DOMContentLoaded', (event) => 
-    {
-      const pageFindParams = 
-      { 
-        element: "#search",
-      }
-      const ui = new PagefindUI(pageFindParams);
-      if(!searchQuery) { return; }
+  <div id="search-app" class="search-page"
+    data-search-client="{{ with $client }}{{ .RelPermalink }}{{ end }}"
+    data-icons="{{ $icons | jsonify }}"
+    data-label-result-one="{{ i18n "search-result-one" }}"
+    data-label-result-many="{{ i18n "search-result-many" }}"
+    data-label-no-results="{{ i18n "search-no-results" }}"
+    data-label-error="{{ i18n "search-error" }}"
+    data-label-filters="{{ i18n "search-filters" }}"
+    data-label-clear="{{ i18n "search-clear-filters" }}"
+    data-label-cycle="{{ (i18n "cycle" (dict "Count" 1)) | humanize }}"
+    data-label-timeperiod="{{ (i18n "timeperiod" (dict "Count" 1)) | humanize }}"
+    data-label-bundle="{{ (i18n "bundle" (dict "Count" 1)) | humanize }}"
+    data-label-genre="{{ (i18n "genre" (dict "Count" 1)) | humanize }}"
+    data-label-loading="{{ i18n "search-progress-feedback" }}"
+  >
+    <h1 class="sr-only">{{ i18n "search-page-title" }}</h1>
 
-      // input events only go through player keystrokes by default
-      // that's why we have to dispatch a fake input event
-      const searchInputs = document.getElementsByClassName("pagefind-ui__search-input");
-      for(const inp of searchInputs)
-      {
-        inp.value = searchQuery;
-        inp.dispatchEvent(new Event('input', {bubbles:true})); 
-      }
-    });
-  </script>
+    <form id="search-page-form" class="search-form max-w-content mx-auto" role="search" action="{{ printf "/%s/%s" .Language.Lang (i18n "search") }}">
+      <label class="sr-only" for="search-page-input">{{ i18n "search-query-label" }}</label>
+      <input type="text" id="search-page-input" name="query" class="w-full corner-radius-s border-none font-size-base p-xl"
+        placeholder="{{ i18n "search-placeholder" }}">
+      <input type="submit" value="{{ i18n "search" }}" class="w-auto m-0">
+    </form>
+
+    <div class="search-panel">
+      <details id="search-filters" class="search-filters">
+        <summary class="search-filters-toggle">{{ i18n "search-filters" }}</summary>
+        <div id="search-filter-groups"></div>
+        <button type="button" id="search-clear-filters" class="btn">{{ i18n "search-clear-filters" }}</button>
+      </details>
+
+      <p id="search-status" class="search-status" role="status"></p>
+      <div id="search-results" class="search-results"></div>
+    </div>
+  </div>
 {{ end }}

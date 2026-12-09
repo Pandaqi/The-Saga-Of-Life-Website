@@ -6,10 +6,10 @@
 
 {{ if $next }}
     <span>&middot;</span>
-    <a href="{{ $next.RelPermalink }}" class="prev prev-pure" id="prev-chapter">{{ $next.Title }} &laquo;</a>
+    <a href="{{ $next.RelPermalink }}" class="prev opacity-80 transition-opacity hover:opacity-100" id="prev-chapter">{{ $next.Title }} &laquo;</a>
 {{ end }}
 
 {{ if $prev }}
     <span>&middot;</span>
-    <a href="{{ $prev.RelPermalink }}" class="next next-pure" id="next-chapter">&raquo; {{ $prev.Title }}</a>
+    <a href="{{ $prev.RelPermalink }}" class="next opacity-80 transition-opacity hover:opacity-100" id="next-chapter">&raquo; {{ $prev.Title }}</a>
 {{ end }}

@@ -3,9 +3,9 @@
 {{ $search_url := (printf "/%s/%s" $lang $search_word) }}
 {{ $search_placeholder := i18n "search-placeholder" }}
 
-<form id="search" action='{{ $search_url }}' method="get" class="block-center">
-    <label hidden for="zoekopdracht-input">{{ i18n "search-instruction" }}</label>
-    <input type="text" id="zoekopdracht-input" name="query"
+<form id="site-search-form" action="{{ $search_url }}" method="get" class="search-form max-w-content mx-auto" role="search">
+    <label class="sr-only" for="zoekopdracht-input">{{ i18n "search-instruction" }}</label>
+    <input type="text" id="zoekopdracht-input" name="query" class="w-full corner-radius-s border-none font-size-base p-xl"
     placeholder="{{ $search_placeholder }}">
-    <input type="submit" value="{{ $search_word }}">
+    <input type="submit" value="{{ $search_word }}" class="w-auto m-0">
 </form>

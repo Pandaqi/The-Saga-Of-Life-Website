@@ -13,7 +13,7 @@ Within each, we have
 * `bundle` => contains summaries/descriptions for all bundles. (Their names must match the urlized bundle name.)
 * `cycle` => similarly, descriptions for all cycles. (Their names must match the urlized cycle name.)
 * `timeperiod` => similarly, descriptions for all timeperiods. (Their names must match the urlized timeperiod name.)
-* `search` => the general search page. (Merely provides the search box and styles; PageFind automatically does the rest.)
+* `search` => the general search page. (Only provides the interface; Hugo generates the search index and client.)
 * `bookshelf` => the page that generates and displays your personal bookshelf.
 * `translatehelp` => a tool I use for checking word counts, referenced terms, readability, etcetera.
 * `oebps` => contains the ACTUAL STORIES
@@ -84,6 +84,8 @@ This is how to add a new font (that readers can choose themselves for the entire
 
 In the future, perhaps automate this process more.
 
+The default font (Gentium Book Plus) is self-hosted from `static/css`, so it needs no external request.
+
 ### Bookshelf
 
 Hugo automatically builds an element that contains the metadata for all stories. This is a hidden element at the bottom of the page, generated automatically, so nothing to do here.
@@ -92,7 +94,9 @@ It combines this with your saved data (books unread, read, reading) in `localSto
 
 ### Search
 
-This is taken care of by the amazing PageFind. After building the website, run `npx pagefind --source public` and it automatically indexes the updated website.
+This uses Hugo's built-in client-side search (Hugo 0.172 and newer). The index and the language-specific search client are generated during the normal `hugo` build. No Node.js or post-processing step is needed.
+
+The settings live under `[search]` in `config.toml`: search is enabled, and `cycle`, `timeperiod`, `bundle` and `genre` are exposed as filters. Hugo writes the index to `_search` inside each language folder. The search page in `themes/levenssaga_public/layouts/search/list.html` loads only the client for the current language.
 
 ### Unpublished Stories
 

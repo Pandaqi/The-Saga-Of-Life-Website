@@ -4,10 +4,10 @@
   {{ $is_book := or .Params.book false }}
   {{ if $is_book }}
 
-    <div class="book-heading">
+    <div class="flex justify-center items-center gap-l mt-4xl">
       {{ $icon_name := partial "func/get-shared-id.html" (dict "context" . "type" "story") }}
-      {{ partial "story-icon.html" (dict "size" "medium" "value" $icon_name) }}
-      <h1>
+      {{ partial "story-icon.html" (dict "size" "medium" "value" $icon_name "class" "max-medium:hidden") }}
+      <h1 class="m-0">
         {{ .Title }}
       </h1>
     </div>
@@ -15,9 +15,9 @@
     {{ $is_unlocked := not .Params.locked }}
     <article>
       
-      <section class="start-poem-container">
-        <h2 class="center">{{ i18n "front-page" | humanize }}</h2> 
-        <div class="start-poem block-center">
+      <section class="mb-4xl">
+        <h2 class="text-center">{{ i18n "front-page" | humanize }}</h2> 
+        <div class="start-poem max-w-content mx-auto italic">
           {{ .Content }}
         </div>
       </section>
@@ -26,8 +26,8 @@
         {{ partial "quick-read-buttons.html" . }}
         {{ partial "book-chapter-list.html" . }}
       {{ else }}
-        <div class="block-center">
-          <h2 style="text-align:center;">{{ i18n "book-locked" }}</h2>
+        <div class="max-w-content mx-auto">
+          <h2 class="text-center">{{ i18n "book-locked" }}</h2>
           {{ $bundle_url := printf "/%s/bundle/%s" $lang (.Params.bundle | urlize) }}
           <p>{{ (i18n "book-locked-explanation" $bundle_url) | safeHTML }}</p>
         </div>
@@ -38,8 +38,8 @@
       {{ partial "book-metadata.html" . }}
     {{ end }}
 
-    <div class="book-navigation-container block-center">
-      <h2 class="center">{{ i18n "continue-reading-footer" }}</h2>
+    <div class="book-navigation-container max-w-content mx-auto">
+      <h2 class="text-center">{{ i18n "continue-reading-footer" }}</h2>
       <p>{{ i18n "continue-reading-hint" }}</p>
       {{ partial "book-navigation.html" . }}
     </div>

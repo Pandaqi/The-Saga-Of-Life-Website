@@ -71,6 +71,12 @@
 [about]
   other = "over"
 
+[site-tagline]
+  other = "Gratis korte verhalen vanaf het begin van het leven"
+
+[skip-to-content]
+  other = "Ga naar de inhoud"
+
 # HOMEPAGE
 [home-page-intro]
     other = """Welkom bij &ldquo;<em>De Levenssaga</em>&rdquo; (<a href="/nl/over/">wat is dat?</a>). 
@@ -145,6 +151,34 @@
 
 [search-advanced]
   other = "Geavanceerd zoeken"
+
+[search-results]
+  one = "{{ .Count }} resultaat"
+  other = "{{ .Count }} resultaten"
+
+[search-no-results]
+  other = "Geen resultaten gevonden. Probeer een ander woord of verwijder een filter."
+
+[search-filters]
+  other = "Filters"
+
+[search-clear-filters]
+  other = "Filters wissen"
+
+[search-error]
+  other = "Zoeken is nu niet beschikbaar. Probeer het later opnieuw."
+
+[search-query-label]
+  other = "Zoektermen"
+
+[search-page-title]
+  other = "Zoeken"
+
+[search-result-one]
+  other = "resultaat"
+
+[search-result-many]
+  other = "resultaten"
 
 [search-advanced-instructions]
   other = """<p>Het systeem ziet elke term op zichzelf. Typ woorden dus los en probeer ze niet aan elkaar te plakken, zoals "Verzonken stad" of Verzonken+Stad.</p>

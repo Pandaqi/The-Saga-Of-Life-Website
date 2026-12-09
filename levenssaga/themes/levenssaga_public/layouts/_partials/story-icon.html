@@ -1,6 +1,6 @@
 {{ $size := or .size "small" }}
 {{ $class := or .class "" }}
-{{ $pagefind := or .pagefind false }}
+{{ $alt := or .alt "" }}
 
 <!-- type can be story, timeperiod or cycle -->
 {{ $type := or .type "story" }}
@@ -20,14 +20,13 @@
 
 {{ if fileExists $icon_url }}
   {{ $img_url := substr $icon_url 7 }} <!-- cut off "/static" -->
-  <img 
-    class="story-icon story-icon-{{ $size }} {{$class}}" 
-    src="{{ $img_url }}" 
-    alt="Icon for {{ $title }}"
-    {{ if $pagefind }}
-      data-pagefind-meta="image[src], image_alt[alt]"
-    {{ end }}
-    decoding="async" 
+  {{ $icon_class := cond (eq $size "medium") "icon-md" "icon-sm" }}
+  <img
+    class="story-icon {{ $icon_class }} {{ $class }}"
+    src="{{ $img_url }}"
+    alt="{{ $alt }}"
+    {{ if eq $size "medium" }}width="64" height="64"{{ else }}width="32" height="32"{{ end }}
+    decoding="async"
     loading="lazy"
   />
 {{ end }}

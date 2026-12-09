@@ -1,0 +1,218 @@
+// -----------------------------------------------------------------------------
+// UTILITY LAYER
+// One class, one job. Utilities never contain literal values; they read tokens.
+// -----------------------------------------------------------------------------
+
+@use "sass:map";
+@use "tokens" as t;
+
+// Spacing ----------------------------------------------------------------
+@each $name, $value in t.$spaces {
+  .m-#{$name} { margin: var(--space-#{$name}); }
+  .mx-#{$name} { margin-left: var(--space-#{$name}); margin-right: var(--space-#{$name}); }
+  .my-#{$name} { margin-top: var(--space-#{$name}); margin-bottom: var(--space-#{$name}); }
+  .mt-#{$name} { margin-top: var(--space-#{$name}); }
+  .mr-#{$name} { margin-right: var(--space-#{$name}); }
+  .mb-#{$name} { margin-bottom: var(--space-#{$name}); }
+  .ml-#{$name} { margin-left: var(--space-#{$name}); }
+
+  .p-#{$name} { padding: var(--space-#{$name}); }
+  .px-#{$name} { padding-left: var(--space-#{$name}); padding-right: var(--space-#{$name}); }
+  .py-#{$name} { padding-top: var(--space-#{$name}); padding-bottom: var(--space-#{$name}); }
+  .pt-#{$name} { padding-top: var(--space-#{$name}); }
+  .pr-#{$name} { padding-right: var(--space-#{$name}); }
+  .pb-#{$name} { padding-bottom: var(--space-#{$name}); }
+  .pl-#{$name} { padding-left: var(--space-#{$name}); }
+
+  .gap-#{$name} { gap: var(--space-#{$name}); }
+
+  .top-#{$name} { top: var(--space-#{$name}); }
+  .right-#{$name} { right: var(--space-#{$name}); }
+  .bottom-#{$name} { bottom: var(--space-#{$name}); }
+  .left-#{$name} { left: var(--space-#{$name}); }
+}
+
+// Margin auto ------------------------------------------------------------
+.mx-auto { margin-left: auto; margin-right: auto; }
+.my-auto { margin-top: auto; margin-bottom: auto; }
+.m-auto { margin: auto; }
+.ml-auto { margin-left: auto; }
+.mr-auto { margin-right: auto; }
+.m-0 { margin: var(--space-none); }
+.p-0 { padding: var(--space-none); }
+
+// Typography -------------------------------------------------------------
+@each $name, $value in t.$font-sizes {
+  .font-size-#{$name} { font-size: var(--font-size-#{$name}); }
+}
+
+@each $name, $value in t.$line-heights {
+  .line-height-#{$name} { line-height: var(--line-height-#{$name}); }
+}
+
+.text-center { text-align: center; }
+.text-left { text-align: left; }
+.text-right { text-align: right; }
+.font-bold { font-weight: bold; }
+.italic { font-style: italic; }
+.underline { text-decoration: underline; }
+.no-underline { text-decoration: none; }
+.uppercase { text-transform: uppercase; }
+.capitalize { text-transform: capitalize; }
+.whitespace-nowrap { white-space: nowrap; }
+
+// Layout -----------------------------------------------------------------
+.block { display: block; }
+.inline-block { display: inline-block; }
+.inline { display: inline; }
+.flex { display: flex; }
+.inline-flex { display: inline-flex; }
+.hidden { display: none; }
+.flex-wrap { flex-wrap: wrap; }
+.flex-nowrap { flex-wrap: nowrap; }
+.flex-col { flex-direction: column; }
+.flex-1 { flex: 1 1 0%; }
+.items-center { align-items: center; }
+.items-start { align-items: flex-start; }
+.items-end { align-items: flex-end; }
+.content-center { align-content: center; }
+.justify-center { justify-content: center; }
+.justify-between { justify-content: space-between; }
+.justify-around { justify-content: space-around; }
+.self-center { align-self: center; }
+.relative { position: relative; }
+.absolute { position: absolute; }
+.fixed { position: fixed; }
+.static { position: static; }
+.inset-0 { top: 0; right: 0; bottom: 0; left: 0; }
+.overflow-hidden { overflow: hidden; }
+.overflow-y-scroll { overflow-y: scroll; }
+.cursor-pointer { cursor: pointer; }
+.list-none { list-style-type: none; }
+.invisible { visibility: hidden; }
+.visible { visibility: visible; }
+
+// Sizes ------------------------------------------------------------------
+@each $name, $value in t.$widths {
+  .w-#{$name} { width: var(--width-#{$name}); }
+  .max-w-#{$name} { max-width: var(--width-#{$name}); }
+}
+@each $name, $value in t.$heights {
+  .h-#{$name} { height: var(--height-#{$name}); }
+}
+@each $name, $value in t.$icon-sizes {
+  .icon-#{$name} { width: var(--icon-size-#{$name}); height: var(--icon-size-#{$name}); }
+}
+
+.w-screen { width: 100vw; }
+.min-w-middle { min-width: var(--width-middle-message); }
+
+// Z-index ----------------------------------------------------------------
+@each $name, $value in t.$z-layers {
+  .z-#{$name} { z-index: var(--z-#{$name}); }
+}
+
+// Colors -----------------------------------------------------------------
+.bg-page { background-color: var(--color-page-bg); }
+.bg-scheme { background-color: var(--scheme-bg); }
+.bg-chrome { background-color: var(--scheme-chrome-bg); }
+.bg-home-header { background-color: var(--color-home-header); }
+.bg-welcome { background-color: var(--color-welcome); }
+.bg-white { background-color: var(--color-white); }
+.bg-white-50 { background-color: var(--color-white-50); }
+.bg-white-90 { background-color: var(--color-white-90); }
+.bg-black-80 { background-color: var(--color-black-80); }
+.bg-transparent { background-color: transparent; }
+.bg-summary { background-color: var(--scheme-summary-bg); }
+.bg-summary-hover { background-color: var(--scheme-summary-hover-bg); }
+.bg-code { background-color: var(--color-code-bg); }
+.bg-font-menu { background-color: var(--color-font-menu); }
+.bg-beige { background-color: var(--color-beige); }
+.bg-language-btn { background-color: var(--color-language-btn); }
+.bg-font-category-book { background-color: var(--color-font-category-book); }
+.bg-font-category-modern { background-color: var(--color-font-category-modern); }
+.bg-font-category-playful { background-color: var(--color-font-category-playful); }
+.bg-search-primary { background-color: var(--color-search-primary); }
+
+.text-scheme { color: var(--scheme-text); }
+.text-link { color: var(--link-color); }
+.text-section-link { color: var(--scheme-section-link); }
+.text-home-link { color: var(--color-home-link); }
+.text-footer-copyright { color: var(--scheme-footer-copyright); }
+.text-code { color: var(--color-code-text); }
+.text-white { color: var(--color-white); }
+.text-black { color: var(--color-black); }
+.text-search { color: var(--color-search-text); }
+.text-inherit { color: inherit; }
+
+.hover\:bg-black-80:hover { background-color: var(--color-black-80); }
+.hover\:bg-language-btn-hover:hover { background-color: var(--color-language-btn-hover); }
+.hover\:text-link-hover:hover { color: var(--link-hover-color); }
+.hover\:opacity-100:hover { opacity: var(--opacity-100); }
+
+@each $name, $value in t.$opacities {
+  .opacity-#{$name} { opacity: var(--opacity-#{$name}); }
+}
+
+// Borders, radii, effects ------------------------------------------------
+.border-none { border: none; }
+.border-0 { border-width: 0; }
+.border-2 { border-width: var(--border-width-thin); }
+.border-4 { border-width: var(--border-width-wide); }
+.border-t-2 { border-top-width: var(--border-width-thin); }
+.border-t-4 { border-top-width: var(--border-width-wide); }
+.border-solid { border-style: solid; }
+.border-black { border-color: var(--color-black); }
+.border-muted { border-color: var(--color-border-muted); }
+
+@each $name, $value in t.$corner-radii {
+  .corner-radius-#{$name} { border-radius: var(--corner-radius-#{$name}); }
+}
+
+.filter-summary { filter: var(--shadow-summary); }
+.filter-summary-hover { filter: var(--shadow-summary-hover); }
+.filter-logo { filter: var(--shadow-logo); }
+.invert { filter: t.$filter-invert; }
+.no-invert { filter: t.$filter-none; }
+
+.transition-colors { transition: var(--transition-colors); }
+.transition-filter { transition: var(--transition-filter); }
+.transition-opacity { transition: var(--transition-opacity); }
+.transition-summary { transition: var(--transition-summary); }
+
+// Screen-reader only -----------------------------------------------------
+.sr-only {
+  position: absolute;
+  width: var(--border-width-thin);
+  height: var(--border-width-thin);
+  padding: 0;
+  margin: calc(var(--border-width-thin) * -1);
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+
+// Responsive utilities ---------------------------------------------------
+// The original design uses max-width queries; these variants keep that
+// behaviour explicit instead of hiding it in component rules.
+@media (max-width: t.$breakpoint-tiny) {
+  .max-tiny\:hidden { display: none; }
+}
+
+@media (max-width: t.$breakpoint-medium) {
+  .max-medium\:hidden { display: none; }
+  .max-medium\:max-w-full { max-width: var(--width-full); }
+}
+
+@media (max-width: t.$breakpoint-large) {
+  .max-large\:hidden { display: none; }
+}
+
+@media (max-width: t.$breakpoint-main) {
+  .max-main\:static { position: static; }
+  .max-main\:justify-center { justify-content: center; }
+  .max-main\:pr-0 { padding-right: var(--space-none); }
+  .max-main\:mt-neg-ml { margin-top: var(--space-neg-ml); }
+  .max-main\:icon-xs { width: var(--icon-size-xs); height: var(--icon-size-xs); }
+}

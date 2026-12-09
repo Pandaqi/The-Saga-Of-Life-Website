@@ -1,19 +1,22 @@
-baseURL = "https://thesagaoflife.com" # EN: https://thesagaoflife.com, NL: https://delevenssaga.nl
+baseURL = "https://thesagaoflife.com"
 title = "The Saga of Life" # EN: The Saga of Life, NL: De Levenssaga
 theme = "levenssaga_public"
-author = "Tiamo Pastoor"
 
 defaultContentLanguage = 'en' # EN: 'en', NL: 'nl'
 defaultContentLanguageInSubdir = true
-languageCode = "en-IN" # EN: 'en-IN', NL: 'nl-NL'
+locale = "en-IN"
+
+enableRobotsTXT = true
 
 [languages]
   [languages.nl]
     contentDir = 'content/nl'
-    languageName = 'Nederlands'
+    label = 'Nederlands'
     title = "De Levenssaga"
     weight = 3
     [languages.nl.params]
+      description = "De Levenssaga is een gratis verhalenuniversum van korte verhalen over de geschiedenis van het leven. Lees alle verhalen online, in het Nederlands en Engels."
+      tagline = "Gratis korte verhalen vanaf het begin van het leven"
       timeperiodList = [
         "Het Zwarte Gat", "De Eerste Stappen", "Het Wolkengezag", 
         "Het Eerste Conflict", "Het Kompaanschap", "De Vondst van Floria", 
@@ -24,10 +27,12 @@ languageCode = "en-IN" # EN: 'en-IN', NL: 'nl-NL'
     
   [languages.en]
     contentDir = 'content/en'
-    languageName = 'English'
+    label = 'English'
     title = "The Saga of Life"
     weight = 1
     [languages.en.params]
+      description = "The Saga of Life is a free, large-scale story universe of short stories about the history of life. Read all stories online, in English and Dutch."
+      tagline = "Free short stories from the beginning of life"
       timeperiodList = [
         "The Black Hole", "The First Steps", "The Cloudtority", 
         "The First Conflict", "The Companionship", "The Founding of Floria",
@@ -44,6 +49,15 @@ summaryLength = 20
 
 [pagination]
   pagerSize = 10
+
+[search]
+  enable = true
+  facets = ['cycle', 'timeperiod', 'bundle', 'genre']
+  [search.fields]
+    title = 5
+    description = 2
+    summary = 2
+    content = 1
 
 # This does not apply to SECTION pages, unfortunately
 [permalinks]
@@ -62,6 +76,7 @@ summaryLength = 20
   teaches = 'teaches'
 
 [params]
+  author = "Tiamo Pastoor"
   exportJavascriptIndexes = false
   debugCriticalStyle = false
   supportPageURL = "https://tiamopastoor.com/info/support/"

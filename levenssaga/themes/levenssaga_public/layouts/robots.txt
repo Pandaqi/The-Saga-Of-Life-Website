@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+Disallow: /*/search/
+Disallow: /*/zoeken/
+Disallow: /*/translatehelp/
+Disallow: /*/vertaalhelp/
+Disallow: /*/bookshelf/
+Disallow: /*/boekenkast/
+Disallow: /*/print/
+
+Sitemap: {{ "sitemap.xml" | absURL }}

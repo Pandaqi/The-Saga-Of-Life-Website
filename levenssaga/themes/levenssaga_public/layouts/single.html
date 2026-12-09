@@ -1,7 +1,7 @@
 {{ define "main" }}
-  <article class="reader-container">
+  <article class="reader-container mx-auto max-w-page">
     <header>
-      {{ partial "section-metadata.html" (dict "context" . "usage" "link" "add_navigation" true "class" "wrap") }}
+      {{ partial "section-metadata.html" (dict "context" . "usage" "link" "add_navigation" true "class" "flex-wrap") }}
       <h1>
         {{ partial "func/get-chapter-heading.html" . }}
       </h1>
@@ -11,25 +11,15 @@
     {{ $story_page := .CurrentSection }}
     {{ $is_chapter := partial "func/test-if-chapter.html" . }}
 
-    <aside class="hidden-metadata" style="display: none;">
-      <p data-pagefind-meta="cycle" data-pagefind-filter="cycle">{{ $story_page.Params.cycle }}</p>
-      <p data-pagefind-meta="timeperiod" data-pagefind-filter="timeperiod">{{ $story_page.Params.timeperiod }}</p>
-      <p data-pagefind-meta="bundle" data-pagefind-filter="bundle">{{ $story_page.Params.bundle }}</p>
-      <p data-pagefind-meta="chapter" data-pagefind-filter="chapter">{{ $is_chapter }}</p>
-      {{ range $story_page.Params.genre }}
-        <p data-pagefind-filter="genre">{{ . }}</p>
-      {{ end }}
-    </aside>
-
-    <div class="reader" data-pagefind-body>
+    <div class="reader max-w-content">
       {{ .Content }}
     </div>
 
     {{ partial "article-navigation.html" (dict "context" . "type" "hoofdstuk") }}
 
     {{ if or (eq $chapter_num 1) (eq $chapter_num 10) }}
-      <div class="book-navigation-container block-center underneath-reader">
-        <h3>{{ i18n "chapter-nav" }}</h3>
+      <div class="book-navigation-container underneath-reader max-w-content mx-auto">
+        <h2 class="text-center font-size-h3 my-xl">{{ i18n "chapter-nav" }}</h2>
         <p>{{ i18n "chapter-nav-instruction" }}</p>
         {{ partial "book-navigation.html" $story_page }}
       </div>
@@ -38,4 +28,3 @@
 
   </article>
 {{ end }}
-

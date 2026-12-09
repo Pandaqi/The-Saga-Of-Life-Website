@@ -1,0 +1,3 @@
+# Hugo generates all legacy aliases and the language root redirects.
+# Cloudflare Pages serves these files directly; add project-specific
+# redirects here only when a URL moves outside the Hugo content tree.

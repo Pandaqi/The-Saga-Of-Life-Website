@@ -71,6 +71,12 @@
 [about]
   other = "about"
 
+[site-tagline]
+  other = "Free short stories from the beginning of life"
+
+[skip-to-content]
+  other = "Skip to content"
+
 # HOMEPAGE
 [home-page-intro]
     other = """Welcome to &ldquo;<em>The Saga of Life</em>&rdquo; (<a href="/en/about/">what's that?</a>). 
@@ -146,6 +152,34 @@
 
 [search-advanced]
   other = "Advanced search"
+
+[search-results]
+  one = "{{ .Count }} result"
+  other = "{{ .Count }} results"
+
+[search-no-results]
+  other = "No results found. Try a different word or remove a filter."
+
+[search-filters]
+  other = "Filters"
+
+[search-clear-filters]
+  other = "Clear filters"
+
+[search-error]
+  other = "Search is not available right now. Please try again later."
+
+[search-query-label]
+  other = "Search terms"
+
+[search-page-title]
+  other = "Search"
+
+[search-result-one]
+  other = "result"
+
+[search-result-many]
+  other = "results"
 
 [search-advanced-instructions]
   other = """<p>The system looks at each term individually. Therefore, input words separately and don't try to glue them, like "Sunken City" or Sunken+City.</p>

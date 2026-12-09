@@ -26,7 +26,8 @@ export default class FontSelector
   {
     let finalFont = (Data.getSelectedFont() || this.defaultFont) || this.defaultFallback;
     const fontIsValid = (finalFont in FONT_LIBRARY);
-    if(fontIsValid)
+    // Gentium is self-hosted, so the default font needs no external request.
+    if(fontIsValid && finalFont != "gentium")
     {
       let fontUniqueURL = FONT_LIBRARY[finalFont];
       let fontURL = "https://fonts.googleapis.com/css2?family=" + fontUniqueURL + "&display=swap";
@@ -38,7 +39,13 @@ export default class FontSelector
     }
 
     const styleClass = "font-" + finalFont;
-    document.body.classList.add(styleClass);
+    // The default class is rendered by Hugo, so adding it again would force a
+    // full-document style recalculation on load. Only touch the class list
+    // when the reader actually picked another font.
+    if (!document.body.classList.contains(styleClass)) {
+      document.body.classList.remove("font-gentium");
+      document.body.classList.add(styleClass);
+    }
 
     this.font = finalFont;
     Data.setSelectedFont(this.font);
