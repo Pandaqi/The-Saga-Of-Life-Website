@@ -19,6 +19,7 @@ blurb: "Captain Pi receives the important command to expel the enemy from the Do
 
 timeline:
   - yearstart: 1675
+    yearend: 1676 # months of voyage and investigation
 
 readability:
   - words: 14985

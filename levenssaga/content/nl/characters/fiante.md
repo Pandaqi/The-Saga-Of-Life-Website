@@ -7,6 +7,8 @@ cycle: "Het Ontstaan van Somnia"
 weight: 19
 ---
 
-Fiante is een kleine gevederde dinosaurus met vleugels die nauwelijks kunnen vliegen. Hij is de vader van Dilova en hij bouwt. Niet omdat hij sterk is, maar omdat hij zich daardoor niet laat tegenhouden.
+Fiante is een kleine gevederde dinosaurus. Zijn vleugels kunnen hem niet in de lucht dragen, en hij werkt met zijn handen.
 
-In De Grote Trap helpt hij mee aan de trap naar de Spookvogel, zodat zijn dochter haar vraag kan stellen. In The Flickerless Flame is hij gewond en uitgeput, maar nog steeds aanwezig. Hij houdt geen toespraken over liefde. Hij komt, draagt wat hij kan en gaat door. Fiante is stil, geduldig en koppiger dan hij lijkt.
+Hij is de vader van Dilova. In De Grote Trap helpt hij de trap bouwen waarmee zij de Spookvogel kan bereiken. In The Flickerless Flame is hij gewond en uitgeput, en hij werkt door aan de schuilplaats.
+
+Fiante zegt weinig en maakt af wat hij begint. Dilova erfde zijn koppigheid en zijn gewoonte om van een probleem een plek te maken waar wezens samenkomen.

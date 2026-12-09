@@ -19,8 +19,8 @@ teaches: ["Forces", "Mechanical Energy", "Motion Energy", "Sharpness", "Stone Ag
 blurb: "The mysterious Smashers break anything with ease and kill beings of any size. The godchildren must stop them, but their only aid is an alchemist who'd rather steal the sun than save his own species."
 
 timeline:
-  - yearstart: -50000 # bulk of story starts in second time period
-    yearend: -3000 # but it continues well into third period to match evidence of invention stone tools as closely as possible
+  - yearstart: -50000 # about a century of travelling, not the whole Stone Age
+    yearend: -49900 # the new tools spread within a few years after the journey
 
 readability:
   - words: 12669

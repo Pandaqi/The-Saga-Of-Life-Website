@@ -7,8 +7,8 @@ cycle: "Het Ontstaan van Somnia"
 weight: 8
 ---
 
-Hanah noemt zichzelf godin van de levenskrachten. Anderen zien haar liever als godin van de kunsten en de liefde. Ze heeft nooit de moeite genomen om dat recht te zetten. Het is allemaal waar, op een manier.
+Hanah is een rode panda en de godin van de onzichtbare krachten. Zelf noemt ze zich godin van de levenskrachten. Andere wezens noemen haar godin van de kunst en de liefde, en die naam accepteert ze.
 
-Ze weet dat goden het leven niet moeten overhaasten. Dat ze zich niet boven de andere dieren moeten plaatsen, maar onzichtbaar moeten helpen. En dat doet ze dan ook, meestal zonder dat iemand het merkt.
+Ze woont tussen de dieren. Haar werk is klein en onzichtbaar: een duwtje aan een plant, een reparatie aan een beschadigde vleugel. Ze heeft geen hof en houdt geen redevoeringen.
 
-Dat maakt haar lastig te vangen. Ze is vriendelijk, maar niet volgzaam. Ze helpt, maar niet altijd op de manier die anderen in gedachten hadden. Als er iets misgaat, is Hanah vaak alweer weg voordat iemand haar iets kan vragen.
+Hanah zegt dat de goden verbannen zijn door iets wat zij heeft gedaan. Ze heeft dat één keer gezegd, zonder uitleg, en ze is er niet op teruggekomen.

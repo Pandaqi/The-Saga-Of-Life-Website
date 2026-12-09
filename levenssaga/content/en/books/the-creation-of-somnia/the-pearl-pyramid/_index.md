@@ -18,6 +18,7 @@ genre: ['Brainteaser', 'Active', 'Myth', 'Adventure', 'Discovery', 'Scary', 'Fun
 
 timeline:
   - yearstart: 1150
+    yearend: 1150
 
 readability:
   - words: 14897

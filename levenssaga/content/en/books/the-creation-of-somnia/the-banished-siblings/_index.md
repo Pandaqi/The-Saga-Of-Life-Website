@@ -17,6 +17,7 @@ genre: ['Starter', 'Important', 'Survival', 'Creation', 'Educational', 'Science'
 
 timeline:
   - yearstart: -4500000
+    yearend: -4500000
 
 readability:
   - words: 13141

@@ -20,6 +20,7 @@ blurb: "Een fennek bezoekt in paniek de Goede Chef: een machtig wezen is dodelij
 
 timeline:
   - yearstart: 1050
+    yearend: 1050 # tien dagen tot de klokken luiden
 
 readability:
   - words: 13623

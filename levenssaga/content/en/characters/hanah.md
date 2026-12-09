@@ -8,10 +8,8 @@ cycle: "The Creation of Somnia"
 weight: 8
 ---
 
-Hanah is the goddess of the invisible forces. She calls herself the goddess of life forces. Others call her the goddess of art and love. She does not correct them, which tells you most of what you need to know.
+Hanah is a red panda and the goddess of the invisible forces. She calls herself the goddess of the life forces. Some creatures call her the goddess of art and love, and she accepts that name.
 
-She believes the gods made a mistake. They should not stand above the animals as gods, handing out miracles and punishments. They should live among them, help quietly, and let life be life. So that is what she does. No throne. No grand speeches. Just small pushes in the right direction.
+She lives among the animals. Her work is small and unseen: a nudge to a plant, a repair to a damaged wing. She holds no court and gives no speeches.
 
-She also claims the gods were banished because of something she did. She says it lightly. She does not explain. Nobody has asked her to.
-
-Of all the siblings, she is the one most likely to leave a room better than she found it and then deny she was ever there. If you see her, thank her. She will pretend not to hear.
+Hanah says the gods were banished because of something she did. She said this once, gave no details, and has not spoken of it again.

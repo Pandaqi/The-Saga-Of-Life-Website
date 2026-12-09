@@ -21,6 +21,7 @@ blurb: "Een stam van jagers en verzamelaars stuit op een andere stam die al het 
 
 timeline:
   - yearstart: -70000
+    yearend: -69999
 
 readability:
   - words: 14434

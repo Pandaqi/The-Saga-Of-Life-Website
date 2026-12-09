@@ -7,10 +7,8 @@ cycle: "Het Ontstaan van Somnia"
 weight: 5
 ---
 
-Eeris is godin van de natuur, maar ze gedraagt zich allesbehalve als een godin. Ze is hyperactief, stuiterend en nieuwsgierig, en ze voelt zich meer thuis tussen planten en dieren dan op een troon.
+Eeris is de godin van de natuur. Ze brengt haar tijd door tussen dieren en planten, en ze vermijdt de plechtige plichten van haar titel. Ze loopt met haar voeten in de modder tussen de dieren.
 
-Dat is ook haar overtuiging: ze wil niet boven anderen staan. Ze wil deel zijn van het geheel. Je zult haar dus eerder zien helpen met iets kleins dan een groot bevel geven.
+Ze merkt veranderingen eerder op dan de andere goden. Ze voelt een bos dat verkeerd ruikt of een rivier die van richting is veranderd, voordat ze de oorzaak kan benoemen.
 
-Natuurlijk heeft ze ook haar slechte dagen. De natuur is niet alleen lieflijk, en Eeris weet dat maar al te goed. Als er iets misgaat, is zij vaak de eerste die het voelt. Soms letterlijk.
-
-Wie haar voor het eerst ziet, denkt misschien aan een godin die haar taken niet serieus neemt. Dat is onterecht. Ze neemt ze alleen anders serieus: niet vanaf een troon, maar met haar poten in de aarde en haar neus tussen de bladeren.
+Haar familie bestaat uit strategen en soldaten. Eeris werkt via de levende wereld zelf, en ze laat die groeien zonder de goden om toestemming te vragen.

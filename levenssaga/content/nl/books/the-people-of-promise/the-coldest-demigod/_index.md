@@ -23,6 +23,7 @@ blurb: "De Oppergoden krijgen hun eerste kind: Ardex. Maar Gaia vreest steeds me
 
 timeline:
   - yearstart: -12000000
+    yearend: -11999000
 
 readability:
   - words: 13716

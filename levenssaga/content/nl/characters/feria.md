@@ -7,10 +7,8 @@ cycle: "Het Ontstaan van Somnia"
 weight: 6
 ---
 
-Feria is sierlijk, gracieus en slim. Ze neemt haar taak als godin van de dieren serieuzer dan de meeste van haar broers en zussen, en dat is te merken. Haar krachten zijn sterk. Haar mening ook.
+Feria is de godin van de dieren. Ze is snel en energiek, en ze brengt zo veel tijd door tussen levende wezens als ze kan.
 
-Ze houdt van leven en van lichamelijk contact: een kop tegen een schouder, een hand op een rug. Daar zit geen berekening achter. Ze is gewoon graag dichtbij.
+Als haar dieren worden bedreigd, handelt ze voordat de familie een plan bespreekt. Ze kan harder zijn dan de situatie vraagt. Dat komt deels door jaren waarin ze de perfecte dochter probeerde te zijn, en door een eis die ze alleen zichzelf oplegt.
 
-Maar diezelfde intensiteit kan omslaan. Als er iets misgaat met haar dieren, wordt ze hard. Te hard, soms. Feria is niet wreed, maar ze is wel bang om te falen, en dat maakt haar af en toe onredelijk.
-
-Ze is niet het soort godin dat eerst vraagt hoe het met je gaat. Ze kijkt, ziet wat er ontbreekt, en zegt het. Dat kan kwetsen. Het kan ook precies zijn wat je nodig had.
+Feria is eerder moe dan wreed. Ze laat een wezen weten wat ze ervan vindt, of dat nu lof of woede is.

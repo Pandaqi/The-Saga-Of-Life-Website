@@ -21,6 +21,7 @@ blurb: "A tempting magic comes to light, one that allows you to freeze a moment 
 # this timeline is centered around the Soulsaw / Zielenzaag, not absolute 0 ( = universe creation)
 timeline:
   - yearstart: -2000
+    yearend: -2000
 
 readability:
   - words: 15218

@@ -18,6 +18,7 @@ genre: ['Gesprekken', 'Verdrietig', 'Familie', 'Ontstaan', 'Goden', 'Reizen', 'M
 
 timeline:
   - yearstart: -8000
+    yearend: -8000
 
 readability:
   - words: 11791

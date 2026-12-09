@@ -6,9 +6,19 @@
 @use "tokens" as t;
 
 .timeline-page {
-  max-width: var(--width-timeline-panel);
-  margin-left: auto;
-  margin-right: auto;
+  width: var(--width-full);
+}
+
+.timeline-title {
+  margin-top: 0;
+}
+
+// Same display font as the drop caps in reader text.
+.timeline-dropcap {
+  font-family: var(--font-family-dropcap);
+  font-weight: normal;
+  font-size: 1.35em;
+  line-height: 1;
 }
 
 .timeline-intro {
@@ -16,6 +26,11 @@
   margin-left: auto;
   margin-right: auto;
   margin-bottom: var(--space-5xl);
+}
+
+.timeline-intro p {
+  margin: 0 auto;
+  text-wrap: balance;
 }
 
 .timeline-panel {
@@ -31,7 +46,7 @@
 .timeline-toolbar {
   display: flex;
   flex-wrap: wrap;
-  align-items: flex-end;
+  align-items: center;
   gap: var(--space-ml);
   margin-bottom: var(--space-l);
 }
@@ -66,21 +81,57 @@
   text-align: center;
 }
 
-.timeline-control-label {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-3xs);
-  font-size: var(--font-size-timeline-tiny);
-  font-weight: bold;
+// The sort dropdown takes the same shape as the buttons beside it.
+.timeline-panel .timeline-sort-select {
+  padding: var(--space-m) var(--space-l);
+  border: var(--border-width-thin) solid var(--color-border-muted);
+  border-radius: var(--corner-radius-m);
+  background-color: var(--btn-bg);
+  color: var(--btn-text);
+  font-size: var(--font-size-timeline);
+  cursor: pointer;
 }
 
-.timeline-control-label select {
-  padding: var(--space-s) var(--space-m);
+.timeline-panel .timeline-sort-select:hover,
+.timeline-panel .timeline-sort-select:focus-visible {
+  background-color: var(--btn-bg-hover);
+  color: var(--btn-text-hover);
+}
+
+.timeline-help-btn {
+  min-width: var(--space-6xl);
+  font-weight: bold;
+  text-align: center;
+}
+
+.timeline-help-panel {
+  margin: 0 0 var(--space-l) 0;
+  padding: var(--space-m) var(--space-l);
   border: var(--border-width-thin) solid var(--color-border-muted);
   border-radius: var(--corner-radius-s);
-  background-color: var(--color-input-bg);
-  color: var(--color-input-text);
-  font-size: var(--font-size-timeline);
+  background-color: var(--scheme-chrome-bg);
+  color: var(--scheme-text);
+}
+
+.timeline-help-panel[hidden] {
+  display: none;
+}
+
+.timeline-help-panel > ul {
+  margin: 0;
+  padding-left: var(--space-4xl);
+  list-style: disc;
+}
+
+.timeline-help-panel > ul > li {
+  margin-bottom: var(--space-2xs);
+  font-size: var(--font-size-timeline-tiny);
+  font-style: italic;
+  opacity: var(--opacity-80);
+}
+
+.timeline-help-panel > ul > li:last-child {
+  margin-bottom: 0;
 }
 
 .timeline-search {
@@ -162,13 +213,6 @@
   opacity: var(--opacity-80);
   white-space: nowrap;
   text-overflow: ellipsis;
-}
-
-.timeline-hint {
-  margin: 0 0 var(--space-l) 0;
-  font-size: var(--font-size-timeline-tiny);
-  font-style: italic;
-  opacity: var(--opacity-74);
 }
 
 .timeline-era-rail {
@@ -677,7 +721,10 @@
   display: none;
 }
 
-.vis-tooltip {
+// vis-timeline injects its own <style> with z-index: 5 at runtime, so this one
+// needs !important to keep the tooltip above the axis and period numbers.
+div.vis-tooltip {
+  z-index: calc(var(--z-timeline-menu) + 10) !important;
   max-width: var(--width-theme-menu);
   padding: var(--space-m) var(--space-l);
   border: var(--border-width-thin) solid var(--color-border-muted);
@@ -761,16 +808,9 @@
   max-width: none;
 }
 
-.timeline-panel--vertical .timeline-control-label {
-  flex-direction: row;
-  align-items: center;
-  justify-content: space-between;
-}
-
-.timeline-panel--vertical .timeline-control-label select {
-  flex: 1;
-  max-width: none;
-  margin-left: var(--space-m);
+.timeline-panel--vertical .timeline-help-btn {
+  align-self: flex-start;
+  width: auto;
 }
 
 .timeline-vertical-period {
@@ -898,6 +938,18 @@
   opacity: var(--opacity-74);
 }
 
+@media (min-width: 1280px) {
+  .timeline-toolbar {
+    flex-wrap: nowrap;
+  }
+
+  .timeline-search {
+    flex: 1 1 12rem;
+    min-width: 10rem;
+    max-width: none;
+  }
+}
+
 @media (max-width: t.$breakpoint-main) {
   .timeline-panel {
     padding: var(--space-m);
@@ -906,6 +958,15 @@
   .timeline-search {
     flex-basis: 100%;
     max-width: none;
+  }
+
+  .timeline-toolbar {
+    align-items: stretch;
+  }
+
+  .timeline-help-panel {
+    order: 10;
+    flex-basis: 100%;
   }
 
   .timeline-canvas {

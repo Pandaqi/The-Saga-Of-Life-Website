@@ -8,6 +8,8 @@ cycle: "De Beschavingen van Belofte"
 weight: 36
 ---
 
-Chonib is een bruine beer en de demigod van de Maan. Ze leest de maan zoals andere wezens een kaart lezen: getijden, voortekenen, de kleine veranderingen die vertellen wat er komt.
+Chonib is een bruine beer en de demigod van de Maan. Ze leest de maan voor getijden en voortekenen, en ze merkt de kleine veranderingen op die vertellen wat er komt.
 
-In De Maan van Otto neemt ze een plaats in aan het hof van het Ottojon-rijk zodat ze de Demigod van de Zon kan zoeken. Ze is geduldig, politiek en heel goed in overleven in kamers vol wezens die haar graag doden. Chonib is kalm, gesloten en praktisch.
+In De Maan van Otto neemt ze een plaats in aan het hof van het Ottojon-rijk. Ze zoekt de Demigod van de Zon en blijft jaren tussen wezens die haar zouden doden als ze haar identiteit kenden. Ze houdt haar doel verborgen en haar manieren formeel.
+
+Chonib is geduldig en praktisch. Ze houdt haar vriendelijkheid achter haar waakzaamheid en toont die aan de wezens die ze vertrouwt.

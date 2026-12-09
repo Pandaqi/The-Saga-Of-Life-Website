@@ -8,10 +8,8 @@ cycle: "The Creation of Somnia"
 weight: 12
 ---
 
-Ismaraldah is a black panda and the goddess of Time. She can go anywhere in history. She usually goes alone.
+Ismaraldah is a black panda and the goddess of Time. She can travel to any moment in history, and she makes most of those trips alone.
 
-That is not a rule. It is a consequence. Time travel is hard on everyone else, and the one person who can truly travel with her is her sister, Jacintah. So Ismaraldah says goodbye a lot. She is very good at it. She hates it.
+Time travel is hard on other creatures. Her sister Jacintah is the only one who can travel with her, so Ismaraldah says goodbye often.
 
-She feels responsible for everything. Every wrong turn, every missed warning, every disaster she could have prevented if she had been a little faster or a little smarter. She does not trust other people to do it right. This makes her difficult to work with and almost impossible to argue with, because she has usually already seen how the argument ends.
-
-She jokes about sayings that do not exist yet — killing two birds with one stone, when birds are still a new idea. It is a small joke. It is also a way of saying: I have been places you have not. Try to keep up.
+She holds herself responsible for every disaster she might have prevented. That guilt makes her careful in an argument and slow to accept a plan. She also makes jokes about sayings that do not exist yet, such as killing two birds with one stone in a time when birds are new.

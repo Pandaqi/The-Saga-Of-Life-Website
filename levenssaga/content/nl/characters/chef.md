@@ -7,10 +7,8 @@ cycle: "De Keten van Voedsel"
 weight: 15
 ---
 
-Chef denkt in geuren en smaken. Waar een ander een landschap ziet, ruikt zij kruiden. Waar een ander een probleem ziet, bedenkt zij een recept. En waar een ander zwijgt, begint zij te vertellen over een plek waar ze ooit was.
+Chef is een chimpansee, kok en verhalenverteller. Ze begrijpt een plek door het eten dat er groeit en een wezen door de maaltijd die ze deelt.
 
-Ze wil iedereen helpen. Echt iedereen. Dat is haar grootste kracht en haar grootste probleem. Want helpen zonder nadenken kan ook betekenen dat je je met dingen bemoeit die je beter met rust had kunnen laten.
+Ze geeft recepten en advies weg, en ze vertelt verhalen terwijl ze werkt. Ze blijft helpen nadat het advies niet meer nuttig is. Haar hulp brengt haar midden in de rampen van andere wezens, waar ze aan een oplossing werkt tot de maaltijd op tafel staat.
 
-Ze is geen heilige. Ze is een chimpansee met een goede neus, een lange tong en een hoofd vol verhalen. Soms is dat precies wat een groep nodig heeft. Soms is het vooral vermoeiend.
-
-Wat ze wel is: onvermoeibaar nieuwsgierig. Naar eten, naar mensen, naar de reden waarom iets werkt zoals het werkt. Als je haar een probleem geeft, krijg je geen plan. Je krijgt een maaltijd, een verhaal en een oplossing die je niet had verwacht.
+Het eten van Chef is goed. Haar oplossingen volgen dezelfde methode, en de wezens die er een aannemen, leren vragen wat ze erin heeft gedaan.

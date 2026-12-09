@@ -18,6 +18,7 @@ prequel: ['De Grote Trap']
 
 timeline:
   - yearstart: 1494
+    yearend: 1494
 
 readability:
   - words: 13187

@@ -19,6 +19,7 @@ blurb: "A fennec visits the Good Chef in a panic: a mighty creature has a deadly
 
 timeline:
   - yearstart: 1050
+    yearend: 1050 # ten days until the bells ring
 
 readability:
   - words: 13623

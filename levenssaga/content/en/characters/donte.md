@@ -7,8 +7,8 @@ cycle: "The Creation of Somnia"
 weight: 34
 ---
 
-Donte is a dinosaur: huge, round, and an omnivore in a world that prefers its meat-eaters and plant-eaters separate. He is not the strongest dinosaur. He is the one who keeps looking at the sky.
+Donte is a large, round dinosaur and an omnivore. He lives among creatures who divide themselves into meat-eaters and plant-eaters, and he belongs to neither group.
 
-In The Stone Dinosaurs he saves Mami after a hunt, lets her ride on his back, and tries to warn the dinosaurs that an asteroid will end their age. Most of them laugh at him. He tries anyway.
+In The Stone Dinosaurs he rescues Mami after a hunt and carries her on his back. He warns the other dinosaurs that an asteroid will end their age. Most of them laugh, and he repeats the warning.
 
-Donte is kind, stubborn, and afraid. He understands that being part of a herd does not mean the herd is right. When everyone else is certain, he is the one who asks the question nobody wants to hear.
+Donte is patient with creatures who ignore him. He is afraid of what he has seen in the sky, and he keeps watching it.

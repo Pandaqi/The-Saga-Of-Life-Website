@@ -7,8 +7,8 @@ cycle: "The People of Promise"
 weight: 41
 ---
 
-Gaia is the Chiefgoddess and the one who put Oeros on his throne. She is powerful in positive things: growth, creation, the relentless addition of life. She does not believe in waiting.
+Gaia is the Chiefgoddess and the reason Oeros holds the throne. Her power is growth and creation, and she fills the world with new life.
 
-In The Coldest Demigod she removes every trace of negative power she can find and puts it inside her son Ardex. She tells herself this is protection. She also fears the Prophecy of Guds, which she reads as a warning that one of her children will destroy the universe.
+In The Coldest Demigod she gathers every trace of negative power and places it inside her son Ardex. She calls this protection. She also fears the Prophecy of Guds, which she reads as a warning that one of her children will destroy the universe.
 
-Gaia is loving in the way a flood is loving: she gives everything, and she does not stop. She wants to control the future because she is afraid of it. The result is a family that cannot breathe without her permission.
+Gaia gives her family everything she has, and she asks for control in return. Her children need her permission before they act.

@@ -538,7 +538,7 @@
     other = "Show all time"
 
 [timeline-sort]
-    other = "Arrange rows"
+    other = "Sort rows"
 
 [timeline-sort-chronology]
     other = "In time order"
@@ -556,7 +556,7 @@
     other = "Compressed deep time"
 
 [timeline-exact]
-    other = "Exact spacing"
+    other = "Relative spacing"
 
 [timeline-search-label]
     other = "Find a story, character or year"
@@ -591,8 +591,8 @@
 [timeline-open-period]
     other = "Open this period"
 
-[timeline-bce]
-    other = "BCE"
+[timeline-before-soulsaw]
+    other = "BSW"
 
 [timeline-years]
     other = "years"
@@ -613,7 +613,13 @@
     other = "Scroll to zoom. Drag to move. Use the era buttons to jump."
 
 [timeline-compressed-note]
-    other = "Deep time is cut into equal period beats. Exact spacing shows the true duration of each period."
+    other = "By default each time period takes the same width, so deep time and recent time share one line. Relative spacing gives longer periods more room."
+
+[timeline-narrow-note]
+    other = "On a narrow screen the timeline becomes a vertical list. A wide, horizontal screen shows the full line."
+
+[timeline-help-label]
+    other = "How the timeline works"
 
 [timeline-status-year]
     other = "Moved to {year}."

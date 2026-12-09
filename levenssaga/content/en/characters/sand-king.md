@@ -8,12 +8,8 @@ cycle: "The Creation of Somnia"
 weight: 16
 ---
 
-The Sand King is responsible for sleep. That is the simple version. The true version is stranger.
+The Sand King is responsible for sleep. He is Claes, and before that he was called Vaec. At night he watches over Somnia, carries sand and tells stories to creatures who need them.
 
-He is Claes, once called Vaec, and he watches over Somnia while it sleeps. He carries sand, or something like it, and he tells stories to the ones who need them. Some say he is also Death. He does not correct them.
+Some creatures say he is also Death. He is older than the gods in a way they cannot explain. His work takes place outside the palaces and building sites of the gods. He arrives when the day is done, does his work and leaves before anyone can ask him a question.
 
-He is old in a way the gods are not. He does not rule. He does not build. He arrives when the day is done, does his work, and leaves before anyone can ask a proper question. The few who have seen him describe a figure at the edge of a dream, patient and slightly amused.
-
-He is not cruel. Sleep is not a punishment. But it is a door, and he stands beside it.
-
-If you meet him, you are probably already dreaming. Try to remember what he said. It usually matters.
+He is gentle with the creatures he visits. He treats sleep as a door that every creature must pass through, and he waits by it until the creature is asleep.

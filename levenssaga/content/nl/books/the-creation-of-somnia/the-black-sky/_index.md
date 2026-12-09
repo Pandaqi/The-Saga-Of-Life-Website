@@ -19,6 +19,7 @@ genre: ['Actief', 'Verdrietig', 'Liefde', 'Groeien', 'Overleven', 'Toekomst', 'R
 
 timeline:
   - yearstart: 2495
+    yearend: 2510 # de ontsnapping, de reis van tien jaar en de jaren op Whistlehaven voordat Mindy vertrekt
 
 readability:
   - words: 13536

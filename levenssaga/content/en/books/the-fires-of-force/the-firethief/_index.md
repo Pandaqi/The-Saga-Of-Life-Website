@@ -20,6 +20,7 @@ blurb: "A gang of thieves terrorizes innocents, abusing fire and war on the city
 
 timeline:
   - yearstart: -300
+    yearend: -300
 
 readability:
   - words: 15656

@@ -7,8 +7,8 @@ cycle: "Het Ontstaan van Somnia"
 weight: 4
 ---
 
-Darus is de god van sterrenstof. Op deze planeet betekent dat vooral: steen, aarde en stofjes. Niet het meest spannende domein, maar hij maakt er het beste van.
+Darus is de god van sterrenstof, wat op Somnia neerkomt op steen en aarde. Die titel klinkt minder indrukwekkend, en dat past bij hem.
 
-Hij is losjes, speels en grappig, en neemt de meeste dingen niet al te serieus. Zinnen beginnen bij hem vaak met "zeg", alsof hij net iets hoorde en het even wil doorgeven. Als hij een woord niet kan vinden, verzint hij gewoon een ander. Soms werkt dat beter.
+Hij begint zinnen met "ssst ssst" en verliest het woord dat hij zoekt, dat hij dan een dingetje noemt. Dat dingetje blijkt belangrijk. Hij begrijpt Zyme beter dan de andere goden: het leven moet zijn gang kunnen gaan zonder god die erboven staat. Hij werkt gestaag en meet vooruitgang aan wat er om hem heen verandert.
 
-Achter die achteloosheid zit wel iets: Darus ziet verbanden waar anderen alleen losse brokjes zien. Van een paar stofjes maakt hij een planeet. Van een grap maakt hij een idee. En van een familie die uit elkaar valt, probeert hij toch iets heel te houden.
+Darus maakt grappen, zwerft rond en peutert aan een steen tot er een berg staat. Hij vraagt zich af waarvoor de goden dienen, en die vraag staat nog open.

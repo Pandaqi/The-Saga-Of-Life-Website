@@ -3,7 +3,7 @@
 // scale, searching and the site-specific presentation.
 declare const vis: any
 
-type ScaleMode = "compressed" | "exact"
+type ScaleMode = "compressed" | "relative"
 type SortMode = "chronology" | "longest" | "cycle"
 
 const MS_YEAR = 365.25 * 24 * 60 * 60 * 1000
@@ -35,23 +35,35 @@ function formatTimelineYear(data: any, numberFormat: Intl.NumberFormat, year: nu
 {
   const rounded = Math.round(year)
   const abs = Math.abs(rounded)
-  const bce = rounded < 0 ? data.strings.bce : ""
+  const era = rounded < 0 ? data.strings.beforeSoulsaw : ""
   if (abs >= 1000000000) {
-    return `${numberFormat.format(abs / 1000000000)}B ${bce}`.trim()
+    return `${numberFormat.format(abs / 1000000000)}B ${era}`.trim()
   }
   if (abs >= 1000000) {
-    return `${numberFormat.format(abs / 1000000)}M ${bce}`.trim()
+    return `${numberFormat.format(abs / 1000000)}M ${era}`.trim()
   }
   if (abs >= 10000) {
-    return `${numberFormat.format(Math.round(abs / 1000))}k ${bce}`.trim()
+    return `${numberFormat.format(Math.round(abs / 1000))}k ${era}`.trim()
   }
-  return `${numberFormat.format(abs)}${rounded < 0 ? " " + bce : ""}`
+  return `${numberFormat.format(abs)}${rounded < 0 ? " " + era : ""}`
 }
 
 function formatTimelineRange(data: any, numberFormat: Intl.NumberFormat, start: number, end: number): string
 {
   if (Number(start) === Number(end)) { return formatTimelineYear(data, numberFormat, start) }
-  return `${formatTimelineYear(data, numberFormat, start)} – ${formatTimelineYear(data, numberFormat, end)}`
+  const first = formatTimelineYear(data, numberFormat, start)
+  const second = formatTimelineYear(data, numberFormat, end)
+  if (first === second) {
+    // A short span can round to the same label twice (20k to 20k). Show the
+    // exact years instead, so the reader sees that there is a range at all.
+    const exact = (year: number) => {
+      const rounded = Math.round(year)
+      const era = rounded < 0 ? data.strings.beforeSoulsaw : ""
+      return `${numberFormat.format(Math.abs(rounded))} ${era}`.trim()
+    }
+    return `${exact(start)} – ${exact(end)}`
+  }
+  return `${first} – ${second}`
 }
 
 class SagaTimeline
@@ -73,6 +85,9 @@ class SagaTimeline
   sortSelect: HTMLSelectElement | null
   periods: any[]
   periodBounds: Record<string, any>
+  periodWeights: number[]
+  periodStarts: number[]
+  periodTotal: number
   cycles: any[]
   stories: any[]
   storyById: Record<string, any>
@@ -107,6 +122,9 @@ class SagaTimeline
     this.sortSelect = root.querySelector("#timeline-sort")
     this.periods = Array.isArray(this.data.periods) ? this.data.periods : []
     this.periodBounds = {}
+    this.periodWeights = []
+    this.periodStarts = []
+    this.periodTotal = 1
     this.cycles = Array.isArray(this.data.cycles) ? this.data.cycles : []
     this.stories = Array.isArray(this.data.stories) ? this.data.stories : []
     this.storyById = {}
@@ -142,6 +160,7 @@ class SagaTimeline
     if (this.maxYear === this.minYear) { this.maxYear = this.minYear + 1 }
 
     this.computePeriodBounds()
+    this.computePeriodScale()
     this.updateDisplayRange()
     this.axisStep = this.chooseAxisStep(this.displaySpan)
 
@@ -223,6 +242,26 @@ class SagaTimeline
     }
   }
 
+  // Relative mode gives every period a width based on the log of its real
+  // duration. Long eras stay visibly longer, but a 13 billion year period and a
+  // 300 year period can still share one readable line. A square root is not
+  // enough: the oldest period alone would then take three quarters of the row.
+  computePeriodScale()
+  {
+    this.periodWeights = []
+    this.periodStarts = []
+    let total = 0
+    for (const period of this.periods) {
+      const bounds = this.periodBounds[period.slug]
+      const duration = bounds ? Math.abs(bounds.end - bounds.start) : 1
+      const weight = Math.log10(1 + Math.max(1, duration))
+      this.periodStarts.push(total)
+      this.periodWeights.push(weight)
+      total += weight
+    }
+    this.periodTotal = total || 1
+  }
+
   periodIndexForYear(year: number): number
   {
     for (let index = 0; index < this.periods.length; index += 1) {
@@ -235,10 +274,13 @@ class SagaTimeline
   toDisplay(year: number): number
   {
     const count = Math.max(1, this.periods.length)
-    if (this.mode === "exact") {
-      const span = this.maxYear - this.minYear
-      if (span <= 0) { return 0 }
-      return ((year - this.minYear) / span) * count
+    if (this.mode === "relative") {
+      const index = this.periodIndexForYear(year)
+      const bounds = this.periodBounds[this.periods[index]?.slug]
+      const weight = this.periodWeights[index] || 1
+      if (!bounds || bounds.end <= bounds.start) { return this.periodStarts[index] || 0 }
+      const fraction = Math.max(0, Math.min(1, (year - bounds.start) / (bounds.end - bounds.start)))
+      return (this.periodStarts[index] || 0) + fraction * weight
     }
     const index = this.periodIndexForYear(year)
     const period = this.periodBounds[this.periods[index].slug]
@@ -250,8 +292,18 @@ class SagaTimeline
   yearFromDisplay(displayYear: number): number
   {
     const count = Math.max(1, this.periods.length)
-    if (this.mode === "exact") {
-      return this.minYear + (displayYear / count) * (this.maxYear - this.minYear)
+    if (this.mode === "relative") {
+      for (let index = 0; index < this.periods.length; index += 1) {
+        const start = this.periodStarts[index] || 0
+        const weight = this.periodWeights[index] || 1
+        if (displayYear <= start + weight || index === this.periods.length - 1) {
+          const bounds = this.periodBounds[this.periods[index].slug]
+          if (!bounds) { return 0 }
+          const fraction = Math.max(0, Math.min(1, (displayYear - start) / weight))
+          return bounds.start + fraction * (bounds.end - bounds.start)
+        }
+      }
+      return this.maxYear
     }
     const index = Math.max(0, Math.min(count - 1, Math.floor(displayYear)))
     const period = this.periodBounds[this.periods[index].slug]
@@ -275,9 +327,15 @@ class SagaTimeline
 
   updateDisplayRange()
   {
-    const count = Math.max(1, this.periods.length)
-    this.displayMin = -0.05
-    this.displayMax = count + 0.05
+    if (this.mode === "relative") {
+      const pad = Math.max(this.periodTotal * 0.002, 0.001)
+      this.displayMin = -pad
+      this.displayMax = this.periodTotal + pad
+    } else {
+      const count = Math.max(1, this.periods.length)
+      this.displayMin = -0.05
+      this.displayMax = count + 0.05
+    }
     this.displaySpan = this.displayMax - this.displayMin
   }
 
@@ -389,16 +447,25 @@ class SagaTimeline
       let start: number
       let width = minSpan
 
-      if (this.mode === "exact") {
-        start = this.toDisplay(Number(span.start))
-        width = Math.max(minSpan, this.toDisplay(Number(span.end ?? span.start)) - start)
-      } else if (mainIndex !== undefined && period && period.end > period.start) {
-        start = mainIndex + 0.08
+      if (mainIndex !== undefined && period && period.end > period.start) {
+        const bandStart = this.mode === "relative" ? (this.periodStarts[mainIndex] || 0) : mainIndex
+        const bandWidth = this.mode === "relative" ? (this.periodWeights[mainIndex] || 1) : 1
+        start = bandStart + 0.08 * bandWidth
         const duration = Math.abs(Number(span.end ?? span.start) - Number(span.start))
         const periodDuration = Math.abs(period.end - period.start)
-        if (duration > 0) {
+        if (this.mode === "relative") {
+          const minWidth = Math.max(bandWidth * 0.18, this.displaySpan * 0.015)
+          width = duration > 0
+            ? Math.max(minWidth, Math.min(bandWidth * 0.9, (duration / periodDuration) * bandWidth * 0.85))
+            : minWidth
+        } else if (duration > 0) {
           width = Math.max(minSpan, Math.min(1.7, (duration / periodDuration) * 0.85))
         }
+      } else if (this.mode === "relative") {
+        start = this.toDisplay(Number(span.start))
+        const trueEnd = this.toDisplay(Number(span.end ?? span.start))
+        start = Math.max(0, Math.min(this.periodTotal, start))
+        width = Math.max(this.displaySpan * 0.015, Math.min(this.periodTotal - start, trueEnd - start))
       } else {
         start = this.toDisplay(Number(span.start))
         width = Math.max(minSpan, this.toDisplay(Number(span.end ?? span.start)) - start)
@@ -714,13 +781,8 @@ class SagaTimeline
       this.mode = this.mode === "compressed" ? "exact" : "compressed"
       this.scaleButton!.textContent = this.mode === "compressed"
         ? this.data.strings.compressed
-        : this.data.strings.exact
-      this.scaleButton!.setAttribute("aria-pressed", String(this.mode === "exact"))
-      if (this.scaleNote) {
-        this.scaleNote.textContent = this.mode === "compressed"
-          ? this.data.strings.compressedNote
-          : ""
-      }
+        : this.data.strings.relative
+      this.scaleButton!.setAttribute("aria-pressed", String(this.mode === "relative"))
       this.rebuild(true)
       this.setActiveEra("")
     })
@@ -741,7 +803,6 @@ class SagaTimeline
       if (!this.root.querySelector(".timeline-search")?.contains(event.target as Node)) { this.hideSearch() }
     })
 
-    if (this.scaleNote) { this.scaleNote.textContent = this.data.strings.compressedNote }
   }
 
   animation()
@@ -803,7 +864,7 @@ class SagaTimeline
     const entries: any[] = []
     const numeric = Number(query.replace(/,/g, "").replace(/[^\d.-]/g, ""))
     if (Number.isFinite(numeric) && /\d/.test(query)) {
-      const year = /bce|bc|v\.?chr/.test(query) ? -Math.abs(numeric) : numeric
+      const year = /bsw|vzg|bce|bc|v\.?chr/.test(query) ? -Math.abs(numeric) : numeric
       entries.push({ kind: "year", year })
     }
 
@@ -1126,10 +1187,26 @@ function showTimelineError(root: HTMLElement, error: unknown)
   if (canvas) { canvas.textContent = "The timeline could not load." }
 }
 
+function bindTimelineHelp(root: HTMLElement)
+{
+  const button = root.querySelector<HTMLButtonElement>("[data-timeline-help]")
+  const panel = root.querySelector<HTMLElement>("[data-timeline-help-panel]")
+  if (!button || !panel) { return }
+  const setOpen = (open: boolean) => {
+    panel.hidden = !open
+    button.setAttribute("aria-expanded", String(open))
+  }
+  button.addEventListener("click", () => setOpen(panel.hidden))
+  button.addEventListener("keydown", (event) => {
+    if (event.key === "Escape") { setOpen(false) }
+  })
+}
+
 function boot()
 {
   const root = document.querySelector<HTMLElement>("[data-timeline-app]")
   if (!root) { return }
+  bindTimelineHelp(root)
   const verticalEnabled = root.dataset.timelineVerticalEnabled === "true"
   if (verticalEnabled) {
     const media = window.matchMedia("(max-width: 760px)")

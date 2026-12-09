@@ -21,6 +21,7 @@ blurb: "De Kompanen willen een wet invoeren die de Herders misschien wel laat ui
 
 timeline:
   - yearstart: 50
+    yearend: 50 # de reis eindigt voor Marta de 17e
 
 readability:
   - words: 14152

@@ -20,6 +20,7 @@ blurb: "As the demigods explore how to destroy their invisible cage, they must h
 
 timeline:
   - yearstart: -3750000
+    yearend: -3750000
 
 readability:
   - words: 11849

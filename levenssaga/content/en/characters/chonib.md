@@ -8,8 +8,8 @@ cycle: "The People of Promise"
 weight: 36
 ---
 
-Chonib is a brown bear and the demigod of the Moon. She can read the moon the way other creatures read a map: tides, omens, the small changes that tell her what is coming.
+Chonib is a brown bear and the demigod of the Moon. She reads the moon for tides and omens, and she notices the small changes that warn her what is coming.
 
-In The Moon of Otto she takes a place in the court of the Ottojon Empire so she can search for the Demigod of the Sun. She is patient, political, and very good at surviving rooms full of creatures who would happily kill her.
+In The Moon of Otto she takes a place at the court of the Ottojon Empire. She searches for the Demigod of the Sun and stays for years among creatures who would kill her if they learned her identity. She keeps her purpose hidden and her manners formal.
 
-Chonib is calm, guarded, and practical. She believes she has a purpose, and she will work for years inside an enemy house to reach it. Her kindness is real, but it is not the first thing she shows.
+Chonib is patient and practical. She keeps her kindness behind her guard, and she shows it to the creatures she trusts.

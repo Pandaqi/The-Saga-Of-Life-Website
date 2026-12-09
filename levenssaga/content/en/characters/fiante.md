@@ -7,8 +7,8 @@ cycle: "The Creation of Somnia"
 weight: 19
 ---
 
-Fiante is a small feathered dinosaur with wings that are not much use for flying. He is Dilova's father, and he builds things. Not because he is strong, but because he refuses to let that stop him.
+Fiante is a small feathered dinosaur. His wings cannot carry him in flight, and he works with his hands instead.
 
-In The Great Bustairs he joins the creatures building a staircase toward the Ghostbird, so his daughter can ask her question. In The Flickerless Flame he is injured and exhausted, but still present. He does not make speeches about love. He shows up, carries what he can, and keeps going.
+He is Dilova's father. In The Great Bustairs he helps build the staircase that lets her reach the Ghostbird. In The Flickerless Flame he is hurt and exhausted, and he keeps working on the shelter.
 
-Fiante is quiet, patient, and more stubborn than he looks. His daughter inherited the stubbornness. She also inherited the habit of turning an impossible problem into a place where people can gather.
+Fiante speaks little and finishes what he starts. Dilova inherited his stubbornness and his habit of turning a problem into a place where creatures can gather.

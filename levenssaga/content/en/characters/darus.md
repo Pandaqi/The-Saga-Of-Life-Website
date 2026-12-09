@@ -8,10 +8,8 @@ cycle: "The Creation of Somnia"
 weight: 4
 ---
 
-Darus is the god of stardust. On Somnia that makes him the god of rock, earth and particles, which is less glamorous than it sounds and exactly what he wanted.
+Darus is the god of stardust, which on Somnia makes him the god of rock and earth. The title is less glamorous than it sounds, and that suits him.
 
-He is loose, playful, and not remotely impressed by his own title. He starts sentences with "you know" or "shush shush", loses the word he needs, and calls it a "thingy". Somehow the thingy always turns out to be important. He understands Zyme better than the others: the idea that the gods should let life happen instead of standing over it with a clipboard. He is not lazy. He simply does not confuse motion with progress.
+He begins sentences with "shush shush" and loses the word he needs, which he then calls a thingy. The thingy turns out to matter. He understands Zyme better than the other gods: life should be allowed to happen without a god standing over it. He works steadily and measures progress by what changes around him.
 
-He also understands that a god who takes everything seriously is a god who breaks things. So he jokes. He wanders. He fiddles with a rock until it becomes a mountain, or a mountain until it becomes a story.
-
-Under the jokes there is a question he keeps circling: what are the gods actually for? He has not answered it yet. He is working on it, you know.
+Darus jokes, wanders and fiddles with a rock until it becomes a mountain. He keeps asking what the gods are for, and the question remains open.

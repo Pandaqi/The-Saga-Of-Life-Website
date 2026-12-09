@@ -8,10 +8,8 @@ cycle: "The Creation of Somnia"
 weight: 9
 ---
 
-Didrik is a European badger, a Comrade without a King, and the only creature on Somnia who treats time travel like a commute.
+Didrik is a badger and a Comrade without a King. He travels through time and arrives at places where creatures need help. He fights well and rarely mentions it.
 
-He is a terrific fighter — strong, fast, helpful when it counts — but you would not know it from the way he talks. He is casual, full of nicknames and odd little interjections, and he says things from the wrong century without noticing. Or while noticing, and enjoying it.
+He uses nicknames and jokes, and he speaks in phrases from later centuries. He took a sentence about a breaking brain from Ismaraldah and repeats it a thousand years later.
 
-He picks up phrases the way other people pick up rocks. Ismaraldah says something would "break your brain", and suddenly Didrik says it in every story for the next thousand years. He does not explain the joke. He just keeps using it.
-
-He is sweet, in a blunt sort of way. He turns up when he is needed, does the difficult thing, and then acts as if it was nothing. If you ask him where he came from, he will change the subject. If you ask him where he is going, he will grin and say he is already late.
+When the work is finished, Didrik behaves as if it cost him nothing. He keeps his past to himself. A question about it gets a grin and a remark that he is late.

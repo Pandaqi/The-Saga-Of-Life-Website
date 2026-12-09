@@ -1,7 +1,10 @@
 {{ define "main" }}
   {{ $names := slice .Title }}
   {{ range .Params.alsoKnownAs }}{{ $names = $names | append . }}{{ end }}
-  {{ $stories := where site.RegularPages "Params.character" "intersect" $names }}
+  {{- /* Story pages are sections, so site.RegularPages never contains them.
+         Use the same flat story list as the rest of the site. */ -}}
+  {{ $allStories := partialCached "func/get-flat-story-list.html" . }}
+  {{ $stories := where $allStories "Params.character" "intersect" $names }}
   {{ $stories = where $stories "Params.book" true }}
   {{ $stories = $stories.ByDate.Reverse }}
 

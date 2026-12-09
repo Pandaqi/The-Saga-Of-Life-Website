@@ -7,6 +7,8 @@ cycle: "De Beschavingen van Belofte"
 weight: 41
 ---
 
-Gaia is de Opper Godin en de reden dat Oeros op zijn troon zit. Ze is machtig in positieve dingen: groei, schepping, het onophoudelijke toevoegen van leven. Ze gelooft niet in wachten.
+Gaia is de Opper Godin en de reden dat Oeros op de troon zit. Haar kracht is groei en schepping, en ze vult de wereld met nieuw leven.
 
-In De Koudste Godenzoon haalt ze elk spoor van negatieve kracht weg en stopt het in haar zoon Ardex. Ze vertelt zichzelf dat dit bescherming is. Ze vreest ook de Profetie van Guds, die ze leest als een waarschuwing dat een van haar kinderen het universum zal vernietigen. Gaia is liefdevol op de manier waarop een overstroming liefdevol is: ze geeft alles en stopt niet.
+In De Koudste Godenzoon verzamelt ze elk spoor van negatieve kracht en stopt het in haar zoon Ardex. Ze noemt dat bescherming. Ze vreest ook de Profetie van Guds, die ze leest als een waarschuwing dat een van haar kinderen het universum zal vernietigen.
+
+Gaia geeft haar familie alles wat ze heeft, en ze vraagt daar controle voor terug. Haar kinderen hebben haar toestemming nodig voordat ze iets doen.

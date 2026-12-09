@@ -8,8 +8,8 @@ cycle: "The Creation of Somnia"
 weight: 42
 ---
 
-Willi Smallcloud is a Cloudbeing and a messenger of the Chiefcloud. He is made of mist and good intentions, and he takes both very seriously. He does not sleep, because clouds do not sleep.
+Willi Smallcloud is a Cloudbeing and a messenger of the Chiefcloud. He does not sleep. He is made of mist and good intentions.
 
-In The Stone Dinosaurs he falls out of the sky, loses control of his mists, and lands on Donte. He has been sent to warn the dinosaurs that an asteroid is coming. Mami laughs at him. Donte listens.
+In The Stone Dinosaurs he falls out of the sky, loses control of his mists and lands on Donte. He was sent to warn the dinosaurs that an asteroid is coming. Mami laughs at him, and Donte listens to the warning.
 
-Willi is polite, literal, and almost impossible to offend. He is not a fighter. He is a message with a voice. In a world that has decided not to hear the warning, that is still something.
+Willi is polite and literal. He is difficult to offend. He avoids fights and continues his errand after the dinosaurs ignore the warning.

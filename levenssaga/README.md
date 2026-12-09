@@ -113,11 +113,13 @@ the `timeline` frontmatter of every story, the time-period ranges in
 `data/timeline-events.yaml`.
 
 The page uses the vendored `vis-timeline` library. It is loaded only on the
-timeline page; no other page pays for it. Deep time is compressed by default so
-12 million years and the last 10,000 years can share one line; the “Exact
-spacing” button switches to true linear time. Story blocks never overlap: the
-layout packs them into rows, and can sort by start date, longest first, or by
-cycle. Zoom, pan, the era buttons and search all work without a build step.
+timeline page; no other page pays for it. Time is counted from the Soulsaw
+(year 0): earlier years are BSW (Before Soulsaw), later years are plain. Deep
+time is compressed by default so 14 billion years and the last 17 million years
+can share one line; the “Relative spacing” button gives each period room
+according to its real length. Story blocks never overlap: the layout packs them
+into rows, and can sort by start date, longest first, or by cycle. Zoom, pan,
+the era buttons and search all work without a build step.
 
 The map is a separate future feature and is not part of this timeline.
 

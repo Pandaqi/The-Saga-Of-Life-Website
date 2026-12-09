@@ -21,6 +21,7 @@ blurb: "Bij een cruciale onderhandeling ontvangt Prebuha de voorspelling dat haa
 
 timeline:
   - yearstart: -9500
+    yearend: -9499
 
 readability:
   - words: 15745

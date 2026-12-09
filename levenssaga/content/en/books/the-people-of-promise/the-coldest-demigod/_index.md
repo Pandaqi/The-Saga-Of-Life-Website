@@ -22,6 +22,7 @@ blurb: "The first child of the Chiefgods is born: Ardex. But Gaia fears he is a 
 
 timeline:
   - yearstart: -12000000
+    yearend: -11999000
 
 readability:
   - words: 13518

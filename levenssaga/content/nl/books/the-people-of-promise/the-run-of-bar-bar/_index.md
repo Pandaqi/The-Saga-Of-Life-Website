@@ -20,7 +20,7 @@ blurb: "De koning van Amori is gek geworden. Zijn bevelen breken het rijk op. Na
 
 timeline:
   - yearstart: 50
-    yearend: 50
+    yearend: 51
 
 readability:
   - words: 14399

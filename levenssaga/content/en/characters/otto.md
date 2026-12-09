@@ -8,8 +8,8 @@ cycle: "The People of Promise"
 weight: 38
 ---
 
-Otto is an Ottoman viper: huge, patient, and able to wait longer than anyone around him. He begins with a small territory and a large dissatisfaction. By the end, the map has an empire named after him.
+Otto is an Ottoman viper and the founder of Ottojon. He is large and patient, and he waits longer than his rivals.
 
-In The Moon of Otto he builds Ottojon through war and the slow work of making other rulers depend on him. His sons are snakes too, but smaller and less patient. They watch their father's age the way hungry creatures watch a wound.
+He begins with a small territory. In The Moon of Otto he builds his empire through war and through making other rulers depend on him. His sons are snakes as well, smaller and less patient, and they watch their father grow old.
 
-Otto is the sort of ruler who does not need to raise his voice. He makes a threat sound like an offer and an offer sound like a favour. He is not cruel for pleasure. He is cruel because the empire needs it, and he has decided the empire is worth more than the creatures in it.
+Otto rarely raises his voice. He offers other rulers a place in his empire and leaves them the choice between service and war. He is cruel when the empire needs it.

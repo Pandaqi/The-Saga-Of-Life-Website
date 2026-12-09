@@ -23,6 +23,7 @@ blurb: "Als het oerwoud waarin Magim leeft plotseling is verdwenen, steekt hij d
 
 timeline:
   - yearstart: -250000
+    yearend: -250000 # het hele verhaal beslaat een paar maanden
 
 readability:
   - words: 14994

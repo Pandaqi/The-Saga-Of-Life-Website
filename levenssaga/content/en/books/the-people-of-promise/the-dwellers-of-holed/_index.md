@@ -20,7 +20,7 @@ blurb: "Light bulbs fall from the sky, animals pray to humans, and cave walls co
 
 timeline:
   - yearstart: 20000
-    yearend: 20000
+    yearend: 20050
 
 readability:
   - words: 15720

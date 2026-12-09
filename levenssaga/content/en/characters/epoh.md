@@ -7,8 +7,8 @@ cycle: "The Chain of Food"
 weight: 23
 ---
 
-Epoh is a small horse, quieter than Quili and happier in the background. Her answer to most problems is "what do I know, what do I know". It is not a joke. She has spent a long time being told that her opinion does not matter.
+Epoh is a small horse and a friend of Quili. She stays at the edge of a crowd and answers most questions with "what do I know". For years other creatures told her that her opinion carried no weight.
 
-In The Grainpeckers she follows Quili to Origina and into the garden scheme, even when she would rather be home. In The Firethief she helps move grain through dangerous streets. She does not ask for credit.
+In The Grainpeckers she follows Quili to Origina and joins the garden scheme, though she would rather have stayed home. In The Firethief she carries grain through streets controlled by soldiers.
 
-Epoh is shy, unsure, and more capable than she believes. She notices what the loud ones miss. When she finally chooses to act, she does not make a speech. She simply stays.
+Epoh notices details that the loud creatures miss. When she decides to act, she stays until the work is finished.

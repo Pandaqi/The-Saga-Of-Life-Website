@@ -20,6 +20,7 @@ blurb: "When Magim's jungle suddenly disappeared, he has to cross the Nightriver
 
 timeline:
   - yearstart: -250000
+    yearend: -250000 # whole story covers a few months
 
 readability:
   - words: 14994

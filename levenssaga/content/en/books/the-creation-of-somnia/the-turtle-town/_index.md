@@ -17,6 +17,7 @@ genre: ["Mystery", "Dialogue", "Myth", "Technology", "Creation", "History"]
 
 timeline:
   - yearstart: 490
+    yearend: 490
 
 readability:
   - words: 14844

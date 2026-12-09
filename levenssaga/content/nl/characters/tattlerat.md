@@ -8,6 +8,8 @@ cycle: "The Fires of Force"
 weight: 31
 ---
 
-De Roddelrat is een rat die in informatie handelt. Je gaat niet naar de Roddelrat. De Roddelrat komt naar jou, als je het waard bent, en tegen die tijd weet de hele stad misschien al wat je zei.
+De Roddelrat is een rat die in informatie handelt. De Roddelrat bezoekt zijn klanten. Aan het einde van een bezoek weet de hele stad misschien wat er is gezegd.
 
-In The Firethief verspreidt de Roddelrat het gerucht dat elk nieuw vuur nauwkeurig wordt onderzocht, waardoor het werk van dieven moeilijker wordt. In De Ren van Bar-Bar is de Roddelrat een naam die mensen gebruiken om te verklaren hoe een verhaal sneller reisde dan zij. De Roddelrat is geen vechter. Daardoor is hij gevaarlijk.
+In The Firethief verspreidt de Roddelrat het gerucht dat elk nieuw vuur nauwkeurig wordt onderzocht. Daardoor wordt het werk van dieven moeilijker. In De Ren van Bar-Bar is de Roddelrat de naam voor een verhaal dat sneller reist dan de mensen die het vertellen.
+
+De Roddelrat blijft buiten gevechten en werkt via andere wezens, die herhalen wat ze horen.

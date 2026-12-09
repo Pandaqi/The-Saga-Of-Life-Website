@@ -19,8 +19,8 @@ teaches: ["Ottomaanse Rijk", "Byzantijnse Rijk", "Renaissance", "Charles de Twee
 blurb: "Dankzij een mysterieuze Maanlezer wordt Otto's rijk de grootste. Maar als Otto in gevaar komt, moeten zijn kinderachtige zoons, een slaaf van de vijand, en de maan zelve handelen om het rijk nog bij elkaar te houden---of juist niet."
 
 timeline:
-  - yearstart: 1200
-    yearend: 1920
+  - yearstart: 1299
+    yearend: 1922
 
 readability:
   - words: 14617

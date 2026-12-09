@@ -21,6 +21,7 @@ blurb: "Bij een inspectie van haar boerderij, geeft Kuku per ongeluk weg dat ze 
 
 timeline:
   - yearstart: 2050
+    yearend: 2051 # twee weken deadline, daarna maanden van opbouw
 
 readability:
   - words: 14867

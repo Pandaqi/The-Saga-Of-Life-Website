@@ -18,7 +18,7 @@ blurb: "Catia raakt ernstig ziek. Haar familie koopt de beste genezers met wel h
 
 timeline:
   - yearstart: 1350
-    yearend: 1350
+    yearend: 1351
   
 readability:
   - words: 13883

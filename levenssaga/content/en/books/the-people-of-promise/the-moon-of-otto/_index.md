@@ -19,8 +19,8 @@ teaches: ["Ottoman Empire", "Byzantian Empire", "Renaissance", "Charles the Seco
 blurb: "A mysterious Moonreader helps Otto's empire grow into the biggest one. But when Otto is endangered, his childish sons, an enemy slave, and the moon herself must act to keep the Empire together---or pull it apart."
 
 timeline:
-  - yearstart: 1200
-    yearend: 1920
+  - yearstart: 1299
+    yearend: 1922
 
 readability:
   - words: 14617

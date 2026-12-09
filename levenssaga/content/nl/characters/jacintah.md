@@ -7,10 +7,8 @@ cycle: "Het Ontstaan van Somnia"
 weight: 10
 ---
 
-Jacintah is een witte panda en godin van Plaats. Ze ziet het leven als een avontuur, wat heerlijk klinkt tot je beseft dat ze nooit stilzit. Ze beweegt in kleine sprongetjes, ook als ze gewoon een gesprek voert.
+Jacintah is een witte panda en de godin van Plaats. Ze kan een wezen in een oogwenk ergens anders brengen. De reis is snel, en de aankomst is niet altijd de plek waar de reiziger om vroeg.
 
-Ze maakt snel vrienden en neemt ze graag mee naar andere plekken. Dat kan handig zijn. Het kan ook bijwerkingen hebben die niemand van tevoren had ingepland.
+Elke nieuwe plek ziet ze als een avontuur, en binnen enkele minuten heeft ze vrienden. Vergaderingen vervelen haar, en een uur in één kamer is lang voor haar.
 
-Met haar zus Ismaraldah kan ze door de tijd reizen, als enige. Dat maakt hun band bijzonder, maar ook ingewikkeld. Jacintah wil vooral vooruit. Ismaraldah wil vooral dat het goed gaat.
-
-Als ze ergens binnenkomt, is het meteen gezellig. Even later ben je verdwenen. Niet omdat ze je kwaad wil doen, maar omdat ze alweer aan de volgende plek dacht. Wie met Jacintah op reis gaat, doet er goed aan geen strak schema te maken.
+Haar zus Ismaraldah is het enige andere wezen dat met haar door de tijd kan reizen. De twee zussen vinden elkaar steeds terug, vaak in moeilijkheden.

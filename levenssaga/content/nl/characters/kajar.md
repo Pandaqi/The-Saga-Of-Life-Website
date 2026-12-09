@@ -8,6 +8,8 @@ cycle: "Het Ontstaan van Somnia"
 weight: 26
 ---
 
-Kajar is een jaguar en een prins van de Prijskatten, een volk dat macht verzamelt zoals andere wezens eten verzamelen. Hij spreekt zacht, kijkt goed en laat zelden zien hoeveel hij wil.
+Kajar is een jaguar en een prins van de Prijskatten. Zijn volk verzamelt macht zoals andere wezens voedsel verzamelen.
 
-In De Beer die Was confronteert hij de godenkinderen en eist hij Bella terug. In De Agrilaren leidt hij de Prijskatten die Hemelvoorwerpen stelen en de Grootste Berenbouwer gevangen houden. Hij is geen redeloze rover. Hij bouwt aan een toekomst voor zijn volk, en betaalt die met levens van anderen. Kajar is trots, geduldig en gevaarlijk.
+In De Beer die Was confronteert hij de godenkinderen en eist hij dat ze Bella teruggeven. In De Agrilaren leidt hij de Prijskatten die Hemelvoorwerpen stelen en de Grootste Berenbouwer gevangen houden.
+
+Hij spreekt zacht en kijkt meer dan hij praat. Hij wil een toekomst voor zijn volk en betaalt daarvoor met de levens van anderen. Hij luistert naar een aanbod, en hij breekt zijn woord als de balans tegen hem keert.

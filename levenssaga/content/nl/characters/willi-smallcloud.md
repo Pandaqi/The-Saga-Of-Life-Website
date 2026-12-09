@@ -8,6 +8,8 @@ cycle: "Het Ontstaan van Somnia"
 weight: 42
 ---
 
-Willi Kleinwolk is een Wolkenwezen en een boodschapper van de Opperwolk. Hij bestaat uit mist en goede bedoelingen, en hij neemt beide heel serieus. Hij slaapt niet, want wolken slapen niet.
+Willi Kleinwolk is een Wolkenwezen en een boodschapper van de Opperwolk. Hij slaapt niet. Hij bestaat uit mist en goede bedoelingen.
 
-In De Stenen Dinosaurussen valt hij uit de lucht, verliest hij de controle over zijn mist en landt hij op Donte. Hij is gestuurd om de dinosaurussen te waarschuwen dat er een asteroïde komt. Mami lacht hem uit. Donte luistert. Willi is beleefd, letterlijk en bijna niet te beledigen. Hij is geen vechter. Hij is een boodschap met een stem.
+In De Stenen Dinosaurussen valt hij uit de lucht, verliest hij de controle over zijn mist en landt hij op Donte. Hij is gestuurd om de dinosaurussen te waarschuwen dat er een asteroïde komt. Mami lacht hem uit, en Donte luistert naar de waarschuwing.
+
+Willi is beleefd en letterlijk. Hij is moeilijk te beledigen. Hij vermijdt gevechten en zet zijn opdracht voort nadat de dinosaurussen de waarschuwing negeren.

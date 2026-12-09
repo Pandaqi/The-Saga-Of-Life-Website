@@ -8,8 +8,8 @@ cycle: "The Fires of Force"
 weight: 31
 ---
 
-The Tattlerat is a rat who trades in information. You do not go to the Tattlerat. The Tattlerat comes to you, if you are worthy, and by then the whole city may already know what you said.
+The Tattlerat is a rat who trades in information. The Tattlerat visits its clients. By the end of a visit, the whole city may know what was said.
 
-In The Firethief the Tattlerat spreads the rumor that any new fire will be studied closely, which makes the thieves' work harder. In The Run of Bar-Bar the Tattlerat is a name people use to explain how a story traveled faster than they did.
+In The Firethief the Tattlerat spreads the rumour that every new fire will be studied closely. The thieves find their work harder after that. In The Run of Bar-Bar the Tattlerat is the name people give to a story that travels faster than they do.
 
-The Tattlerat is not a fighter. That is what makes the rat dangerous. A rumor can enter a room that a sword cannot, and it can leave again before anyone knows it was there.
+The Tattlerat avoids fights and works through other creatures, who repeat what they hear.

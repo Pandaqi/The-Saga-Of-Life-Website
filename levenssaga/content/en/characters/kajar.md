@@ -8,8 +8,8 @@ cycle: "The Creation of Somnia"
 weight: 26
 ---
 
-Kajar is a jaguar and a prince of the Prizecats, a people who collect power the way other creatures collect food. He speaks softly, watches closely, and rarely shows how much he wants.
+Kajar is a jaguar and a prince of the Prizecats. His people collect power the way other creatures collect food.
 
-In The Bear who Was he faces the godchildren and demands the return of Bella. In The Grainpeckers he leads the Prizecats who steal Heavenly Objects and hold the Biggest Bearchitect captive. He is not a mindless raider. He is building a future for his people, and he will pay for it with other people's lives.
+In The Bear who Was he confronts the godchildren and demands that they return Bella. In The Grainpeckers he leads the Prizecats who steal Heavenly Objects and hold the Biggest Bearchitect captive.
 
-Kajar is proud, patient, and dangerous. He can be reasoned with. That does not mean he will keep his word when the balance changes.
+He speaks softly and watches more than he talks. He wants a future for his people and pays for it with the lives of others. He will listen to an offer, and he breaks his word when the balance turns against him.

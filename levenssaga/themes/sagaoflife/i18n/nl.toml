@@ -538,7 +538,7 @@
     other = "Alle tijd tonen"
 
 [timeline-sort]
-    other = "Rijen ordenen"
+    other = "Rijen sorteren"
 
 [timeline-sort-chronology]
     other = "Op tijdvolgorde"
@@ -556,7 +556,7 @@
     other = "Diepe tijd ingekort"
 
 [timeline-exact]
-    other = "Echte afstand"
+    other = "Relatieve afstand"
 
 [timeline-search-label]
     other = "Zoek een verhaal, personage of jaar"
@@ -591,8 +591,8 @@
 [timeline-open-period]
     other = "Open dit tijdperk"
 
-[timeline-bce]
-    other = "v.Chr."
+[timeline-before-soulsaw]
+    other = "VZG"
 
 [timeline-years]
     other = "jaar"
@@ -613,7 +613,13 @@
     other = "Scroll om te zoomen. Sleep om te bewegen. Gebruik de tijdperkknoppen om te springen."
 
 [timeline-compressed-note]
-    other = "Diepe tijd is in gelijke tijdperkmaten geknipt. Echte afstand toont de echte duur van elk tijdperk."
+    other = "Standaard krijgt elk tijdperk dezelfde breedte, zodat diepe tijd en recente tijd op één lijn passen. Relatieve afstand geeft langere tijdperken meer ruimte."
+
+[timeline-narrow-note]
+    other = "Op een smal scherm wordt de tijdlijn een verticale lijst. Een breed, horizontaal scherm toont de hele lijn."
+
+[timeline-help-label]
+    other = "Hoe de tijdlijn werkt"
 
 [timeline-status-year]
     other = "Verplaatst naar {year}."

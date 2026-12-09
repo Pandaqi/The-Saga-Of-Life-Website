@@ -7,8 +7,8 @@ cycle: "The People of Promise"
 weight: 21
 ---
 
-Prebuha is a sloth and the leader of a tribe in the river lands of Indus. She is practical before she is inspiring. When the water rises, she wants to know who can walk, who must be carried, and how much food is left.
+Prebuha is a sloth and the leader of a tribe in the river lands of Indus. She is practical. When the water rises, she asks who can walk and how much food is left.
 
-In The Sign of the River a flood and a suspicious trade agreement threaten her people. In The Flickerless Flame she takes command of a crowd of refugees without raising her voice. People listen because she is already doing the work.
+In The Sign of the River a flood and a suspicious trade agreement threaten her people. In The Flickerless Flame she takes charge of a crowd of refugees. People follow her because she starts working while others are still talking.
 
-Prebuha does not trust fine speeches or perfect systems. She trusts the person who comes back with water. She is tired, direct, and difficult to move once she has decided what must be done.
+She judges people by what they bring back, such as water for the tribe. She is tired and direct. Once she has decided what must be done, she rarely changes her mind.

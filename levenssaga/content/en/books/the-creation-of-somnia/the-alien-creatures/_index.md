@@ -17,6 +17,7 @@ genre: ["Dialogue", "Scary", "Love", "Growth", "Survival", "Future", "Battle", "
 
 timeline:
   - yearstart: 2510
+    yearend: 2575 # Mindy has roamed this planet for sixty years when the story's main events happen
 
 readability:
   - words: 13845

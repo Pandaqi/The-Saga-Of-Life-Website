@@ -21,6 +21,7 @@ blurb: "Dieren hebben door de oorlog geen tijd meer om te jagen naar voedsel. De
 
 timeline:
   - yearstart: -7500
+    yearend: -7500 # de deadline voor eten is een week
 
 readability:
   - words: 14989

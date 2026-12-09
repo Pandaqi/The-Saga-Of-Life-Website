@@ -8,12 +8,8 @@ cycle: "The Creation of Somnia"
 weight: 6
 ---
 
-Feria is the goddess of animals, and she takes the job more seriously than anyone else in the family. That is both her strength and her problem.
+Feria is the goddess of animals. She is quick and energetic, and she spends as much time as she can among living creatures.
 
-She is graceful, clever, and full of energy. She loves life — actual life, with fur and scales and teeth — and she loves being close to it. When something threatens her animals, she does not discuss it. She acts, and she can be harsher than the situation requires.
+When her animals are threatened, she acts before the family discusses a plan. She can be harsher than the situation requires. Part of that comes from years spent trying to be the perfect daughter, and from a standard she applies to herself alone.
 
-Part of that comes from being the perfect daughter. She tried very hard to be what her parents wanted. The result is a goddess who holds herself to an impossible standard and then holds everyone else to it too.
-
-She is not cruel. She is tired. There is a difference, though the animals on the receiving end might not care.
-
-If she likes you, you will know. If she does not, you will also know, and you will probably deserve it.
+Feria is tired more than she is cruel. She lets a creature know what she thinks of it, whether that is praise or anger.

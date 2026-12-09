@@ -20,6 +20,7 @@ blurb: "Kapitein Pi moet de vijand verdrijven uit de Dolfijnenpas. Maar men bouw
 
 timeline:
   - yearstart: 1675
+    yearend: 1676 # maanden van reis en onderzoek
 
 readability:
   - words: 14985

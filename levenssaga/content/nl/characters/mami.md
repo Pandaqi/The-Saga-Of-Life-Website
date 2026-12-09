@@ -8,6 +8,8 @@ cycle: "Het Ontstaan van Somnia"
 weight: 24
 ---
 
-Mami is een Gosti, een van de kleine, slimme wezens die in de schaduw van de dinosaurussen leven. Ze is nieuwsgierig, praatgraag en bang op de manier waarop slimme mensen bang zijn: ze ziet het gevaar aankomen en kan er niet over zwijgen.
+Mami is een Gosti, een van de kleine, slimme wezens die naast de dinosaurussen leven.
 
-In De Stenen Dinosaurussen rijdt ze op de rug van Donte, breekt ze haar been en probeert ze de Gosti voor de asteroïde te waarschuwen. In The Saltstone Smashers is zij de Gosti die ooit de dinosaurussen beïnvloedde en later de Markeringstenen aanraakte. Ze draagt schuld voor allebei. Mami wil herstellen wat ze brak. Ze is niet moedig omdat ze geen angst heeft, maar omdat ze blijft bewegen.
+In De Stenen Dinosaurussen rijdt ze op de rug van Donte en breekt ze haar been. Ze probeert de andere Gosti voor de asteroïde te waarschuwen. In The Saltstone Smashers is zij de Gosti die de dinosaurussen beïnvloedde en later de Markeringstenen aanraakte, en ze geeft zichzelf de schuld van beide.
+
+Mami praat meer dan de andere Gosti en ziet gevaar eerder dan zij. Ze is bang voor een groot deel van de reis. Ze loopt met de groep verder.

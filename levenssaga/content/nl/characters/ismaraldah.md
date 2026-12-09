@@ -7,8 +7,8 @@ cycle: "Het Ontstaan van Somnia"
 weight: 12
 ---
 
-Ismaraldah is een zwarte panda en godin van de Tijd. Ze voelt zich verantwoordelijk voor alles wat er gebeurt, ook voor de dingen die allang gebeurd zijn of nog moeten gebeuren. Dat is een zware baan. Ze doet hem alleen.
+Ismaraldah is een zwarte panda en de godin van de Tijd. Ze kan naar elk moment in de geschiedenis reizen, en ze maakt de meeste reizen alleen.
 
-Ze vertrouwt anderen niet snel met belangrijke taken. Niet omdat ze hen haat, maar omdat ze bang is dat het misgaat zodra ze niet zelf kijkt. Dus reist ze alleen. Altijd alleen, op haar zusje na.
+Tijdreizen is zwaar voor andere wezens. Haar zus Jacintah is de enige die met haar mee kan, dus neemt Ismaraldah vaak afscheid.
 
-Dat maakt haar eenzamer dan ze laat merken. Elke keer dat ze ergens aankomt, weet ze dat ze ook weer weg moet. En elke keer dat ze weggaat, moet ze afscheid nemen van mensen die ze net leerde kennen.
+Ze geeft zichzelf de schuld van elke ramp die ze had kunnen voorkomen. Die schuld maakt haar voorzichtig in een gesprek en langzaam in het accepteren van een plan. Ze maakt ook grappen over uitdrukkingen die nog niet bestaan, zoals twee vogels met één steen slaan in een tijd waarin vogels nieuw zijn.

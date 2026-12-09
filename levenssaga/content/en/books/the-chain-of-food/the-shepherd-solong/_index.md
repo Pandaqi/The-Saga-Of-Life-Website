@@ -20,6 +20,7 @@ blurb: "The Companions aim to introduce a law that might make the Shepherds go e
 
 timeline:
   - yearstart: 50
+    yearend: 50 # the journey ends before Marta the 17th
 
 readability:
   - words: 14152

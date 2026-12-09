@@ -18,6 +18,7 @@ genre: ['Breinbreker', 'Actief', 'Gevecht', 'Maatschappij', 'Goden', 'Verdrietig
 
 timeline:
   - yearstart: 1900
+    yearend: 1900
 
 readability:
   - words: 14992

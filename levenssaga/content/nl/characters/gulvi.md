@@ -7,10 +7,8 @@ cycle: "Het Ontstaan van Somnia"
 weight: 7
 ---
 
-Gulvi is de jongste. Dat hoor je meteen. Hij praat wijfelend, piepend en met veel vragen, en meestal weet hij niet precies wat er van hem verwacht wordt.
+Gulvi is de god van het water, en hij is jong. De andere goden gaven hem een grote verantwoordelijkheid voordat hij begreep wat die vroeg.
 
-Toch is hij god van het water, en water is geduldig. Het zoekt zijn weg, ook als niemand zegt waarheen. Gulvi doet hetzelfde. Hij is onzeker, maar niet dom, en zijn hart zit op de juiste plek.
+Hij praat hoog en aarzelend als hij zenuwachtig is, en dat is vaak. Hij zoekt antwoorden bij de oudere goden, en zij kijken naar hem terug.
 
-Van alle goden is hij misschien het minst bezig met macht. Hij wil vooral weten of iedereen het redt. Dat maakt hem in sommige verhalen nuttiger dan degenen die wél een plan hebben.
-
-Water laat zich niet haasten. Het vindt altijd een weg, ook onder de grond of achter een muur. Gulvi is nog aan het leren dat hij dat ook kan. Tot die tijd blijft hij vragen stellen, en daar is niets mis mee.
+Gulvi helpt een verdrinkend wezen voordat hij controleert of hij zelf kan zwemmen. Water zoekt de laagste plekken en slijt steen weg, en Gulvi werkt op dezelfde langzame manier als hij de tijd neemt om te ademen.

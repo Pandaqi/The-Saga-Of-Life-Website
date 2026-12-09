@@ -8,8 +8,8 @@ cycle: "The People of Promise"
 weight: 37
 ---
 
-Enra is a brown bear, the son of Himnib and Solong, and the demigod of the Sun. He should have grown up in the mountains with his family. Instead he was taken, changed, and taught to be a soldier in someone else's empire.
+Enra is a brown bear, the son of Himnib and Solong, and the demigod of the Sun. He grew up in the mountains with his family until soldiers took him and trained him in another creature's empire.
 
-In The Moon of Otto he is pushed between the home he remembers and the army that made him. In The Dwellers of Holed he becomes one of the old figures in a cave people's stories. His power is real, but it is not always under his control.
+In The Moon of Otto he moves between the home he remembers and the army that raised him. In The Dwellers of Holed he becomes an old figure in the stories of a cave people.
 
-Enra is divided, angry, and lonely. He wants revenge, and he wants to go home, and those two wants do not point in the same direction. He is dangerous because he has nothing left to lose. He is worth saving for the same reason.
+Enra's power is real, and it can act on its own. He wants revenge on the creatures who took him, and he wants to go home. Those two wishes lead in different directions.

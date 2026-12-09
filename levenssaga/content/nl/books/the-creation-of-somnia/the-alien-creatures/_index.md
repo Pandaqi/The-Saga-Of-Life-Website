@@ -18,6 +18,7 @@ genre: ["Gesprekken", "Eng", "Liefde", "Groeien", "Overleven", "Toekomst", "Geve
 
 timeline:
   - yearstart: 2510
+    yearend: 2575 # Mindy doorkruist deze planeet al zestig jaar wanneer de belangrijkste gebeurtenissen plaatsvinden
 
 readability:
   - words: 14363

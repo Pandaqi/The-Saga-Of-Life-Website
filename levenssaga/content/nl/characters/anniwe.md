@@ -7,6 +7,8 @@ cycle: "Het Ontstaan van Somnia"
 weight: 27
 ---
 
-Anniwe is een leeuw, een koningin en een rechter. Ze heeft genoeg tijd in machtshallen doorgebracht om te weten dat een kroon vooral een lijst is van beslissingen die anderen voor je willen nemen.
+Anniwe is een leeuwin, koningin en rechter. In De Parelpiramide heerst ze over een woestijnrijk, waar een godin en een dief een geschil over een schat aan haar hof voorleggen.
 
-In De Parelpiramide heerst ze over een woestijnrijk en krijgt ze te maken met een godin, een dief en een schat die nooit van haar was. In De Schildpadstad houdt ze de rechter tegen en eist ze dat de goden aan dezelfde wet worden gehouden als iedereen. Anniwe is direct, trots en politiek. Ze buigt niet voor goden alleen omdat ze oud zijn.
+In De Schildpadstad houdt ze een rechter tegen na een uitspraak. Ze eist dat de goden aan dezelfde wet worden gehouden als iedereen, en die eis plaatst haar hof tussen de goden en de wezens die onder haar heersen.
+
+Anniwe is trots en direct. Ze heeft haar macht tegen goden gebruikt, en ze kent de prijs van die keuze.

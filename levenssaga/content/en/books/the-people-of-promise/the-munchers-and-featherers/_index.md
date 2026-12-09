@@ -20,6 +20,7 @@ blurb: "A clever tribe of hunters and gatherers meets another tribe hoarding all
 
 timeline:
   - yearstart: -70000
+    yearend: -69999
 
 readability:
   - words: 13962

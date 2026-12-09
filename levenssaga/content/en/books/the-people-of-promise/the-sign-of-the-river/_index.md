@@ -20,6 +20,7 @@ blurb: "At a crucial negotiation, Prebuha receives the prophecy that her civiliz
 
 timeline:
   - yearstart: -9500
+    yearend: -9499
 
 readability:
   - words: 15662

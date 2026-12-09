@@ -7,8 +7,8 @@ cycle: "Het Ontstaan van Somnia"
 weight: 2
 ---
 
-Bella denkt eerst na. En daarna denkt ze nog eens na. Waar Ardex al halverwege een gevecht is, staat zij nog aan het begin: wat weten we, wat missen we, en welke vraag stellen we eigenlijk?
+Bella is de godin van wijsheid. Haar domein omvat ook intelligentie en schoonheid. Ze wacht voordat ze handelt, en ze vraagt wat er na de eerste stap gebeurt.
 
-Ze is de godin van wijsheid, intelligentie en schoonheid, en ze praat in een lang metrum. Drie lettergrepen, steeds in hetzelfde ritme. Het klinkt sierlijk, maar het kost haar ook iets: ze kan niet gewoon iets roepen zoals de rest.
+Ze spreekt in een lang metrum van drie lettergrepen, zodat een waarschuwing als een gedicht klinkt. Ze kijkt naar een situatie tot ze die begrijpt en geeft dan een kleine duw. Werkt de duw niet, dan zegt ze haar oordeel in hetzelfde rustige metrum.
 
-Haar rust wordt weleens aangezien voor passiviteit. Toch is het meestal de rede die het laatste woord heeft. Of zou moeten hebben. Bella is niet bang voor een moeilijke keuze, alleen voor een keuze die te snel wordt gemaakt.
+Bella en Ardex houden elkaar in balans. Ardex handelt meteen, terwijl Bella de gevolgen doordenkt. Haar denken kost tijd, en de familie wacht op haar antwoord.

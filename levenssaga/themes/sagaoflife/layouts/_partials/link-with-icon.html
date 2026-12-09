@@ -1,8 +1,6 @@
 {{ $text := or .value_text .value }}
 {{ $url := or .url "NOURL" }}
-<a href="{{ $url }}" class="btn inline-block w-auto m-2xs-rem">
-  <div class="flex-btn">
-    {{ partial "story-icon.html" (dict "type" .type "value" .value) }}
-    <span>{{ $text }}</span>
-  </div>
+<a href="{{ $url }}" class="btn flex-btn w-auto m-2xs-rem">
+  {{ partial "story-icon.html" (dict "type" .type "value" .value) }}
+  <span>{{ $text }}</span>
 </a>

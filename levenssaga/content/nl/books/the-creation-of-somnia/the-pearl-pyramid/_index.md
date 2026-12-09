@@ -19,6 +19,7 @@ genre: ['Breinbreker', 'Actief', 'Mythe', 'Avontuur', 'Ontdekking', 'Eng', 'Grap
 
 timeline:
   - yearstart: 1150
+    yearend: 1150
 
 readability:
   - words: 14880

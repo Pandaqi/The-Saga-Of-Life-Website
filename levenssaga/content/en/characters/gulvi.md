@@ -8,10 +8,8 @@ cycle: "The Creation of Somnia"
 weight: 7
 ---
 
-Gulvi is the god of water, and he is very young. Not young like a child. Young like someone who has been handed a responsibility and is still reading the instructions.
+Gulvi is the god of water, and he is young. The other gods gave him a large responsibility before he understood what it required.
 
-He is insecure, hesitant, and squeaky when nervous, which is most of the time. He does not always understand what is happening. He understands even less why everyone is looking at him. But he has a good heart, and he tries. That counts for more than he thinks.
+He speaks in a high, hesitant voice when he is nervous, and he is nervous often. He looks to the older gods for answers, and they look back at him.
 
-Water is patient. It finds the low places, wears down the stone, and gets where it needs to go without shouting. Gulvi is like that, when he forgets to panic. He is also the first to help someone who is drowning, even if he is not sure he can swim.
-
-He will grow into the job. Probably. Ask him again in a few hundred years.
+Gulvi helps a drowning creature before he checks whether he can swim. Water finds the low places and wears down stone, and Gulvi works in the same slow way when he takes the time to breathe.

@@ -8,8 +8,8 @@ cycle: "The People of Promise"
 weight: 33
 ---
 
-Krystoph Olombos is a boar, a legendary adventurer, and a creature who takes up more space than a room is prepared to give him. He is heavy, stubborn, and convinced that the world is a map with one missing route and his name on it.
+Krystoph Olombos is a boar and a famous explorer. He is heavy and stubborn, and he believes the world holds one route that nobody has found.
 
-In The Moon of Otto he asks a king for a fleet so he can find a sea route around the Ottojon Empire. In The Sleapsand Search his reputation is already larger than he is; other explorers are compared to him before they have done anything.
+In The Moon of Otto he asks a king for a fleet to sail around the Ottojon Empire. In The Sleapsand Search other explorers are compared to him before they have done anything.
 
-Olombos is brave, funny, and not always wise. He survives by being too heavy to move and too determined to stop. When he says he will find a way, he means it. He may also find three wrong ways first.
+He is brave and often funny, and he is not always wise. He survives because he is too heavy to move and too stubborn to stop. He promises to find a way and then tries several wrong routes.

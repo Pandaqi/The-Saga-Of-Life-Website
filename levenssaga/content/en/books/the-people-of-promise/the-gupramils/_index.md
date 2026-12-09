@@ -20,7 +20,7 @@ blurb: "Gupra almost conquered the entire Schola territory. Until he stumbles up
 
 timeline:
   - yearstart: -100
-    yearend: -50
+    yearend: -35
 
 readability:
   - words: 14836

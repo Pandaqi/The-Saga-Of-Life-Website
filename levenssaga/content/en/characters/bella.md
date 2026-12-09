@@ -8,10 +8,8 @@ cycle: "The Creation of Somnia"
 weight: 2
 ---
 
-Bella is the goddess of wisdom, intelligence and beauty, which sounds like she won three contests and is now insufferable about it. She is not. She is the one who waits, thinks, and asks whether anyone has considered the consequences.
+Bella is the goddess of wisdom. Her domain also covers intelligence and beauty. She waits before she acts, and she asks what will happen after the first step.
 
-She speaks in long meter: three syllables at a time, a rhythm that makes even a warning sound like a poem. It is charming for about a minute. Then you realise she is right and you have already done the stupid thing.
+She speaks in a long meter of three syllables, so a warning sounds like a poem. She watches a situation until she understands it and then gives a small push. When the push fails, she states her judgement in the same steady meter.
 
-Her first instinct is to observe. Her second is to nudge. Her third, if the situation truly demands it, is to tell you exactly what she thinks, in perfect meter, while you stand there with your mouth open.
-
-She and Ardex balance each other. He acts. She thinks. Together they might almost make one reasonable person, which is probably why the family keeps them around.
+Bella and Ardex balance each other. Ardex acts at once, while Bella thinks through the consequences. Her thinking takes time, and the family waits for her answer.

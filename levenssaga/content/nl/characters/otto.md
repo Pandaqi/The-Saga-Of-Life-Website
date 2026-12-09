@@ -8,6 +8,8 @@ cycle: "De Beschavingen van Belofte"
 weight: 38
 ---
 
-Otto is een Ottomaanse adder: enorm, geduldig en in staat langer te wachten dan iedereen om hem heen. Hij begint met een klein gebied en een grote ontevredenheid. Tegen het einde heeft de kaart een rijk dat naar hem is vernoemd.
+Otto is een Ottomaanse adder en de stichter van Ottojon. Hij is groot en geduldig, en hij wacht langer dan zijn tegenstanders.
 
-In De Maan van Otto bouwt hij Ottojon met oorlog, huwelijken en het langzame werk om andere heersers van hem afhankelijk te maken. Zijn zoons zijn ook slangen, maar kleiner en ongeduldiger. Otto is het soort heerser dat zijn stem niet hoeft te verheffen. Hij laat een dreiging als een aanbod klinken en een aanbod als een gunst.
+Hij begint met een klein gebied. In De Maan van Otto bouwt hij zijn rijk met oorlog en door andere heersers van hem afhankelijk te maken. Zijn zonen zijn ook slangen, kleiner en ongeduldiger, en ze zien hun vader oud worden.
+
+Otto verheft zelden zijn stem. Hij biedt andere heersers een plaats in zijn rijk en laat hen kiezen tussen dienst en oorlog. Hij is wreed als het rijk dat nodig heeft.

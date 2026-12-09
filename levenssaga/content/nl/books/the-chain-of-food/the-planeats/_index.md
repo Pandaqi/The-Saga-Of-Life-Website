@@ -25,6 +25,7 @@ readability:
 
 timeline:
   - yearstart: 3500
+    yearend: 3500 # de crisis en vlucht duren dagen
 
 ---
 

@@ -18,6 +18,7 @@ genre: ['Active', 'Sad', 'Love', 'Growth', 'Survival', 'Future', 'Travel', 'Espi
 
 timeline:
   - yearstart: 2495
+    yearend: 2510 # the escape, the ten-year flight and the years on Whistlehaven before Mindy leaves
 
 # Possibly skipped a few paragraphs here and there in the translation, not sure
 readability:

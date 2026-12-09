@@ -23,6 +23,7 @@ blurb: "De goden moeten snel uitvinden waarom hun diersoorten niks willen doen e
 
 timeline:
   - yearstart: -3000000
+    yearend: -3000000 # de crisis duurt dagen
 
 readability:
   - words: 15338

@@ -8,8 +8,8 @@ cycle: "The Creation of Somnia"
 weight: 18
 ---
 
-Dilova is a small bird with one foot and a restaurant that will not stay in one place. The Moving Restaurant appears where it is needed, feeds whoever arrives, and moves on before anyone can ask for the bill twice.
+Dilova is a small bird with one foot. She runs the Moving Restaurant, which opens where food is needed and leaves before a customer can ask for the bill twice.
 
-She is the daughter of Fiante. In The Great Bustairs she is the reason a crowd of creatures builds a staircase toward the Ghostbird. In The Flickerless Flame and The Firethief she turns her kitchen into a refuge while fire closes in. She does not wait for the gods to save her customers.
+She is Fiante's daughter. In The Great Bustairs she gives a crowd a reason to build a staircase to the Ghostbird. In The Flickerless Flame and The Firethief she turns her kitchen into a shelter as the fire comes closer.
 
-Dilova is generous, theatrical, and stubborn. She uses food to make a place feel possible, even when the world outside is burning. Her sharp tongue is part of the service.
+Dilova has a sharp tongue and a stubborn temper. She feeds whoever enters, and she stays until the last pot is empty.

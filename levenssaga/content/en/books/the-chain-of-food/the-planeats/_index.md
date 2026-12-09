@@ -24,6 +24,7 @@ readability:
 
 timeline:
   - yearstart: 3500
+    yearend: 3500 # the crisis and escape take days
 
 ---
 

@@ -18,6 +18,7 @@ genre: ['Starter', 'Belangrijk', 'Overleven', 'Ontstaan', 'Educatief', 'Wetensch
 
 timeline:
   - yearstart: -4500000
+    yearend: -4500000
 
 readability:
   - words: 13111

@@ -5,7 +5,7 @@
   {{ $allStories := partialCached "func/get-flat-story-list.html" . }}
   <div class="timeline-page">
     <header class="text-center">
-      <h1>{{ .Title }}</h1>
+      <h1 class="timeline-title"><span class="timeline-dropcap">{{ substr .Title 0 1 }}</span>{{ substr .Title 1 }}</h1>
       <div class="timeline-intro">
         {{ .Content }}
       </div>
@@ -19,16 +19,16 @@
           <button type="button" data-timeline-fit>{{ i18n "timeline-fit" }}</button>
         </div>
 
-        <label class="timeline-control-label" for="timeline-sort">
-          {{ i18n "timeline-sort" }}
-          <select id="timeline-sort">
-            <option value="chronology">{{ i18n "timeline-sort-chronology" }}</option>
-            <option value="longest">{{ i18n "timeline-sort-longest" }}</option>
-            <option value="cycle">{{ i18n "timeline-sort-cycle" }}</option>
-          </select>
-        </label>
+        <label class="sr-only" for="timeline-sort">{{ i18n "timeline-sort" }}</label>
+        <select id="timeline-sort" class="timeline-sort-select">
+          <option value="chronology">{{ i18n "timeline-sort-chronology" }}</option>
+          <option value="longest">{{ i18n "timeline-sort-longest" }}</option>
+          <option value="cycle">{{ i18n "timeline-sort-cycle" }}</option>
+        </select>
 
         <button type="button" data-timeline-scale aria-pressed="false" title="{{ i18n "timeline-compressed-note" }}">{{ i18n "timeline-compressed" }}</button>
+
+        <button type="button" class="timeline-help-btn" data-timeline-help aria-expanded="false" aria-controls="timeline-help" aria-label="{{ i18n "timeline-help-label" }}" title="{{ i18n "timeline-help-label" }}">?</button>
 
         <div class="timeline-search">
           <label class="sr-only" for="timeline-search">{{ i18n "timeline-search-label" }}</label>
@@ -37,8 +37,13 @@
         </div>
       </div>
 
-      <p class="timeline-hint">{{ i18n "timeline-zoom-hint" }}</p>
-      <p class="timeline-hint" data-timeline-scale-note>{{ i18n "timeline-compressed-note" }}</p>
+      <div id="timeline-help" class="timeline-help-panel" data-timeline-help-panel hidden>
+        <ul>
+          <li>{{ i18n "timeline-zoom-hint" }}</li>
+          <li>{{ i18n "timeline-compressed-note" }}</li>
+          <li>{{ i18n "timeline-narrow-note" }}</li>
+        </ul>
+      </div>
 
       <div class="timeline-era-rail" role="group" aria-label="{{ i18n "timeline-all-eras" }}">
         <button type="button" class="timeline-era-chip timeline-all-eras" data-timeline-all aria-pressed="true">{{ i18n "timeline-all-eras" }}</button>

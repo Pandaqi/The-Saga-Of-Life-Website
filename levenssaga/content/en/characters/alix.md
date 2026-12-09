@@ -8,8 +8,8 @@ cycle: "The Fires of Force"
 weight: 17
 ---
 
-Alix is a fox, an alchemist, and a father. He wants to know how the world fits together: fire, stone, weather, the weight of a falling body. Most creatures accept the world. Alix takes it apart to see what holds it up.
+Alix is a fox, an alchemist and the father of Permiox. He studies fire and stone, and he takes apart materials to learn how they work.
 
-He travels with Feria, the goddess of animals, and their paths cross the great fires of the early world. In The Flickerless Flame he is among the creatures trapped by a forest that will not stop burning. In The Firethief he is close to the fire that threatens Amor. His son, Permiox, follows him into the same dangerous work.
+He travels with Feria, the goddess of animals. In The Flickerless Flame he is trapped in a forest that keeps burning. In The Firethief he works near the fire that threatens Amor. His son Permiox later joins the same work.
 
-Alix is brilliant, impatient, and not always careful. He believes knowledge should help the living, but he can forget the cost of the experiment while he is running it. If he offers to explain something, listen. Then check what he is holding.
+Alix tests an idea before he knows what it will cost. The experiments often succeed, and the damage they leave behind is part of the result.

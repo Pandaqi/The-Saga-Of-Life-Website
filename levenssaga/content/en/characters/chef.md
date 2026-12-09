@@ -7,12 +7,8 @@ cycle: "The Chain of Food"
 weight: 15
 ---
 
-Chef is a chimpanzee, and she thinks in smell and taste. This is not a quirk. It is how she understands the world. A place is the food it grows. A person is the meal they share. A problem is a recipe that has gone wrong.
+Chef is a chimpanzee, a cook and a storyteller. She understands a place through the food that grows there and a creature through the meal they share.
 
-She wants to tell you about it. All of it. The places she has been, the things she has eaten, the dishes you simply must try. She is generous with stories and recipes and advice, and she does not always notice when the advice is not wanted.
+She gives away recipes and advice, and she tells stories while she works. She keeps helping after the advice stops being useful. Her help puts her in the middle of other creatures' disasters, where she works on a solution until the meal is served.
 
-Her strongest instinct is to help everyone. That sounds noble. It is also how she ends up in the middle of other people's disasters, convinced she is making things better.
-
-She is not a fool. She is hopeful, which is more dangerous.
-
-If Chef offers you something to eat, take it. If she offers to solve your problem, ask what she plans to put in it first.
+Chef's food is good. Her solutions follow the same method, and the creatures who accept one learn to ask what she put in it.

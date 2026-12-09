@@ -20,7 +20,7 @@ blurb: "Op de planeet Hol vallen gloeilampen uit de lucht, vereren dieren de men
 
 timeline:
   - yearstart: 20000
-    yearend: 20000
+    yearend: 20050
 
 readability:
   - words: 15720

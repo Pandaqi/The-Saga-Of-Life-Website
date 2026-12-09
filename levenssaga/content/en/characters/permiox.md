@@ -7,8 +7,8 @@ cycle: "The Fires of Force"
 weight: 20
 ---
 
-Permiox is Alix's son, and a fox with a gift for holding magic still. Where his father chases a question until it catches fire, Permiox studies the question first. He is careful with power because he has seen what it costs.
+Permiox is a fox and the son of Alix. He works as an alchemist and a magician. His speciality is magic that holds other magic still. He handles power with care because he has seen what it costs.
 
-In The Flickerless Flame he freezes a fire so it can burn forever without spreading, a trick that saves the creatures trapped around Tresmo. In The Firethief he returns to a city in flames and to the choices his father made. He does not boast about either.
+In The Flickerless Flame he freezes a fire so that it keeps burning without spreading. The creatures trapped around Tresmo survive because of it. In The Firethief he returns to a burning city and deals with the choices his father made there.
 
-Permiox is reserved, exact, and difficult to read. He loves his father and does not always agree with him. When he says a thing can be done, it usually can. That does not make it a good idea.
+He is reserved and exact. He says little about what he thinks. He loves his father and disagrees with him often. When Permiox says that a thing can be done, he is right about the possibility. He names the risks before he agrees to help.

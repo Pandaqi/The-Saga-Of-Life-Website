@@ -75,7 +75,7 @@ summaryLength = 20
 [params]
   author = "Tiamo Pastoor"
   exportJavascriptIndexes = false
-  timelineVertical = false
+  timelineVertical = true
   debugCriticalStyle = false
   supportPageURL = "https://tiamopastoor.com/info/support/"
 

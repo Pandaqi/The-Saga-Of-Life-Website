@@ -8,8 +8,8 @@ cycle: "Het Ontstaan van Somnia"
 weight: 16
 ---
 
-De Zandkoning is oud. Niet per se ouder dan de goden, maar wel ouder dan de meeste namen die ze voor hem hebben. Hij heette ooit Vaec, een oudduifs woord voor slaap. Nu stelt hij zich voor als Claes, met een grijns die je niet kunt vertrouwen.
+De Zandkoning is een wezen van zand. Hij neemt elke vorm aan die hij wil, zolang er zand in de buurt is. Ooit heette hij Vaec, een oud woord voor slaap. Tegenwoordig stelt hij zich aan mensen voor als Claes.
 
-Hij is een wezen van zand. Dat betekent dat hij elke vorm kan aannemen die hij wil: een trap, een dolfijn, een paard met vleugels. Het betekent ook dat hij overal kan zijn waar zand is. Dus bijna overal.
+Zijn taak is iedereen laten slapen, ook de goden. Hij voert die taak uit als een goocheltruc, met veel theater. Het publiek merkt vaak pas laat dat de truc al begonnen is.
 
-Zijn taak is simpel: hij laat iedereen slapen. Ook de goden. Zelfs als ze dat niet van plan waren. Hij doet het met theater, alsof het een goocheltruc is. En wie hem onderschat, merkt meestal te laat dat de truc al begonnen is.
+Hij is ouder dan de meeste namen die de goden voor hem hebben. Zijn werk speelt zich af buiten de paleizen en bouwplaatsen van de goden. Hij komt als de dag voorbij is, doet zijn werk en is weg voordat iemand een vraag kan stellen.

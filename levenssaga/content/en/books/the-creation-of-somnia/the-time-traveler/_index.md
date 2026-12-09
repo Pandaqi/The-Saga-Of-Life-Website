@@ -17,6 +17,7 @@ genre: ['Brainteaser', 'Active', "Battle", 'Society', 'Gods', 'Sad', 'Love', 'Su
 
 timeline:
   - yearstart: 1900
+    yearend: 1900
 
 readability:
   - words: 15242

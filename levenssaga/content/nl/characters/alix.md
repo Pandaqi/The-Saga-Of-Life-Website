@@ -8,6 +8,8 @@ cycle: "The Fires of Force"
 weight: 17
 ---
 
-Alix is een vos, een alchemist en een vader. Hij wil weten hoe de wereld in elkaar zit: vuur, steen, weer, het gewicht van een vallend lichaam. De meeste wezens accepteren de wereld. Alix haalt hem uit elkaar om te zien wat hem draagt.
+Alix is een vos, een alchemist en de vader van Permiox. Hij bestudeert vuur en steen, en haalt materialen uit elkaar om te leren hoe ze werken.
 
-Hij reist met Feria, de godin van de dieren, en hun wegen kruisen de grote branden van de vroege wereld. In The Flickerless Flame zit hij met andere wezens vast in een bos dat blijft branden. In The Firethief is hij dicht bij het vuur dat Amor bedreigt. Zijn zoon Permiox volgt hem in hetzelfde gevaarlijke werk. Alix is briljant, ongeduldig en niet altijd voorzichtig. Hij gelooft dat kennis het leven moet helpen, maar vergeet soms de prijs van het experiment.
+Hij reist met Feria, de godin van de dieren. In The Flickerless Flame zit hij vast in een bos dat blijft branden. In The Firethief werkt hij bij het vuur dat Amor bedreigt. Zijn zoon Permiox sluit zich later bij hetzelfde werk aan.
+
+Alix test een idee voordat hij weet wat het kost. De proeven slagen vaak, en de schade die ze achterlaten hoort bij het resultaat.

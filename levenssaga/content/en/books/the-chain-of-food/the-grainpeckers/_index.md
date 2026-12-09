@@ -20,6 +20,7 @@ blurb: "The war leaves animals with no time to hunt for food anymore. The most w
 
 timeline:
   - yearstart: -7500
+    yearend: -7500 # the food deadline is one week
 
 readability:
   - words: 14989

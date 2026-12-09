@@ -20,6 +20,7 @@ blurb: "The godchildren have to figure out why their animals do nothing and go e
 
 timeline:
   - yearstart: -3000000
+    yearend: -3000000 # the crisis is measured in days
 
 readability:
   - words: 14948

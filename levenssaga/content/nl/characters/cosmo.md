@@ -7,10 +7,8 @@ cycle: "Het Ontstaan van Somnia"
 weight: 3
 ---
 
-Cosmo weet enorm veel. Dat is handig, maar hij vertelt het ook graag. Wie een vraag stelt, krijgt soms een antwoord waar drie andere antwoorden in verstopt zitten.
+Cosmo is de god van lucht en ruimte. Over beide weet hij veel, en hij legt het graag uitgebreid uit, vaak na een "Pardon!" alsof er een verontschuldiging aankomt.
 
-Hij is de god van lucht en ruimte en spreekt in een kort metrum: twee lettergrepen, strak en rustig. Zijn zinnen beginnen vaak met "Pardon!", alsof hij zich verontschuldigt voor het feit dat hij het weer beter weet.
+Hij spreekt in een kort metrum van twee lettergrepen en kiest liever een kalme uitleg dan een luide. Terwijl de anderen op een probleem afgaan, wacht Cosmo en zoekt uit wat het probleem is.
 
-Toch is die kalmte geen onverschilligheid. Cosmo denkt liever eerst na voordat hij iets doet, en in een familie waar bijna iedereen meteen handelt, is dat soms de belangrijkste bijdrage. Alleen niet altijd de snelste.
-
-Hij is ook de god die het vaakst gelijk heeft en het minst vaak gelijk krijgt. Een lange uitleg over luchtdruk en zwaartekracht helpt nu eenmaal weinig als er een familieruzie uitbreekt. Dus probeert hij het toch, met zijn kin omhoog en zijn metrum op scherp.
+Cosmo onthoudt regels die niemand anders heeft gelezen en merkt het detail op dat een plan verandert. Hij houdt van feiten en van gelijk hebben, vooral wanneer gelijk hebben een wezen redt.

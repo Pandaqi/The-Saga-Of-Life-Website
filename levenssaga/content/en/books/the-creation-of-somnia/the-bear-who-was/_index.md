@@ -17,6 +17,7 @@ genre: ["Dialogue", 'Sad', 'Family', 'Creation', 'Gods', 'Travel', 'Mystery', "H
 
 timeline:
   - yearstart: -8000
+    yearend: -8000
 
 readability:
   - words: 11288

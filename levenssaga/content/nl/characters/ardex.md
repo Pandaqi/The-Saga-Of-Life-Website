@@ -7,8 +7,8 @@ cycle: "Het Ontstaan van Somnia"
 weight: 1
 ---
 
-Ardex is de oudste van de godenkinderen en dat merk je. Hij is snel boos, wil meteen iets dóén en heeft meestal geen geduld voor lange plannen. Denken kan later. Eerst het probleem de wereld uit.
+Ardex is de oudste van de godenkinderen en de god van vuur en vernietiging. Zijn ouders hebben hem gevormd: Oeros vond dat de goden zich terug moesten trekken en het leven zijn gang moesten laten gaan, en Gaia stopte alle negatieve kracht die ze kon vinden in haar zoon.
 
-Zijn woorden zijn dan ook kort. Soms maar één. "Vuur." "Weg." "Nee." Wie hem beter kent, weet dat daar meer achter zit dan woede: hij geeft veel om zijn familie en hij had een goede band met zijn vader. Dat maakt de breuk tussen hen des te pijnlijker.
+Ardex groeide op met genoeg kracht om een ruzie te beëindigen. Hij heeft geen duidelijke regel voor welke ruzies dat verdienen.
 
-Als god van vuur en vernietiging is hij gevaarlijk om boos te maken. Maar hij is geen schurk. Hij is iemand die eerst slaat en dan pas vraagt wat er aan de hand was. Meestal is dat precies verkeerd om, en hij weet het zelf ook wel.
+Hij geeft om zijn familie en toont dat door te handelen. Hij spreekt in korte zinnen en kiest het liefst een plan dat meteen begint. Als zijn familie hem een probleem geeft, lost hij het op, en het resultaat heeft vaak een vorm die niemand had verwacht.

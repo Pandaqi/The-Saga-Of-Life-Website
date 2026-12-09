@@ -7,10 +7,8 @@ cycle: "De Keten van Voedsel"
 weight: 9
 ---
 
-Didrik is een tijdreizende zonnedas. Of een Europees das, zo u wilt. Hij zegt soms dingen uit een tijdperk dat nog niet bestaat, gebruikt bijnamen die niemand herkent en haalt zijn schouders op als je hem erop wijst. Het is niet belangrijk. Meestal.
+Didrik is een das en een Kompaan zonder Koning. Hij reist door de tijd en komt aan op plekken waar wezens hulp nodig hebben. Hij vecht goed en heeft het er zelden over.
 
-Hij is een Kompaan zonder Koning: een uitstekende vechter, maar verder verrassend zachtaardig. Praat losjes, maakt grapjes, helpt waar hij kan. Als het echt moet, is hij sterk, snel en betrouwbaar.
+Hij gebruikt bijnamen en grapjes, en spreekt in zinnen uit latere eeuwen. De zin over een brekend brein leende hij van Ismaraldah. Duizend jaar later gebruikt hij hem nog.
 
-Zijn lievelingszin heeft hij van Ismaraldah geleend: "dat zou je brein breken." Hij gebruikt hem bij alles wat te ingewikkeld is om uit te leggen. Dat is best vaak.
-
-Hij heeft geen vaste plek en geen vaste tijd. Dat klinkt avontuurlijk, en dat is het ook, maar het betekent wel dat hij overal een beetje een gast is. Misschien daarom helpt hij zo graag. Een gast die iets voor je doet, mag blijven.
+Als het werk klaar is, doet Didrik alsof het hem niets heeft gekost. Over zijn verleden vertelt hij niets. Een vraag daarover levert een grijns op en de opmerking dat hij te laat is.

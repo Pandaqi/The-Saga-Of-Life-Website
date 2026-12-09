@@ -17,6 +17,7 @@ genre: ["Dialogue", 'Society', 'Discovery', 'Creation', 'Gods', 'Espionage', 'Cr
 
 timeline:
   - yearstart: -48000
+    yearend: -48000
 
 readability:
   - words: 11644

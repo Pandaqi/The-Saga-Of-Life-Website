@@ -7,6 +7,8 @@ cycle: "De Keten van Voedsel"
 weight: 28
 ---
 
-Arap is een forsgebouwde aap en de eerste stuurman van kapitein Pi Kid. Hij zegt wat iedereen denkt, meestal op het verkeerde moment. Hij is loyaal aan de kapitein, maar loyaliteit maakt hem niet stil.
+Arap is een forsgebouwde aap en de eerste stuurman van kapitein Pi Kid. Hij zegt wat de bemanning denkt wanneer de anderen zwijgen, en vaak op het verkeerde moment.
 
-In De Waterwegen van Wiedanook stelt hij voor dat iemand in het vervloekte water springt en de toekomst bekijkt, want een bruikbaar antwoord is een beetje risico waard. In De Tijdreizigster hoort hij bij de bemanning die in een gevecht met te veel kanten terechtkomt. Arap is bot, moedig en niet subtiel.
+In De Waterwegen van Wiedanook stelt hij voor dat iemand in het vervloekte water springt en de toekomst bekijkt. Een bruikbaar antwoord is volgens hem het risico waard. In De Tijdreizigster dient hij op een schip dat in een gevecht met te veel partijen terechtkomt.
+
+Arap houdt het schip bij elkaar terwijl de kapitein een plan bedenkt. Hij neemt zelf de gevaarlijke opdrachten en verwacht daarvoor geen beloning.

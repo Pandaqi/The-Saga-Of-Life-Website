@@ -18,6 +18,7 @@ genre: ['Gesprekken', 'Maatschappij', 'Ontdekking', 'Ontstaan', 'Goden', 'Spiona
 
 timeline:
   - yearstart: -48000
+    yearend: -48000
 
 readability:
   - words: 12074

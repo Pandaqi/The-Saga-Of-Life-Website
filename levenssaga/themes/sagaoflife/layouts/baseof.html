@@ -12,7 +12,7 @@
   {{ $color := partial "func/color-scheme.html" . }}
   <body class="{{ $color }} font-gentium">
 
-    <a class="skip-link" href="#main-content">{{ i18n "skip-to-content" | default "Skip to content" }}</a>
+    {{ block "skip-link" . }}<a class="skip-link" href="#main-content">{{ i18n "skip-to-content" | default "Skip to content" }}</a>{{ end }}
 
     {{ block "header" . }}{{ partial "site-header.html" .}}{{ end }}
     {{ block "pre-main" . }}{{ end }}

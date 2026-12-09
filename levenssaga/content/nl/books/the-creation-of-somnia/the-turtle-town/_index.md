@@ -18,6 +18,7 @@ genre: ['Mysterie', 'Gesprekken', 'Mythe', 'Technologie', 'Ontstaan', 'Ontdekkin
 
 timeline:
   - yearstart: 490
+    yearend: 490
 
 readability:
   - words: 14942

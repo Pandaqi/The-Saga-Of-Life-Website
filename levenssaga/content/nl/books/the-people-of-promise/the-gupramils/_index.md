@@ -21,7 +21,7 @@ blurb: "Gupra is bijna erin geslaagd heel Schola te veroveren en vrede te brenge
 
 timeline:
   - yearstart: -100
-    yearend: -50
+    yearend: -35
 
 readability:
   - words: 15132

@@ -333,6 +333,25 @@ a:hover .story-icon:not(.inversion-disabled) {
   display: flow-root;
 }
 
+/* Fade the bottom of the card, so text that runs too long disappears instead
+   of ending in a hard cut. The overlay sits on the card edge and matches the
+   card background, so it is invisible when the text is short. */
+.summary::after {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  height: var(--height-mask);
+  pointer-events: none;
+  background-image: linear-gradient(to bottom, transparent, var(--scheme-summary-bg) 88%);
+}
+
+.summary:hover::after {
+  background-image: linear-gradient(to bottom, transparent, var(--scheme-summary-hover-bg) 88%);
+}
+
 .summary-blurb::first-letter {
   float: left;
   font-family: var(--font-family-dropcap);
@@ -344,13 +363,7 @@ a:hover .story-icon:not(.inversion-disabled) {
   margin-right: var(--space-3xs);
 }
 
-@media (max-width: t.$breakpoint-medium) {
-  .summary-blurb {
-    max-height: var(--height-summary-blurb);
-    -webkit-mask-image: var(--mask-blurb);
-    mask-image: var(--mask-blurb);
-  }
-}
+
 
 // Theme controls -------------------------------------------------------------
 .theme-menu {

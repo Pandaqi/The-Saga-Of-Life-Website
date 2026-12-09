@@ -20,6 +20,7 @@ blurb: "During an inspection of her farm, Kuku accidentally reveals how terribly
 
 timeline:
   - yearstart: 2050
+    yearend: 2051 # two-week deadline, then months of rebuilding
 
 readability:
   - words: 14867

@@ -8,12 +8,8 @@ cycle: "The Chain of Food"
 weight: 14
 ---
 
-Solong is a Bear Shepherd, and she would like everyone to stop making such a fuss about it.
+Solong is a Bear Shepherd. She is a golden bear, a mix between a black bear and a red panda. Her coat makes her easy to see, and she prefers to travel alone.
 
-She is a shimmering golden bear, a mix between a black bear and a red panda, which is already more attention than she wants. She does not want to be a Companion. She does not want the laws, the necklaces, the meetings, the endless arguing about who belongs where. She wants to travel. She wants to forget.
+She has little interest in the laws, necklaces and meetings of the Companions. When the vote needs saving, she returns and takes part. She speaks for what the Companions are trying to build.
 
-And then, of course, she comes back. Because the vote needs saving, because someone has to stand up, because being free is not the same as being useless.
-
-She is warmer than Himnib and quicker to laugh, but she carries the same weight: the knowledge that the world is filling up with houses and borders, and that someone has to decide what to do about it.
-
-She will complain the whole way. She will also arrive.
+Solong is warmer than Himnib and laughs more often. She knows that the world is filling with houses and borders, and that someone has to decide what to do about it. She complains about the work and completes it.

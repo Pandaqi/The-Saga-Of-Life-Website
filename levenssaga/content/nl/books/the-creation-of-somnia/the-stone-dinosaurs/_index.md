@@ -18,7 +18,8 @@ godlink: ['Nisah']
 genre: ['Actief', 'Verdrietig', 'Familie', 'Groeien', 'Educatief', 'Overleven', 'Belangrijk', 'Goden', 'Geschiedenis']
 
 timeline:
-  -     yearstart: -66000
+  - yearstart: -66000
+    yearend: -66000
 
 readability:
   - words: 11220
