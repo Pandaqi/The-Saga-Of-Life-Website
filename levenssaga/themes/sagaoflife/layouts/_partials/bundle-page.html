@@ -1,0 +1,36 @@
+{{ $stories := where site.Pages "Params.bundle" .Params.bundleSlug }}
+{{ $stories = $stories.ByWeight }}
+{{ $cycle_page := site.GetPage (printf "/cycle/%s" (.Params.cycle | urlize)) }}
+
+<article class="max-w-content mx-auto">
+  <header class="text-center mb-6xl">
+    {{ with $cycle_page }}
+      <p class="section-metadata justify-center">
+        <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+      </p>
+    {{ end }}
+    <h1 class="drop-cap">{{ .Title }}</h1>
+    <div class="start-poem italic">
+      {{ .Content }}
+    </div>
+  </header>
+
+  {{ with .Params.purchaseURL }}
+    <p class="text-center mb-6xl">
+      <a class="btn inline-block w-auto" href="{{ . }}">{{ i18n "bundle-buy" }}</a>
+    </p>
+  {{ else }}
+    <p class="text-center mb-6xl">{{ i18n "taxonomy-bundle-coming" }}</p>
+  {{ end }}
+
+  <h2 class="text-center">{{ i18n "results" }}</h2>
+  <nav class="summary-grid">
+    {{ range $stories }}
+      {{ partial "summary.html" . }}
+    {{ end }}
+  </nav>
+
+  <p class="text-center mt-5xl">
+    <a href="{{ .Parent.RelPermalink }}" class="btn inline-block w-auto">&laquo; {{ i18n "bundle-back" }}</a>
+  </p>
+</article>

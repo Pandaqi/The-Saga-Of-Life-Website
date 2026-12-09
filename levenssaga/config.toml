@@ -1,6 +1,6 @@
 baseURL = "https://thesagaoflife.com"
 title = "The Saga of Life" # EN: The Saga of Life, NL: De Levenssaga
-theme = "levenssaga_public"
+theme = "sagaoflife"
 
 defaultContentLanguage = 'en' # EN: 'en', NL: 'nl'
 defaultContentLanguageInSubdir = true
@@ -44,7 +44,7 @@ enableRobotsTXT = true
         "Sad", "Family", "Friendship", "Love", "Educational", "Growth", "Creation",
         "Discovery", "Survival", "Crime", "Espionage", "Truestory", "Important", "Future", "Power" ]
 
-#ignoreFiles = ['nl/oebps/books/[^De Verbannen Familie | ^De Pluizenaars | ^_index.md]']
+#ignoreFiles = ['nl/books/[^De Verbannen Familie | ^De Pluizenaars | ^_index.md]']
 summaryLength = 20
 
 [pagination]
@@ -61,14 +61,11 @@ summaryLength = 20
 
 # This does not apply to SECTION pages, unfortunately
 [permalinks]
-  #oebps = "/oebps/books/:title/:title"
-  #books = "/oebps/books/:sections[last]/:filename"
-  #"/" = "/oebps/:filename"
+  #books = "/books/:sections[last]/:filename"
 
 [taxonomies]
   timeperiod = 'timeperiod'
   cycle = 'cycle'
-  bundle = 'bundle'
   character = 'character'
   refers = 'refers'
   happens = 'happens'

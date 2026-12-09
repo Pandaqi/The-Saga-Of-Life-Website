@@ -38,5 +38,5 @@
 /oebps/*
   Cache-Control: public, max-age=604800
 
-/pwa_icons/*
+/pwa-icons/*
   Cache-Control: public, max-age=604800

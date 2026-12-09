@@ -1,3 +1,43 @@
-# Hugo generates all legacy aliases and the language root redirects.
-# Cloudflare Pages serves these files directly; add project-specific
-# redirects here only when a URL moves outside the Hugo content tree.
+# Legacy URLs from the old oebps layout and flat bundle folder.
+/en/oebps/books/* /en/books/:splat 301
+/nl/oebps/books/* /nl/books/:splat 301
+/manifest.en.webmanifest /manifest-en.webmanifest 301
+/manifest.nl.webmanifest /manifest-nl.webmanifest 301
+/en/bundle/himaherders-recipeturners/ /en/bundle/the-chain-of-food/himaherders-recipeturners/ 301
+/en/bundle/horrorstables-spacefables/ /en/bundle/the-chain-of-food/horrorstables-spacefables/ 301
+/en/bundle/planteaters-fleshfeasters/ /en/bundle/the-chain-of-food/planteaters-fleshfeasters/ 301
+/en/bundle/poisonthieves-grainfleas/ /en/bundle/the-chain-of-food/poisonthieves-grainfleas/ 301
+/en/bundle/polishedpirates-fertilefires/ /en/bundle/the-chain-of-food/polishedpirates-fertilefires/ 301
+/en/bundle/dreamdinos-animalgods/ /en/bundle/the-creation-of-somnia/dreamdinos-animalgods/ 301
+/en/bundle/rockets-aliens/ /en/bundle/the-creation-of-somnia/rockets-aliens/ 301
+/en/bundle/sleepsorcerers-timefolders/ /en/bundle/the-creation-of-somnia/sleepsorcerers-timefolders/ 301
+/en/bundle/turtles-shadowshifters/ /en/bundle/the-creation-of-somnia/turtles-shadowshifters/ 301
+/en/bundle/wings-traitors/ /en/bundle/the-creation-of-somnia/wings-traitors/ 301
+/en/bundle/firebreath-flametheft/ /en/bundle/the-fires-of-force/firebreath-flametheft/ 301
+/en/bundle/powerhomes-toolstones/ /en/bundle/the-fires-of-force/powerhomes-toolstones/ 301
+/en/bundle/thunderkings-dragonwings/ /en/bundle/the-fires-of-force/thunderkings-dragonwings/ 301
+/en/bundle/barbarians-witchhunts/ /en/bundle/the-people-of-promise/barbarians-witchhunts/ 301
+/en/bundle/godseams-tribedreams/ /en/bundle/the-people-of-promise/godseams-tribedreams/ 301
+/en/bundle/memorysins-horrigins/ /en/bundle/the-people-of-promise/memorysins-horrigins/ 301
+/en/bundle/moonstall-wonderfall/ /en/bundle/the-people-of-promise/moonstall-wonderfall/ 301
+/en/bundle/rivers-conquerers/ /en/bundle/the-people-of-promise/rivers-conquerers/ 301
+/en/bundle/atomblast-genefast/ /en/bundle/upcoming/atomblast-genefast/ 301
+/en/bundle/goldgrabbers-jealousjabbers/ /en/bundle/upcoming/goldgrabbers-jealousjabbers/ 301
+/nl/bundle/barbaren-hekshaarden/ /nl/bundle/de-beschavingen-van-belofte/barbaren-hekshaarden/ 301
+/nl/bundle/godenzonen-stamdromen/ /nl/bundle/de-beschavingen-van-belofte/godenzonen-stamdromen/ 301
+/nl/bundle/maanplukken-wonderdrukken/ /nl/bundle/de-beschavingen-van-belofte/maanplukken-wonderdrukken/ 301
+/nl/bundle/rivieren-koningsdieren/ /nl/bundle/de-beschavingen-van-belofte/rivieren-koningsdieren/ 301
+/nl/bundle/vergeetverven-grotsterven/ /nl/bundle/de-beschavingen-van-belofte/vergeetverven-grotsterven/ 301
+/nl/bundle/gifdieven-graanvliegen/ /nl/bundle/de-keten-van-voedsel/gifdieven-graanvliegen/ 301
+/nl/bundle/himaherders-receptversnellers/ /nl/bundle/de-keten-van-voedsel/himaherders-receptversnellers/ 301
+/nl/bundle/piraten-grasgranaten/ /nl/bundle/de-keten-van-voedsel/piraten-grasgranaten/ 301
+/nl/bundle/planteneters-vleesvreters/ /nl/bundle/de-keten-van-voedsel/planteneters-vleesvreters/ 301
+/nl/bundle/rampstallen-ruimteknallen/ /nl/bundle/de-keten-van-voedsel/rampstallen-ruimteknallen/ 301
+/nl/bundle/dromenspelers-tijdverdelers/ /nl/bundle/het-ontstaan-van-somnia/dromenspelers-tijdverdelers/ 301
+/nl/bundle/droomdinos-knuffelgoden/ /nl/bundle/het-ontstaan-van-somnia/droomdinos-knuffelgoden/ 301
+/nl/bundle/raketten-ruimtewezens/ /nl/bundle/het-ontstaan-van-somnia/raketten-ruimtewezens/ 301
+/nl/bundle/schildpadden-schaduwsluipers/ /nl/bundle/het-ontstaan-van-somnia/schildpadden-schaduwsluipers/ 301
+/nl/bundle/vleugels-verraders/ /nl/bundle/het-ontstaan-van-somnia/vleugels-verraders/ 301
+
+# Old shared asset folder.
+/oebps/* /media/:splat 301

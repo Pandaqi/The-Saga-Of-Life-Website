@@ -1,0 +1,57 @@
+{{ define "main" }}
+  {{ $loading_text := i18n "loading" }}
+  {{ $shelf_text := (i18n "bookshelf" (dict "Count" 1)) | humanize }}
+  <h1 class="text-center drop-cap">{{ $shelf_text }}</h1>
+  <p class="max-w-content mx-auto mb-8xl">
+    {{ i18n "bookshelf-instruction" | safeHTML }}
+  </p>
+
+  <div id="bookshelf-app"
+       class="bookshelf-toolbar"
+       data-label-showing="{{ i18n "bookshelf-showing" }}"
+       data-label-none="{{ i18n "bookshelf-no-results" }}"
+       data-label-empty="{{ i18n "bookshelf-section-empty" }}">
+    <form id="bookshelf-search" class="search-form bookshelf-search" role="search">
+      <label for="bookshelf-query" class="sr-only">{{ i18n "search-query-label" }}</label>
+      <input type="search" id="bookshelf-query" name="q" placeholder="{{ i18n "search-placeholder" }}" autocomplete="off">
+      <input type="submit" value="{{ i18n "search" }}">
+    </form>
+    <p id="bookshelf-status" class="bookshelf-status" aria-live="polite"></p>
+  </div>
+
+  <a name="stories-progress" class="invisible-link"></a>
+  <h2 class="text-center drop-cap">{{ i18n "bookshelf-reading" }}</h2>
+  <ul class="summary-grid" id="stories-progress">
+    <li><em>{{ $loading_text }}</em></li>
+  </ul>
+  <p class="bookshelf-section-status" data-section-status="progress" aria-live="polite"></p>
+
+  <a name="stories-unread" class="invisible-link"></a>
+  <h2 class="text-center drop-cap">{{ i18n "bookshelf-unread" }}</h2>
+  <ul class="summary-grid" id="stories-unread">
+    <li><em>{{ $loading_text }}</em></li>
+  </ul>
+  <p class="bookshelf-section-status" data-section-status="unread" aria-live="polite"></p>
+
+  <a name="stories-read" class="invisible-link"></a>
+  <h2 class="text-center drop-cap">{{ i18n "bookshelf-read" }}</h2>
+  <ul class="summary-grid" id="stories-read">
+    <li><em>{{ $loading_text }}</em></li>
+  </ul>
+  <p class="bookshelf-section-status" data-section-status="read" aria-live="polite"></p>
+
+  <div class="bookshelf-controls">
+    <button type="button" id="bookshelf-more" class="inline-block w-auto">{{ i18n "bookshelf-more" }}</button>
+    <button type="button" id="bookshelf-all" class="inline-block w-auto">{{ i18n "bookshelf-show-all" }}</button>
+  </div>
+
+  <span hidden id="hidden-bookshelf-metadata">
+    {{ $stories := partial "func/get-flat-story-list.html" . }}
+    {{ range $stories }}
+      {{ $id := .Params.uniqueID }}
+      {{ $color := partial "func/color-scheme.html" . }}
+      {{ $icon_url := partial "func/get-icon-url.html" (dict "type" "story" "title" $id) }}
+      <span data-url="{{ .RelPermalink }}" data-story="{{ .Title }}" data-content="{{ .Params.blurb | markdownify }}" data-icon="{{ $icon_url }}" data-timeperiod="{{ $color }}"></span>
+    {{ end }}
+  </span>
+{{ end }}

@@ -1,0 +1,36 @@
+{
+  "lang": "en",
+  "id": "/en/",
+  "short_name": "Saga of Life",
+  "name": "The Saga of Life",
+  "description": "Free short stories from the beginning of life.",
+  "icons": [
+    {
+      "src": "/pwa-icons/favicon-192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "/pwa-icons/maskable-favicon-192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "maskable"
+    },
+    {
+      "src": "/pwa-icons/favicon-512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    },
+    {
+      "src": "/pwa-icons/maskable-favicon-512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "maskable"
+    }
+  ],
+  "start_url": "/en/?utm_source=pwa",
+  "scope": "/",
+  "background_color": "#ffffff",
+  "theme_color": "#f0c992",
+  "display": "standalone"
+}

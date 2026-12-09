@@ -41,7 +41,7 @@ Sterker nog, de website is open source! Je kan gratis de gehele inhoud en code z
 
 Dus je hoeft geen account te maken, de verhalen stoppen niet ineens na twee hoofdstukken, het staat je vrij om alles te lezen, en je mist niks.
 
-**Nieuw hier?** Begin bij het [allereerste verhaal](/nl/oebps/books/de-verbannen-familie). Of één van de [Starter verhalen](/nl/genre/starter/).
+**Nieuw hier?** Begin bij het [allereerste verhaal](/nl/books/het-ontstaan-van-somnia/de-verbannen-familie). Of één van de [Starter verhalen](/nl/genre/starter/).
 
 **Op zoek naar iets?** Gebruik de vele zoekfuncties op de website! Onderin vind je een [zoekbalk](#zoekbalk). Onderaan elk boek staat informatie waarop je kunt klikken. Op de [voorpagina](/nl/#verhalen-zoeken) kan je zoeken per tijdperk/cyclus/genre. 
 

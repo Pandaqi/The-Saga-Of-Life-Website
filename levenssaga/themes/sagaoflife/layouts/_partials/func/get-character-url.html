@@ -1,0 +1,4 @@
+{{ $slug := .name | urlize }}
+{{ $page := .context.Site.GetPage (printf "/characters/%s" $slug) }}
+{{ if $page }}{{ return $page.RelPermalink }}{{ end }}
+{{ return (printf "/%s/character/%s" .context.Language.Lang $slug) }}

@@ -1,0 +1,309 @@
+#!/usr/bin/env python3
+"""Filtered Hugo builds for fast development.
+
+Build only the stories, bundles, cycles or languages you are working on. The
+filter is written to a temporary Hugo config as `ignoreFiles`, so the real
+content stays untouched and Hugo server keeps watching the real files.
+
+Run through scripts/build.sh so the paths are resolved from the repo root.
+"""
+
+from __future__ import annotations
+
+import argparse
+import os
+import re
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+LANGS = ("en", "nl")
+PAGE_EXT = ".md"
+
+
+def fail(message: str) -> "NoReturn":
+    print(f"ERROR: {message}", file=sys.stderr)
+    raise SystemExit(1)
+
+
+def slugify(text: str) -> str:
+    text = text.lower().replace("&", " and ")
+    text = re.sub(r"[^a-z0-9]+", "-", text)
+    return text.strip("-")
+
+
+def split_frontmatter(text: str) -> dict[str, str]:
+    text = text.lstrip("\ufeff")
+    if not text.startswith("---"):
+        return {}
+    end = re.search(r"\n---\s*\n", text[3:])
+    if not end:
+        return {}
+    raw = text[3:3 + end.start()]
+    data: dict[str, str] = {}
+    for line in raw.splitlines():
+        match = re.match(r"^([A-Za-z0-9_-]+):\s*(.*)$", line)
+        if not match:
+            continue
+        key, value = match.group(1), match.group(2).strip()
+        if len(value) >= 2 and value[0] == value[-1] and value[0] in ("'", '"'):
+            value = value[1:-1]
+        data[key] = value
+    return data
+
+
+def read_page(path: Path) -> dict[str, str]:
+    try:
+        return split_frontmatter(path.read_text(encoding="utf-8"))
+    except OSError:
+        return {}
+
+
+def collect_stories(lang: str) -> list[dict]:
+    stories = []
+    base = ROOT / "content" / lang / "books"
+    if not base.is_dir():
+        return stories
+    for index in sorted(base.glob("*/*/_index.md")):
+        meta = read_page(index)
+        if not meta.get("title"):
+            continue
+        stories.append({
+            "lang": lang,
+            "slug": index.parent.name,
+            "cycle_slug": index.parent.parent.name,
+            "title": meta.get("title", ""),
+            "cycle": meta.get("cycle", ""),
+            "bundle": meta.get("bundle", ""),
+            "date": meta.get("date", ""),
+            "path": index.parent,
+        })
+    return stories
+
+
+def collect_bundles(lang: str) -> list[dict]:
+    bundles = []
+    base = ROOT / "content" / lang / "bundle"
+    if not base.is_dir():
+        return bundles
+    for index in sorted(base.glob("*/*/_index.md")):
+        meta = read_page(index)
+        bundles.append({
+            "lang": lang,
+            "slug": index.parent.name,
+            "cycle_slug": index.parent.parent.name,
+            "title": meta.get("title", ""),
+            "cycle": meta.get("cycle", ""),
+        })
+    return bundles
+
+
+def normalize(value: str) -> str:
+    return slugify(value)
+
+
+def matches(value: str, wanted: list[str]) -> bool:
+    if not wanted:
+        return False
+    candidate = normalize(value)
+    for item in wanted:
+        needle = normalize(item)
+        if candidate == needle or needle in candidate:
+            return True
+    return False
+
+
+def select_stories(stories: list[dict], args: argparse.Namespace) -> list[dict]:
+    story_filters = args.story or []
+    bundle_filters = args.bundle or []
+    cycle_filters = args.cycle or []
+
+    if not (story_filters or bundle_filters or cycle_filters):
+        return stories
+
+    # Resolve bundle filters to story bundle values (titles are allowed too).
+    bundle_slugs = set()
+    for lang in LANGS:
+        for bundle in collect_bundles(lang):
+            if matches(bundle["slug"], bundle_filters) or matches(bundle["title"], bundle_filters):
+                bundle_slugs.add(bundle["slug"])
+
+    selected = []
+    for story in stories:
+        if matches(story["slug"], story_filters) or matches(story["title"], story_filters):
+            selected.append(story)
+            continue
+        if story["bundle"] in bundle_slugs:
+            selected.append(story)
+            continue
+        if matches(story["cycle"], cycle_filters) or matches(story["cycle_slug"], cycle_filters):
+            selected.append(story)
+            continue
+    return selected
+
+
+def make_ignore_config(langs: list[str], stories: list[dict], selected: list[dict]) -> str:
+    # ignoreFiles matches paths relative to each language content root, so a
+    # pattern for one story slug also hides its translation. Keep every story
+    # whose slug is selected in any language; --lang disables the other site
+    # completely when the reader wants one language only.
+    selected_slugs = {s["slug"] for s in selected}
+    by_lang = {lang: [] for lang in langs}
+    for story in stories:
+        if story["slug"] in selected_slugs:
+            continue
+        by_lang[story["lang"]].append(story)
+
+    lines = ["# Generated by scripts/build.py. Do not edit.", ""]
+    if len(langs) < len(LANGS):
+        disabled = ", ".join(f"'{lang}'" for lang in LANGS if lang not in langs)
+        lines.append(f"disableLanguages = [{disabled}]")
+
+    patterns = []
+    for lang in langs:
+        for story in by_lang[lang]:
+            # One pattern per excluded story directory. `books/<cycle>/<story>/`
+            # is the only story location; the cycle part stays flexible.
+            patterns.append(f"books/[^/]+/{re.escape(story['slug'])}/.*")
+
+    # Deduplicate while keeping order.
+    seen = set()
+    unique = []
+    for pattern in patterns:
+        if pattern in seen:
+            continue
+        seen.add(pattern)
+        unique.append(pattern)
+
+    lines.append("ignoreFiles = [")
+    for pattern in unique:
+        lines.append(f"  '{pattern}',")
+    lines.append("]")
+    lines.append("")
+    return "\n".join(lines)
+
+
+def run_hugo(config_files: str, destination: str, args: argparse.Namespace, extra: list[str]) -> int:
+    command = ["hugo", "--config", config_files]
+    if args.serve:
+        command += [
+            "server",
+            "--bind", "127.0.0.1",
+            "--port", str(args.port),
+            "--baseURL", f"http://127.0.0.1:{args.port}/",
+            "--disableFastRender",
+            "--navigateToChanged",
+        ]
+        if args.draft:
+            command.append("--buildDrafts")
+        if args.future:
+            command.append("--buildFuture")
+        command += extra
+        print("Serving on http://127.0.0.1:%d/ (Ctrl+C to stop)" % args.port)
+        return subprocess.call(command, cwd=ROOT)
+
+    command += ["--destination", destination]
+    if args.minify:
+        command.append("--minify")
+    if args.production:
+        command += ["--gc", "--cleanDestinationDir"]
+    if args.draft:
+        command.append("--buildDrafts")
+    if args.future:
+        command.append("--buildFuture")
+    command += extra
+    print("Building:", " ".join(command))
+    return subprocess.call(command, cwd=ROOT)
+
+
+def print_list(stories: list[dict], bundles: list[dict]) -> None:
+    print(f"{len(stories)} stories, {len(bundles)} bundles\n")
+    cycles: dict[str, list[dict]] = {}
+    for story in stories:
+        cycles.setdefault(story["cycle"] or story["cycle_slug"], []).append(story)
+    for cycle, items in sorted(cycles.items()):
+        print(f"{cycle}")
+        for story in sorted(items, key=lambda s: s["date"]):
+            print(f"  {story['slug']:<38} {story['title']}  [{story['lang']}]")
+        print()
+    print("Bundles:")
+    for bundle in sorted(bundles, key=lambda b: b["title"]):
+        print(f"  {bundle['slug']:<38} {bundle['title']}  [{bundle['lang']}]")
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(
+        description="Build only selected stories, bundles, cycles or languages.",
+        epilog="Examples: scripts/build.sh --cycle 'The Fires of Force' --lang en\n"
+               "          scripts/build.sh --story gupramils --story 'the-sign-of-the-river'\n"
+               "          scripts/build.sh --bundle rivers-conquerers --serve",
+    )
+    parser.add_argument("--story", action="append", help="story slug or title (repeatable, comma separated)")
+    parser.add_argument("--bundle", action="append", help="bundle slug or title (repeatable)")
+    parser.add_argument("--cycle", action="append", help="cycle slug or title (repeatable)")
+    parser.add_argument("--lang", action="append", help="language to build (repeatable or comma separated; default both)")
+    parser.add_argument("--serve", action="store_true", help="start the Hugo dev server instead of a one-off build")
+    parser.add_argument("--port", type=int, default=1313, help="dev server port (default 1313)")
+    parser.add_argument("--out", "--destination", dest="out", default="public", help="output directory (default public)")
+    parser.add_argument("--draft", action="store_true", help="include drafts")
+    parser.add_argument("--future", action="store_true", help="include future-dated pages")
+    parser.add_argument("--minify", action="store_true", help="minify the output (slower)")
+    parser.add_argument("--production", action="store_true", help="add --gc --cleanDestinationDir")
+    parser.add_argument("--list", action="store_true", help="list stories, bundles and cycles, then exit")
+    args = parser.parse_args()
+
+    # Accept comma-separated values as well as repeated flags.
+    for key in ("story", "bundle", "cycle", "lang"):
+        values = getattr(args, key)
+        if values:
+            merged = []
+            for value in values:
+                merged.extend(part.strip() for part in value.split(",") if part.strip())
+            setattr(args, key, merged)
+
+    langs = list(dict.fromkeys(args.lang or LANGS))
+    unknown = [lang for lang in langs if lang not in LANGS]
+    if unknown:
+        parser.error(f"unknown language: {', '.join(unknown)} (choose from {', '.join(LANGS)})")
+    all_stories = [story for lang in LANGS for story in collect_stories(lang)]
+    all_bundles = [bundle for lang in LANGS for bundle in collect_bundles(lang)]
+
+    if args.list:
+        print_list(all_stories, all_bundles)
+        return
+
+    if not all_stories:
+        fail("no stories found under content/<lang>/books/")
+
+    stories = [story for story in all_stories if story["lang"] in langs]
+    selected = select_stories(stories, args)
+    if not selected:
+        fail("the filters matched no stories")
+    if len(selected) == len(stories) and (args.story or args.bundle or args.cycle):
+        print("Note: the filters matched every story in the selected language(s).")
+
+    selected_slugs = {s["slug"] for s in selected}
+    skipped = [s for s in stories if s["slug"] not in selected_slugs]
+    print(f"Selected {len(selected)} of {len(stories)} stories ({len(skipped)} skipped)")
+    for story in sorted(selected, key=lambda s: (s["lang"], s["date"], s["title"])):
+        print(f"  + {story['title']} [{story['lang']}]")
+
+    config_text = make_ignore_config(langs, stories, selected)
+    fd, config_path = tempfile.mkstemp(prefix="saga-build-", suffix=".toml")
+    with os.fdopen(fd, "w", encoding="utf-8", newline="\n") as handle:
+        handle.write(config_text)
+
+    destination = str((ROOT / args.out).resolve()) if not os.path.isabs(args.out) else args.out
+    config_files = f"config.toml,{config_path}"
+    try:
+        code = run_hugo(config_files, destination, args, [])
+    finally:
+        if not args.serve:
+            os.unlink(config_path)
+    raise SystemExit(code)
+
+
+if __name__ == "__main__":
+    main()

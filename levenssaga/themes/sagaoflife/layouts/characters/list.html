@@ -1,0 +1,22 @@
+{{ define "main" }}
+  <h1 class="text-center drop-cap">{{ .Title }}</h1>
+  <div class="max-w-content mx-auto mb-8xl">
+    {{ .Content }}
+  </div>
+
+  <nav class="summary-grid">
+    {{ $characters := where site.RegularPages "Section" "characters" }}
+    {{ range $characters.ByWeight }}
+      <section class="summary">
+        <a href="{{ .RelPermalink }}" class="neutral-link block w-full h-full p-4xl">
+          <p class="section-metadata">{{ with .Params.role }}{{ . }}{{ end }}</p>
+          <h2 class="summary-title">{{ .Title }}</h2>
+          <p class="summary-blurb character-blurb">
+            {{ with .Params.species }}<em>{{ . }}</em>. {{ end }}
+            {{ .Summary | plainify | truncate 180 }}
+          </p>
+        </a>
+      </section>
+    {{ end }}
+  </nav>
+{{ end }}

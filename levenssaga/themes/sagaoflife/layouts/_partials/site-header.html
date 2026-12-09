@@ -1,0 +1,76 @@
+{{ $is_home := .Page.IsHome }}
+{{ $base_url := .Site.BaseURL | relLangURL }}
+{{ $site_name := i18n "site-name" }}
+
+<header id="site-header" class="site-header{{ if $is_home }} site-header--home{{ end }}">
+
+  <!-- Buttons (right-hand side) -->
+  {{ $bookshelf_text := i18n "bookshelf" (dict "Count" 1 )}}
+  <div class="righthand-buttons absolute top-3xl right-xl mt-neg-xs flex gap-m max-main:static max-main:mt-neg-ml max-main:justify-center max-tiny:hidden">
+    <button id="bookshelfBtn" data-url="{{ $base_url }}/{{ $bookshelf_text }}">
+      {{ $bookshelf_tooltip := i18n "bookshelf-tooltip" }}
+      {{ $bookshelf_alt := i18n "bookshelf-alt" }}
+      <img src="/media/ui/boekenkast-knop.webp" class="font-button icon-sm max-main:icon-xs" width="32" height="32" title="{{ $bookshelf_tooltip }}" alt="{{ $bookshelf_alt }}" decoding="async" loading="lazy" />
+    </button>
+
+    <!-- it's a class because there can be MULTIPLE of this type on the page -->
+    <button class="changeFontBtn w-auto font-size-base line-height-flat corner-radius-xs">
+      {{ $font_tooltip := i18n "font-tooltip" }}
+      {{ $font_alt := i18n "font-alt" }}
+      <img src="/media/ui/lettertype-knop.webp" class="font-button icon-sm max-main:icon-xs" width="32" height="32" title="{{ $font_tooltip }}" alt="{{ $font_alt }}" decoding="async" loading="lazy" />
+    </button>
+
+    {{ if .IsTranslated }}
+      <button class="changeLanguageBtn w-auto font-size-base line-height-flat corner-radius-xs">
+        {{ $language_tooltip := i18n "language-tooltip" }}
+        {{ $language_alt := i18n "language-alt" }}
+        <img src="/media/ui/language-button.webp" class="font-button icon-sm max-main:icon-xs" width="32" height="32" title="{{ $language_tooltip }}" alt="{{ $language_alt }}" decoding="async" loading="lazy" />
+      </button>
+    {{ end }}
+
+    <button id="themeBtn" class="theme-btn w-auto font-size-base line-height-flat corner-radius-xs" data-theme-toggle aria-haspopup="true" aria-expanded="false" aria-controls="theme-menu" title="{{ i18n "theme-tooltip" }}" aria-label="{{ i18n "theme-alt" }}">
+      <svg class="icon-sm max-main:icon-xs" width="32" height="32" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+        <circle cx="16" cy="16" r="6.5" fill="none" stroke="currentColor" stroke-width="2.5"></circle>
+        <path d="M16 2v4M16 26v4M2 16h4M26 16h4M6.1 6.1l2.8 2.8M23.1 23.1l2.8 2.8M25.9 6.1l-2.8 2.8M8.9 23.1l-2.8 2.8" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"></path>
+      </svg>
+    </button>
+
+    <button id="gotoBottomBtn" class="w-auto font-size-base line-height-flat corner-radius-xs">
+      {{ $goto_bottom_tooltip := i18n "goto-bottom-tooltip" }}
+      {{ $goto_bottom_alt := i18n "goto-bottom-alt" }}
+      <img src="/media/ui/beneden-pijl.webp" class="bottom-arrow icon-sm max-main:icon-xs" width="32" height="32" title="{{ $goto_bottom_tooltip }}" alt="{{ $goto_bottom_alt }}" decoding="async" loading="lazy" />
+    </button>
+  </div>
+
+  <!-- Breadcrumbs / Navigation -->
+  <nav id="site-header-navigation" class="flex flex-wrap gap-m pr-header-buttons max-main:pr-0">
+    <span class="flex gap-m items-center">
+      <a href="{{ $base_url }}" class="crumb-link flex items-center">
+        <img class="story-icon icon-sm inversion-disabled crumb-icon" src="/media/marketing/levenssaga-logo-black-white-detail.webp" width="32" height="32" alt="{{ $site_name }} logo" decoding="async" loading="eager" />
+      </a>
+      <a href="{{ $base_url }}" class="crumb-link">{{ $site_name }}</a>
+    </span>
+
+    {{ if ne .CurrentSection.Title $site_name }}
+      <span class="flex gap-m items-center">
+        &raquo;
+        {{ $icon_name := partial "func/get-shared-id.html" (dict "context" . "type" "story") }}
+        {{ partial "story-icon.html" (dict "size" "small" "value" $icon_name "type" "dynamic" "class" "crumb-icon") }}
+        {{ $translated_section := (i18n (.CurrentSection.Title | lower) (dict "Count" 1)) | humanize }}
+        {{ $translated_section = or $translated_section .CurrentSection.Title }}
+        <a href="{{ .CurrentSection.RelPermalink }}" class="crumb-link">{{ $translated_section }}</a>
+      </span>
+    {{ end }}
+
+    {{ if ne .Title .CurrentSection.Title }}
+      <span class="flex gap-m items-center">
+        &raquo;
+        {{ $translated_title := (i18n (.Title | lower) (dict "Count" 1)) | humanize }}
+        {{ $translated_title = or $translated_title .Title }}
+        <span>{{ $translated_title }}</span>
+      </span>
+    {{ end }}
+  </nav>
+</header>
+
+<div class="transition-mask header-transition-mask{{ if $is_home }} homepage-header{{ end }}"></div>

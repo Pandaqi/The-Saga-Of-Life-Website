@@ -1,0 +1,8 @@
+{{ $slug := .input | urlize }}
+{{ $result := false }}
+{{ range where .context.Site.Pages "Type" "bundle" }}
+  {{ if and .Params.bundle (eq .Params.bundleSlug $slug) }}
+    {{ $result = . }}
+  {{ end }}
+{{ end }}
+{{ return $result }}

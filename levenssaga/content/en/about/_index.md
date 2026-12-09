@@ -40,7 +40,7 @@ In fact, the website is entirely open source! You can view or download its entir
 
 So you don't have to make an account, the stories don't suddenly stop after two chapters, there are no ads or popups, you can read everything and will miss nothing.
 
-**New here?** Start with the [very first story](/en/oebps/books/the-banished-siblings). Or one of the [Starter stories](/en/genre/starter/).
+**New here?** Start with the [very first story](/en/books/the-creation-of-somnia/the-banished-siblings). Or one of the [Starter stories](/en/genre/starter/).
 
 **Looking for something?** There are many ways to navigate this website. Below is a very powerful [search bar](#zoekbalk). Every story lists clickable information about itself, such as the characters included. On the [front page](/en/#verhalen-zoeken) you can search based on time period or genre.
 

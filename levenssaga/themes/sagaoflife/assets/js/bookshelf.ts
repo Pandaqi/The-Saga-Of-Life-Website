@@ -1,0 +1,249 @@
+import ProgressSaver from "./progress-saver"
+import Data from "./data"
+
+type ShelfItem = {
+  url: string
+  story: string
+  content: string
+  icon: string
+  timeperiodClass: string
+}
+
+type SectionName = "progress" | "unread" | "read"
+
+const PAGE_SIZE = 10
+const MIN_LIMIT = 5
+const MAX_LIMIT = 100000
+
+export default {
+  containers: {} as Record<SectionName, HTMLElement | null>,
+  dataNode: null as HTMLElement | null,
+  appNode: null as HTMLElement | null,
+  searchForm: null as HTMLFormElement | null,
+  searchInput: null as HTMLInputElement | null,
+  statusNode: null as HTMLElement | null,
+  moreButton: null as HTMLButtonElement | null,
+  allButton: null as HTMLButtonElement | null,
+  items: [] as ShelfItem[],
+  limit: PAGE_SIZE,
+  query: "",
+  timer: 0,
+  showingLabel: "",
+  noneLabel: "",
+  emptyLabel: "",
+
+  initialize() {
+    this.setupHTML()
+    if (!this.shouldLoad()) { return }
+    this.parse()
+    this.readURL()
+    this.bind()
+    this.render()
+  },
+
+  setupHTML() {
+    this.containers = {
+      progress: document.getElementById("stories-progress"),
+      unread: document.getElementById("stories-unread"),
+      read: document.getElementById("stories-read"),
+    }
+    this.dataNode = document.getElementById("hidden-bookshelf-metadata")
+    this.appNode = document.getElementById("bookshelf-app")
+    this.searchForm = document.getElementById("bookshelf-search") as HTMLFormElement
+    this.searchInput = document.getElementById("bookshelf-query") as HTMLInputElement
+    this.statusNode = document.getElementById("bookshelf-status")
+    this.moreButton = document.getElementById("bookshelf-more") as HTMLButtonElement
+    this.allButton = document.getElementById("bookshelf-all") as HTMLButtonElement
+
+    this.showingLabel = this.appNode?.dataset.labelShowing || "{shown} / {total}"
+    this.noneLabel = this.appNode?.dataset.labelNone || "No stories match."
+    this.emptyLabel = this.appNode?.dataset.labelEmpty || "This category is empty."
+  },
+
+  shouldLoad() { return this.allHTMLPresent() },
+  allHTMLPresent() {
+    return this.containers.unread && this.containers.progress && this.containers.read && this.dataNode
+  },
+
+  parse() {
+    const children = Array.from(this.dataNode!.children) as HTMLSpanElement[]
+    this.items = children.map((child) => ({
+      url: child.dataset.url || "",
+      story: child.dataset.story || "",
+      content: child.dataset.content || "",
+      icon: child.dataset.icon || "",
+      timeperiodClass: child.dataset.timeperiod || "",
+    })).filter((item) => item.url && item.story)
+  },
+
+  readURL() {
+    const params = new URLSearchParams(window.location.search)
+    this.query = (params.get("q") || "").trim()
+    const limit = parseInt(params.get("limit") || "", 10)
+    this.limit = Number.isFinite(limit) && limit >= MIN_LIMIT ? Math.min(limit, MAX_LIMIT) : PAGE_SIZE
+    if (this.searchInput) { this.searchInput.value = this.query }
+  },
+
+  writeURL() {
+    const url = new URL(window.location.href)
+    if (this.query) { url.searchParams.set("q", this.query) }
+    else { url.searchParams.delete("q") }
+    if (this.limit !== PAGE_SIZE) { url.searchParams.set("limit", String(this.limit)) }
+    else { url.searchParams.delete("limit") }
+    window.history.replaceState({}, "", url)
+  },
+
+  bind() {
+    if (this.searchForm) {
+      this.searchForm.addEventListener("submit", (event) => {
+        event.preventDefault()
+        this.query = this.searchInput?.value.trim() || ""
+        this.limit = PAGE_SIZE
+        this.render()
+      })
+    }
+
+    if (this.searchInput) {
+      this.searchInput.addEventListener("input", () => {
+        window.clearTimeout(this.timer)
+        this.timer = window.setTimeout(() => {
+          this.query = this.searchInput?.value.trim() || ""
+          this.limit = PAGE_SIZE
+          this.render()
+        }, 150)
+      })
+    }
+
+    this.moreButton?.addEventListener("click", () => {
+      this.limit = Math.min(this.limit + PAGE_SIZE, MAX_LIMIT)
+      this.render()
+    })
+
+    this.allButton?.addEventListener("click", () => {
+      this.limit = MAX_LIMIT
+      this.render()
+    })
+
+    window.addEventListener("popstate", () => {
+      this.readURL()
+      this.render()
+    })
+  },
+
+  normalize(text: string) {
+    return text.normalize("NFD").replace(/\p{Diacritic}/gu, "").toLowerCase()
+  },
+
+  matches(item: ShelfItem, query: string) {
+    if (!query) { return true }
+    const haystack = this.normalize(item.story + " " + item.content)
+    return haystack.includes(query)
+  },
+
+  statusFor(item: ShelfItem): SectionName {
+    const num = Data.readStoryData(item.story, "num")
+    if (num >= 10) { return "read" }
+    if (num >= 0) { return "progress" }
+    return "unread"
+  },
+
+  render() {
+    const query = this.normalize(this.query)
+    const groups: Record<SectionName, ShelfItem[]> = { progress: [], unread: [], read: [] }
+    const matched: ShelfItem[] = []
+
+    for (const item of this.items) {
+      if (!this.matches(item, query)) { continue }
+      matched.push(item)
+      groups[this.statusFor(item)].push(item)
+    }
+
+    let largest = 0
+    let shownTotal = 0
+    for (const name of Object.keys(groups) as SectionName[]) {
+      this.renderSection(name, groups[name])
+      largest = Math.max(largest, groups[name].length)
+      shownTotal += Math.min(this.limit, groups[name].length)
+    }
+
+    if (this.statusNode) {
+      if (this.query && matched.length === 0) {
+        this.statusNode.textContent = this.noneLabel.replace("{query}", this.query)
+      } else {
+        this.statusNode.textContent = this.showingLabel
+          .replace("{shown}", String(shownTotal))
+          .replace("{total}", String(matched.length))
+      }
+    }
+
+    const hasMore = largest > this.limit
+    if (this.moreButton) { this.moreButton.hidden = !hasMore }
+    if (this.allButton) { this.allButton.hidden = !hasMore }
+
+    this.writeURL()
+    ProgressSaver.updateSummaries()
+  },
+
+  renderSection(name: SectionName, items: ShelfItem[]) {
+    const container = this.containers[name]
+    if (!container) { return }
+    container.textContent = ""
+
+    if (!items.length) {
+      const empty = document.createElement("li")
+      const text = document.createElement("em")
+      text.textContent = this.emptyLabel
+      empty.appendChild(text)
+      container.appendChild(empty)
+    } else {
+      for (const item of items.slice(0, this.limit)) {
+        this.displaySummary(item, item.url, container)
+      }
+    }
+
+    const count = document.querySelector(`[data-section-status="${name}"]`) as HTMLElement | null
+    if (count) {
+      count.textContent = items.length ? `${Math.min(this.limit, items.length)} / ${items.length}` : ""
+    }
+  },
+
+  // Displays a summary block dynamically
+  displaySummary(item: ShelfItem, url: string, container: HTMLElement) {
+    const template = Data.getSummaryTemplate()
+    if (!template) { return }
+    const summaryNode: HTMLElement = template.cloneNode(true) as HTMLElement
+    container.appendChild(summaryNode)
+    summaryNode.style.display = "block"
+
+    // Other scripts may add classes to clones, so reset the list first.
+    summaryNode.className = ""
+    summaryNode.classList.add("summary")
+    if (item.timeperiodClass) { summaryNode.classList.add(item.timeperiodClass) }
+
+    const link = summaryNode.getElementsByClassName("neutral-link")[0] as HTMLAnchorElement
+    if (link) { link.href = url }
+
+    const icons = Array.from(summaryNode.getElementsByClassName("story-icon")) as HTMLImageElement[]
+    for (const icon of icons) { icon.src = item.icon }
+
+    const story = item.story
+    const storyNames = Array.from(summaryNode.getElementsByClassName("story-name")) as HTMLElement[]
+    for (const storyName of storyNames) {
+      storyName.innerHTML = story.toUpperCase()
+      storyName.setAttribute("story-name", story)
+    }
+
+    const chapter = item.story
+    const chapterNames = Array.from(summaryNode.getElementsByClassName("chapter-name")) as HTMLElement[]
+    for (const chapterName of chapterNames) {
+      chapterName.innerHTML = chapter.toUpperCase()
+      chapterName.setAttribute("story-name", story)
+    }
+
+    const heading = summaryNode.getElementsByClassName("summary-title")[0]
+    if (heading) { heading.innerHTML = chapter }
+
+    const contentNode = summaryNode.getElementsByClassName("summary-blurb")[0]
+    if (contentNode) { contentNode.innerHTML = item.content }
+  },
+}

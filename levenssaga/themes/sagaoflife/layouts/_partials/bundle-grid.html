@@ -1,0 +1,13 @@
+<nav class="summary-grid">
+  {{ range . }}
+    {{ $stories := where site.Pages "Params.bundle" .Params.bundleSlug }}
+    {{ if gt (len $stories) 0 }}
+      <section class="summary">
+        <a href="{{ .RelPermalink }}" class="neutral-link block w-full h-full p-4xl">
+          <h2 class="summary-title">{{ .Title }}</h2>
+          <p class="summary-blurb">{{ .Content }}</p>
+        </a>
+      </section>
+    {{ end }}
+  {{ end }}
+</nav>

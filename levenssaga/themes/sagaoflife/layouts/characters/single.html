@@ -1,0 +1,50 @@
+{{ define "main" }}
+  {{ $stories := where site.Pages "Params.character" "intersect" (slice .Title) }}
+  {{ $stories = $stories.ByDate.Reverse }}
+
+  <article class="max-w-content mx-auto">
+    <header class="text-center mb-6xl">
+      <h1 class="drop-cap">{{ .Title }}</h1>
+      <p class="section-metadata justify-center">
+        {{ with .Params.species }}<span>{{ . }}</span>{{ end }}
+        {{ with .Params.role }}<span>&middot;</span><span>{{ . }}</span>{{ end }}
+      </p>
+    </header>
+
+    <div class="reader">
+      {{ .Content }}
+    </div>
+
+    <aside class="book-metadata mt-8xl">
+      <h2 class="text-center">{{ i18n "character-details" }}</h2>
+      <ul>
+        {{ with .Params.alsoKnownAs }}
+          <li class="m-xs"><strong>{{ i18n "character-aliases" }}:</strong> {{ delimit . ", " }}</li>
+        {{ end }}
+        {{ with .Params.species }}
+          <li class="m-xs"><strong>{{ i18n "character-species" }}:</strong> {{ . }}</li>
+        {{ end }}
+        {{ with .Params.role }}
+          <li class="m-xs"><strong>{{ i18n "character-role" }}:</strong> {{ . }}</li>
+        {{ end }}
+        {{ with .Params.firstAppearance }}
+          <li class="m-xs"><strong>{{ i18n "character-first" }}:</strong> {{ . }}</li>
+        {{ end }}
+        {{ with .Params.cycle }}
+          <li class="m-xs"><strong>{{ (i18n "cycle" (dict "Count" 1)) | humanize }}:</strong> {{ . }}</li>
+        {{ end }}
+      </ul>
+    </aside>
+
+    <h2 class="text-center">{{ i18n "character-stories" }}</h2>
+    <nav class="summary-grid">
+      {{ range $stories }}
+        {{ partial "summary.html" . }}
+      {{ end }}
+    </nav>
+
+    <p class="text-center mt-5xl">
+      <a href="{{ .Parent.RelPermalink }}" class="btn inline-block w-auto">&laquo; {{ i18n "character-back" }}</a>
+    </p>
+  </article>
+{{ end }}

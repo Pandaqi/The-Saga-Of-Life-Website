@@ -1,0 +1,19 @@
+{{ define "main" }}
+  {{ if .Params.bundle }}
+    {{ partial "bundle-page.html" . }}
+  {{ else }}
+    <h1 class="text-center drop-cap">{{ .Title }}</h1>
+    <div class="max-w-content mx-auto">
+      {{ .Content }}
+    </div>
+
+    {{ if .Params.bundleGroup }}
+      {{ partial "bundle-grid.html" .Pages }}
+    {{ else }}
+      {{ range .Sections }}
+        <h2 class="text-center">{{ .Title }}</h2>
+        {{ partial "bundle-grid.html" .Pages }}
+      {{ end }}
+    {{ end }}
+  {{ end }}
+{{ end }}

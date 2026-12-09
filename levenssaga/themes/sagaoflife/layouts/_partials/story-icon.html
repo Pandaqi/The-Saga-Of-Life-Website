@@ -1,0 +1,32 @@
+{{ $size := or .size "small" }}
+{{ $class := or .class "" }}
+{{ $alt := or .alt "" }}
+
+<!-- type can be story, timeperiod or cycle -->
+{{ $type := or .type "story" }}
+{{ $title := or (.value | urlize) "NOTITLE" }}
+{{ $icon_url_raw := partial "func/get-icon-url.html" (dict "type" $type "title" $title) }}
+{{ $icon_url := printf "/static%s" $icon_url_raw }}
+
+{{ if eq $type "dynamic" }}
+  {{ $icon_url_story := printf "/static/media/story-icons/%s.webp" $title }}
+  {{ $icon_url_timeperiod := printf "/static/media/timeperiod-icons/%s.webp" $title }}
+  {{ $icon_url_cycle := printf "/static/media/cycle-icons/%s.webp" $title }}
+  {{ if fileExists $icon_url_story }}{{ $icon_url = $icon_url_story }}
+  {{ else if fileExists $icon_url_timeperiod }}{{ $icon_url = $icon_url_timeperiod }}
+  {{ else if fileExists $icon_url_cycle }}{{ $icon_url = $icon_url_cycle }}
+  {{ end }}
+{{ end }}
+
+{{ if fileExists $icon_url }}
+  {{ $img_url := substr $icon_url 7 }} <!-- cut off "/static" -->
+  {{ $icon_class := cond (eq $size "medium") "icon-md" "icon-sm" }}
+  <img
+    class="story-icon {{ $icon_class }} {{ $class }}"
+    src="{{ $img_url }}"
+    alt="{{ $alt }}"
+    {{ if eq $size "medium" }}width="64" height="64"{{ else }}width="32" height="32"{{ end }}
+    decoding="async"
+    loading="lazy"
+  />
+{{ end }}

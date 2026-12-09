@@ -1,0 +1,16 @@
+<ul>
+  {{ with site.GetPage "/bundle" }}
+    {{ $bundles := slice }}
+    {{ range .Sections }}
+      {{ range .Pages }}
+        {{ if .Params.bundle }}{{ $bundles = $bundles | append . }}{{ end }}
+      {{ end }}
+    {{ end }}
+    {{ range $bundles.ByWeight }}
+      {{ $count := len (where site.Pages "Params.bundle" .Params.bundleSlug) }}
+      {{ if gt $count 0 }}
+        <li><a href="{{ .RelPermalink }}" class="btn">{{ .Title }} <span class="metadata-item-count">({{ $count }})</span></a></li>
+      {{ end }}
+    {{ end }}
+  {{ end }}
+</ul>

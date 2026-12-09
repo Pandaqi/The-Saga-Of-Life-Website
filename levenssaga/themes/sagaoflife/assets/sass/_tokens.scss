@@ -1,0 +1,812 @@
+// -----------------------------------------------------------------------------
+// TOKEN LAYER
+// All raw design values live here. Nothing below this file may use a literal
+// color, size, radius, duration or z-index; it must reference a token.
+// -----------------------------------------------------------------------------
+
+@use "sass:map";
+@use "sass:color";
+
+// SCSS-only tokens (needed inside media queries and calc() at build time)
+$breakpoint-tiny: 320px;
+$breakpoint-small: 480px;
+$breakpoint-medium: 620px;
+$breakpoint-large: 800px;
+$breakpoint-main: 920px;
+
+$base-font-size: 21px;
+$base-font-size-responsive: 15px;
+$responsive-viewport-factor: 0.390625vw;
+$base-line-height: 1.6em;
+$font-menu-icon-size: 96px;
+
+$border-image-url: "/media/marketing/border-decoration.webp";
+$border-image-inside-url: "/media/marketing/border-decoration-without-corners.webp";
+$border-image-url-inverted: "/media/marketing/border-decoration-inverted.webp";
+$border-image-inside-url-inverted: "/media/marketing/border-decoration-without-corners-inverted.webp";
+$mask-image-url: "/media/marketing/test-mask.webp";
+$timeline-mask-url: "/media/marketing/header-timeline-mask.webp";
+$font-icons-url: "/media/ui/font-icons.webp";
+
+// Color schemes. Values are the original palette; derived colors are computed
+// once below and exposed as CSS variables.
+$colorschemes: (
+  "black": ("col": rgb(56, 56, 56), "bg": rgb(237, 237, 237)),
+  "green": ("col": rgb(40, 47, 35), "bg": rgb(230, 255, 186), "contrast": -11%),
+  "lightblue": ("col": rgb(30, 41, 44), "bg": rgb(208, 241, 252)),
+  "orange": ("col": rgb(52, 42, 31), "bg": rgb(255, 213, 176)),
+  "purple": ("col": rgb(44, 34, 50), "bg": rgb(242, 212, 255)),
+  "yellow": ("col": rgb(46, 42, 25), "bg": rgb(255, 246, 181), "contrast": -10%),
+  "darkblue": ("col": rgb(37, 30, 52), "bg": rgb(234, 230, 255), "contrast": 6%, "summary_contrast": 20%),
+  "red": ("col": rgb(51, 23, 23), "bg": rgb(255, 200, 200)),
+  "pink": ("col": rgb(45, 27, 41), "bg": rgb(255, 217, 249)),
+  "space": ("col": rgb(216, 205, 255), "bg": rgb(14, 15, 78), "invert": true),
+);
+
+// Reader font themes. `size` and `line-height` are data, not styling rules.
+$fonts: (
+  "georgia": ("key": "Georgia", "size": 1.0, "frm": 0),
+  "baskerville": ("key": "Libre Baskerville", "size": 0.9, "line-height": 1.1, "frm": 1),
+  "garamond": ("key": "EB Garamond", "size": 1.13, "line-height": 0.9, "frm": 2),
+  "merriweather": ("key": "Merriweather", "size": 0.85, "line-height": 1.12, "frm": 3),
+  "gentium": ("key": "Gentium Book Plus", "size": 1.05, "line-height": 0.965, "frm": 4),
+  "caslon": ("key": "Libre Caslon Text", "size": 0.9, "line-height": 1.07, "frm": 5),
+  "roboto-serif": ("key": "Roboto Serif", "size": 0.9, "line-height": 1.05, "frm": 6),
+  "literata": ("key": "Literata", "size": 0.92, "line-height": 1.075, "frm": 20),
+  "vollkorn": ("key": "Vollkorn", "size": 1.035, "line-height": 0.95, "frm": 21),
+  "imfell": ("key": "IM Fell English", "size": 1.05, "line-height": 1.02, "frm": 22),
+  "cabin": ("key": "Cabin", "size": 1.0, "frm": 7),
+  "roboto": ("key": "Roboto", "size": 0.97, "frm": 8),
+  "bellota-text": ("key": "Bellota Text", "size": 1.0, "frm": 9),
+  "open-sans": ("key": "Open Sans", "size": 0.94, "line-height": 1.05, "frm": 10),
+  "merriweather-sans": ("key": "Merriweather Sans", "size": 0.9, "line-height": 1.02, "frm": 11),
+  "overlock": ("key": "Overlock", "size": 1.075, "frm": 12),
+  "nunito": ("key": "Nunito", "size": 1.0, "frm": 13),
+  "mali": ("key": "Mali", "size": 0.95, "line-height": 1.05, "frm": 14),
+  "bellota": ("key": "Bellota", "size": 1.0, "frm": 15),
+  "balsamiq-sans": ("key": "Balsamiq Sans", "size": 0.96, "frm": 16),
+  "grandstander": ("key": "Grandstander", "size": 0.92, "frm": 17),
+  "simonetta": ("key": "Simonetta", "size": 1.1, "frm": 18),
+  "comic-neue": ("key": "Comic Neue", "size": 1.075, "frm": 19),
+);
+
+// Scales
+$spaces: (
+  "none": 0,
+  "3xs": 0.05em,
+  "2xs": 0.15em,
+  "2xs-rem": 0.2rem,
+  "xs": 0.25em,
+  "s": 0.33em,
+  "sm": 0.38em,
+  "m": 0.5em,
+  "ml": 0.66em,
+  "l": 0.75em,
+  "lm": 0.8em,
+  "xl": 1em,
+  "2xl": 1.25em,
+  "3xl": 1.4em,
+  "4xl": 1.5em,
+  "5xl": 2em,
+  "6xl": 2.5em,
+  "7xl": 3em,
+  "8xl": 3.5em,
+  "9xl": 3.75em,
+  "10xl": 4em,
+  "11xl": 5em,
+  "12xl": 6em,
+  "13xl": 8em,
+  "header-buttons": 10em,
+  "summary-bottom": 75px,
+  "neg-xs": -0.25em,
+  "neg-m": -0.5em,
+  "neg-ml": -0.66em,
+  "neg-rem": -1rem,
+  "neg-3xs": -0.3em,
+  "neg-s": -0.35em,
+  "neg-5xl": -2em,
+  "neg-header-mask": -4.5em,
+  "neg-mask": -5em,
+  "neg-home-mask": -5.8vw,
+  "neg-home-header": -0.5vw,
+);
+
+$font-sizes: (
+  "3xs": 0.58em,
+  "2xs": 0.66em,
+  "xs": 0.67em,
+  "sm": 0.7rem,
+  "s": 0.75em,
+  "md": 0.8em,
+  "btn": 0.86em,
+  "base": 1em,
+  "lg": 1.5em,
+  "xl": 1.75em,
+  "2xl": 2em,
+  "3xl": 2.3em,
+  "dropcap": 3.5em,
+  "reader-dropcap": 7.75em,
+  "h3": 1.17em,
+);
+
+$line-heights: (
+  "none": 100%,
+  "flat": 0.5em,
+  "tight": 1.2em,
+  "base": 1.6em,
+  "snug": 125%,
+  "reader": 140%,
+  "dropcap": 0.86em,
+  "summary-dropcap": 1em,
+);
+
+$corner-radii: (
+  "none": 0,
+  "xs": 0.25em,
+  "s": 0.5em,
+  "m": 0.7em,
+  "l": 8px,
+);
+
+$z-layers: (
+  "base": 0,
+  "footer-mask": 150,
+  "welcome-mask": 850,
+  "welcome": 900,
+  "header-mask": 950,
+  "header": 1000,
+);
+
+$opacities: (
+  "0": 0,
+  "50": 0.5,
+  "66": 0.66,
+  "74": 0.74,
+  "80": 0.8,
+  "75": 0.75,
+  "85": 0.85,
+  "100": 1,
+);
+
+$widths: (
+  "full": 100%,
+  "half": 50%,
+  "auto": auto,
+  "content": 600px,
+  "page": 920px,
+  "summary": 600px,
+  "footer-nav": 280px,
+  "language-picker": 600px,
+  "theme-menu": 280px,
+  "not-found": 720px,
+  "logo": min(256px, 20vw),
+  "middle-message": 4em,
+);
+
+$heights: (
+  "auto": auto,
+  "full": 100%,
+  "icon": 32px,
+  "icon-medium": 64px,
+  "icon-small-screen": 16px,
+  "summary": 400px,
+  "summary-blurb": 200px,
+  "mask": 5em,
+  "home-mask": 5.8vw,
+  "logo": min(256px, 20vw),
+);
+
+$icon-sizes: (
+  "sm": 32px,
+  "md": 64px,
+  "xs": 16px,
+);
+
+// Base palette
+$color-page-bg: #eeeeee;
+$color-text: #444444;
+$color-link: rgba(0, 0, 0, 0.7);
+$color-link-hover: #643200;
+$color-chrome: #f0c992;
+$color-home-header: #2f8450;
+$color-home-link: #ffffff;
+$color-welcome: #9de8ba;
+$color-white: #ffffff;
+$color-white-50: rgba(255, 255, 255, 0.5);
+$color-white-90: rgba(255, 255, 255, 0.9);
+$color-black: #000000;
+$color-black-80: rgba(0, 0, 0, 0.8);
+$color-btn-text: #333333;
+$color-btn-text-hover: #eeeeee;
+$color-summary-initial: #cdcdcd;
+$color-summary-hover: #ffffff;
+$color-code-bg: #c2c2fc;
+$color-code-text: #141456;
+$color-font-menu: #b4d2dd;
+$color-beige: beige;
+$color-language-btn: #c7975e;
+$color-language-btn-hover: #492b05;
+$color-footer-copyright: rgba(0, 0, 0, 0.75);
+$color-font-category-book: rgb(232, 163, 163);
+$color-font-category-modern: #eeeeee;
+$color-font-category-playful: #b4d2dd;
+$color-border-muted: rgba(0, 0, 0, 0.2);
+$color-search-text: #393939;
+$color-search-primary: #754e16;
+
+// Theme palettes ------------------------------------------------------------
+$color-dark-page-bg: #10110e;
+$color-dark-text: #f4f4ec;
+$color-dark-chrome: #1b1d18;
+$color-dark-chrome-text: #f4f4ec;
+$color-dark-input-bg: #24261f;
+$color-dark-input-text: #f4f4ec;
+$color-dark-input-border: #5a5d52;
+$color-dark-font-menu: #1c262b;
+$color-dark-font-category-book: #4a2d2d;
+$color-dark-font-category-modern: #24261f;
+$color-dark-font-category-playful: #1c262b;
+$color-dark-beige: #1e1a14;
+$color-dark-language-btn: #6b4a28;
+$color-dark-language-btn-hover: #c7975e;
+$color-dark-code-bg: #23234a;
+$color-dark-code-text: #e5e2ff;
+$color-dark-home-header: #123d22;
+$color-dark-welcome: #14301f;
+$color-dark-search-text: #e8e8df;
+$color-dark-search-primary: #e0b06a;
+
+$color-contrast-page-bg: #ffffff;
+$color-contrast-text: #000000;
+$color-contrast-link: #00308f;
+$color-contrast-link-hover: #000000;
+$color-contrast-chrome: #161616;
+$color-contrast-chrome-text: #ffffff;
+$color-contrast-menu-bg: #ffffff;
+$color-contrast-menu-text: #000000;
+$color-contrast-border: #000000;
+$color-contrast-home-header: #003015;
+$color-contrast-welcome: #ffffff;
+
+$filter-icon-dark-hover: unquote("invert(1) brightness(1.35)");
+$transition-theme: background-color 0.25s, color 0.25s, border-color 0.25s;
+
+$shadow-summary: drop-shadow(0 0 2px rgba(0, 0, 0, 0.5));
+$shadow-summary-hover: drop-shadow(0 0 5px black);
+$shadow-logo: drop-shadow(0 0 5px black);
+$shadow-menu: drop-shadow(0 0 8px rgba(0, 0, 0, 0.45));
+
+$border-width-thin: 2px;
+$border-width-wide: 4px;
+$border-image-slice: 32;
+$border-image-width: 10px;
+$border-image-outset: 11px;
+
+$transition-colors: color 0.3s, background-color 0.3s;
+$transition-filter: color 0.3s, filter 0.3s;
+$transition-opacity: opacity 0.3s;
+$transition-summary: background-color 0.3s, filter 0.3s;
+$filter-invert: unquote("invert()");
+$filter-none: unquote("none");
+
+// -----------------------------------------------------------------------------
+// Emitted tokens
+// -----------------------------------------------------------------------------
+
+:root {
+  // Typography
+  --font-family-body: "Georgia", Georgia, serif;
+  --font-family-dropcap: "Camelot Caps", Georgia, serif;
+  --font-size-root: #{$base-font-size};
+
+  @each $name, $value in $font-sizes {
+    --font-size-#{$name}: #{$value};
+  }
+  @each $name, $value in $line-heights {
+    --line-height-#{$name}: #{$value};
+  }
+  @each $name, $value in $spaces {
+    --space-#{$name}: #{$value};
+  }
+  @each $name, $value in $corner-radii {
+    --corner-radius-#{$name}: #{$value};
+  }
+  @each $name, $value in $z-layers {
+    --z-#{$name}: #{$value};
+  }
+  @each $name, $value in $opacities {
+    --opacity-#{$name}: #{$value};
+  }
+  @each $name, $value in $widths {
+    --width-#{$name}: #{$value};
+  }
+  @each $name, $value in $heights {
+    --height-#{$name}: #{$value};
+  }
+  @each $name, $value in $icon-sizes {
+    --icon-size-#{$name}: #{$value};
+  }
+  --icon-size-font-menu: #{$font-menu-icon-size};
+
+  // Palette
+  --color-page-bg: #{$color-page-bg};
+  --color-text: #{$color-text};
+  --color-link: #{$color-link};
+  --color-link-hover: #{$color-link-hover};
+  --color-chrome: #{$color-chrome};
+  --color-home-header: #{$color-home-header};
+  --color-home-link: #{$color-home-link};
+  --color-welcome: #{$color-welcome};
+  --color-white: #{$color-white};
+  --color-white-50: #{$color-white-50};
+  --color-white-90: #{$color-white-90};
+  --color-black: #{$color-black};
+  --color-black-80: #{$color-black-80};
+  --color-btn-text: #{$color-btn-text};
+  --color-btn-text-hover: #{$color-btn-text-hover};
+  --color-summary-initial: #{$color-summary-initial};
+  --color-summary-hover: #{$color-summary-hover};
+  --color-code-bg: #{$color-code-bg};
+  --color-code-text: #{$color-code-text};
+  --color-font-menu: #{$color-font-menu};
+  --color-beige: #{$color-beige};
+  --color-language-btn: #{$color-language-btn};
+  --color-language-btn-hover: #{$color-language-btn-hover};
+  --color-footer-copyright: #{$color-footer-copyright};
+  --color-font-category-book: #{$color-font-category-book};
+  --color-font-category-modern: #{$color-font-category-modern};
+  --color-font-category-playful: #{$color-font-category-playful};
+  --color-border-muted: #{$color-border-muted};
+  --color-search-text: #{$color-search-text};
+  --color-search-primary: #{$color-search-primary};
+  --color-page-bg-light: #{$color-page-bg};
+  --color-dark-page-bg: #{$color-dark-page-bg};
+  --color-contrast-page-bg: #{$color-contrast-page-bg};
+  --color-contrast-text: #{$color-contrast-text};
+  --color-contrast-border: #{$color-contrast-border};
+
+  // Theme controls and form fields
+  --color-input-bg: #{$color-white};
+  --color-input-text: #{$color-btn-text};
+  --color-input-border: transparent;
+  --color-theme-menu-bg: #{$color-white};
+  --color-theme-menu-text: #{$color-btn-text};
+  --color-theme-menu-border: #{$color-border-muted};
+  --color-theme-menu-active-bg: #{$color-chrome};
+  --color-theme-menu-active-text: #{$color-btn-text};
+
+  // Effects
+  --shadow-summary: #{$shadow-summary};
+  --shadow-summary-hover: #{$shadow-summary-hover};
+  --shadow-logo: #{$shadow-logo};
+  --shadow-menu: #{$shadow-menu};
+  --border-width-thin: #{$border-width-thin};
+  --border-width-wide: #{$border-width-wide};
+  --border-image-slice: #{$border-image-slice};
+  --border-image-width: #{$border-image-width};
+  --border-image-outset: #{$border-image-outset};
+  --transition-colors: #{$transition-colors};
+  --transition-filter: #{$transition-filter};
+  --transition-opacity: #{$transition-opacity};
+  --transition-summary: #{$transition-summary};
+  --transition-theme: #{$transition-theme};
+  --focus-outline-width: 2px;
+  --focus-outline-offset: 2px;
+  --font-size-print: 11pt;
+  --line-height-print: 140%;
+
+  // Decorative image sources
+  --image-border: url("#{$border-image-url}");
+  --image-border-inside: url("#{$border-image-inside-url}");
+  --image-border-inverted: url("#{$border-image-url-inverted}");
+  --image-border-inside-inverted: url("#{$border-image-inside-url-inverted}");
+  --image-mask: url("#{$mask-image-url}");
+  --image-timeline-mask: url("#{$timeline-mask-url}");
+  --image-font-icons: url("#{$font-icons-url}");
+  --mask-blurb: linear-gradient(to top, transparent 10%, black 50%);
+
+  // Default scheme (no color scheme class on <body>)
+  --scheme-text: #{$color-text};
+  --scheme-bg: #{$color-page-bg};
+  --scheme-link: #{$color-link};
+  --scheme-link-hover: #{$color-link-hover};
+  --scheme-section-text: inherit;
+  --scheme-header-text: var(--scheme-section-text);
+  --scheme-header-link: var(--scheme-section-link);
+  --scheme-header-link-hover: var(--scheme-section-link-hover);
+  --scheme-section-link: #{$color-link};
+  --scheme-section-link-hover: #{$color-link-hover};
+  --scheme-footer-copyright: #{$color-footer-copyright};
+  --scheme-footer-link: #{$color-link};
+  --scheme-footer-link-hover: #{$color-link-hover};
+  --scheme-dropcap: #{$color-black};
+  --scheme-chrome-bg: #{$color-chrome};
+  --scheme-print-link: #{$color-black};
+  --scheme-header-icon-filter: none;
+  --scheme-story-icon-filter: none;
+  --scheme-story-icon-hover-filter: #{$filter-invert};
+  --scheme-summary-bg: #{$color-summary-initial};
+  --scheme-summary-hover-bg: #{$color-summary-hover};
+  --scheme-summary-hover-filter: #{$shadow-summary-hover};
+  --scheme-summary-border: var(--image-border-inside);
+  --scheme-summary-outer-border: var(--image-border);
+
+  // Button roles (main content)
+  --btn-bg: #{$color-white-50};
+  --btn-text: #{$color-btn-text};
+  --btn-bg-hover: #{$color-black-80};
+  --btn-text-hover: #{$color-btn-text-hover};
+  --btn-chrome-bg: #{$color-white-50};
+  --btn-chrome-text: #{$color-btn-text};
+  --btn-chrome-bg-hover: #{$color-black-80};
+  --btn-chrome-text-hover: #{$color-btn-text-hover};
+
+  --link-color: #{$color-link};
+  --link-hover-color: #{$color-link-hover};
+}
+
+// Color-scheme token sets. The same class is used on <body> and on summary
+// cards, so every derived color is expressed once as a variable.
+@each $name, $info in $colorschemes {
+  $is-inverted: map.get($info, "invert");
+  $has-contrast: map.has-key($info, "contrast");
+  $contrast: map.get($info, "contrast");
+
+  $base-color: color.scale(map.get($info, "col"), $lightness: 10%);
+  $hover-color: color.scale(map.get($info, "col"), $lightness: -30%);
+  @if $is-inverted {
+    $base-color: color.scale(map.get($info, "col"), $lightness: -10%);
+    $hover-color: color.scale(map.get($info, "col"), $lightness: 30%);
+  }
+
+  $val-light: color.scale(map.get($info, "bg"), $lightness: -9%);
+  $val-dark: color.scale(map.get($info, "col"), $lightness: 5%);
+  @if $is-inverted {
+    $val-light: color.scale(map.get($info, "bg"), $lightness: 10%);
+    $val-dark: color.scale(map.get($info, "col"), $lightness: -5%);
+  }
+
+  $chrome-light: $val-light;
+  @if $is-inverted {
+    $chrome-light: color.scale($val-light, $lightness: 10%);
+  } @else {
+    $chrome-light: color.scale($val-light, $lightness: 25%);
+  }
+  @if $has-contrast {
+    $chrome-light: color.scale($chrome-light, $lightness: (-$contrast));
+  }
+
+  $main-light: $val-light;
+  @if $has-contrast {
+    $main-light: color.scale($main-light, $lightness: $contrast);
+  }
+
+  $summary-bg: color.scale(map.get($info, "bg"), $lightness: -20%);
+  @if map.has-key($info, "summary_contrast") {
+    $summary-bg: color.scale($summary-bg, $lightness: map.get($info, "summary_contrast"));
+  }
+
+  body.#{$name},
+  .summary.#{$name} {
+    --scheme-text: #{map.get($info, "col")};
+    --scheme-bg: #{map.get($info, "bg")};
+    --scheme-link: #{$base-color};
+    --scheme-link-hover: #{$hover-color};
+    --scheme-section-text: #{$base-color};
+    --scheme-section-link: #{$base-color};
+    --scheme-section-link-hover: #{$hover-color};
+    --scheme-footer-copyright: #{$base-color};
+    --scheme-footer-link: #{$base-color};
+    --scheme-footer-link-hover: #{$hover-color};
+    --scheme-dropcap: #{color.scale(map.get($info, "col"), $lightness: 20%)};
+    --scheme-chrome-bg: #{color.scale(map.get($info, "bg"), $lightness: -20%)};
+    --scheme-print-link: #{if($is-inverted, $color-white, $color-black)};
+    --scheme-header-icon-filter: #{if($is-inverted, $filter-invert, $filter-none)};
+    --scheme-story-icon-filter: #{if($is-inverted, $filter-invert, $filter-none)};
+    --scheme-story-icon-hover-filter: #{if($is-inverted, $filter-none, $filter-invert)};
+    --scheme-summary-bg: #{$summary-bg};
+    --scheme-summary-hover-bg: #{if($is-inverted, color.scale(map.get($info, "bg"), $lightness: 40%, $saturation: 25%), $color-summary-hover)};
+    --scheme-summary-hover-filter: #{if($is-inverted, $shadow-summary, $shadow-summary-hover)};
+    --scheme-summary-border: #{if($is-inverted, var(--image-border-inside-inverted), var(--image-border-inside))};
+    --scheme-summary-outer-border: #{if($is-inverted, var(--image-border-inverted), var(--image-border))};
+
+    --btn-bg: #{$main-light};
+    --btn-text: #{$val-dark};
+    --btn-bg-hover: #{$val-dark};
+    --btn-text-hover: #{$val-light};
+    --btn-chrome-bg: #{$chrome-light};
+    --btn-chrome-text: #{$val-dark};
+    --btn-chrome-bg-hover: #{$val-dark};
+    --btn-chrome-text-hover: #{$val-light};
+
+    @if $is-inverted {
+      --link-color: #{color.scale($base-color, $lightness: 8%)};
+      --link-hover-color: #{color.scale($hover-color, $lightness: 12%)};
+    }
+  }
+}
+
+// -----------------------------------------------------------------------------
+// Dark theme
+// Each cycle keeps its hue: backgrounds are the light scheme mixed into near
+// black, text and links are the light scheme mixed into off-white.
+// -----------------------------------------------------------------------------
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --scheme-text: #{$color-dark-text};
+  --scheme-bg: #{$color-dark-page-bg};
+  --scheme-link: #{$color-dark-text};
+  --scheme-link-hover: #{$color-white};
+  --scheme-section-text: #{$color-dark-text};
+  --scheme-section-link: #{$color-dark-text};
+  --scheme-section-link-hover: #{$color-white};
+  --scheme-header-text: #{$color-dark-text};
+  --scheme-header-link: #{$color-dark-text};
+  --scheme-header-link-hover: #{$color-white};
+  --scheme-footer-copyright: #{$color-dark-text};
+  --scheme-footer-link: #{$color-dark-text};
+  --scheme-footer-link-hover: #{$color-white};
+  --scheme-dropcap: #{$color-white};
+  --scheme-chrome-bg: #{$color-dark-chrome};
+  --scheme-print-link: #{$color-white};
+  --scheme-header-icon-filter: #{$filter-invert};
+  --scheme-story-icon-filter: #{$filter-invert};
+  --scheme-story-icon-hover-filter: #{$filter-icon-dark-hover};
+  --scheme-summary-bg: #{$color-dark-chrome};
+  --scheme-summary-hover-bg: #{color.mix(#ffffff, $color-dark-chrome, 10%)};
+  --scheme-summary-hover-filter: none;
+  --scheme-summary-border: var(--image-border-inside-inverted);
+  --scheme-summary-outer-border: var(--image-border-inverted);
+  --btn-bg: #{$color-dark-chrome};
+  --btn-text: #{$color-dark-text};
+  --btn-bg-hover: #{$color-dark-text};
+  --btn-text-hover: #{$color-dark-page-bg};
+  --btn-chrome-bg: rgba(255, 255, 255, 0.18);
+  --btn-chrome-text: #{$color-dark-text};
+  --btn-chrome-bg-hover: #{$color-dark-text};
+  --btn-chrome-text-hover: #{$color-dark-page-bg};
+  --link-color: #{$color-dark-text};
+  --link-hover-color: #{$color-white};
+  --color-page-bg: #{$color-dark-page-bg};
+  --color-text: #{$color-dark-text};
+  --color-link: #{$color-dark-text};
+  --color-link-hover: #{$color-white};
+  --color-chrome: #{$color-dark-chrome};
+  --color-home-header: #{$color-dark-home-header};
+  --color-home-link: #{$color-white};
+  --color-welcome: #{$color-dark-welcome};
+  --color-summary-initial: #{$color-dark-chrome};
+  --color-summary-hover: #{$color-dark-chrome};
+  --color-border-muted: rgba(255, 255, 255, 0.28);
+  --color-footer-copyright: rgba(255, 255, 255, 0.8);
+  --color-btn-text: #{$color-dark-text};
+  --color-btn-text-hover: #{$color-dark-page-bg};
+  --color-code-bg: #{$color-dark-code-bg};
+  --color-code-text: #{$color-dark-code-text};
+  --color-font-menu: #{$color-dark-font-menu};
+  --color-beige: #{$color-dark-beige};
+  --color-language-btn: #{$color-dark-language-btn};
+  --color-language-btn-hover: #{$color-dark-language-btn-hover};
+  --color-font-category-book: #{$color-dark-font-category-book};
+  --color-font-category-modern: #{$color-dark-font-category-modern};
+  --color-font-category-playful: #{$color-dark-font-category-playful};
+  --color-search-text: #{$color-dark-search-text};
+  --color-search-primary: #{$color-dark-search-primary};
+  --color-white-50: rgba(255, 255, 255, 0.18);
+  --color-white-90: rgba(255, 255, 255, 0.16);
+  --color-black-80: rgba(0, 0, 0, 0.7);
+  --color-input-bg: #{$color-dark-input-bg};
+  --color-input-text: #{$color-dark-input-text};
+  --color-input-border: #{$color-dark-input-border};
+  --color-theme-menu-bg: #{$color-dark-chrome};
+  --color-theme-menu-text: #{$color-dark-text};
+  --color-theme-menu-border: rgba(255, 255, 255, 0.28);
+  --color-theme-menu-active-bg: rgba(255, 255, 255, 0.16);
+  --color-theme-menu-active-text: #{$color-white};
+  --shadow-summary: drop-shadow(0 0 3px rgba(0, 0, 0, 0.9));
+  --shadow-summary-hover: drop-shadow(0 0 6px rgba(255, 255, 255, 0.35));
+  --shadow-logo: drop-shadow(0 0 8px rgba(0, 0, 0, 0.9));
+  --focus-outline-width: 3px;
+}
+
+@each $name, $info in $colorschemes {
+  $bg: map.get($info, "bg");
+  $is-inverted: map.get($info, "invert");
+
+  $dark-bg: color.mix(#0b0c09, $bg, 86%);
+  $dark-summary: color.mix(#0b0c09, $bg, 82%);
+  $dark-chrome: color.mix(#000000, $bg, 78%);
+  $dark-text: color.mix(#f8f8f2, $bg, 92%);
+  $dark-link: color.mix(#ffffff, $bg, 62%);
+  $dark-link-hover: color.mix(#ffffff, $bg, 84%);
+  $dark-accent: color.scale($bg, $lightness: 22%, $saturation: 12%);
+
+  [data-theme="dark"] body.#{$name},
+  [data-theme="dark"] .summary.#{$name} {
+    --scheme-text: #{$dark-text};
+    --scheme-bg: #{$dark-bg};
+    --scheme-link: #{$dark-link};
+    --scheme-link-hover: #{$dark-link-hover};
+    --scheme-section-text: #{$dark-link};
+    --scheme-section-link: #{$dark-link};
+    --scheme-section-link-hover: #{$dark-link-hover};
+    --scheme-header-text: #{$dark-text};
+    --scheme-header-link: #{$dark-text};
+    --scheme-header-link-hover: #{$color-white};
+    --scheme-footer-copyright: #{$dark-link};
+    --scheme-footer-link: #{$dark-link};
+    --scheme-footer-link-hover: #{$dark-link-hover};
+    --scheme-dropcap: #{$dark-accent};
+    --scheme-chrome-bg: #{$dark-chrome};
+    --scheme-print-link: #{$color-white};
+    --scheme-header-icon-filter: #{$filter-invert};
+    --scheme-story-icon-filter: #{$filter-invert};
+    --scheme-story-icon-hover-filter: #{$filter-icon-dark-hover};
+    --scheme-summary-bg: #{$dark-summary};
+    --scheme-summary-hover-bg: #{color.mix(#ffffff, $dark-summary, 10%)};
+    --scheme-summary-hover-filter: drop-shadow(0 0 6px rgba(255, 255, 255, 0.35));
+    --scheme-summary-border: var(--image-border-inside-inverted);
+    --scheme-summary-outer-border: var(--image-border-inverted);
+    --link-color: #{$dark-link};
+    --link-hover-color: #{$dark-link-hover};
+
+    --btn-bg: #{$dark-summary};
+    --btn-text: #{$dark-text};
+    --btn-bg-hover: #{$dark-link};
+    --btn-text-hover: #{$dark-bg};
+    --btn-chrome-bg: #{color.mix(#ffffff, $dark-chrome, 12%)};
+    --btn-chrome-text: #{$dark-text};
+    --btn-chrome-bg-hover: #{$dark-link};
+    --btn-chrome-text-hover: #{$dark-bg};
+  }
+}
+
+// -----------------------------------------------------------------------------
+// High-contrast theme (WCAG AAA target)
+// White surfaces, black text, a strong per-cycle accent for chrome, links and
+// focus. Decorative colour stays only where it does not carry meaning.
+// -----------------------------------------------------------------------------
+
+[data-theme="contrast"] {
+  color-scheme: light;
+  --scheme-text: #{$color-contrast-text};
+  --scheme-bg: #{$color-contrast-page-bg};
+  --scheme-link: #{$color-contrast-link};
+  --scheme-link-hover: #{$color-contrast-text};
+  --scheme-section-text: #{$color-contrast-text};
+  --scheme-section-link: #{$color-contrast-link};
+  --scheme-section-link-hover: #{$color-contrast-text};
+  --scheme-header-text: #{$color-contrast-chrome-text};
+  --scheme-header-link: #{$color-contrast-chrome-text};
+  --scheme-header-link-hover: #{$color-contrast-chrome-text};
+  --scheme-footer-copyright: #{$color-contrast-text};
+  --scheme-footer-link: #{$color-contrast-link};
+  --scheme-footer-link-hover: #{$color-contrast-text};
+  --scheme-dropcap: #{$color-contrast-text};
+  --scheme-chrome-bg: #{$color-contrast-chrome};
+  --scheme-print-link: #{$color-contrast-text};
+  --scheme-header-icon-filter: #{$filter-invert};
+  --scheme-story-icon-filter: #{$filter-none};
+  --scheme-story-icon-hover-filter: #{$filter-none};
+  --scheme-summary-bg: #{$color-contrast-page-bg};
+  --scheme-summary-hover-bg: #{$color-contrast-page-bg};
+  --scheme-summary-hover-filter: none;
+  --scheme-summary-border: none;
+  --scheme-summary-outer-border: none;
+  --btn-bg: #{$color-contrast-page-bg};
+  --btn-text: #{$color-contrast-text};
+  --btn-bg-hover: #{$color-contrast-chrome};
+  --btn-text-hover: #{$color-contrast-page-bg};
+  --btn-chrome-bg: transparent;
+  --btn-chrome-text: #{$color-contrast-chrome-text};
+  --btn-chrome-bg-hover: #{$color-contrast-page-bg};
+  --btn-chrome-text-hover: #{$color-contrast-text};
+  --link-color: #{$color-contrast-link};
+  --link-hover-color: #{$color-contrast-text};
+  --color-page-bg: #{$color-contrast-page-bg};
+  --color-text: #{$color-contrast-text};
+  --color-link: #{$color-contrast-link};
+  --color-link-hover: #{$color-contrast-link-hover};
+  --color-chrome: #{$color-contrast-chrome};
+  --color-home-header: #{$color-contrast-home-header};
+  --color-home-link: #{$color-contrast-chrome-text};
+  --color-welcome: #{$color-contrast-welcome};
+  --color-summary-initial: #{$color-contrast-page-bg};
+  --color-summary-hover: #{$color-contrast-page-bg};
+  --color-border-muted: #{$color-contrast-border};
+  --color-footer-copyright: #{$color-contrast-text};
+  --color-btn-text: #{$color-contrast-text};
+  --color-btn-text-hover: #{$color-contrast-chrome-text};
+  --color-code-bg: #{$color-contrast-page-bg};
+  --color-code-text: #{$color-contrast-text};
+  --color-font-menu: #{$color-contrast-menu-bg};
+  --color-beige: #{$color-contrast-menu-bg};
+  --color-language-btn: #{$color-contrast-chrome};
+  --color-language-btn-hover: #{$color-contrast-text};
+  --color-font-category-book: #{$color-contrast-menu-bg};
+  --color-font-category-modern: #{$color-contrast-menu-bg};
+  --color-font-category-playful: #{$color-contrast-menu-bg};
+  --color-search-text: #{$color-contrast-text};
+  --color-search-primary: #{$color-contrast-link};
+  --color-input-bg: #{$color-contrast-page-bg};
+  --color-input-text: #{$color-contrast-text};
+  --color-input-border: #{$color-contrast-border};
+  --color-theme-menu-bg: #{$color-contrast-menu-bg};
+  --color-theme-menu-text: #{$color-contrast-menu-text};
+  --color-theme-menu-border: #{$color-contrast-border};
+  --color-theme-menu-active-bg: #{$color-contrast-chrome};
+  --color-theme-menu-active-text: #{$color-contrast-chrome-text};
+  --shadow-summary: none;
+  --shadow-summary-hover: none;
+  --shadow-logo: none;
+  --focus-outline-width: 3px;
+}
+
+@each $name, $info in $colorschemes {
+  $bg: map.get($info, "bg");
+  $col: map.get($info, "col");
+  $is-inverted: map.get($info, "invert");
+
+  $hc-chrome: if($is-inverted, color.scale($col, $lightness: -55%), color.scale($col, $lightness: -6%));
+  $hc-accent: if($is-inverted, #2a1a6b, color.scale($col, $lightness: -8%, $saturation: 35%));
+
+  [data-theme="contrast"] body.#{$name},
+  [data-theme="contrast"] .summary.#{$name} {
+    --scheme-text: #{$color-contrast-text};
+    --scheme-bg: #{$color-contrast-page-bg};
+    --scheme-link: #{$hc-accent};
+    --scheme-link-hover: #{$color-contrast-text};
+    --scheme-section-text: #{$hc-accent};
+    --scheme-section-link: #{$hc-accent};
+    --scheme-section-link-hover: #{$color-contrast-text};
+    --scheme-header-text: #{$color-contrast-chrome-text};
+    --scheme-header-link: #{$color-contrast-chrome-text};
+    --scheme-header-link-hover: #{$color-contrast-chrome-text};
+    --scheme-footer-copyright: #{$hc-accent};
+    --scheme-footer-link: #{$hc-accent};
+    --scheme-footer-link-hover: #{$color-contrast-text};
+    --scheme-dropcap: #{$color-contrast-text};
+    --scheme-chrome-bg: #{$hc-chrome};
+    --scheme-print-link: #{$color-contrast-text};
+    --scheme-header-icon-filter: #{$filter-invert};
+    --scheme-story-icon-filter: #{$filter-none};
+    --scheme-story-icon-hover-filter: #{$filter-none};
+    --scheme-summary-bg: #{$color-contrast-page-bg};
+    --scheme-summary-hover-bg: #{color.mix(#ffffff, $bg, 6%)};
+    --scheme-summary-hover-filter: none;
+    --scheme-summary-border: none;
+    --scheme-summary-outer-border: none;
+    --link-color: #{$hc-accent};
+    --link-hover-color: #{$color-contrast-text};
+
+    --btn-bg: #{$color-contrast-page-bg};
+    --btn-text: #{$color-contrast-text};
+    --btn-bg-hover: #{$color-contrast-chrome};
+    --btn-text-hover: #{$color-contrast-chrome-text};
+    --btn-chrome-bg: transparent;
+    --btn-chrome-text: #{$color-contrast-chrome-text};
+    --btn-chrome-bg-hover: #{$color-contrast-page-bg};
+    --btn-chrome-text-hover: #{$color-contrast-text};
+  }
+}
+
+// Runtime font themes (selected by the reader, stored in localStorage)
+@each $name, $info in $fonts {
+  $family: "#{map.get($info, "key")}", Georgia, serif;
+  .font-#{$name} {
+    font-family: $family;
+    font-size: calc(#{map.get($info, "size")} * #{$base-font-size-responsive} + #{$responsive-viewport-factor});
+    @if map.has-key($info, "line-height") {
+      line-height: $base-line-height * map.get($info, "line-height");
+    }
+    button,
+    input {
+      font-family: $family;
+    }
+  }
+
+  button[name="#{$name}"] {
+    background-position-x: map.get($info, "frm") * -1 * $font-menu-icon-size;
+  }
+}
