@@ -521,3 +521,108 @@
   welke je nog <a href="#stories-unread">niet hebt gelezen</a>, 
   en welke je al hebt <a href="#stories-read">uitgelezen</a>.
   """
+
+[timeline]
+    other = "Tijdlijn"
+
+[timeline-open]
+    other = "Verken de tijdlijn"
+
+[timeline-zoom-in]
+    other = "Inzoomen"
+
+[timeline-zoom-out]
+    other = "Uitzoomen"
+
+[timeline-fit]
+    other = "Alle tijd tonen"
+
+[timeline-sort]
+    other = "Rijen ordenen"
+
+[timeline-sort-chronology]
+    other = "Op tijdvolgorde"
+
+[timeline-sort-longest]
+    other = "Langste verhalen eerst"
+
+[timeline-sort-cycle]
+    other = "Per cyclus"
+
+[timeline-scale]
+    other = "Tijdschaal"
+
+[timeline-compressed]
+    other = "Diepe tijd ingekort"
+
+[timeline-exact]
+    other = "Echte afstand"
+
+[timeline-search-label]
+    other = "Zoek een verhaal, personage of jaar"
+
+[timeline-search-placeholder]
+    other = "Titel, personage of jaar"
+
+[timeline-search-year]
+    other = "Ga naar jaar {year}"
+
+[timeline-no-results]
+    other = "Niets gevonden."
+
+[timeline-search-result]
+    other = "{title} · {period}"
+
+[timeline-period]
+    other = "Tijdperk"
+
+[timeline-cycle]
+    other = "Cyclus"
+
+[timeline-start]
+    other = "Begint"
+
+[timeline-end]
+    other = "Eindigt"
+
+[timeline-open-story]
+    other = "Open dit verhaal"
+
+[timeline-open-period]
+    other = "Open dit tijdperk"
+
+[timeline-bce]
+    other = "v.Chr."
+
+[timeline-years]
+    other = "jaar"
+
+[timeline-story-count]
+    other = "{count} verhalen"
+
+[timeline-all-eras]
+    other = "Alle tijdperken"
+
+[timeline-events]
+    other = "Gebeurtenissen"
+
+[timeline-event]
+    other = "Gebeurtenis"
+
+[timeline-zoom-hint]
+    other = "Scroll om te zoomen. Sleep om te bewegen. Gebruik de tijdperkknoppen om te springen."
+
+[timeline-compressed-note]
+    other = "Diepe tijd is in gelijke tijdperkmaten geknipt. Echte afstand toont de echte duur van elk tijdperk."
+
+[timeline-status-year]
+    other = "Verplaatst naar {year}."
+
+[timeline-status-story]
+    other = "Gericht op {title}."
+
+[timeline-loading]
+    other = "De tijdlijn wordt gebouwd…"
+
+[timeline-no-js]
+    other = "Deze tijdlijn heeft JavaScript nodig. Je kan de verhalen nog steeds bekijken via de boekenpagina."

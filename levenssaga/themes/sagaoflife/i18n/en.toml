@@ -521,3 +521,108 @@
     which you <a href="#stories-unread">haven't read yet</a>, 
     and which you <a href="#stories-read">have already read</a>.
     """
+
+[timeline]
+    other = "Timeline"
+
+[timeline-open]
+    other = "Explore the timeline"
+
+[timeline-zoom-in]
+    other = "Zoom in"
+
+[timeline-zoom-out]
+    other = "Zoom out"
+
+[timeline-fit]
+    other = "Show all time"
+
+[timeline-sort]
+    other = "Arrange rows"
+
+[timeline-sort-chronology]
+    other = "In time order"
+
+[timeline-sort-longest]
+    other = "Longest stories first"
+
+[timeline-sort-cycle]
+    other = "Group by cycle"
+
+[timeline-scale]
+    other = "Time scale"
+
+[timeline-compressed]
+    other = "Compressed deep time"
+
+[timeline-exact]
+    other = "Exact spacing"
+
+[timeline-search-label]
+    other = "Find a story, character or year"
+
+[timeline-search-placeholder]
+    other = "Title, character or year"
+
+[timeline-search-year]
+    other = "Go to year {year}"
+
+[timeline-no-results]
+    other = "Nothing found."
+
+[timeline-search-result]
+    other = "{title} · {period}"
+
+[timeline-period]
+    other = "Time period"
+
+[timeline-cycle]
+    other = "Cycle"
+
+[timeline-start]
+    other = "Starts"
+
+[timeline-end]
+    other = "Ends"
+
+[timeline-open-story]
+    other = "Open this story"
+
+[timeline-open-period]
+    other = "Open this period"
+
+[timeline-bce]
+    other = "BCE"
+
+[timeline-years]
+    other = "years"
+
+[timeline-story-count]
+    other = "{count} stories"
+
+[timeline-all-eras]
+    other = "All eras"
+
+[timeline-events]
+    other = "Events"
+
+[timeline-event]
+    other = "Event"
+
+[timeline-zoom-hint]
+    other = "Scroll to zoom. Drag to move. Use the era buttons to jump."
+
+[timeline-compressed-note]
+    other = "Deep time is cut into equal period beats. Exact spacing shows the true duration of each period."
+
+[timeline-status-year]
+    other = "Moved to {year}."
+
+[timeline-status-story]
+    other = "Focused {title}."
+
+[timeline-loading]
+    other = "Building the timeline…"
+
+[timeline-no-js]
+    other = "This timeline needs JavaScript. You can still browse the stories from the books page."

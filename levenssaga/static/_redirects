@@ -39,5 +39,11 @@
 /nl/bundle/schildpadden-schaduwsluipers/ /nl/bundle/het-ontstaan-van-somnia/schildpadden-schaduwsluipers/ 301
 /nl/bundle/vleugels-verraders/ /nl/bundle/het-ontstaan-van-somnia/vleugels-verraders/ 301
 
+# The character taxonomy moved away from the character section path.
+/en/character/ /en/people/ 301
+/nl/character/ /nl/people/ 301
+/en/character/* /en/people/:splat 301
+/nl/character/* /nl/people/:splat 301
+
 # Old shared asset folder.
 /oebps/* /media/:splat 301

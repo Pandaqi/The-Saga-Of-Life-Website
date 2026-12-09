@@ -1,0 +1,140 @@
+{{- $site := .Site -}}
+{{- $lang := .Language.Lang -}}
+{{- $periodColors := $site.Params.timeperiodColors -}}
+{{- $cycleColors := $site.Params.cycleColors -}}
+{{- $periodRanges := index hugo.Data "timeline-periods" -}}
+
+{{- $periods := slice -}}
+{{- range $index, $name := $site.Params.timeperiodList -}}
+  {{- $slug := $name | urlize -}}
+  {{- $periodPage := $site.GetPage (printf "/timeperiod/%s" $slug) -}}
+  {{- $color := or (index $periodColors $slug) "black" -}}
+  {{- $icon := partial "func/get-icon-url.html" (dict "type" "timeperiod" "title" $slug) -}}
+  {{- if not (fileExists (printf "static%s" $icon)) -}}{{- $icon = "" -}}{{- end -}}
+  {{- $start := 0 -}}
+  {{- $end := 0 -}}
+  {{- with $periodRanges -}}
+    {{- with .periods -}}
+      {{- with index . $slug -}}
+        {{- if isset . "start" -}}{{- $start = .start -}}{{- end -}}
+        {{- if isset . "end" -}}{{- $end = .end -}}{{- end -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+  {{- $description := "" -}}
+  {{- $url := "" -}}
+  {{- with $periodPage -}}
+    {{- $description = .Content | plainify | truncate 180 -}}
+    {{- $url = .RelPermalink -}}
+  {{- end -}}
+  {{- $periods = $periods | append (dict
+    "name" $name
+    "slug" $slug
+    "order" (add $index 1)
+    "color" $color
+    "icon" $icon
+    "url" $url
+    "description" $description
+    "start" $start
+    "end" $end
+  ) -}}
+{{- end -}}
+
+{{- $cycles := slice -}}
+{{- $books := partial "func/get-books-page.html" . -}}
+{{- with $books -}}
+  {{- range .Pages -}}
+    {{- $slug := .Title | urlize -}}
+    {{- $cyclePage := $site.GetPage (printf "/cycle/%s" $slug) -}}
+    {{- $color := or (index $cycleColors $slug) "green" -}}
+    {{- $icon := partial "func/get-icon-url.html" (dict "type" "cycle" "title" $slug) -}}
+    {{- if not (fileExists (printf "static%s" $icon)) -}}{{- $icon = "" -}}{{- end -}}
+    {{- $url := "" -}}
+    {{- with $cyclePage -}}{{- $url = .RelPermalink -}}{{- end -}}
+    {{- $cycles = $cycles | append (dict "name" .Title "slug" $slug "color" $color "icon" $icon "url" $url) -}}
+  {{- end -}}
+{{- end -}}
+
+{{- $stories := slice -}}
+{{- $allStories := partialCached "func/get-flat-story-list.html" . -}}
+{{- range $index, $story := $allStories -}}
+  {{- $slug := or $story.Params.uniqueID (urlize $story.Title) -}}
+  {{- $spans := slice -}}
+  {{- range $story.Params.timeline -}}
+    {{- $start := 0 -}}
+    {{- if isset . "yearstart" -}}{{- $start = .yearstart -}}{{- end -}}
+    {{- $end := $start -}}
+    {{- if isset . "yearend" -}}{{- $end = .yearend -}}{{- end -}}
+    {{- if lt $end $start -}}{{- $swap := $start -}}{{- $start = $end -}}{{- $end = $swap -}}{{- end -}}
+    {{- $spans = $spans | append (dict "start" $start "end" $end) -}}
+  {{- end -}}
+  {{- if eq (len $spans) 0 -}}{{- $spans = slice (dict "start" 0 "end" 0) -}}{{- end -}}
+  {{- $icon := partial "func/get-icon-url.html" (dict "type" "story" "title" $slug) -}}
+  {{- if not (fileExists (printf "static%s" $icon)) -}}{{- $icon = "" -}}{{- end -}}
+  {{- $cycleSlug := $story.Params.cycle | default "" | urlize -}}
+  {{- $periodSlug := $story.Params.timeperiod | default "" | urlize -}}
+  {{- $blurb := or $story.Params.blurb $story.Summary | plainify | truncate 160 -}}
+  {{- $characters := slice -}}
+  {{- range $story.Params.character -}}{{- $characters = $characters | append . -}}{{- end -}}
+  {{- $stories = $stories | append (dict
+    "id" (printf "%s-%d" $slug $index)
+    "title" $story.Title
+    "url" $story.RelPermalink
+    "icon" $icon
+    "cycle" (or $story.Params.cycle "")
+    "cycleSlug" $cycleSlug
+    "cycleColor" (or (index $cycleColors $cycleSlug) "green")
+    "period" (or $story.Params.timeperiod "")
+    "periodSlug" $periodSlug
+    "periodColor" (or (index $periodColors $periodSlug) "black")
+    "spans" $spans
+    "characters" $characters
+    "blurb" $blurb
+  ) -}}
+{{- end -}}
+
+{{- $events := slice -}}
+{{- with index hugo.Data "timeline-events" -}}
+  {{- range .events -}}
+    {{- $events = $events | append (merge . (dict "kind" "event")) -}}
+  {{- end -}}
+{{- end -}}
+{{- range $story := $allStories -}}
+  {{- $cycleSlug := $story.Params.cycle | default "" | urlize -}}
+  {{- range $story.Params.events -}}
+    {{- $events = $events | append (merge . (dict
+      "kind" "event"
+      "story" $story.Title
+      "storyUrl" $story.RelPermalink
+      "period" (or $story.Params.timeperiod "")
+      "cycleColor" (or (index $cycleColors $cycleSlug) "green")
+    )) -}}
+  {{- end -}}
+{{- end -}}
+
+{{- return (dict
+  "lang" $lang
+  "periods" $periods
+  "cycles" $cycles
+  "stories" $stories
+  "events" $events
+  "strings" (dict
+    "bce" (i18n "timeline-bce")
+    "period" (i18n "timeline-period")
+    "cycle" (i18n "timeline-cycle")
+    "start" (i18n "timeline-start")
+    "end" (i18n "timeline-end")
+    "storyCount" (i18n "timeline-story-count")
+    "searchYear" (i18n "timeline-search-year")
+    "noResults" (i18n "timeline-no-results")
+    "searchResult" (i18n "timeline-search-result")
+    "statusYear" (i18n "timeline-status-year")
+    "statusStory" (i18n "timeline-status-story")
+    "compressed" (i18n "timeline-compressed")
+    "exact" (i18n "timeline-exact")
+    "compressedNote" (i18n "timeline-compressed-note")
+    "years" (i18n "timeline-years")
+    "events" (i18n "timeline-events")
+    "event" (i18n "timeline-event")
+  )
+) -}}

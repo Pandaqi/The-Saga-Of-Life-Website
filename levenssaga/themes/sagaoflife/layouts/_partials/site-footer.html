@@ -46,6 +46,7 @@
         <li>&nbsp;</li>
 
         <li><a href="{{ $base_url }}/characters/" class="btn">{{ (i18n "character" (dict "Count" 2)) | humanize }}</a></li>
+        <li><a href="{{ $base_url }}/timeline/" class="btn">{{ i18n "timeline" }}</a></li>
         <li><a href="{{ $base_url }}/{{ $about_text }}/" class="btn">{{ i18n "footer-about" }}</a></li>
         <li><a href="https://rodepanda.com" class="btn">{{ i18n "footer-other-work" }}</a></li>
         <li><a href="{{ .Site.Params.supportPageURL }}" class="btn">{{ i18n "footer-support" }}</a></li>

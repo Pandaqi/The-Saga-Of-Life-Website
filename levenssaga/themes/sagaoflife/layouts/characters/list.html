@@ -5,8 +5,8 @@
   </div>
 
   <nav class="summary-grid">
-    {{ $characters := where site.RegularPages "Section" "characters" }}
-    {{ range $characters.ByWeight }}
+    {{ $self := .RelPermalink }}
+    {{ range (where .RegularPages "RelPermalink" "!=" $self).ByWeight }}
       <section class="summary">
         <a href="{{ .RelPermalink }}" class="neutral-link block w-full h-full p-4xl">
           <p class="section-metadata">{{ with .Params.role }}{{ . }}{{ end }}</p>

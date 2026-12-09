@@ -1,0 +1,14 @@
+# Dated events for the timeline. The timeline already reads this file when it
+# is not empty. Add events here when you want markers that are not a whole
+# story. The same fields also work under an `events:` list in a story's
+# frontmatter.
+#
+# events:
+#   - title: "The first fire"
+#     start: -300
+#     end: -300
+#     timeperiod: "The First Conflict"
+#     story: "the-firethief"
+#     description: "A short note for the tooltip."
+#     icon: "/media/story-icons/the-firethief.webp"
+events: []

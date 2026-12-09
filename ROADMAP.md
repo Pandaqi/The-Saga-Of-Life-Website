@@ -26,7 +26,7 @@ These to-dos are not essential or must wait on future improvements.
 * At _book_ summaries (not chapter), show the title of the _cycle_ instead. (Instead of just repeating the book title again.)
 * Would there also be a place for the _cycle icon_ in that case?
 
-**TOOL:** A page that reads all the years saved in the timeline metadata and puts them in the right order. (So that I don't have to do this by hand anymore.) Uses `yearstart` or the average with `yearend` (if it exists).
+
 
 **A MUCH BIGGER TOOL:**
 * Can I add _data_ (either in the `data` folder, or preferably attached to each story itself) ...

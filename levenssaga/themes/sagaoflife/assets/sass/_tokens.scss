@@ -127,6 +127,8 @@ $font-sizes: (
   "dropcap": 3.5em,
   "reader-dropcap": 7.75em,
   "h3": 1.17em,
+  "timeline": 0.82em,
+  "timeline-tiny": 0.68em,
 );
 
 $line-heights: (
@@ -155,6 +157,7 @@ $z-layers: (
   "welcome": 900,
   "header-mask": 950,
   "header": 1000,
+  "timeline-menu": 20,
 );
 
 $opacities: (
@@ -181,6 +184,10 @@ $widths: (
   "not-found": 720px,
   "logo": min(256px, 20vw),
   "middle-message": 4em,
+  "timeline-label": 220px,
+  "timeline-search": 420px,
+  "timeline-panel": 1200px,
+  "scrollbar": 12px,
 );
 
 $heights: (
@@ -194,12 +201,19 @@ $heights: (
   "mask": 5em,
   "home-mask": 5.8vw,
   "logo": min(256px, 20vw),
+  "timeline-canvas": 68vh,
+  "timeline-item": 36px,
+  "timeline-period": 28px,
+  "timeline-ribbon": 38px,
+  "timeline-axis": 38px,
+  "timeline-search-result": 64px,
 );
 
 $icon-sizes: (
   "sm": 32px,
   "md": 64px,
   "xs": 16px,
+  "timeline": 12px,
 );
 
 // Base palette
@@ -233,6 +247,9 @@ $color-font-category-playful: #b4d2dd;
 $color-border-muted: rgba(0, 0, 0, 0.2);
 $color-search-text: #393939;
 $color-search-primary: #754e16;
+$color-scrollbar-track: color.mix($color-chrome, $color-page-bg, 22%);
+$color-scrollbar-thumb: color.mix($color-link-hover, $color-page-bg, 38%);
+$color-scrollbar-thumb-hover: color.mix($color-link-hover, $color-page-bg, 60%);
 
 // Theme palettes ------------------------------------------------------------
 $color-dark-page-bg: #10110e;
@@ -255,6 +272,9 @@ $color-dark-home-header: #123d22;
 $color-dark-welcome: #14301f;
 $color-dark-search-text: #e8e8df;
 $color-dark-search-primary: #e0b06a;
+$color-dark-scrollbar-track: color.mix($color-dark-text, $color-dark-page-bg, 10%);
+$color-dark-scrollbar-thumb: color.mix($color-dark-text, $color-dark-page-bg, 34%);
+$color-dark-scrollbar-thumb-hover: color.mix($color-dark-text, $color-dark-page-bg, 58%);
 
 $color-contrast-page-bg: #ffffff;
 $color-contrast-text: #000000;
@@ -267,6 +287,9 @@ $color-contrast-menu-text: #000000;
 $color-contrast-border: #000000;
 $color-contrast-home-header: #003015;
 $color-contrast-welcome: #ffffff;
+$color-contrast-scrollbar-track: $color-contrast-page-bg;
+$color-contrast-scrollbar-thumb: $color-contrast-chrome;
+$color-contrast-scrollbar-thumb-hover: $color-contrast-link;
 
 $filter-icon-dark-hover: unquote("invert(1) brightness(1.35)");
 $transition-theme: background-color 0.25s, color 0.25s, border-color 0.25s;
@@ -359,6 +382,9 @@ $filter-none: unquote("none");
   --color-border-muted: #{$color-border-muted};
   --color-search-text: #{$color-search-text};
   --color-search-primary: #{$color-search-primary};
+  --color-scrollbar-track: #{$color-scrollbar-track};
+  --color-scrollbar-thumb: #{$color-scrollbar-thumb};
+  --color-scrollbar-thumb-hover: #{$color-scrollbar-thumb-hover};
   --color-page-bg-light: #{$color-page-bg};
   --color-dark-page-bg: #{$color-dark-page-bg};
   --color-contrast-page-bg: #{$color-contrast-page-bg};
@@ -487,7 +513,8 @@ $filter-none: unquote("none");
   }
 
   body.#{$name},
-  .summary.#{$name} {
+  .summary.#{$name},
+  .timeline-scheme-#{$name} {
     --scheme-text: #{map.get($info, "col")};
     --scheme-bg: #{map.get($info, "bg")};
     --scheme-link: #{$base-color};
@@ -593,6 +620,9 @@ $filter-none: unquote("none");
   --color-font-category-playful: #{$color-dark-font-category-playful};
   --color-search-text: #{$color-dark-search-text};
   --color-search-primary: #{$color-dark-search-primary};
+  --color-scrollbar-track: #{$color-dark-scrollbar-track};
+  --color-scrollbar-thumb: #{$color-dark-scrollbar-thumb};
+  --color-scrollbar-thumb-hover: #{$color-dark-scrollbar-thumb-hover};
   --color-white-50: rgba(255, 255, 255, 0.18);
   --color-white-90: rgba(255, 255, 255, 0.16);
   --color-black-80: rgba(0, 0, 0, 0.7);
@@ -623,7 +653,8 @@ $filter-none: unquote("none");
   $dark-accent: color.scale($bg, $lightness: 22%, $saturation: 12%);
 
   [data-theme="dark"] body.#{$name},
-  [data-theme="dark"] .summary.#{$name} {
+  [data-theme="dark"] .summary.#{$name},
+  [data-theme="dark"] .timeline-scheme-#{$name} {
     --scheme-text: #{$dark-text};
     --scheme-bg: #{$dark-bg};
     --scheme-link: #{$dark-link};
@@ -729,6 +760,9 @@ $filter-none: unquote("none");
   --color-font-category-playful: #{$color-contrast-menu-bg};
   --color-search-text: #{$color-contrast-text};
   --color-search-primary: #{$color-contrast-link};
+  --color-scrollbar-track: #{$color-contrast-scrollbar-track};
+  --color-scrollbar-thumb: #{$color-contrast-scrollbar-thumb};
+  --color-scrollbar-thumb-hover: #{$color-contrast-scrollbar-thumb-hover};
   --color-input-bg: #{$color-contrast-page-bg};
   --color-input-text: #{$color-contrast-text};
   --color-input-border: #{$color-contrast-border};
@@ -752,7 +786,8 @@ $filter-none: unquote("none");
   $hc-accent: if($is-inverted, #2a1a6b, color.scale($col, $lightness: -8%, $saturation: 35%));
 
   [data-theme="contrast"] body.#{$name},
-  [data-theme="contrast"] .summary.#{$name} {
+  [data-theme="contrast"] .summary.#{$name},
+  [data-theme="contrast"] .timeline-scheme-#{$name} {
     --scheme-text: #{$color-contrast-text};
     --scheme-bg: #{$color-contrast-page-bg};
     --scheme-link: #{$hc-accent};

@@ -66,7 +66,7 @@ summaryLength = 20
 [taxonomies]
   timeperiod = 'timeperiod'
   cycle = 'cycle'
-  character = 'character'
+  character = 'people'
   refers = 'refers'
   happens = 'happens'
   genre = 'genre'
@@ -75,8 +75,18 @@ summaryLength = 20
 [params]
   author = "Tiamo Pastoor"
   exportJavascriptIndexes = false
+  timelineVertical = false
   debugCriticalStyle = false
   supportPageURL = "https://tiamopastoor.com/info/support/"
+
+  [params.cycleColors]
+    the-creation-of-somnia = "green"
+    the-chain-of-food = "yellow"
+    the-fires-of-force = "red"
+    the-people-of-promise = "purple"
+    het-ontstaan-van-somnia = "green"
+    de-keten-van-voedsel = "yellow"
+    de-beschavingen-van-belofte = "purple"
 
   [params.timeperiodColors]
     base = "base-color"
@@ -89,4 +99,14 @@ summaryLength = 20
     the-seafarship = "darkblue"
     the-second-conflict = "red"
     the-bruised-balance = "pink"
-    the-envoyage = "space" 
+    the-envoyage = "space"
+    het-zwarte-gat = "black"
+    de-eerste-stappen = "green"
+    het-wolkengezag = "lightblue"
+    het-eerste-conflict = "orange"
+    het-kompaanschap = "purple"
+    de-vondst-van-floria = "yellow"
+    het-zeevaarderschap = "darkblue"
+    het-tweede-conflict = "red"
+    de-breekbare-balans = "pink"
+    de-ruimtereis = "space" 

@@ -1,10 +1,13 @@
 {{ define "main" }}
-  {{ $stories := where site.Pages "Params.character" "intersect" (slice .Title) }}
+  {{ $names := slice .Title }}
+  {{ range .Params.alsoKnownAs }}{{ $names = $names | append . }}{{ end }}
+  {{ $stories := where site.RegularPages "Params.character" "intersect" $names }}
+  {{ $stories = where $stories "Params.book" true }}
   {{ $stories = $stories.ByDate.Reverse }}
 
   <article class="max-w-content mx-auto">
     <header class="text-center mb-6xl">
-      <h1 class="drop-cap">{{ .Title }}</h1>
+      <h1>{{ .Title }}</h1>
       <p class="section-metadata justify-center">
         {{ with .Params.species }}<span>{{ . }}</span>{{ end }}
         {{ with .Params.role }}<span>&middot;</span><span>{{ . }}</span>{{ end }}

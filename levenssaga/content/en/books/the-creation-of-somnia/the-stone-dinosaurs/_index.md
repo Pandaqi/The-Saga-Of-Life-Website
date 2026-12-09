@@ -17,7 +17,7 @@ godlink: ['Nisah']
 genre: ['Active', 'Sad', 'Family', 'Growth', 'Educational', 'Survival', 'Important', 'Gods', 'History']
 
 timeline:
-  - yearstart: 66000
+  -     yearstart: -66000
 
 readability:
   - words: 11132

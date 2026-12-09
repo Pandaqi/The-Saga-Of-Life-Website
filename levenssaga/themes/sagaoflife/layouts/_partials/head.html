@@ -154,6 +154,10 @@
 <script type="application/ld+json">{{ dict "@context" "https://schema.org" "@graph" $graph | jsonify }}</script>
 
 <!-- Styles and fonts -->
+{{- if eq .Type "timeline" -}}
+  {{- $vis_css := resources.Get "vendor/vis-timeline/vis-timeline-graph2d.min.css" | fingerprint -}}
+  <link rel="stylesheet" href="{{ $vis_css.RelPermalink }}">
+{{- end -}}
 {{- $sass := resources.Get "sass/style.scss" -}}
 {{- $options := dict "targetPath" "css/style.css" "outputStyle" "compressed" "transpiler" "dartsass" -}}
 {{- $style := $sass | css.Sass $options | fingerprint -}}
@@ -162,5 +166,3 @@
 <link rel="preload" href="/css/gentium-book-plus-bold.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/css/gentium-book-plus-italic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/css/camelot-caps.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>

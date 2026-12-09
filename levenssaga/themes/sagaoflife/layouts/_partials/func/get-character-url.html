@@ -1,4 +1,13 @@
-{{ $slug := .name | urlize }}
+{{ $name := .name }}
+{{ $slug := $name | urlize }}
 {{ $page := .context.Site.GetPage (printf "/characters/%s" $slug) }}
+{{ if not $page }}
+  {{ range where .context.Site.RegularPages "Section" "characters" }}
+    {{ if or (eq .Title $name) (in .Params.alsoKnownAs $name) }}
+      {{ $page = . }}
+      {{ break }}
+    {{ end }}
+  {{ end }}
+{{ end }}
 {{ if $page }}{{ return $page.RelPermalink }}{{ end }}
-{{ return (printf "/%s/character/%s" .context.Language.Lang $slug) }}
+{{ return (printf "/%s/characters/" .context.Language.Lang) }}

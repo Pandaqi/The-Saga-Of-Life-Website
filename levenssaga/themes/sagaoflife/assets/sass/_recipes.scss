@@ -188,21 +188,34 @@ a:hover .story-icon:not(.inversion-disabled) {
 
 // Drop caps ------------------------------------------------------------------
 .drop-cap::first-letter {
-  float: none;
-  display: block;
+  float: left;
   font-family: var(--font-family-dropcap);
   font-style: normal;
   font-weight: normal;
   font-size: var(--font-size-lg);
+  line-height: 1;
+  margin-right: var(--space-3xs);
 }
 
 .drop-cap-lg::first-letter {
-  float: none;
-  display: block;
+  float: left;
   font-family: var(--font-family-dropcap);
   font-style: normal;
   font-weight: normal;
   font-size: var(--font-size-2xl);
+  line-height: 1;
+  margin-right: var(--space-3xs);
+}
+
+.text-center.drop-cap::first-letter,
+.text-center.drop-cap-lg::first-letter,
+.text-center .drop-cap::first-letter,
+.text-center .drop-cap-lg::first-letter {
+  float: none;
+  font-family: inherit;
+  font-size: inherit;
+  line-height: inherit;
+  margin: 0;
 }
 
 // Summary grid ---------------------------------------------------------------
@@ -316,15 +329,18 @@ a:hover .story-icon:not(.inversion-disabled) {
   color: var(--scheme-text);
 }
 
+.summary-blurb {
+  display: flow-root;
+}
+
 .summary-blurb::first-letter {
-  float: none;
-  display: block;
+  float: left;
   font-family: var(--font-family-dropcap);
   font-style: normal;
   font-weight: normal;
   font-size: var(--font-size-dropcap);
-  line-height: var(--line-height-summary-dropcap);
-  margin-bottom: var(--space-neg-3xs);
+  line-height: 0.8;
+  margin-top: 0.02em;
   margin-right: var(--space-3xs);
 }
 
@@ -531,16 +547,22 @@ a:hover .story-icon:not(.inversion-disabled) {
   text-indent: var(--space-4xl);
 }
 
+.reader p:first-child,
+.reader hr + p {
+  display: flow-root;
+}
+
 .reader p:first-child::first-letter,
 .reader hr + p::first-letter {
-  float: none;
-  display: block;
+  float: left;
   font-family: var(--font-family-dropcap);
   font-style: normal;
   font-weight: normal;
   color: var(--scheme-dropcap);
   font-size: var(--font-size-reader-dropcap);
-  line-height: var(--line-height-dropcap);
+  line-height: 0.8;
+  margin-top: 0.02em;
+  margin-right: var(--space-2xs);
 }
 
 .reader hr {
@@ -857,7 +879,8 @@ a:hover .story-icon:not(.inversion-disabled) {
 .search-results {
   display: flex;
   flex-wrap: wrap;
-  gap: var(--space-xl);
+  column-gap: var(--space-xl);
+  row-gap: var(--space-6xl);
   justify-content: center;
   align-items: center;
   align-content: center;

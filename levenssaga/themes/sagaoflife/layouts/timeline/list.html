@@ -1,0 +1,99 @@
+{{ define "main" }}
+  {{ $lang := .Language.Lang }}
+  {{ $periodColors := .Site.Params.timeperiodColors }}
+  {{ $cycleColors := .Site.Params.cycleColors }}
+  {{ $allStories := partialCached "func/get-flat-story-list.html" . }}
+  <div class="timeline-page">
+    <header class="text-center">
+      <h1>{{ .Title }}</h1>
+      <div class="timeline-intro">
+        {{ .Content }}
+      </div>
+    </header>
+
+    <section class="timeline-panel" data-timeline-app data-lang="{{ $lang }}" data-timeline-vertical-enabled="{{ .Site.Params.timelineVertical | default false }}" aria-label="{{ .Title }}">
+      <div class="timeline-toolbar">
+        <div class="timeline-toolbar-group" role="group" aria-label="{{ i18n "timeline-zoom-in" }}">
+          <button type="button" class="timeline-zoom-btn" data-timeline-zoom-in title="{{ i18n "timeline-zoom-in" }}">{{ i18n "timeline-zoom-in" }}</button>
+          <button type="button" class="timeline-zoom-btn" data-timeline-zoom-out title="{{ i18n "timeline-zoom-out" }}">{{ i18n "timeline-zoom-out" }}</button>
+          <button type="button" data-timeline-fit>{{ i18n "timeline-fit" }}</button>
+        </div>
+
+        <label class="timeline-control-label" for="timeline-sort">
+          {{ i18n "timeline-sort" }}
+          <select id="timeline-sort">
+            <option value="chronology">{{ i18n "timeline-sort-chronology" }}</option>
+            <option value="longest">{{ i18n "timeline-sort-longest" }}</option>
+            <option value="cycle">{{ i18n "timeline-sort-cycle" }}</option>
+          </select>
+        </label>
+
+        <button type="button" data-timeline-scale aria-pressed="false" title="{{ i18n "timeline-compressed-note" }}">{{ i18n "timeline-compressed" }}</button>
+
+        <div class="timeline-search">
+          <label class="sr-only" for="timeline-search">{{ i18n "timeline-search-label" }}</label>
+          <input type="search" id="timeline-search" class="timeline-search-input" placeholder="{{ i18n "timeline-search-placeholder" }}" autocomplete="off" aria-controls="timeline-search-results" aria-expanded="false" />
+          <div id="timeline-search-results" class="timeline-search-results" role="listbox" hidden></div>
+        </div>
+      </div>
+
+      <p class="timeline-hint">{{ i18n "timeline-zoom-hint" }}</p>
+      <p class="timeline-hint" data-timeline-scale-note>{{ i18n "timeline-compressed-note" }}</p>
+
+      <div class="timeline-era-rail" role="group" aria-label="{{ i18n "timeline-all-eras" }}">
+        <button type="button" class="timeline-era-chip timeline-all-eras" data-timeline-all aria-pressed="true">{{ i18n "timeline-all-eras" }}</button>
+        {{ range $index, $name := .Site.Params.timeperiodList }}
+          {{ $slug := $name | urlize }}
+          {{ $color := or (index $periodColors $slug) "black" }}
+          {{ $icon := partial "func/get-icon-url.html" (dict "type" "timeperiod" "title" $slug) }}
+          {{ $periodStories := where $allStories "Params.timeperiod" $name }}
+          {{ $storyCountText := replace (i18n "timeline-story-count") "{count}" (string (len $periodStories)) }}
+          <button type="button" class="timeline-era-chip timeline-scheme-{{ $color }}" data-period="{{ $slug }}" aria-pressed="false" title="{{ $name }} · {{ $storyCountText }}">
+            {{ if fileExists (printf "static%s" $icon) }}<img src="{{ $icon }}" width="16" height="16" alt="" loading="lazy" decoding="async" />{{ end }}
+            <span>{{ $name }}</span>
+          </button>
+        {{ end }}
+      </div>
+
+      <div class="timeline-period-ribbon" data-timeline-period-ribbon aria-hidden="true"></div>
+
+      <div class="timeline-canvas-wrap">
+        <div class="timeline-axis" data-timeline-axis aria-hidden="true"><div class="timeline-axis-track" data-timeline-axis-track></div></div>
+        <div id="timeline-canvas" class="timeline-canvas" data-timeline-canvas></div>
+        <div class="timeline-loading" data-timeline-loading>{{ i18n "timeline-loading" }}</div>
+      </div>
+
+      <div class="timeline-vertical" data-timeline-vertical hidden></div>
+      <p class="timeline-status" data-timeline-status aria-live="polite"></p>
+
+      <div class="timeline-legend" aria-label="{{ i18n "timeline-cycle" }}">
+        {{ $booksPage := partial "func/get-books-page.html" . }}
+        {{ with $booksPage }}
+          {{ range .Pages }}
+            {{ $slug := .Title | urlize }}
+            {{ $color := or (index $cycleColors $slug) "green" }}
+            {{ $icon := partial "func/get-icon-url.html" (dict "type" "cycle" "title" $slug) }}
+            <span class="timeline-legend-item timeline-scheme-{{ $color }}">
+              {{ if fileExists (printf "static%s" $icon) }}<img src="{{ $icon }}" width="16" height="16" alt="" loading="lazy" decoding="async" />{{ else }}<span class="timeline-legend-dot"></span>{{ end }}
+              {{ .Title }}
+            </span>
+          {{ end }}
+        {{ end }}
+      </div>
+
+      <noscript>
+        <p class="timeline-noscript">{{ i18n "timeline-no-js" }}</p>
+      </noscript>
+
+      {{ $timelineData := partial "timeline-data.html" . }}
+      <script type="application/json" id="timeline-data">{{ $timelineData | jsonify }}</script>
+    </section>
+  </div>
+{{ end }}
+
+{{ define "lazy_load" }}
+  {{ $vis := resources.Get "vendor/vis-timeline/vis-timeline-graph2d.min.js" | fingerprint }}
+  <script defer src="{{ $vis.RelPermalink }}"></script>
+  {{ $timeline := resources.Get "js/timeline.ts" | js.Build | minify | fingerprint }}
+  <script defer src="{{ $timeline.RelPermalink }}"></script>
+{{ end }}

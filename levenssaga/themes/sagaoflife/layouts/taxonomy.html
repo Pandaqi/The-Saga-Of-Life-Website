@@ -76,7 +76,13 @@
   <nav class="summary-grid">
     {{ $word_count := 0 }}
     {{ $story_count := 0 }}
-    {{ range .Paginator.Pages.Reverse }}
+    {{ $pages := .Paginator.Pages }}
+    {{ if eq .Data.Plural "people" }}
+      {{ $pages = where site.RegularPages "Section" "characters" }}
+      {{ $self := printf "/%s/people/" .Language.Lang }}
+      {{ $pages = where $pages "RelPermalink" "!=" $self }}
+    {{ end }}
+    {{ range $pages.Reverse }}
       {{ partial "summary.html" . }}
       {{ $story_count = add $story_count 1 }}
 

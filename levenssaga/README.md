@@ -63,11 +63,14 @@ content/<lang>/
   characters/<character>.md     # character pages, linked from stories automatically
   cycle/<cycle>/_index.md       # cycle intro
   timeperiod/<period>/_index.md
+data/timeline-events.yaml       # optional dated events on the timeline
 ```
 
 - Story frontmatter lists `character` names. The character page with the same
-  `title` is linked automatically. If no page exists, the story links to the
-  `character` taxonomy page.
+  `title` or `alsoKnownAs` is linked automatically. If no page exists, the story
+  links to the `character` taxonomy page.
+- Character pages live at `/characters/<slug>/`. The taxonomy that lists every
+  character is at `/people/`; old `/character/` URLs redirect there.
 - The bundle page lists its stories automatically: stories point to it with
   `bundle: "<bundle-slug>"`.
 - Old `/oebps/` content paths and old top-level bundle URLs are redirected in
@@ -101,6 +104,35 @@ cycle colour as a strong accent.
 
 Hugo's built-in search (`[search]` in `config.toml`). The index is generated at
 `/en/_search/` and `/nl/_search/`; `assets/js/search.ts` is the UI.
+
+## Timeline
+
+The interactive timeline is at `/en/timeline/` and `/nl/timeline/`. It reads
+the `timeline` frontmatter of every story, the time-period ranges in
+`content/<lang>/timeperiod/`, and optional dated events from
+`data/timeline-events.yaml`.
+
+The page uses the vendored `vis-timeline` library. It is loaded only on the
+timeline page; no other page pays for it. Deep time is compressed by default so
+12 million years and the last 10,000 years can share one line; the “Exact
+spacing” button switches to true linear time. Story blocks never overlap: the
+layout packs them into rows, and can sort by start date, longest first, or by
+cycle. Zoom, pan, the era buttons and search all work without a build step.
+
+The map is a separate future feature and is not part of this timeline.
+
+## Fonts
+
+All reader fonts are self-hosted as WOFF2 subsets in
+`themes/sagaoflife/static/fonts/`. The default Gentium Book Plus and Camelot
+Caps files are in `static/css/`. The site makes no runtime request to Google
+Fonts. Licences and regeneration steps are in `FONT-LICENSES.md`.
+
+To add characters or stories, regenerate the subsets:
+
+```bash
+python scripts/fetch-fonts.py
+```
 
 ## Deploy
 
