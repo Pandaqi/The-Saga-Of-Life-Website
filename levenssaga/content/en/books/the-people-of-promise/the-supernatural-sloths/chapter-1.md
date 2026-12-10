@@ -2,7 +2,8 @@
 title: Treetowers of Strangers
 weight: 1
 ---
-The beautiful Sumberland counted Fifty Treetowers, and nothing happened in all of them. This made it impossible for Sotho to move. He might as well have been a statue.
+
+The beautiful Slumberland counted Fifty Treetowers, and nothing happened in all of them. This made it impossible for Sotho to move. He might as well have been a statue.
 
 The sloth lay on a pile of leaves. And even though he had barely slept for months, he was restless and really wanted to go up there now.
 

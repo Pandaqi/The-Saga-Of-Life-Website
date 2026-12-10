@@ -58,6 +58,160 @@
   filter: var(--scheme-header-icon-filter);
 }
 
+// Hamburger and overlay menu ------------------------------------------------
+// Below the main breakpoint the button row is removed from the header and one
+// right-aligned button opens the same options as a full-screen menu.
+.mobile-menu-btn {
+  display: none;
+  position: absolute;
+  top: var(--space-3xl);
+  right: var(--space-xl);
+  z-index: 1;
+  width: var(--width-auto);
+  margin: 0;
+  padding: var(--space-m);
+  background-color: transparent;
+  color: inherit;
+  border-radius: var(--corner-radius-xs);
+}
+
+.mobile-menu-btn-lines {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: var(--space-xs);
+  width: var(--icon-size-sm);
+  height: var(--icon-size-sm);
+}
+
+.mobile-menu-btn-lines span {
+  display: block;
+  width: var(--width-full);
+  height: var(--border-width-thin);
+  background-color: currentColor;
+}
+
+.mobile-menu {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: var(--z-header);
+  overflow-y: auto;
+  background-color: var(--scheme-chrome-bg);
+  color: var(--scheme-header-text);
+}
+
+.mobile-menu[hidden] {
+  display: none;
+}
+
+.mobile-menu-panel {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: var(--height-full);
+  max-width: var(--width-content);
+  margin: 0 auto;
+  padding: var(--space-6xl) var(--space-xl);
+}
+
+.mobile-menu-close {
+  position: absolute;
+  top: var(--space-xl);
+  right: var(--space-xl);
+  width: var(--width-auto);
+  margin: 0;
+  padding: var(--space-m);
+  background-color: transparent;
+  color: inherit;
+}
+
+.mobile-menu-close-icon {
+  display: block;
+  width: var(--icon-size-sm);
+  height: var(--icon-size-sm);
+}
+
+.mobile-menu-heading {
+  margin-top: 0;
+  margin-bottom: var(--space-4xl);
+  font-size: var(--font-size-xl);
+  text-align: center;
+}
+
+.mobile-menu-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-m);
+}
+
+.mobile-menu-item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-xl);
+  width: var(--width-full);
+  margin: 0;
+  padding: var(--space-xl);
+  background-color: var(--btn-chrome-bg);
+  color: var(--btn-chrome-text);
+  font-size: var(--font-size-lg);
+  text-align: left;
+  border-radius: var(--corner-radius-s);
+}
+
+.mobile-menu-item:hover {
+  background-color: var(--btn-chrome-bg-hover);
+  color: var(--btn-chrome-text-hover);
+}
+
+.mobile-menu-icon {
+  flex: none;
+  width: var(--icon-size-sm);
+  height: var(--icon-size-sm);
+  filter: var(--scheme-header-icon-filter);
+}
+
+.mobile-menu-item:hover .mobile-menu-icon {
+  filter: none;
+}
+
+// Close button shared by the full-screen menus (font picker and mobile menu).
+.menu-close-btn {
+  position: fixed;
+  top: var(--space-xl);
+  right: var(--space-xl);
+  z-index: 1;
+  width: var(--width-auto);
+  margin: 0;
+  padding: var(--space-m);
+  background-color: transparent;
+  color: inherit;
+  border-radius: var(--corner-radius-xs);
+}
+
+.menu-close-btn svg {
+  display: block;
+  width: var(--icon-size-sm);
+  height: var(--icon-size-sm);
+}
+
+@media (max-width: t.$breakpoint-main) {
+  .site-header .righthand-buttons {
+    display: none;
+  }
+
+  .site-header .mobile-menu-btn {
+    display: block;
+  }
+
+  .site-header .narrow-pr-0 {
+    padding-right: var(--space-none);
+  }
+}
+
 body.space .site-header .righthand-buttons img:hover {
   filter: none;
 }
@@ -573,9 +727,9 @@ a:hover .story-icon:not(.inversion-disabled) {
   font-weight: normal;
   color: var(--scheme-dropcap);
   font-size: var(--font-size-reader-dropcap);
-  line-height: 0.8;
+  line-height: var(--line-height-dropcap-tight);
   margin-top: 0.02em;
-  margin-right: var(--space-2xs);
+  margin-right: var(--space-3xs);
 }
 
 .reader hr {

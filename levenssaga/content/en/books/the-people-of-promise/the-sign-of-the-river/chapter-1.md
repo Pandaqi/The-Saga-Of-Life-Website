@@ -2,6 +2,7 @@
 title: Suspicious Trade
 weight: 1
 ---
+
 When Prebuha awoke, eyes closed, she knew the river had flooded severely.
 
 Now, dear reader, you probably think her house was halfway underwater. That she wasn't in bed anymore, but carried away by the waves to no man's land. If anyone could sleep through that, it would be Prebuha.
@@ -34,27 +35,29 @@ Mother exploded. "If it goes wrong, we'll be without clothes, food, building mat
 
 Head hanging low, Prebuha shuffled out of their home. Had mother eaten the wrong thing? Had somebody stepped on her tail?
 
-Their home of clay stones was three stories tall and, specifically for sloths, built around a tree with strong branches. It attached to a thin winding road that connected all the homes in their Region. She and mother followed it to find the perfectly straight main road, where hundreds of creatures busily traded with merchants.
+Their home of clay stones was three stories tall. It was a typical Sloth Home, built around a tree with strong branches. It attached to a thin winding road that connected all the homes in their Region. She and mother followed it to find the perfectly straight main road, where hundreds of creatures busily traded with merchants.
 
 _Everything was done through trade, dear reader. Money hadn't been invented. If you wanted new clothes, you had to find something of equal value to give in return. But that kind of everyday trade was surely not the important task for which Prebuha was chosen._
 
 A young wolf messenger bumped into her shoulder, then continued running in a panic. He was only stopped by an old Gosti male, an ape-like creature, who whispered something into his ear. She couldn't make out the words of this suspicious conversation.
 
-Mother led her through the inner city walls. Then the middle city walls. Each Region was surrounded by its own walls, and a large city like this would quickly grow into hundreds of Regions. Prebuha was sick of walking, walking, walking to find the gates in these stupid walls, so she started using vines to climb over them instead.
+Mother led her through the gates in the inner city walls. Then the middle city walls. Each Region was surrounded by its own walls, and a large city like this had quickly grown into hundreds of Regions. Prebuha was sick of walking, walking, walking to find the gates in these stupid walls, so she used vines to climb over them instead.
 
-She landed in a puddle of water. But they were still deep inside the city. Pff. And they told her the city was built on a heightened plateau and would never flood! Liars.
+She landed in a puddle of water. Ah yes, the flood. But they were still deep inside the city. 
+
+Pff! And they told her the city stood on a high hill and would never flood! Liars.
 
 Until they _finally_ reached the outer city walls. Up ahead the Citadel called to them, a separate area---completed walled off, obviously---that contained shared supplies and important buildings.
 
-With a deep sigh, Prebuha trekked through the water to reach the other side. Hundreds of creatures splashed around her. Most collected gemstones and clay, leaning forward so much that their noses touched the waves. Some appeared panicked, as if they lost something valuable to the waves.
+With a deep sigh, Prebuha trekked through the water to reach the other side. Hundreds of creatures splashed around her. Most collected gemstones and clay, leaning forward so much that their noses touched the waves. Some appeared panicked, perhaps losing something valuable to the waves.
 
 But mother didn't head to the storages. She stopped outside of the Clayskipper's hut.
 
-"What is this? A joke? Did you pull me from my warm bed just to---"
+"What is this?" whined Prebuha. "A joke? Did you pull me from my warm bed just to---"
 
 Mother slammed her paw against her daughter's mouth. "Dear, did you not hear me? You will trade with Sumiser. _They do not speak our language._"
 
-"Pff. Lazybones," she said grumpily. But her heart was on fire. How on earth would she make this work? Why did they pick _her_ and not someone, you know, qualified and motivated?
+"Pff. Lazybones." She kept her voice calm and grumpy, but her heart was on fire. How on earth would she make this work? Why did they pick _her_ and not someone, you know, qualified and motivated?
 
 She waded into the hut. The Clayskipper had smartly arranged all his creations on the higher shelves. Mother grabbed one clay chunk after another and threw them into a basket. Prebuha stepped closer and saw they were _Bulla_: hardened clay with simple symbols cut into them.
 

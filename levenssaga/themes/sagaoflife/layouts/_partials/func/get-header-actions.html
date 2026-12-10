@@ -1,0 +1,46 @@
+{{- /* One list for both headers: a new option is added here once. */ -}}
+{{- $base_url := .Site.BaseURL | relLangURL -}}
+{{- $bookshelf := i18n "bookshelf" (dict "Count" 1) -}}
+{{- $actions := slice
+  (dict
+    "label" (i18n "menu-bookshelf")
+    "tooltip" (i18n "bookshelf-tooltip")
+    "alt" (i18n "bookshelf-alt")
+    "icon" "/media/ui/boekenkast-knop.webp"
+    "class" ""
+    "menu_class" "menu-bookshelf"
+    "id" "bookshelfBtn"
+    "data_url" (printf "%s/%s" $base_url $bookshelf))
+  (dict
+    "label" (i18n "menu-font")
+    "tooltip" (i18n "font-tooltip")
+    "alt" (i18n "font-alt")
+    "icon" "/media/ui/lettertype-knop.webp"
+    "class" "changeFontBtn")
+-}}
+{{- if .IsTranslated -}}
+  {{- $actions = $actions | append (dict
+    "label" (i18n "menu-language")
+    "tooltip" (i18n "language-tooltip")
+    "alt" (i18n "language-alt")
+    "icon" "/media/ui/language-button.webp"
+    "class" "changeLanguageBtn") -}}
+{{- end -}}
+{{- $actions = $actions | append
+  (dict
+    "label" (i18n "menu-theme")
+    "tooltip" (i18n "theme-tooltip")
+    "alt" (i18n "theme-alt")
+    "class" ""
+    "sun" true
+    "toggle" true)
+  (dict
+    "label" (i18n "menu-bottom")
+    "tooltip" (i18n "goto-bottom-tooltip")
+    "alt" (i18n "goto-bottom-alt")
+    "icon" "/media/ui/beneden-pijl.webp"
+    "class" ""
+    "menu_class" "menu-goto-bottom"
+    "id" "gotoBottomBtn")
+-}}
+{{- return $actions -}}

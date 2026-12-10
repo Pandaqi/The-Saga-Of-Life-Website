@@ -270,6 +270,27 @@
   other = "Dit is een zoekbare categorie. Het heeft geen eigen beschrijving."
 
 # NAVIGATION/MENUS
+[menu]
+  other = "Menu"
+
+[menu-close]
+  other = "Menu sluiten"
+
+[menu-bookshelf]
+  other = "Boekenkast"
+
+[menu-font]
+  other = "Verander lettertype"
+
+[menu-language]
+  other = "Verander taal"
+
+[menu-theme]
+  other = "Verander thema"
+
+[menu-bottom]
+  other = "Ga naar beneden"
+
 [language-tooltip]
   other = "Verander van taal"
 

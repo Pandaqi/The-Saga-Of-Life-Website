@@ -22,7 +22,7 @@ As it turned out, Gulios had named some distant, distant nephew his only heir: A
 
 The twigs heard him say the words one day: "The Republic has failed. It needs but a spark to go up in flames."
 
-Exactly what the Senate had feared, they had made happen: the Amor Republic became an Amor Empire. One with only a single _emperor_ at its head. They had returned to the very thing over which they'd fought the gids.
+Exactly what the Senate had feared, they had made happen: the Amor Republic became an Amor Empire. One with only a single _emperor_ at its head. They had returned to the very thing over which they'd fought the gods.
 
 And, oh, dear reader, Augostos did his best. He was probably right to do as he did. Some beings whisper he was the _best_ emperor they ever had. A compliment Augostos didn't mind hearing. That, however, only made what happened afterwards even _worse_.
 
@@ -64,9 +64,11 @@ With her sharp teeth, she scratched messages into the branch. Inviting Kaligull 
 
 The problem with written messages, dear reader, is that they can live for longer than you want. Especially Tresmo's wood was often used to create _papyrus_, a paper-like substance on which they wrote poems, books, or, most likely, vague insults hurled at their competitors in the Senate.
 
-Somehow, the traitorous messages reached Kaligull that night. They reached him _before_ Gatagrip could their plot.
+Somehow, the traitorous messages reached Kaligull that night. They reached him _before_ Gatagrip could act out her plot.
 
-Some say Kaligull showed no mercy. Tresmo believes he showed far too much mercy.
+Some say Kaligull showed no mercy. 
+
+Tresmo believes he showed far too much mercy.
 
 He didn't kill Gatagrip. He didn't punish her with a terrible death. He merely _exiled_ Gatagrip, sending her to an island far away. No visitors, nothing to do, but she was otherwise free. To cuddle sheep, watch the ocean, or write more traitorous letters. 
 
@@ -78,9 +80,9 @@ Every day of his life, she told him he was meant to be emperor. And Empero would
 
 She would tell her son that the evil Senators of Amor took her right away. That they caused this unfair exile. And Empero would agree, happily saying "They'll pay for what they've done!"
 
-Until Empero became old enough to walk, talk, write, run around the island telling everyone he was their king, or give involuntary singing performances to the sheep. 
+Until Empero became old enough to walk, talk, write, run around the island telling everyone he was their king, or give unwanted singing performances to the sheep. 
 
-And Gatagrip received the surprising message that her exile was lifted, and she was to return immediately to Amor. 
+And Gatagrip received the surprising message that her exile was lifted. She was allowed to return to Amor. In fact, she _must_ return, immediately. 
 
 Tresmo wasn't on the island, of course, so he didn't know this part for sure. He only learned about it because historians wrote the story on papyrus from _his_ wood. But he suspected Gatagrip was playing another game, and wasn't surprised in the slightest!
 

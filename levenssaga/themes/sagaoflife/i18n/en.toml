@@ -271,6 +271,27 @@
   other = "This is a searchable category. It has no description."
 
 # NAVIGATION/MENUS
+[menu]
+  other = "Menu"
+
+[menu-close]
+  other = "Close menu"
+
+[menu-bookshelf]
+  other = "Bookshelf"
+
+[menu-font]
+  other = "Change font"
+
+[menu-language]
+  other = "Change language"
+
+[menu-theme]
+  other = "Change theme"
+
+[menu-bottom]
+  other = "Go to the bottom"
+
 [language-tooltip]
   other = "Change language"
 

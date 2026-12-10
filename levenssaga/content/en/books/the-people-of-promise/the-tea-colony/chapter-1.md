@@ -2,7 +2,10 @@
 title: Jumbodor's Accident
 weight: 1
 ---
-The problem with explorers who discovered continents was that Frambozi and Casbrita were bound to show up shortly after. Olombos discovered central Elwar for Esprante centuries ago. Since then, Casbrita had colonized the shoreline, and the Frambozi all territory behind it. Even the Lowlands made a play, but ended up with just a tiny colony.
+
+The problem with explorers who discovered continents was that Frambozi and Casbrita were bound to show up shortly after. 
+
+Centuries ago, Olombos discovered the continent Elwar. Since then, Casbrita had taken the shoreline, and the Frambozi all territory behind it. Even the tiny Lowlands made a play, but ended up with just a tiny colony.
 
 This meant a large area existed that they _both_ claimed to own. The Frambozi had started building castles---or _forts_---there. 
 
@@ -38,7 +41,7 @@ Wasserbox thought about this. He thought he heard footsteps in the distance, the
 
 "Pardon?" his vice-general said.
 
-"We are nothing more than _simple messengers_. But if the Frambozi reject our message, we return here and chase the other prey."
+"We are nothing more than _simple messengers_. But if the Frambozi reject our message, we return here. And chase the other prey: the Frambozi platoon walking around nearby."
 
 His soldiers studied the buffaloes with suspicion. They probably saw a future in which the natives stole their weapons and left. Filthy Elwari, not to be trusted. But Wasserbox was their leader, and his family had a long history of friendship with the Elwari, so they did as he asked.
 
@@ -48,7 +51,7 @@ The patrol led them in silence towards Fort Le Boef. The Frambozi were not frien
 
 They entered the fort. Its interior was comfortably warm and contained busy otters going about their tasks. The hallway stored large piles of bayonets: musket guns with a sharp bit attached at the front that also allowed stabbing whoever came close. They weren't allowed to linger there, of course.
 
-The platoon ended in the guest room, which was decorated with tapestries and paintings of all Frambozi kings, and nothing else. Their highest general awaited their message there.
+The platoon ended up in the guest room, which was decorated with tapestries and paintings of all Frambozi kings, and nothing else. Their highest general awaited their message there.
 
 "The King of Casbrita," Wasserbox said formally, "request that you retreat all Frambozi troops from Elwar. We own the valuable area along the coast, which actually contains cities and most animals. You have the large emptiness behind it. And it _is_ large, we admit, but it gives you nothing. We were here first. So pull back and concede victory to Casbrita, to prevent more bloodshed."
 

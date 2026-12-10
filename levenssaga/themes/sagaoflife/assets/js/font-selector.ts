@@ -47,20 +47,33 @@ export default class FontSelector
     const fontMenu = document.getElementById('font-menu');
     if(!fontMenu) { return console.error("Can't load font picker without UI"); }
 
+    const closeMenu = () => {
+      fontMenu.style.display = 'none';
+      document.body.style.overflow = 'scroll';
+    };
+
     for(const btn of fontBtns)
     {
       btn.addEventListener('click', function(ev) {
         const isVisible = (fontMenu.style.display == 'block');
         if(isVisible)
         {
-          fontMenu.style.display = 'none';
-          document.body.style.overflow = 'scroll';
+          closeMenu();
         } else {
           fontMenu.style.display = 'block';
           document.body.style.overflow = 'hidden';
         }
       })
     }
+
+    // The picker has its own close button, so a reader can leave without
+    // choosing another font.
+    const closeBtn = document.getElementById('fontMenuClose');
+    if(closeBtn) { closeBtn.addEventListener('click', closeMenu); }
+
+    document.addEventListener('keydown', (event) => {
+      if(event.key === 'Escape' && fontMenu.style.display === 'block') { closeMenu(); }
+    });
 
     const fontSelectors = Array.from(document.getElementsByClassName('font-select-btn')) as HTMLButtonElement[];
     const fontSelectorsById = {};
@@ -78,6 +91,7 @@ export default class FontSelector
     const fontSelectorButton = fontSelectorsById[font];
     if(!fontSelectorButton) { return console.error("Cannot find button corresponding to selected font (which is " + font + ")"); }
     fontSelectorButton.classList.add("currently-active");
+    fontSelectorButton.setAttribute("aria-pressed", "true");
   }
 }
 
