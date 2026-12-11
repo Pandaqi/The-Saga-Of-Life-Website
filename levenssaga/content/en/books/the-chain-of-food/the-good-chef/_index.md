@@ -5,6 +5,7 @@ date: 2023-05-15
 uniqueID: "the-good-chef"
 
 book: true
+reviewed: true
 timeperiod: 'The Founding of Floria'
 cycle: 'The Chain of Food'
 bundle: "himaherders-recipeturners"

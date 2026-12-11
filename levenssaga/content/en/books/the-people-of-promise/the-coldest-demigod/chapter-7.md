@@ -77,7 +77,7 @@ He felt weird. He couldn't see or feel the souls of these creatures. The planet 
 
 When he looked down, he was surrounded by a circle of creatures. Only the Sunbeamers kept their distance, gathering at the horizon. He heard their whispers, asking how long Ardex would stay.
 
-Perhaps they thought he'd only stay a few heartbeats. But no, he knew better. He'd observe these animals for _years_ if needed. And then he'd return home to let his parents know what he though about this challenge.
+Perhaps they thought he'd only stay a few heartbeats. But no, he knew better. He'd observe these animals for _years_ if needed. And then he'd return home to let his parents know what he thought about this challenge.
 
 A bird near him whispered softly. "There ... is an actual problem."
 

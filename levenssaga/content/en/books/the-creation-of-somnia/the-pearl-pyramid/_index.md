@@ -5,6 +5,7 @@ date: 2022-11-01
 uniqueID: "the-pearl-pyramid"
 
 book: true
+reviewed: true
 timeperiod: 'The Founding of Floria'
 cycle: 'The Creation of Somnia'
 bundle: "turtles-shadowshifters"

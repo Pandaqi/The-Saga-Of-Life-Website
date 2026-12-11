@@ -5,6 +5,7 @@ date: 2024-09-12
 uniqueID: "the-moon-of-otto"
 
 book: true
+reviewed: true
 timeperiod: 'Het Zeevaarderschap'
 cycle: 'De Beschavingen van Belofte'
 bundle: "maanplukken-wonderdrukken"

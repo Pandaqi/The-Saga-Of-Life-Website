@@ -51,7 +51,7 @@ De explosie duwde alle kikkers achterover. Maar de muur was heel gebleven; allee
 
 Totdat druppels water zich ermee bemoeiden. Kleine stroompjes kwamen door de muur, dankzij de kleine gaten die Claes had gemaakt. Ze leidden hen naar een paar meter verderop, waar het water weer terug in de muur werd gezogen. 
 
-Meogg klopte één keer op het steen en het opende een poort.
+Meogg klopte één keer op de steen en het opende een poort.
 
 "Rustig, rustig," moest Claes zeggen toen de kikkers vrolijk op volle vaart verder sprongen. "We weten niet hoe het pad verder loopt."
 

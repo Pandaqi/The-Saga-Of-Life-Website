@@ -31,7 +31,7 @@ Tegen de tijd dat ze alle Beweeglingen van haar af had gewapperd, brak ze door h
 
 Ze speurde de horizon af en vond alleen twee zwarte puntjes die achter elkaar aan renden. Was dat ... Ardex? En is dat ...
 
-Feria's Hespryhond! Die was ook hier! Ze kregen steeds meer spullen van thuis! Maar dan moest haar Hemelvoorwerp ook ook ergens zijn geland: het _Boek der Betekenis_. Als ze die kon vinden was alles opgelost. Daarin stond de meest belangrijke kennis over het hele universum, zoals ... hoe je leven maakte.
+Feria's Hespryhond! Die was ook hier! Ze kregen steeds meer spullen van thuis! Maar dan moest haar Hemelvoorwerp ook ergens zijn geland: het _Boek der Betekenis_. Als ze die kon vinden was alles opgelost. Daarin stond de meest belangrijke kennis over het hele universum, zoals ... hoe je leven maakte.
 
 Iets greep haar rechterpoot en trok haar terug het water in. Ze sloeg haar klauwen in het zand en bleef op de plek. 
 

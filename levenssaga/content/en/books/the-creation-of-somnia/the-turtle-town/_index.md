@@ -5,6 +5,7 @@ date: 2022-11-01
 uniqueID: "the-turtle-town"
 
 book: true
+reviewed: true
 timeperiod: 'The Companionship'
 cycle: 'The Creation of Somnia'
 bundle: "turtles-shadowshifters"

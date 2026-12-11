@@ -5,6 +5,7 @@ date: 2022-11-01
 uniqueID: "the-bear-who-was"
 
 book: true
+reviewed: true
 timeperiod: "The First Conflict"
 cycle: "The Creation of Somnia"
 bundle: "wings-traitors"

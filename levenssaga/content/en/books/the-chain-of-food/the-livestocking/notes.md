@@ -3,7 +3,7 @@ title: "Notes"
 weight: 11
 ---
 
-This story started with a bad pun in Dutch. The Dutch title is "Koeikast" (which you can guess to mean "Cow Refridgerator"), which is only one letter away from the Dutch word for refridgerator itself: "Koelkast".
+This story started with a bad pun in Dutch. The Dutch title is "Koeikast" (which you can guess to mean "Cow Refrigerator"), which is only one letter away from the Dutch word for refrigerator itself: "Koelkast".
 
 I didn't think much of it, until I started to specify my ideas for this cycle and realized it was actually perfect for this second cycle (_The Chain of Food_). I envisioned a story on a farm, which discussed how dairy and meat would arrive on our plates. The only issue, of course, was the matter of turning such a silly idea into an actual tense story.
 
@@ -44,7 +44,7 @@ The real issue is the fact that humans eat _a lot_, and _a lot of the same thing
 
 (The early cavemen didn't find several new elephants to kill and eat _every single day_. They'd only hunt when they needed, score a single big animal, and feast on it for a long time. If they _had_ killed that many animals every day, then all our food would have gone extinct within a few months, and with it humans too.)
 
-We were made to eat some meat if available, but otherwise fill our bellies with fruit, vegetables, nuts, etcetera. We are, unsprisingly, made to live in a natural way and have a natural diet. If you do that, you are healthier _and_ the environment can actually keep up.
+We were made to eat some meat if available, but otherwise fill our bellies with fruit, vegetables, nuts, etcetera. We are, unsurprisingly, made to live in a natural way and have a natural diet. If you do that, you are healthier _and_ the environment can actually keep up.
 
 For example, the idea of "three fixed eating moments" during the day (breakfast, lunch and dinner) is just something we made up. I propose you eat when you're hungry, and you don't eat when you're not hungry ;) Sticking to fixed eating moments or lunch breaks, even when you're not hungry or don't actually need the calories, is one of the subtle reasons that more and more people are obese.
 

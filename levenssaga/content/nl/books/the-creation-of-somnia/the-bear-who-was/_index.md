@@ -6,6 +6,7 @@ date: 2022-11-01
 uniqueID: "the-bear-who-was"
 
 book: true
+reviewed: true
 timeperiod: "Het Eerste Conflict"
 cycle: "Het Ontstaan van Somnia"
 bundle: "vleugels-verraders"

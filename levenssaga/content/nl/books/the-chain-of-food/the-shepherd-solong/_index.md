@@ -6,6 +6,7 @@ date: 2023-05-04
 uniqueID: "the-shepherd-solong"
 
 book: true
+reviewed: true
 timeperiod: 'Het Kompaanschap'
 cycle: 'De Keten van Voedsel'
 bundle: "himaherders-receptversnellers"

@@ -35,7 +35,7 @@ Everyone shrugged. Energy was a strange thing. You couldn't grab it or hold it i
 
 And yet, nothing ever happened in the universe _without_ energy. It seemed the most precious resource, even more important than oxygen or water. If you had none, nothing happened. If you had a lot, things happened _faster_.
 
-Eeris sat amidst her shriveled trees and cried. The Withered Willows used to dwarve her, tall as she was, but now she stuck out like an awkward lighthouse.
+Eeris sat amidst her shriveled trees and cried. The Withered Willows used to dwarf her, tall as she was, but now she stuck out like an awkward lighthouse.
 
 "We should ... we should just stop," she said. "Stop attacking the wall."
 

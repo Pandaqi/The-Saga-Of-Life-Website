@@ -81,7 +81,7 @@ Cosmo stortte neer middenin het huis. De windvlaag die hij veroorzaakte blies al
 
 Zijn broertje zei nog meer, maar Ardex hoorde het niet. _Het is niet mijn schuld,_ hoorde hij steeds opnieuw. _Het is niet mijn schuld. Het is niet mijn schuld. Ik heb het goed gedaan._
 
-Met hernieuwde energie bouwde hij het huis een tweede keer. Hij brak de trap af. Een lavastroom schuurde het steen totdat het een gladde helling werd. Daarna sprong hij naar beneden en plaatste de eerste trede. 
+Met hernieuwde energie bouwde hij het huis een tweede keer. Hij brak de trap af. Een lavastroom schuurde de steen totdat het een gladde helling werd. Daarna sprong hij naar beneden en plaatste de eerste trede. 
 
 Niet gehaast, maar rustig en tevreden. 
 

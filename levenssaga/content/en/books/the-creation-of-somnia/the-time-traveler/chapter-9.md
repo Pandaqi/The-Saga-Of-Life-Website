@@ -71,7 +71,7 @@ All the beasts around the campfire looked up.
 
 "Oh, home ... it feels like a dream by now," said a lion with royally beautiful manes. "I have a spot, on a hill, right by the sea. I'd promised my wife to return soon. We were almost having a baby---by now she must be nearly one year old. And I haven't seen her yet."
 
-"But friend," said a chimpanzee exciteedly. "I expect we'll all get invited to celebrate at your place? After all this is over, of course. What's her name, your child?"
+"But friend," said a chimpanzee excitedly. "I expect we'll all get invited to celebrate at your place? After all this is over, of course. What's her name, your child?"
 
 "Amowe, which is Ancient Dovish for love lion."
 

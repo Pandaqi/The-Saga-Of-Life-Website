@@ -17,7 +17,7 @@ Hij was kleiner, dunner en zwakker dan ooit. Hetzelfde gold voor de andere dino'
 
 De dino die voor zijn snuit in de sneeuw stortte bewees wel dat hun vluchten nog niet zo lang duurden. Ze waren nog niet sterk genoeg. Poten waren nog geen vleugels. Maar als Donte ernaar keek moest hij steeds aan het woord _vogelvrij_ denken, waarna Cosmo deze groep al trots _Oervogels_ genoemd.
 
-Dat was dan ook de enige trots die de goden lieten zien. Darus rende rondom de Stenen Dinosaurussen en voelde aan het steen. Zijn staart zakte.
+Dat was dan ook de enige trots die de goden lieten zien. Darus rende rondom de Stenen Dinosaurussen en voelde aan de steen. Zijn staart zakte.
 
 "Nee, ze zijn niet meer in leven daarbinnen."
 

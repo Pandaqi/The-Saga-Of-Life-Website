@@ -50,7 +50,7 @@ Ruby's eyes shone. She looked through the tiny window as if _peace, freedom and 
 
 "Four of ours dead, fighting the gods on our walls. What will it be tomorrow? Ten? Twenty? If anyone can just murder anyone else on the street, how can you ever feel free? Feel safe?"
 
-"I told you," said Wilplink. "Should've just waited. The godchildren fight each other as much as us. Alixader the Giant has been trying to unify all their city states for decades now, without much succes. Last I heard, he was all the way on Garda, trapped in a snow-storm-or-something. They had the support of the ruthless Delja, but not anymore, since their betrayal of Tikidas."
+"I told you," said Wilplink. "Should've just waited. The godchildren fight each other as much as us. Alixader the Giant has been trying to unify all their city states for decades now, without much success. Last I heard, he was all the way on Garda, trapped in a snow-storm-or-something. They had the support of the ruthless Delja, but not anymore, since their betrayal of Tikidas."
 
 "_We've waited long enough!_" screamed Ruby, a small firebreath escaping her beak. 
 

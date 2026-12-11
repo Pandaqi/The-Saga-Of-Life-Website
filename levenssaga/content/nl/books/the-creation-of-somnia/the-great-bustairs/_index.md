@@ -6,6 +6,7 @@ date: 2022-11-01
 uniqueID: "the-great-bustairs"
 
 book: true
+reviewed: true
 timeperiod: "Het Wolkengezag"
 cycle: "Het Ontstaan van Somnia"
 bundle: "vleugels-verraders"

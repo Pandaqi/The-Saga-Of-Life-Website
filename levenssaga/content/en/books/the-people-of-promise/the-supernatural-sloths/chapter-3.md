@@ -26,7 +26,7 @@ He touched it, ignored the buzzing of overwhelming magical power through his bod
 
 And he pulled away. He looked at Mindy's face: yes, he still knew her, all was well. If it had gone wrong, he'd now think he stood in the Curse Circle _alone_.
 
-Mindy collected her courage and did the same. As her fingertips touched he Curse, she spoke:
+Mindy collected her courage and did the same. As her fingertips touched the Curse, she spoke:
 
 "Howorwhat?"
 

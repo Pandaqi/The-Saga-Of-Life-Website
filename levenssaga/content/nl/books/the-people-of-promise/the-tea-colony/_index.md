@@ -5,6 +5,7 @@ date: 2024-09-12
 uniqueID: "the-tea-colony"
 
 book: true
+reviewed: true
 timeperiod: 'Het Tweede Conflict'
 cycle: 'De Beschavingen van Belofte'
 bundle: "maanplukken-wonderdrukken"

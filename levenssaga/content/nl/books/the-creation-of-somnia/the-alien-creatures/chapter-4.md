@@ -39,7 +39,7 @@ De groep rende weer weg, in stilte. Zo ver weg mogelijk van al het gevaar, tot h
 
 "Het was verstandig wat je deed," zei Vaia. Haar dochter lag op haar buik en giechelde over levende stenen. "Maar zo komen we ook nergens."
 
-"Liever de Lafaards dan de Aggressieven." De boom had ringen aan de buitenkant: oranje, blauw en geel. Simmo dacht dat het weer een vreemd gekleurde plant was, maar hij kon geen stengel of bladeren zien. Het was alsof de ring _in_ de boom zat.
+"Liever de Lafaards dan de Agressieven." De boom had ringen aan de buitenkant: oranje, blauw en geel. Simmo dacht dat het weer een vreemd gekleurde plant was, maar hij kon geen stengel of bladeren zien. Het was alsof de ring _in_ de boom zat.
 
 Hij keek om zich heen. De boomwortels kronkelden tegen de stenen grond, maar leken er niet doorheen te gaan. _Hoe haal je water uit steen? Waar gaan die wortels heen?_
 
@@ -49,7 +49,7 @@ Met twee handen greep hij een wortel en trok eraan. Het bewoog niet. De groep ke
 
 Hij keek omlaag. Begraven onder de laag steen stond een bak met water. Deze was met metaal vastgemaakt aan iets ernaast.
 
-Iedereen dook omlaag om de boom verder uit te graven. Het harde steen maakte dit lastig, waardoor ze alleen een een paar wortels los kregen en een stuk van de zijkant af schaaften. Maar dat was genoeg.
+Iedereen dook omlaag om de boom verder uit te graven. Het harde steen maakte dit lastig, waardoor ze alleen een paar wortels los kregen en een stuk van de zijkant af schaaften. Maar dat was genoeg.
 
 Ze keken naar een tekening die ze niet begrepen. Misschien een konijn, maar ook weer niet. Een klein beest met mensenhanden. Maar het had dezelfde stijl als de tekeningen op hun eigen ruimteschip. Het was geen boom; het was een neergestorte raket, met de punt naar beneden.
 

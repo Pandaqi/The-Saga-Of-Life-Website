@@ -30,7 +30,7 @@ Enra had pas laat door dat hij ook was uitgekozen.
 
 Himnib richtte meteen zijn wandelstok en schoot een krachtige spreuk richting Otto. De slang wervelde om zichzelf heen en ontweek zo precies de aanval. Dat was nog nooit gebeurd.
 
-Het was ... het was also hij de _toekomst_ kon zien?
+Het was ... het was alsof hij de _toekomst_ kon zien?
 
 Himnib stond ook versteld en wachtte te lang met een volgende aanval. Enra werd weggesleept. Zijn vader moest hopen dat hij nog kon vluchten, samen met zijn moeder. Zijn lieve ouders. Hij ging ze nooit meer zien---dat voelde hij aan alles.
 

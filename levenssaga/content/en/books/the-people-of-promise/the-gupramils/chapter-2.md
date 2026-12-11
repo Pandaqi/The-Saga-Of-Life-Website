@@ -46,7 +46,7 @@ His grandfather instead pushed an apple into his mouth and stomped away.
 
 Ardex spit out a fireball. "All this talking! Bah! It's us. The gods. If we wanted to conquer Schola, we'd have done it yesterday in an hour."
 
-Ashorra stood up. "No, we don't need your hulp, because _I_ have a winning plan!"
+Ashorra stood up. "No, we don't need your help, because _I_ have a winning plan!"
 
 "Ash, go to your room---"
 

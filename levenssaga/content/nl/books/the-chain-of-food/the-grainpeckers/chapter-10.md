@@ -13,7 +13,7 @@ Maar hij had het geaccepteerd, want dankzij die krachten zouden ze sowieso de go
 
 Arlar wist dat zijn toon te fel en te luid was. Zijn scherpe snavel in het gezicht van Kajar duwen zou zijn humeur ook niet helpen. Maar als het aankwam op een gevecht, had Arlar goede kans te winnen, en dat wist de leider van de Prijskatten ook.
 
-"We hebben ook gewonnen." Kajar kraste met zijn nagel drie strepen in het steen. "We hebben nu drie Hemelvoorwerpen in ons bezit."
+"We hebben ook gewonnen." Kajar kraste met zijn nagel drie strepen in de steen. "We hebben nu drie Hemelvoorwerpen in ons bezit."
 
 Arlars snavel viel open. "Het is gelukt? Je hebt hem gevonden?"
 

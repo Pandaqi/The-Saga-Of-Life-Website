@@ -72,7 +72,7 @@ Eeris looked proud. "The Gosti are truly our most intelligent creation yet."
 
 "Your loss!" Fiante called. Dilova could almost touch him. She reached for his hind leg, but the last step was finished and Fiante immediately took it.
 
-The whole staircase shook with ever footstep of a Proto-Turtle. The clouds somehow found new strength to blow, pester, and send lightning bolts. Creatures grabbed each other's paws, fur, mouths, even teeth, to eventually waft off the stairs as one living garland.
+The whole staircase shook with every footstep of a Proto-Turtle. The clouds somehow found new strength to blow, pester, and send lightning bolts. Creatures grabbed each other's paws, fur, mouths, even teeth, to eventually waft off the stairs as one living garland.
 
 A garland attached at only two points: Fiante at the top and Eeris at the bottom.
 

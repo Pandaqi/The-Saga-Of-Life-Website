@@ -51,7 +51,7 @@ She threw back the ticket---a waterproof passcard---and the money. "I don't need
 
 Mindy didn't know what to say. She was drenched by rain and had to stay upright with the help of a small, weak tree. The pistol aimed at her face. However scared she felt now, animals must feel just as scared when hunted.
 
-An all-terrain vehicle tore across the field with squealing tires. _No,_ she thought. _Not squealing tires, squealing rabbits!_ Thee cute little heads of countless beasts poked out all around.
+An all-terrain vehicle tore across the field with squealing tires. _No,_ she thought. _Not squealing tires, squealing rabbits!_ The cute little heads of countless beasts poked out all around.
 
 The vehicle crashed into the helicopter. 
 

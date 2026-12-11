@@ -3,7 +3,7 @@ title: "Proloog"
 weight: 1
 ---
 
-Kapitein Doorngoud gooide de verrekijker over zijn schouder, want hij had genoeg gezien. Widagai zweefde naar de andere kant van het schip, een zekere vier meter, om het gouden voorwerp op te vangen. De kleurrijke papagaai had willen rennen, ware het niet dat zijn linkerpoot van hout was.
+Kapitein Doorngoud gooide de verrekijker over zijn schouder, want hij had genoeg gezien. Widagai zweefde naar de andere kant van het schip, een zekere vier meter, om het gouden voorwerp op te vangen. De kleurrijke papegaai had willen rennen, ware het niet dat zijn linkerpoot van hout was.
 
 "Tis een simpele rekensom, Widagai. We kunnen vissen tot we een ons wegen ... of we kunnen dat schip daar overvallen." Doorngoud was een grijze neushoorn die nauwelijks paste op het schip. Zijn hoorn wees naar een klein bootje aan de horizon. 
 
@@ -97,7 +97,7 @@ Alle dieren die ook maar eventjes onder water waren geweest, spatten gillend uit
 
 "Geslaagd?"
 
-Zonder het water aan te raken, spietste hij twee tonnen aan zijn hoorn en bracht deze aan boord. "Tis een simpele rekensom, papagaai. Ons schip is nog heel, en nu hebben we gratis voedsel en goud."
+Zonder het water aan te raken, spietste hij twee tonnen aan zijn hoorn en bracht deze aan boord. "Tis een simpele rekensom, papegaai. Ons schip is nog heel, en nu hebben we gratis voedsel en goud."
 
 "Maar ... Karlos ..."
 
@@ -113,6 +113,6 @@ Doorngoud draaide dapper zijn kanon, maar besefte ook dat het zinloos was.
 
 Widagai vloog omhoog om de boodschap te vertellen aan de kapitein van dit schip. Zelfs dat leek een eeuwigheid te duren bij deze zeereus. Hij vloog langs de naam, geverfd in sierlijke letters: _Avonturengalei_. 
 
-Er zweefde nog maar één gedachte in zijn papagaaienkop.
+Er zweefde nog maar één gedachte in zijn papegaaienkop.
 
 _Er is altijd een grotere boot ..._

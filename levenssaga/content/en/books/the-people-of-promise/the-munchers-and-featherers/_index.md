@@ -5,6 +5,7 @@ date: 2023-10-03
 uniqueID: "the-munchers-and-featherers"
 
 book: true
+reviewed: true
 timeperiod: 'The First Steps'
 cycle: 'The People of Promise'
 bundle: "godseams-tribedreams"

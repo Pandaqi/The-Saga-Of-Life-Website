@@ -23,7 +23,7 @@ The group stopped. "Where to?"
 
 "Throne of Tomorrow. If anywhere's safe, it's under the protection of the gods."
 
-"You realize all the dinosaurus are also headed there?" Nisah asked.
+"You realize all the dinosaurs are also headed there?" Nisah asked.
 
 "Yes, and the gods will stop them easily."
 

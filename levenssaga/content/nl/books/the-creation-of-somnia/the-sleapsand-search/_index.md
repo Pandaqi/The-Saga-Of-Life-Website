@@ -6,6 +6,7 @@ date: 2022-11-01
 uniqueID: "the-sleapsand-search"
 
 book: true
+reviewed: true
 timeperiod: 'Het Zeevaarderschap'
 cycle: 'Het Ontstaan van Somnia'
 bundle: "dromenspelers-tijdverdelers"

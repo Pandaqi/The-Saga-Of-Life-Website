@@ -24,7 +24,7 @@ New strangers came to their warm fire, like most evenings. The poorest creatures
 
 They often came dressed in black clothes, as if they were afraid to _exist_. But Bar-Bar knew one night at the fire would remove their shame, convincing them of the Barbarian ways in no time. Every time it happened, it still felt like magic, stronger than his actual magic that he still refused to use.
 
-Everyone was welcome. The Grapi territory was one large area and it belonged to everyone inside. Each tribe had an eldest member, who was the closest thing to a leader, but otherwise encouraged freedom and invididuality.
+Everyone was welcome. The Grapi territory was one large area and it belonged to everyone inside. Each tribe had an eldest member, who was the closest thing to a leader, but otherwise encouraged freedom and individuality.
 
 In fact, Bar-Bar had the rule that you weren't allowed to stay on the same plot of land for more than a month. Everyone had to constantly move around, to prevent becoming too comfortable and, oh no, accidentally start a city.
 

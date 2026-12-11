@@ -15,7 +15,7 @@ Hij botste zijn snuit tegen die van Feria, een ontmoeting waarvoor Eeris te onge
 
 "Nee, nee, nee." 
 
-Darus waggelde terug de grot in. Eeris moest haar nek flink kreukelen om te passen. Leion was bang dat ze urenlang in complete duister zouden lopen, maar na enkele stappen verschenen lichten in de muur. Diamanten in allerlei kleuren en vormen, diep in het steen geslagen, verlicht van zichzelf of door de schattige gloeiwormen die over de muren schoven. 
+Darus waggelde terug de grot in. Eeris moest haar nek flink kreukelen om te passen. Leion was bang dat ze urenlang in complete duister zouden lopen, maar na enkele stappen verschenen lichten in de muur. Diamanten in allerlei kleuren en vormen, diep in de steen geslagen, verlicht van zichzelf of door de schattige gloeiwormen die over de muren schoven. 
 
 Zijn mond viel open, zijn klauwen slap. Het was een prachtige tunnel die naar het hart van de berg slingerde. _Darus heeft de mooiste troon van allemaal,_ besloot hij. 
 

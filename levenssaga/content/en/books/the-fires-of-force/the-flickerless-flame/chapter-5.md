@@ -126,6 +126,6 @@ Dilova had to agree. Her customers currently ran through and even over each othe
 
 Tresmo was the furthest point, the final place to be burned, unless the winds changed drastically. She could see Prebuha talking and talking and talking with one specific fox, her tribe barely staying ahead of the fire. She could only assume that was the famed sorcerer.
 
-She flew back with only one thought repeating itself ad nauseum.
+She flew back with only one thought repeating itself ad nauseam.
 
 _I should have asked the sorcerer to make my current life permanent ... yesterday._

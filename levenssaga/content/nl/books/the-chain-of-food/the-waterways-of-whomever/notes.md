@@ -94,7 +94,7 @@ Die twee dingen zorgden samen voor de "Gouden Eeuw van Piraterij": veel goud om 
   * Familielid president. Zodra Paunet weg is, en zij alles overneemt, wordt ze behoorlijk machtig op Barbala. 
 * **Doorngoud** (Neushoorn): groot en sterk, met een liefde voor kanonnen
 * **Karlos** (Kat): zwart, sierlijk, ijdel. Wordt geraakt door de vloek en is nooit meer helemaal hetzelfde. Kan goed vechten, zelfs tegen zwaarden, met zijn scherpe nagels.
-* **Widagai** (Papagaai): begint per ongeluk de trend voor piraten om een papagaai als huisdier te houden. Wil liever geen zeerover zijn en probeert vooral een onschuldige boodschapper te spelen.
+* **Widagai** (Papagaai): begint per ongeluk de trend voor piraten om een papegaai als huisdier te houden. Wil liever geen zeerover zijn en probeert vooral een onschuldige boodschapper te spelen.
 * **Mogono** (Mangoest): een bruine mangoest (op Barbala) die al zijn hele leven elke dag op precies dezelfde plek staat en precies hetzelfde doet, tevreden met zijn veilig en simpele leventje.
 
 <!---

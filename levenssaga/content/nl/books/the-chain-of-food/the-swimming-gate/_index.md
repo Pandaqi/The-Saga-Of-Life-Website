@@ -8,6 +8,7 @@ date: 2023-04-02
 uniqueID: "the-swimming-gate"
 
 book: true
+reviewed: true
 timeperiod: 'Het Zwarte Gat'
 cycle: 'De Keten van Voedsel'
 bundle: "planteneters-vleesvreters"
@@ -44,7 +45,7 @@ Begonnen ze juist te beven
 
 Want de dieren leefden van de zon
 
-Of het zuurstof in de lucht
+Of de zuurstof in de lucht
 
 Maar dat was slechts een kleine zucht
 

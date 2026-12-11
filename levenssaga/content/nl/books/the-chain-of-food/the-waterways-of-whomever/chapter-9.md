@@ -49,7 +49,7 @@ Pi trok zijn uniform uit. Zijn rode dikke sjaal ging af, zijn zwarte hoed, en he
 
 "De beste manier om het gevecht te winnen, is als je precies weet wat de tegenstander dadelijk gaat doen." 
 
-Pi miste zijn papagaai die het gebied kon verkennen. Waar _was_ Widagai? Zou hij nog steeds naar hem zoeken? De Raad van Kame doemde op in de verte. Net zoals vele schepen, in een nette rij, die klaarstonden om het te verdedigen.
+Pi miste zijn papegaai die het gebied kon verkennen. Waar _was_ Widagai? Zou hij nog steeds naar hem zoeken? De Raad van Kame doemde op in de verte. Net zoals vele schepen, in een nette rij, die klaarstonden om het te verdedigen.
 
 Karlos kromp ineen. "Ik ga niet het water in. Niet het water in."
 
@@ -165,7 +165,7 @@ Maar die pauw, de eigenlijke kapitein, pakte zijn pols stevig vast.
 
 "Op welk schip denkt u dat u staat?"
 
-Een papagaai landde op zijn schouder. Eentje met een houten poot.
+Een papegaai landde op zijn schouder. Eentje met een houten poot.
 
 "Pi!" schreeuwde Widagai buiten adem. 
 

@@ -5,6 +5,7 @@ date: 2025-04-12
 uniqueID: "the-flickerless-flame"
 
 book: true
+reviewed: true
 timeperiod: "The Cloudtority"
 cycle: "The Fires of Force"
 bundle: "firebreath-flametheft"

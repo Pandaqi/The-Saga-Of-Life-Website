@@ -84,7 +84,7 @@ She hadn't practiced swimming a lot. She hated herself for it.
 
 _But if the streams all come from here,_ she thought. _These plants would be catching ... poison._
 
-When the crocodile came for her, she didn't flee, but duck underneath him. She swum the long way around the pillar and hoped the crocodile wanted to take the shortcut: straight through it.
+When the crocodile came for her, she didn't flee, but duck underneath him. She swam the long way around the pillar and hoped the crocodile wanted to take the shortcut: straight through it.
 
 And so the beast did. He burst through the pillar at speed and destroyed the entire chamber.
 

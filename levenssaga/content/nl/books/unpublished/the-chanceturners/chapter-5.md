@@ -86,7 +86,7 @@ werd gedoopt in een zwembad vol snoepjes.
 
 Terwijl grote druppels bessensap van haar mond op tafel drupten knikte
 ze wild. Ze leunde ver over de tafel om meer
-bessen te pakken, maar een bewaker hield haar teegn.
+bessen te pakken, maar een bewaker hield haar tegen.
 
 "Zo gedraagt men zich niet tegenover de koning," fluisterde hij,
 terwijl hij haar van tafel af trok.

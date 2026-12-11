@@ -23,7 +23,7 @@ Claes turned into a roaring cheetah. "We protect both the Egg Cave and the Blue 
 
 ___
 
-Claes' cheetah was so big and lifelike that the boars didn't know what was coming at them. He had leapt from tree to tree, without looking down, until he reached the cave. They battered the door, but hadn't get in yet.
+Claes' cheetah was so big and lifelike that the boars didn't know what was coming at them. He had leapt from tree to tree, without looking down, until he reached the cave. They battered the door, but hadn't got in yet.
 
 Two boars immediately fell asleep. One was just helping another climb up, when he dozed off. Together, they slid back down the slope like a sled. The rest could still resist him, but were weakened to the extent that they could only drag themselves over the ground on two legs, or were awake but with eyes closed. 
 

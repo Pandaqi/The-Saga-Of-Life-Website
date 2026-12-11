@@ -100,7 +100,7 @@ He crafted his most threatening fire yet. And in the distance, the Throne of Tom
 
 He kept piling on the anger. The Marker Stones recharged happily. Even the boulders, which hadn't really cared before, buzzed with energy and rolled away of their own accord. They shone their own light now, and almost looked like the first birds taking to the sky.
 
-Ardus groaned and shriveled. He fell on his side, too weak to stand, but kept his anger. He was well-trained; he could stay angry for days. He cried in pain and couldn't move his legs anymore, but still he aimed his fury at the bacteria barricade.
+Ardex groaned and shriveled. He fell on his side, too weak to stand, but kept his anger. He was well-trained; he could stay angry for days. He cried in pain and couldn't move his legs anymore, but still he aimed his fury at the bacteria barricade.
 
 It shimmered, and danced, and moved, and even seemed to fly, as he was able to set the invisible wall ablaze without coughing a single flame in its direction.
 

@@ -6,6 +6,7 @@ date: 2023-04-29
 uniqueID: "the-grainpeckers"
 
 book: true
+reviewed: true
 timeperiod: 'Het Eerste Conflict'
 cycle: 'De Keten van Voedsel'
 bundle: "gifdieven-graanvliegen"

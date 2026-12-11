@@ -4,7 +4,7 @@ weight: 4
 ---
 If there was one thing the Elite loved, it would be their lavish banquets. Adopted a cat? Time for a feast! You're down with a fever? Here's a lot of food to cheer you up! You've recovered from the fever? Why, that's cause for a banquet!
 
-And so Gatagrip and Klaudios lay beside each other, behind a low stone table. It was so long, and covered with foo,d that they could barely see their guests on the other side---and their guests could barely see _them_. Just as Klaudios wanted.
+And so Gatagrip and Klaudios lay beside each other, behind a low stone table. It was so long, and covered with food that they could barely see their guests on the other side---and their guests could barely see _them_. Just as Klaudios wanted.
 
 "My love," he said, his voice trembling and his tail wrapping around her shoulders. "I prepared a special treat for this evening. Please, try the mushrooms."
 

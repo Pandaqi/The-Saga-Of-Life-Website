@@ -14,7 +14,7 @@ Hij keek op. Sommige jongens wisten al waar het heen ging, met name de neushoorn
 
 "Otto gaat nooit stoppen met landen inpikken," vervolgde Enra. "Met jongens weghalen van hun ouders en in zijn programma stoppen. Ik vrees dat hij zelfs de hele wereld zou kunnen innemen."
 
-"Let op je woorden," bromde de neushoorn. Zijn staart, deels verbrand maar dat leek hem ook niet te deren, sloeg het steen. "De muren zijn dun."
+"Let op je woorden," bromde de neushoorn. Zijn staart, deels verbrand maar dat leek hem ook niet te deren, sloeg de steen. "De muren zijn dun."
 
 "Weet je nog wat Otto tegen ons zei, toen we pas een paar maanden hier waren?" 
 

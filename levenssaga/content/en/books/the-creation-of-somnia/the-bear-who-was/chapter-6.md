@@ -95,7 +95,7 @@ The elephant jumped onto the throne in the middle of the hall, nearly drowning i
 
 "We're just supposed to take your word on that?" sneered Cosmo.
 
-The elephant made a facial expression, but it was too small to properly discern. "Do we look capable of dragging away a large, powerful racoon?"
+The elephant made a facial expression, but it was too small to properly discern. "Do we look capable of dragging away a large, powerful raccoon?"
 
 "You look mostly like ... _cuties_!" Eeris dove down and nuzzled the fur of tiny rabbits, Equids, Gosti, and even some dogs.
 

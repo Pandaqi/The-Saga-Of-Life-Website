@@ -89,7 +89,7 @@ The smile fell from Jagu's face. "We shall ... consider."
 
 "_Better_ places? Farshar, words please!"
 
-Farshar and Jagu walked away from the fire, whispering. Jambir still wasn't sure if it was indeed a joke that he still had to catch twenty fish before full moon. Him and Kesho still hadn't joined the fires and could overhear the conversation.
+Farshar and Jagu walked away from the fire, whispering. Jambir still wasn't sure if it was indeed a joke that he still had to catch twenty fish before full moon. He and Kesho still hadn't joined the fires and could overhear the conversation.
 
 "I must say," Jagu said through gritted teeth, "that you do not control your tribe in the slightest! They are rude! And ungrateful! And so ... different. Unpredictable!"
 

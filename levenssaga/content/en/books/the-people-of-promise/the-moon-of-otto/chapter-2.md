@@ -36,7 +36,7 @@ That had never happened before.
 
 It was like ... like he could see the _future_?
 
-Himnib was stunned too and and delayed his next attack for too long. Enra was pulled away. His parents would have to flee now. His sweet parents. He'd never see them again---he felt that in his bones.
+Himnib was stunned too and delayed his next attack for too long. Enra was pulled away. His parents would have to flee now. His sweet parents. He'd never see them again---he felt that in his bones.
 
 His eyes turned to the wet dirt below him, flattened by the many captive boys before him. If he looked at his parents any longer, he'd miss them too much and would do something stupid and illogical, like _cry_ or _fight back_.
 
@@ -46,7 +46,7 @@ She seemed to notice Enra in particular too. Or, no, she noticed all the sullen 
 
 Otto instantly slithered towards her, but he gave her no lecture. Instead, he seemed overjoyed. 
 
-"You were right again! Without your advise, I would have been killed by a magical bear. What would I ever do without you? How can I thank you, Chonib?"
+"You were right again! Without your advice, I would have been killed by a magical bear. What would I ever do without you? How can I thank you, Chonib?"
 
 "By taking good care of the boys," she mumbled.
 

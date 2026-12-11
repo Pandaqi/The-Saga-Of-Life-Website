@@ -3,7 +3,7 @@ title: Notes
 weight: 11
 ---
 
-As usual, the research for stories such as these is difficult. We have no certainty about the first animal who became venomous. The further back we go, the less proof we can find, and the more different life on earth must have been to what we know today. As such, this story is loosely based on what we _think_ we know.
+As usual, the research for stories such as these are difficult. We have no certainty about the first animal who became venomous. The further back we go, the less proof we can find, and the more different life on earth must have been to what we know today. As such, this story is loosely based on what we _think_ we know.
 
 The first sign of poison was found at the order of the _Conodont_. These small, worm-like fishes lived around 500 million years ago. They had sharp teeth that are well-preserved, which is why they're often found at excavation sites and used to date other fossils.
 

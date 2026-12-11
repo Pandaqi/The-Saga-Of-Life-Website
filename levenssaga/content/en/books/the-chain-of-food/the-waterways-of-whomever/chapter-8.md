@@ -26,7 +26,7 @@ As he walked home that night, he waved at Monogo. Still behind his trusted stall
 
 He shrugged. "Same as always. Still donna understand why you go. Don't _you_ think: I have me home, me wife, me money?"
 
-Paunet was about the explain himself, but merely mumbled: "As I thought."
+Paunet was about to explain himself, but merely mumbled: "As I thought."
 
 He made for his estate.
 

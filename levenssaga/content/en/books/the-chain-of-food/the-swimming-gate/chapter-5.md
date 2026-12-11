@@ -72,7 +72,7 @@ Now that she now how hard it was to create life---and keep it---the laughed no m
 
 "What else?" Darus said. "We have nothing else! Sand, maybe. Useless bacteria."
 
-_You might ask, dear reader, why the gods didn't just use the obvious solution: give those bacteria as food. But you see things through a human lense. These gods live from Lifeforce and have never known anything to eat other living beings. They don't even consider it---it is literally unthinkable to them. Creatures eat stones or other non-living things, right?_
+_You might ask, dear reader, why the gods didn't just use the obvious solution: give those bacteria as food. But you see things through a human lens. These gods live from Lifeforce and have never known anything to eat other living beings. They don't even consider it---it is literally unthinkable to them. Creatures eat stones or other non-living things, right?_
 
 "We have what we always had," Eeris said. "Remember how we got those bacteria in the first place? The water is _filled_ with particles, matter, things you could eat."
 

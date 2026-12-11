@@ -18,7 +18,7 @@ Dilova sighed. A bad day again.
 
 Several elephants forced her to expand her restaurant's size. She started looking for more fires on the horizon. The fires here had no more capacity, one extinguished after an elephant trampled it, and one because she threw too many nuts and leaves at once into it.
 
-Elephants were strang enough, they were. But when a mixed group of _rhinos_ and large _felines_ lay down around a fire, asking specifically for Dilova and her "famed foods", she had to give in to curiosity.
+Elephants were strange enough, they were. But when a mixed group of _rhinos_ and large _felines_ lay down around a fire, asking specifically for Dilova and her "famed foods", she had to give in to curiosity.
 
 "You came all the way from Garda? Just for me?" she asked. On busy days like these, she wouldn't try to memorize what customers wanted. Using her beak, she drilled drawings of the food they requested into the trees around them.
 

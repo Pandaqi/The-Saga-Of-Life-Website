@@ -5,6 +5,7 @@ date: 2025-05-12
 uniqueID: "the-betrayal-of-thunderforce"
 
 book: true
+reviewed: true
 timeperiod: "The Companionship"
 cycle: "The Fires of Force"
 bundle: "thunderkings-dragonwings"

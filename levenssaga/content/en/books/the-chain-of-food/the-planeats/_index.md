@@ -5,6 +5,7 @@ date: 2023-06-09
 uniqueID: "the-planeats"
 
 book: true
+reviewed: true
 timeperiod: 'The Envoyage'
 cycle: 'The Chain of Food'
 bundle: "horrorstables-spacefables"

@@ -59,7 +59,7 @@ Het onthulde een paarsblauwe plaat.
 
 Alsof een grot ondergronds was gebouwd, en daarna bedekt met aarde. De ontdekking gaf haar weer energie. Ze rende over het stenen pad dat ontstond, op zoek naar een ingang. De andere dieren vonden ook nieuwe energie en spreidden zich uit om meer van de plaat te onthullen. Er moest een _gigantische_ grot zijn, vlak onder de aarde. Hoe ver ze ook renden, hoeveel modder ze ook wegspoelden, het bleef maar doorgaan. Ze had het idee dat ze in een grote boog liepen, terug naar het kamp.
 
-Een bliksemflits sloeg in. De plaat nam het op. Nee, de plaat _zoog_ het op, alsof het de straal uit de lucht plukte. Het steen kreeg een geelrode ring, die groeide en groeide, totdat het zelfs zichtbaar was onder aarde die niet was weggespoeld. 
+Een bliksemflits sloeg in. De plaat nam het op. Nee, de plaat _zoog_ het op, alsof het de straal uit de lucht plukte. De steen kreeg een geelrode ring, die groeide en groeide, totdat het zelfs zichtbaar was onder aarde die niet was weggespoeld. 
 
 Niet veel later klonk opnieuw gebrul. 
 

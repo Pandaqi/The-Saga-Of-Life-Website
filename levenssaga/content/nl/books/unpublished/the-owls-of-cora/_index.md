@@ -7,6 +7,7 @@ url: "books/CYCLUSHIER/de-uilen-van-cora"
 uniqueID: "the-owls-of-cora"
 
 book: true
+reviewed: false
 timeperiod: 'Het Wolkengezag'
 cycle: 'Het Ontstaan van Somnia' 
 bundle: 'kanskeerders-uilenbezorgers'

@@ -105,7 +105,7 @@ Samen met Bilara zette hij alle onderdelen aan. Aan de bovenkant werd lucht naar
 
 Het wachten begon.
 
-Als hij gelijk had, kon hij twee vliegen in één klap slaan. Het ammoniak maakte grond vruchtbaar. Maar als je het verbond met zuurstof---ook een stofje dat overal in de lucht zat---werd het _nitraat_. Ook wel bekend als munitie voor wapens.
+Als hij gelijk had, kon hij twee vliegen in één klap slaan. De ammoniak maakte grond vruchtbaar. Maar als je het verbond met zuurstof---ook een stofje dat overal in de lucht zat---werd het _nitraat_. Ook wel bekend als munitie voor wapens.
 
 De maan hing hoog aan de hemel. Bitz en Bilara keken gespannen toe, naar bekers die bubbelden en flessen die verkleurden.
 

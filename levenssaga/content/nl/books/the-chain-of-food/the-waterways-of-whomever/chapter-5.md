@@ -137,7 +137,7 @@ Widagai zuchtte, terwijl Karlos aan boord werd getrokken. "Ik ga hulp halen," ze
 
 "Hopelijk voorbij de Liefdeslelie," zei Pi nog steeds buiten adem. "Ga! Ga!"
 
-Pi keek zijn papagaai na. Daarna keek hij uit over dit veel kleinere schip, waarop zijn bemanning nauwelijks paste. En die zwarte katachtige die hen had geholpen, maar raar uit zijn ogen keek. 
+Pi keek zijn papegaai na. Daarna keek hij uit over dit veel kleinere schip, waarop zijn bemanning nauwelijks paste. En die zwarte katachtige die hen had geholpen, maar raar uit zijn ogen keek. 
 
 _Dit,_ dacht hij, _ging niet volgens plan._
 

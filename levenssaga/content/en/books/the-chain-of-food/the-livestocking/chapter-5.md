@@ -10,7 +10,7 @@ She kept repeating how wonderful it was that Kuku could _think_ and tried to _ta
 
 A while later, Elize shoved a pile of white rectangles in front of Kuku. She called it _paper_. She also pushed a pencil into her mouth.
 
-_Cows never communicated with symbols or drawings, dear reader. Not since the Babblebrothers. It's now just a human invention, and a late one at that. Fortunately, Kuku had lived on this farm her whole live had had regularly studied the symbols on the walls and fences._
+_Cows never communicated with symbols or drawings, dear reader. Not since the Babblebrothers. It's now just a human invention, and a late one at that. Fortunately, Kuku had lived on this farm her whole live and had regularly studied the symbols on the walls and fences._
 
 She drew and drew. Halfway through, Elize had to put the pencil into some sort of machine to sharpen it again. Then she continued.
 

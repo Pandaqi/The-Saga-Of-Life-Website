@@ -5,6 +5,7 @@ date: 2024-09-12
 uniqueID: "the-moon-of-otto"
 
 book: true
+reviewed: true
 timeperiod: 'The Seafarship'
 cycle: 'The People of Promise'
 bundle: "moonstall-wonderfall"
@@ -14,7 +15,7 @@ refers: ["Moonreading", "Sunreading", "Amor", "Barbarians", "Traferia", "Krystan
 happens: ["Rise of Ottomoon Empire", "Fall of Ottomoon Empire", "Fall of Kristinapel"]
 godlink: ["Chonib", "Enra"]
 genre: ["Dialogue", "Sad", "Love", "Creativity", "History", "Society"]
-teaches: ["Ottoman Empire", "Byzantian Empire", "Renaissance", "Charles the Second", "Colombus"]
+teaches: ["Ottoman Empire", "Byzantine Empire", "Renaissance", "Charles the Second", "Columbus"]
 
 blurb: "A mysterious Moonreader helps Otto's empire grow into the biggest one. But when Otto is endangered, his childish sons, an enemy slave, and the moon herself must act to keep the Empire together---or pull it apart."
 

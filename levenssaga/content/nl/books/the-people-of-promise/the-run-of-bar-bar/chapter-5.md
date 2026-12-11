@@ -115,7 +115,7 @@ Ginsea hapte naar adem tegen de muur, een vergeten toeschouwer vlak buiten de ka
 
 Wodrik viel aan in een duizelingwekkende hagel van speerslagen. 
 
-Wolfar werd verrast door de snelheid en liet de wolvin met tegenzin losl. Hij beet terug, maar Wodrik had wél een gewaad aan en ving de beet veilig op in de doeken.
+Wolfar werd verrast door de snelheid en liet de wolvin met tegenzin los. Hij beet terug, maar Wodrik had wél een gewaad aan en ving de beet veilig op in de doeken.
 
 Een speerslag ontmoette Wolfars achterpoot. Hij stortte in elkaar, kreunend van pijn. Maar Wodrik kon het niet afmaken. 
 

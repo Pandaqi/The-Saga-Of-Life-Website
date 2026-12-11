@@ -54,6 +54,29 @@ scripts/build.sh --story gupramils --minify --production
 `--lang` disables the other language. Without `--lang`, both languages build.
 A story that exists in both languages stays in both when its slug is selected.
 
+## Proofreading check
+
+`scripts/check-text.sh` checks spelling (Hunspell dictionaries) and grammar
+(LanguageTool) for the stories. It skips every story whose `_index.md` has
+`reviewed: true`, so a normal run only touches the stories that still need a
+look. A story with `reviewed: false`, or with no `reviewed` field, is checked.
+
+```bash
+scripts/check-text.sh --list          # what is skipped and what will be checked
+scripts/check-text.sh                 # check the rest, both languages
+scripts/check-text.sh --lang nl --no-grammar
+scripts/check-text.sh --all           # check every story again
+```
+
+The grammar part needs a local LanguageTool folder with
+`languagetool-server.jar` and a Java runtime:
+
+```bash
+scripts/check-text.sh --languagetool "C:/tools/LanguageTool-6.6" --java "C:/tools/jre/bin/java.exe"
+```
+
+Set `reviewed: true` in a story's `_index.md` when you finish checking it.
+
 ## Content layout
 
 ```

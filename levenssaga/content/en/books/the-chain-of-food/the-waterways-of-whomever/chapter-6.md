@@ -78,7 +78,7 @@ You didn't build a gigantic ship to display it in your backyard. Especially not 
 
 Paula cried. Her feathers shook. "But you can ask them why they're not happy at _this_ place. What gave them the idea they had to find a different home. What one might change to make their current home worth staying for."
 
-"I think ... I think they'd answer, if you asked, that it's not about the place. That there's a curse in their heart which calls for adventure and exploration. That no single place would ever do---for they want to visit a new one ever day."
+"I think ... I think they'd answer, if you asked, that it's not about the place. That there's a curse in their heart which calls for adventure and exploration. That no single place would ever do---for they want to visit a new one every day."
 
 "Well, well, well, then I think they should consider their answer a little longer and with less stupidity!"
 

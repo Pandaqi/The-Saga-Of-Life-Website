@@ -5,6 +5,7 @@ date: 2025-04-12
 uniqueID: "the-firethief"
 
 book: true
+reviewed: true
 timeperiod: "The First Conflict"
 cycle: "The Fires of Force"
 bundle: "firebreath-flametheft"

@@ -5,6 +5,7 @@ date: 2024-09-12
 uniqueID: "the-tea-colony"
 
 book: true
+reviewed: true
 timeperiod: 'The Second Conflict'
 cycle: 'The People of Promise'
 bundle: "moonstall-wonderfall"

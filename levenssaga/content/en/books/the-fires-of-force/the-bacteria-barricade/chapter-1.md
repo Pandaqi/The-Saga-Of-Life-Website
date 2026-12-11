@@ -31,7 +31,7 @@ Back to their cage. Back to the only patch of Somnia they were allowed to roam f
 
 "You think it's Father again?" Bella asked. 
 
-The Goddess of Wisdom, a large beautiful racoon, tentatively stretched out her paws. Trying to touch or press whatever invisible wall lived along the river. Once she found it, her hand jerked back, as if she'd accidentally held it over a fire.
+The Goddess of Wisdom, a large beautiful raccoon, tentatively stretched out her paws. Trying to touch or press whatever invisible wall lived along the river. Once she found it, her hand jerked back, as if she'd accidentally held it over a fire.
 
 Ardex grunted. "Must be Father. Doesn't even trust us when we're on our own planet at the other edge of the galaxy."
 

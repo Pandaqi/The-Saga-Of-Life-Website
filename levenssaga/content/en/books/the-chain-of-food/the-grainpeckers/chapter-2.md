@@ -76,7 +76,7 @@ The eagle scratched his chin for a while with his wing. Then he wrapped it aroun
 
 "That would have been nice," Quili mumbled. She was glad _somebody_ supported her. Together, they found an area just outside of camp, where the trees could let go of each other for just long enough to create a clearing. It wasn't much. But if this superseed made a superplant, it now had enough space.
 
-The eagle smiled and winked. "So, hey, if you see a magical firey ring, also let us know."
+The eagle smiled and winked. "So, hey, if you see a magical fiery ring, also let us know."
 
 "But I'm not searching anymore. I'm making that garden."
 

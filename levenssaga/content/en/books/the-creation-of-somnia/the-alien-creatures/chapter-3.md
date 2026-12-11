@@ -77,7 +77,7 @@ Casjara suddenly turned left, behind a large rock that hid the whole group.
 
 A thought pushed itself forward. Spirits. She had once read that people probably came from the Gosti, also called ghost animals. They were named that because they were tiny and climbed high up in trees, so you never saw them, even if there were thousands. 
 
-There weren't much trees around here. _How would a ghost animal look on this planet? If life starts here, how does it work?_
+There weren't many trees around here. _How would a ghost animal look on this planet? If life starts here, how does it work?_
 
 By the time she finished thinking, she realized the group had come to a complete stop. The surroundings were calm. Her feet ached. _Did I imagine all of it?_ she thought. _Maybe those sounds were my own fear._
 

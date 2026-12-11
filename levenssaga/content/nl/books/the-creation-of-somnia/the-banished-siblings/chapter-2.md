@@ -83,7 +83,7 @@ Ardex zuchtte. Zijn voorpoten begonnen weer te versnipperen. Bella overkwam hetz
 
 Ze kraste steeds grotere cirkels, steeds verder weg van de stip. "Als we in een groeiende spiraal rond de stip lopen, moeten we iedereen vinden." 
 
-"Als jij het zegt." Hij volgde met zijn nagel de spiraal in het steen. Na dat vijf keer te hebben gedaan knikte hij. "Ja, nu snap ik het. Dus dan moeten we die kant op."
+"Als jij het zegt." Hij volgde met zijn nagel de spiraal in de steen. Na dat vijf keer te hebben gedaan knikte hij. "Ja, nu snap ik het. Dus dan moeten we die kant op."
 
 "Nee, precies de andere kant. Maar goed geprobeerd."
 

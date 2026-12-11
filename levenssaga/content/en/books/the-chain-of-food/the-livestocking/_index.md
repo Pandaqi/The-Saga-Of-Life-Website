@@ -5,6 +5,7 @@ date: 2023-06-04
 uniqueID: "the-livestocking"
 
 book: true
+reviewed: true
 timeperiod: 'The Bruised Balance'
 cycle: 'The Chain of Food'
 bundle: "horrorstables-spacefables"

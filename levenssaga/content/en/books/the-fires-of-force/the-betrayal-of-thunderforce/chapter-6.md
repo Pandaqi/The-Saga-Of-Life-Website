@@ -2,7 +2,7 @@
 title: Turning Tides
 weight: 6
 ---
-Empero stood in the midst of the harbor. He enjoyed a gentle summer's breeze, chatted with the Commonfolk who worked around him, and joined in when they sung sea shanties.
+Empero stood in the midst of the harbor. He enjoyed a gentle summer's breeze, chatted with the Commonfolk who worked around him, and joined in when they sang sea shanties.
 
 His mother was supposed to leave today. Instead, her figure appeared on the horizon again. With a thunderous expression, she walked back to her son.
 

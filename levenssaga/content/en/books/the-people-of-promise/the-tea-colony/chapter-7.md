@@ -36,7 +36,7 @@ Fuja covered her open mouth. "What did you do to him?"
 
 "Insane!?" Ajay slapped the paper from Jefizon's fingers. "_I_ have single-handedly led the colonies to revolution. Without my _Children of Freedom_, we'd all be Casbrita slaves by now!"
 
-"Good deeds from the past," Fuja said calmly, "do not rectity bad deeds in the present."
+"Good deeds from the past," Fuja said calmly, "do not rectify bad deeds in the present."
 
 Arrold entered the room with an empty paper in his hand. "We're writing a message to Wasserbox about the events here. What must I say?"
 
@@ -108,7 +108,7 @@ He wrote it all down. The explanations for why laws were good often felt silly. 
 
 Fuja slowly learned to read, mostly because she wanted to add her own voice too. Jefizon reminded her that all _other_ Congressmen still had to read the document and approve too. All the privileges for natives that she added as a joke, were removed by Jefizon later.
 
-Jefizon wrote for weeks, months, in his office at his estate. In his memoires, he'd always write down this part of his life as the very best period. Fuja who was always near him. Sipping endless cups of tea. Being able to write down his vision for an entire continent, with a large likelihood it _became the law_. They could create something big and beautiful. Would everyone see how beautiful it would be, like he did?
+Jefizon wrote for weeks, months, in his office at his estate. In his memoirs, he'd always write down this part of his life as the very best period. Fuja who was always near him. Sipping endless cups of tea. Being able to write down his vision for an entire continent, with a large likelihood it _became the law_. They could create something big and beautiful. Would everyone see how beautiful it would be, like he did?
 
 In the meantime, he thought about ways to win back Bosnot. The first stream of news from their capital was mixed. Wasserbox had received help from mysterious sources: crates filled with weapons and ammunition had washed up in the southern colonies. He'd used that to prevent being captured, but his army was too broken and weak to surround Bosnot.
 

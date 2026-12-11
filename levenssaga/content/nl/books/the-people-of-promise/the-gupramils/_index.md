@@ -6,6 +6,7 @@ date: 2024-04-12
 uniqueID: "the-gupramils"
 
 book: true
+reviewed: true
 timeperiod: 'Het Eerste Conflict'
 cycle: 'De Beschavingen van Belofte'
 bundle: "rivieren-koningsdieren"

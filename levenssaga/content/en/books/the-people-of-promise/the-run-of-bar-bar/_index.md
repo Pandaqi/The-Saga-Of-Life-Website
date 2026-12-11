@@ -5,6 +5,7 @@ date: 2024-06-12
 uniqueID: "the-run-of-bar-bar"
 
 book: true
+reviewed: true
 timeperiod: 'The Companionship'
 cycle: 'The People of Promise'
 bundle: "barbarians-witchhunts"

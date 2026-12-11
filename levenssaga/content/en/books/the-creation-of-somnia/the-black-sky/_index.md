@@ -5,6 +5,7 @@ date: 2022-11-01
 uniqueID: "the-black-sky"
 
 book: true
+reviewed: true
 timeperiod: "The Bruised Balance"
 cycle: "The Creation of Somnia"
 bundle: "rockets-aliens"

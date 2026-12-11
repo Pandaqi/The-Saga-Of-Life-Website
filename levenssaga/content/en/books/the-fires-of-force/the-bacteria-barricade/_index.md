@@ -5,6 +5,7 @@ date: 2025-03-12
 uniqueID: "the-bacteria-barricade"
 
 book: true
+reviewed: true
 timeperiod: "The Black Hole"
 cycle: "The Fires of Force"
 bundle: "powerhomes-toolstones"

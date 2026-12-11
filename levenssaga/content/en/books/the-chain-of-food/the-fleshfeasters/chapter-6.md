@@ -54,7 +54,7 @@ The group still looked at him intently. He continued talking to lose the thought
 
 _We'll find something for that,_ Magim thought. He was allowed to step closer and became even more impressed by the group. They all had something intimidating. Something with which to protect themselves. And they all were strong and fast. How could this be?
 
-A group like this would keep him safe forever, right? _Safe_. It felt like the new step one of his life. No, no, for now step one had to be _heal his sickness_. He could barely talk through his damaged mouth and barely walk with his damaged paws.
+A group like this would keep him safe forever, right? _Safe_. It felt like the new step one of his life. No, no, for now step one had to be: _heal his sickness_. He could barely talk through his damaged mouth and barely walk with his damaged paws.
 
 "I mean it," the bearded dragon said. "We survived so long by trusting nobody. We flee Fleshfeasters for thousands of years in this area! Only the strongest and fastest survive! And you ..."
 

@@ -58,7 +58,7 @@ When the candle burned out, she'd have to give her response. But as soon as her 
 
 ___
 
-Pikan had suffered abuse from strangers often enough. He looked at this abductors with a numb and mostly irritated expression. The rhino wasn't placed on a chair, of course, just chained to the wall. He didn't fight the ropes, because he happened to know the knot they used and that he could undo it. He just had to stall for time.
+Pikan had suffered abuse from strangers often enough. He looked at these abductors with a numb and mostly irritated expression. The rhino wasn't placed on a chair, of course, just chained to the wall. He didn't fight the ropes, because he happened to know the knot they used and that he could undo it. He just had to stall for time.
 
 He received a dilemma. Refuse and he became a slave again. Cooperate and he'd go free.
 
@@ -88,7 +88,7 @@ He seemed not to care and bound Pikan even more tightly.
 
 Pikan knew there was no best solution. He could choose for himself, or for the group, _that_ was the real choice. If he cooperated, he chose himself and doomed everyone who'd refused. If he refused, he chose the group but doomed _himself_ and the rest of his entire life.
 
-Ajay had always treated him like an inferior slave. Fuja was nice, but Jefizon also didn't seem to love Pikan's presence. Even Wasserbox, the moral crusador, owned slaves himself and wouldn't mind if Pikan worked for him on his plantations. For as little pay as possible, of course.
+Ajay had always treated him like an inferior slave. Fuja was nice, but Jefizon also didn't seem to love Pikan's presence. Even Wasserbox, the moral crusader, owned slaves himself and wouldn't mind if Pikan worked for him on his plantations. For as little pay as possible, of course.
 
 But then you had Bardams and Fracclin. Good friends with the others. They trusted each other and had taken many good steps towards freedom. Without the _Children of Freedom_, the colonies might still be divided.
 

@@ -4,7 +4,7 @@ weight: 9
 ---
 The king's chambers were easy to find. His insane babbling was audible from far out. Bar-Bar hoped to make sense of it, hear intelligent words that convinced him to abort the mission, but even when he was almost _inside_ the room, it remained nonsense.
 
-Him and Tattlerat flattened themselves again, this time against furniture. A new pack of wolf soldiers passed by.
+He and Tattlerat flattened themselves again, this time against furniture. A new pack of wolf soldiers passed by.
 
 "It's chaos on the plaza. All of Amor tries to prevent the Flame Ceremony," one said to Wolfar. "But if _this many_ animals are against our punishments, oh royal prince, should we not---"
 
@@ -76,7 +76,7 @@ Wolfar dragged the king with him, straight into the chaos. And halfway ... he ju
 
 "Stop the king! And Wolfar!" Tattlerat tried. 
 
-Nobody listened. They fought anyone they met, like ants crawling a messy ant hill. Wolves were suddenly arrested with their own handcuffs. Hens stole white robes, which where stolen again by a giraffe. They didn't listen to reason, nor threats, nor their crying kids. And the Hens, in their lage numbers, cackled through it all.
+Nobody listened. They fought anyone they met, like ants crawling a messy ant hill. Wolves were suddenly arrested with their own handcuffs. Hens stole white robes, which where stolen again by a giraffe. They didn't listen to reason, nor threats, nor their crying kids. And the Hens, in their large numbers, cackled through it all.
 
 In that crowd, he couldn't even find the king anymore. Had he been taken? Was he still alive? Bar-Bar tried to bump and squeeze his way to the Flame, but he made no progress. How would he _ever_ get to the center?
 
@@ -92,7 +92,7 @@ He started running, faster than ever, around the plaza. His fur glowed and send 
 
 Each time he raised his hind legs, a wooden _fence_ grew from the dirt.
 
-They were slanted, yes. They were broken, sliced, discolored, different every time. But he casted them all into existence as he made his circle, creating a longer and longer chain of fences around the entire plaza.
+They were slanted, yes. They were broken, sliced, discolored, different every time. But he cast them all into existence as he made his circle, creating a longer and longer chain of fences around the entire plaza.
 
 Himnib and Ginsea touched the Flame. Their eyes opened wide, turning all colors of the rainbow, and their paws lit up as if burning in cold fire.
 

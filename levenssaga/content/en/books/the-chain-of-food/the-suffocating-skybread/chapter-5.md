@@ -130,4 +130,4 @@ The Pricecat paused.
 
 Dannis waited, but no attack came. When he looked up, the cat grinned and made his decision.
 
-He dodged Dannis' weak attempt at a shield, bound the antlers with rope, and slung the antilope into the ocean.
+He dodged Dannis' weak attempt at a shield, bound the antlers with rope, and slung the antelope into the ocean.

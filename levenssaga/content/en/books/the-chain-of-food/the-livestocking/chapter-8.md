@@ -120,7 +120,7 @@ Below the rocket, half the soil had been destroyed. Multiple drills, thick as tr
 
 "They've been looking for the Destinydust for weeks," said Kuku.
 
-"The must have found some pieces already," said Hess, panting. "Otherwise they couldn't have hidden this from us. In fact ..."
+"They must have found some pieces already," said Hess, panting. "Otherwise they couldn't have hidden this from us. In fact ..."
 
 Hess pointed his snout at the left wing. It was larger than the others and painted a _slightly_ different color blue. He had to scream to cut through the noise.
 

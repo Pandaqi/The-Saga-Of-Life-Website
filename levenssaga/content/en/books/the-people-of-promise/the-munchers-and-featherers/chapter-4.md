@@ -15,7 +15,7 @@ Now Jagu was finally deep in conversation with the Asha Tribe about "adult matte
 
 He'd instantly agreed to Kesho's plan to teach him to hunt and fight. If he could survive in the wild, he could flee the Jagu Tribe anyway. But the further he strayed from the safety of the camp, the more his paws wanted to turn around.
 
-Kesho's presence was no help, for Jambir did not see him as a strong and impressive person anymore. In Kesho's missing arm he saw the defects of the prince and princess, who could talk and talk, but never actually had to fight in their lives. Jambir would surprised if the prince even knew how to do so.
+Kesho's presence was no help, for Jambir did not see him as a strong and impressive person anymore. In Kesho's missing arm he saw the defects of the prince and princess, who could talk and talk, but never actually had to fight in their lives. Jambir would be surprised if the prince even knew how to do so.
 
 Yes, Kesho had a fighting _spirit_, but did he have the means to execute it?
 

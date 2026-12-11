@@ -5,7 +5,7 @@ weight: 7
 
 Of course the Asha Tribe was on guard. They weren't stupid; they had enough experience with animals playing dead just to attack you when you least expected it. But the smell of flesh enticed them from afar. As they carried the remains of the dead mammoth, the Jagu had apparently already grabbed some meat from their own storages.
 
-They reached the northern border and noticed the camp was split into five separate campfires. Each of them roasted a piece of meat, while huts encircled the area almost like a walls to a room. 
+They reached the northern border and noticed the camp was split into five separate campfires. Each of them roasted a piece of meat, while huts encircled the area almost like a wall to a room. 
 
 _Though "hut", dear reader, remained a strong word for some vertical branches with an animal hide haphazardly stretched over it._
 

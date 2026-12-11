@@ -31,7 +31,7 @@ Aan de rand van de klif keek een vos snel om haar heen en trapte toen met haar a
 
 Claes stoof naar de vossen, en zij naar hem, maar ze deden hun best elkaar niet te raken. Hij liet per ongeluk alsnog twee vossen slapen, alleen door dichtbij te komen. _Ze hebben de Sigribiet dus niet ingenomen,_ zei de stem. _Dan moeten we nog beter uitkijken._
 
-Hij sprong hoog over elke vos, richting Olombos. Met zijn machtige slagtanden, passend bij zijn grote omvang, sloeg hij keer op keer in het steen. Het breekpunt was aangebroken.
+Hij sprong hoog over elke vos, richting Olombos. Met zijn machtige slagtanden, passend bij zijn grote omvang, sloeg hij keer op keer in de steen. Het breekpunt was aangebroken.
 
 Een scheur ontstond onder het geluid van onweer. Niet veel later splitste de scheur in drie scheuren. Toen Claes bij Olombos was, brak de opening in tientallen brokstukken. Hij greep de zwijnenpoten, maar Olombos was te zwaar voor zijn zandhanden en bleef met gemak overeind. Zijn ogen sloten even, maar hij bleef wakker. 
 

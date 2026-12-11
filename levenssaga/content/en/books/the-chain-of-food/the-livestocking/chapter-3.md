@@ -16,7 +16,7 @@ As opposed to cats, dogs aren't very capable of always landing on their feet. He
 
 "Hess? Where did you suddenly come from?" Elize's hand was still on the door handle.
 
-Hess ran away and tried to see who stood on the roof. Him and Kuku only saw an unrecognizable shadow that fled the premises.
+Hess ran away and tried to see who stood on the roof. He and Kuku only saw an unrecognizable shadow that fled the premises.
 
 The watchdog bumped into Harry.
 
@@ -30,7 +30,7 @@ Kuku wanted to walk to Hess, but the animals held her close.
 
 First she'd felt safe. She could stay inside this invisible shed forever, right?
 
-But once the other animals left her and locked the door, it jut felt like anther barn. Another tiny cage, without sunlight, without fresh grass.
+But once the other animals left her and locked the door, it just felt like another barn. Another tiny cage, without sunlight, without fresh grass.
 
 At least Harry would not be able to touch her udders here. She saw how much it hurt when he milked mother with his large, clunky fingers.
 

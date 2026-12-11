@@ -16,7 +16,7 @@ This ingredient was also stashed somewhere else, and she started again.
 
 She pulled _everything_ from her cupboards.
 
-She squished several plant stalks and collected the juice that flowed out of them. Shortly after, she dipper her finger inside and smelled the liquid that stuck to it. _Yes,_ she thought. _This feels better._
+She squished several plant stalks and collected the juice that flowed out of them. Shortly after, she dipped her finger inside and smelled the liquid that stuck to it. _Yes,_ she thought. _This feels better._
 
 Her cauldron had already warmed up. Strings of hot water jumped over the metal edge and sizzled upon contact with her wooden floor. 
 

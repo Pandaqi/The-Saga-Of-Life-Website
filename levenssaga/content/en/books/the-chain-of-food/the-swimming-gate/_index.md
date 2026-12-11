@@ -5,6 +5,7 @@ date: 2023-04-02
 uniqueID: "the-swimming-gate"
 
 book: true
+reviewed: true
 timeperiod: 'The Black Hole'
 cycle: 'The Chain of Food'
 bundle: "planteaters-fleshfeasters"

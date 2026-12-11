@@ -14,7 +14,7 @@ He wanted to keep watching. Enjoy the fields and the unobstructed sunlight. Let 
 
 But time was running out.
 
-He stuck to the beaten track: dirt stomped flat by countless animal paws, which turned into a wide stone road near the big cities. If that happened, Himnib knew he had to take a _different_ direction, because the birds would probably have spread the news about him already. They though they'd solved the issue of the Spydoves---but no, they kept coming back.
+He stuck to the beaten track: dirt stomped flat by countless animal paws, which turned into a wide stone road near the big cities. If that happened, Himnib knew he had to take a _different_ direction, because the birds would probably have spread the news about him already. They thought they'd solved the issue of the Spydoves---but no, they kept coming back.
 
 Their luck had to run out at some point.
 

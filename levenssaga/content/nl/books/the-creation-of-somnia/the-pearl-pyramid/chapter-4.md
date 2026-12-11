@@ -9,7 +9,7 @@ Hij greep haar achterpoten vast, liet de fakkel vallen, en dook plat op de grond
 
 "Als ik niet kon ruiken waren we allang opgevreten. Ik heb die schaduwsluipers bijna nooit _gezien_."
 
-Samen tijgerden ze over de vloer, totdat aan het einde van de hal het steen veranderde. Ze richtten zich op en schudden het stof uit de vacht.
+Samen tijgerden ze over de vloer, totdat aan het einde van de hal de steen veranderde. Ze richtten zich op en schudden het stof uit de vacht.
 
 Gidi keek naar links en zag nu eindelijk wat het figuur boven de pijlen was. Een jakhals. *Een jakhals!* Erboven stond weer een tekst. Gidi kon deze keer, onbewust, de hiërogliefen meteen lezen. *Anubis verwelkomt u in de wereld der doden.*
 

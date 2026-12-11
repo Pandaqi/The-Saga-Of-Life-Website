@@ -2,7 +2,7 @@
 title: Personal Guard
 weight: 5
 ---
-The next time Enra searched Chonib's lonely light in the night, he wore a medaillon for saving Otto's life. And he received a slap in the face.
+The next time Enra searched Chonib's lonely light in the night, he wore a medallion for saving Otto's life. And he received a slap in the face.
 
 "What _in Somnia's name_ were you thinking?" yelled Chonib.
 

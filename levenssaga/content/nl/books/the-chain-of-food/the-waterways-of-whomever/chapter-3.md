@@ -7,7 +7,7 @@ Het dorpje Kleintocht lag er vredig bij in de nacht. Kaarsenlicht weerspiegelde 
 
 De perfecte omstandigheden voor een aanval.
 
-Kapitein Pi stond op de boeg van zijn gigantische schip _de Avonturengalei_. Op zijn schouder hupste Widagai, de papagaai die nu zijn boodschapper was. De meeste papagaaien werkten als boodschappers voor lieden op zee, hoewel andere vogels nu ook doorkregen hoeveel goud je kreeg per brief.
+Kapitein Pi stond op de boeg van zijn gigantische schip _de Avonturengalei_. Op zijn schouder hupste Widagai, de papegaai die nu zijn boodschapper was. De meeste papegaaien werkten als boodschappers voor lieden op zee, hoewel andere vogels nu ook doorkregen hoeveel goud je kreeg per brief.
 
 Enkele weken geleden kwam hij met de belangrijkste boodschap ooit: een verzoek, van de koning van Casbrita, om de vijand voorgoed uit te wissen.
 
@@ -45,7 +45,7 @@ Ze slopen over de houten pier, langs de uitkijktoren met vijf deuken, zo naar he
 
 Daar vonden ze een hond die de slaap uit zijn ogen wreef. Hij probeerde een kruiwagen vol materiaal te trekken aan een touw rond zijn middel.
 
-Hij staarde naar Pi, nu zowel gapend als kwispelend. "Zouden jullie even kunnen helpen? Kom, kom, als jij nu deze kant vastpakt, en je papagaai die ander, dan---"
+Hij staarde naar Pi, nu zowel gapend als kwispelend. "Zouden jullie even kunnen helpen? Kom, kom, als jij nu deze kant vastpakt, en je papegaai die ander, dan---"
 
 Pi twijfelde geen seconde. "Het is een valstrik!" schreeuwde hij. "Vuur alles af! Geef mij dekking!"
 
@@ -119,4 +119,4 @@ De vloek was helemaal _tot hier_ gekomen? Ze waren aan de andere kant van de wer
 
 Pi duwde iedereen aan de kant. "Niemand raakt Elar meer aan, of het water, tot we dit hebben uitgezocht."
 
-Widagai zag nog iets in het water. Een andere papagaai, groter en roder dan hij. Maar als deze een boodschap had gehad, was die nu verloren aan het water.
+Widagai zag nog iets in het water. Een andere papegaai, groter en roder dan hij. Maar als deze een boodschap had gehad, was die nu verloren aan het water.

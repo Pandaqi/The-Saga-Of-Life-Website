@@ -34,7 +34,7 @@ He ran over the cobblestones of Amor and told anyone where they could find refug
 
 Tresmo saw it all happen. Many Amor residents visited him in this time of need to pray or ask for guidance, as if they considered Tresmo an expert on all things fire. 
 
-When Empero was out of ideas, he retreated to his favorite tower. And he began to sing. He sung as loud and as well as he could. He sung all the songs he knew, all the beautiful and hopeful songs, to give every wolf, boar, bear, fox, or other animal in Amor the strength to fight the fire.
+When Empero was out of ideas, he retreated to his favorite tower. And he began to sing. He sang as loud and as well as he could. He sang all the songs he knew, all the beautiful and hopeful songs, to give every wolf, boar, bear, fox, or other animal in Amor the strength to fight the fire.
 
 The Great Fire raged for a full week. 
 
@@ -50,7 +50,7 @@ As Empero lounged on his new throne, he rapidly declared new laws.
 
 Nobody could protest that. Sensible changes. Changes he should've made _before_ a Great Fire destroyed three-quarters of his beloved city, and he knew it. Tresmo saw him shed a tear every single day that the fire raged.
 
-"And most of all," said Empero, "we shall rebuilt my palace, five times as large as before!"
+"And most of all," said Empero, "we shall rebuild my palace, five times as large as before!"
 
 Because of the fire, the area needed for this had become available. And that's when the tides of his popularity truly changed, as the first false rumors reached his ears.
 

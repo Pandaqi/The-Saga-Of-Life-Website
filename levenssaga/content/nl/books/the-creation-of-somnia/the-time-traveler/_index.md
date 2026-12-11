@@ -6,6 +6,7 @@ date: 2022-11-01
 uniqueID: "the-time-traveler"
 
 book: true
+reviewed: true
 timeperiod: 'Het Tweede Conflict'
 cycle: 'Het Ontstaan van Somnia'
 bundle: "dromenspelers-tijdverdelers"
@@ -25,7 +26,7 @@ readability:
     lines: 1905
     score: 5
 
-blurb: "Twee zusjes, met de kracht om door _tijd_ en _ruimte_ te reizen, komen terecht in een hevig gevecht. Ze proberen met hun gaves te voorkomen dat het gevecht ooit plaatsvindt, maar spelen met tijd heeft gevolgen ..."
+blurb: "Twee zusjes, met de kracht om door _tijd_ en _ruimte_ te reizen, komen terecht in een hevig gevecht. Ze proberen met hun gaven te voorkomen dat het gevecht ooit plaatsvindt, maar spelen met tijd heeft gevolgen ..."
 
 ---
 

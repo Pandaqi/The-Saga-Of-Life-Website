@@ -3,7 +3,7 @@ title: De dorre tuinen
 weight: 5
 ---
 
-De explosie kwam niet van de planeet zelf. En gelukkig was er ook geen tweede meteoriet, want Darus had de kracht niet meer om een gebergte te maken. De goden stapten over een tuin van zwarte bladeren, verkoold door het lava, rechtstreeks een storm in.
+De explosie kwam niet van de planeet zelf. En gelukkig was er ook geen tweede meteoriet, want Darus had de kracht niet meer om een gebergte te maken. De goden stapten over een tuin van zwarte bladeren, verkoold door de lava, rechtstreeks een storm in.
 
 Bladeren sloegen in hun ogen en oren. Takken krakten onder hun poten. Bella probeerde met haar staart alles af te wenden, totdat de bladeren steeds groter werden en uiteindelijk een hele boom op de dieren afkwam. De goden spatten schreeuwend uiteen. Ardex ving de boom in zijn tanden; de aanraking was genoeg om het gevaar direct te laten verbranden.
 

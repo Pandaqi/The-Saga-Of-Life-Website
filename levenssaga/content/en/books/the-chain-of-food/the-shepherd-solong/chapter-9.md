@@ -2,7 +2,7 @@
 title: The Result
 weight: 9
 ---
-As Behdo passed the gates, his eyes were fixed on the colorful and elegant mosaic below him. As if, if he just didn't look, all those other hundred Companions would no be there. Then he merely needed to cast his vote before the Wise Owl and then quickly run away.
+As Behdo passed the gates, his eyes were fixed on the colorful and elegant mosaic below him. As if, if he just didn't look, all those other hundred Companions would not be there. Then he merely needed to cast his vote before the Wise Owl and then quickly run away.
 
 But, well, where _was_ the Wise Owl? It felt even sillier to accidentally cast a vote before a tree or a rock.
 

@@ -6,6 +6,7 @@ date: 2023-06-04
 uniqueID: "the-livestocking"
 
 book: true
+reviewed: true
 timeperiod: 'De Breekbare Balans'
 cycle: 'De Keten van Voedsel'
 bundle: "rampstallen-ruimteknallen"

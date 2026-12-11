@@ -5,6 +5,7 @@ date: 2022-11-01
 uniqueID: "the-banished-siblings"
 
 book: true
+reviewed: true
 timeperiod: 'The Black Hole'
 cycle: 'The Creation of Somnia'
 bundle: "dreamdinos-animalgods"

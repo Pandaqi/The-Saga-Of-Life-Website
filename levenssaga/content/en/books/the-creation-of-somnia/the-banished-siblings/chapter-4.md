@@ -91,7 +91,7 @@ Cosmo squinted, as if looking straight into bright sunlight. "There's a well-kno
 
 "You know," Darus said with a laugh, "a few more lessons and you'll suddenly become the goddess of wisdom."
 
-Ardex lay in the distance. Bella stood next to him stroking his hair and softly speaking. Her other paw made made wild gestures.
+Ardex lay in the distance. Bella stood next to him stroking his hair and softly speaking. Her other paw made wild gestures.
 
 "What are they saying?"
 
@@ -139,6 +139,6 @@ Ardex' lava stream seeped further than he had intended. In the distance, it was 
 
 _I'm starting to feel like this planet isn't so friendly,_ Darus thought. _Even more unfriendly than Ardex._
 
-Fleeing the the explosion, a silhouette bounced into view. It was thin but _taller_ than all the other gods stacked on top of each other. Its shadow was therefore already long enough to tickle Darus' toes.
+Fleeing the explosion, a silhouette bounced into view. It was thin but _taller_ than all the other gods stacked on top of each other. Its shadow was therefore already long enough to tickle Darus' toes.
 
 "Oh no, not another meteor."

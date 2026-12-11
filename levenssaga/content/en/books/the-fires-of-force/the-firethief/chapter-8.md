@@ -40,7 +40,7 @@ She _ripped_ Wilplink out of the antlers of some hungry deer. Mmhmmhmm bit the c
 
 The Rescue Squad mostly rescued themselves. A handful of creatures had managed to keep Amor's food supply working, and they lacked the power to stop that. 
 
-Ruby grudgingly lead them all away, wondering whether to continue with the last step of their plan or return to their hideout. Those fires burning throughout the city would soon consume Dilova's restaurant, and all inside, anyway, she told herself guiltily.
+Ruby grudgingly led them all away, wondering whether to continue with the last step of their plan or return to their hideout. Those fires burning throughout the city would soon consume Dilova's restaurant, and all inside, anyway, she told herself guiltily.
 
 _As soon as aid reaches a critical mass, dear reader, it becomes a snow ball that rolls faster and faster, thickening and thickening, until nothing can stop it. Not even mad emperors, confused criminals, or power-hungry wolves. As long as enough beings fight to sustain life instead of break it down, the chances of them winning are so high that even Wilplink can't turn them around._
 

@@ -2,7 +2,7 @@
 title: The Grain Drain
 weight: 7
 ---
-Ollimo watched from the hill as multiple fires burned in Amor, and nobody made any effort to extinguish them. His father certainly didn't care. Their fragile warning network of racoons, wolves and optimism had long ago given up raising the fire alarm again.
+Ollimo watched from the hill as multiple fires burned in Amor, and nobody made any effort to extinguish them. His father certainly didn't care. Their fragile warning network of raccoons, wolves and optimism had long ago given up raising the fire alarm again.
 
 He had filled the water barrels, mostly out of habit, but he couldn't steer the truck _and_ refill alone. Not fast enough to stop what was happening now. Not if _he_ might be infected with the lose-all-hope-curse too, if he came too close to the criminals.
 

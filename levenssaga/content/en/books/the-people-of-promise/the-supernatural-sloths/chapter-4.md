@@ -32,7 +32,7 @@ Some of Mindy's machine beeped and blooped. Sotho recognized it as the confirmat
 
 Ismaraldah glanced at them, but her eyes didn't truly see.
 
-"The Flamefeaster burns _relationships_. Whoever is under its influence can only see, talk, or think about someone else for a short time. When that time runs out ... your friends and familiy _disappear_ completely from your brain, your eyes, your life."
+"The Flamefeaster burns _relationships_. Whoever is under its influence can only see, talk, or think about someone else for a short time. When that time runs out ... your friends and family _disappear_ completely from your brain, your eyes, your life."
 
 She climbed a tree with godly grace, to point at the sloths congregating in Treetower 22.
 

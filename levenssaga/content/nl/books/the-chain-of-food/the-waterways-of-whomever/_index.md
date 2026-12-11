@@ -6,6 +6,7 @@ date: 2023-05-18
 uniqueID: "the-waterways-of-whomever"
 
 book: true
+reviewed: true
 timeperiod: 'Het Zeevaarderschap'
 cycle: 'De Keten van Voedsel'
 bundle: "piraten-grasgranaten"

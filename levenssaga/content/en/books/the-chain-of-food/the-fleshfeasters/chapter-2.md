@@ -16,7 +16,7 @@ Years in which nothing happened. Nothing good, nothing bad. It was always step o
 
 After walking half a day he found a clearing with edible plants, but they were guarded. 
 
-_Not really, dear reader. Animals couldn't build fences yet and certainly no locks, but most planteaters didn't even realized other creatures existed. Forefrogs had always been more aggressive though: if they thought you were about to eat THEIR plants, they'd push you out of the way._
+_Not really, dear reader. Animals couldn't build fences yet and certainly no locks, but most planteaters didn't even realize other creatures existed. Forefrogs had always been more aggressive though: if they thought you were about to eat THEIR plants, they'd push you out of the way._
 
 Magim filled his longs, collected his courage, and stepped forward.
 
@@ -24,7 +24,7 @@ A lizard immediately pushed him away as he stumbled past him. He didn't hesitate
 
 "Go away!" a frog yelled. The lizard didn't understand. Why _did_ Magim understand? Bearded dragons had always been better at imitating or understanding other animals.
 
-The lizard turned around and nipped at even more leaves. He was quite a bit larger then Magim and the frogs. But he was also clumsy and walked past the plants several times before he finally grabbed one.
+The lizard turned around and nipped at even more leaves. He was quite a bit larger than Magim and the frogs. But he was also clumsy and walked past the plants several times before he finally grabbed one.
 
 The frogs pushed him around. A third frog tried to quickly pull all plants out of his reach.
 

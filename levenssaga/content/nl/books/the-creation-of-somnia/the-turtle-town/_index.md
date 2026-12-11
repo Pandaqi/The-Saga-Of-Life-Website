@@ -6,6 +6,7 @@ date: 2022-11-01
 uniqueID: "the-turtle-town"
 
 book: true
+reviewed: true
 timeperiod: 'Het Kompaanschap'
 cycle: 'Het Ontstaan van Somnia'
 bundle: "schildpadden-schaduwsluipers"

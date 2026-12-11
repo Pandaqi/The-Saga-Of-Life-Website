@@ -13,7 +13,7 @@ Epoh and Gossin walked past, this time carrying _three_ empty baskets.
 
 Epoh looked disgusted. Her friend's voice sounded different. "While _we_ work hard, she is _sleeping_ against another animal's tent."
 
-"Puh." Gossin maakte een gebaar met zijn vingers dat ze niet kende, maar het was vast niet aardig. "Maybe it's time somebody shows how useless her garden is."
+"Puh." Gossin made a gesture with his fingers that she didn't know, but it was surely not kind. "Maybe it's time somebody shows how useless her garden is."
 
 Everyone around them suddenly looked at the garden. As if they'd forgotten it existed or thought Quili had given up by now.
 

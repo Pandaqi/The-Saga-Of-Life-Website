@@ -24,7 +24,7 @@ Arren's heart grew to twice its size. He threw his arms around his broad-shoulde
 
 "I barely know what Delja is," he whispered. "But they're dangerous?"
 
-"They wanted to collect all Heavenmatter, because a prediction said they'd rule the galaxy if they did. They also thought their home base was in some faraway solar system. Thanks to the Heavenmatter, they cold travel through space far earlier than us."
+"They wanted to collect all Heavenmatter, because a prediction said they'd rule the galaxy if they did. They also thought their home base was in some faraway solar system. Thanks to the Heavenmatter, they could travel through space far earlier than us."
 
 Father nodded. "Your approach, however, needs some refinement. They're an important ally in this fight. We must not make an enemy out of them."
 
@@ -178,7 +178,7 @@ Jannih hesitantly raised her hand and lowered the volume on her radio.
 
 "The only reason we're still online, is because AR-BOT helped us find new fuel and food on that planet. It also led us away from Nibuwe. If we'd gone there, we'd have unleashed the Planeats on _all_ humans left."
 
-A distaster that still loomed, if they didn't put up a defense right now.
+A disaster that still loomed, if they didn't put up a defense right now.
 
 More people joined the discussion, but they yelled over each other. 
 

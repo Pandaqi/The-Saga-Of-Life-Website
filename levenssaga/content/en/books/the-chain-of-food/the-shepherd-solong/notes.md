@@ -60,7 +60,7 @@ Some notes about general naming:
 Some notes about characters (which I usually use as a very rough guide while writing)
 * **Himnib** (Bear Shepherd; old black bear): takes his job as shepherd and Companion very seriously, has a magical walking cane (and is working on magical boots). Talks little and is usually serious when he does. (Few jokes or wasted words.)
 * **Behdo** (Sheep): small and weak, certain he will be pushed out of the herd so leaves on his own.
-* **Behdiël** (Sheep): largest en healthiest sheep, so he is constantly used for everything (bear children, fur, protect others).
+* **Behdiël** (Sheep): largest and healthiest sheep, so he is constantly used for everything (bear children, fur, protect others).
 * **Barina** (Sheep): old, talks with a scruffy/croaky voice, bit of a gossip, is injured and dies.
 * **Solong** (Bear Shepherd): doesn't really want to be Companion, just wants to travel around and forget all those laws, but does eventually arrive to save the vote. A shimmering bear with golden fur, like a mix between a black bear and a red panda.
 * **Lazpard** (Snow Leopard; Companion): his Law Parchment and forgotten Companion Necklace make this story possible. Has a strong sense of "honor" or "duty", as seen when he refuses the attack Himnib and the Bandits more than necessary. But he's angry about the world being filled with houses and borders, and laws being applied to some and not to others, and tries to sneakily change that.

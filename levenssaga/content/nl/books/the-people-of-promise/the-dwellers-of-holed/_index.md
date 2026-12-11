@@ -5,6 +5,7 @@ date: 2024-11-26
 uniqueID: "the-dwellers-of-holed"
 
 book: true
+reviewed: true
 timeperiod: 'De Ruimtereis'
 cycle: 'De Beschavingen van Belofte'
 bundle: "vergeetverven-grotsterven"

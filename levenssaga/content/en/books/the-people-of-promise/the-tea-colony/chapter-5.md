@@ -96,7 +96,7 @@ As was their ritual before a big fight, they all sipped some hot tea. Ajay had r
 
 "Now!" Ajay whispered.
 
-The group erupted from the foliage and ran to the fort, still covered by darkness. The gate only held two guards, and one of them had falen asleep. Ajay shot them both down, with incredible precision, before they noticed anything.
+The group erupted from the foliage and ran to the fort, still covered by darkness. The gate only held two guards, and one of them had fallen asleep. Ajay shot them both down, with incredible precision, before they noticed anything.
 
 "I should have used my bow and arrow," Fuja hissed. "Now everyone heard the gunshot!"
 

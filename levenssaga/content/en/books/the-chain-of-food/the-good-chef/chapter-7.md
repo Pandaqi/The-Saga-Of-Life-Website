@@ -66,7 +66,7 @@ The bells kept ringing. With every jump towards the sound, it became more pierci
 
 She felt like she'd jumped and searched for an entire day now. And it felt as if the color blue did not appear at all in the whole of Traferia!
 
-What if that plant didn't even grow here? Wat if the recipe book would have told Chef that the darned thing only grew on Madaska, or the Nordic Ice Sheets? Then this was useless from the start.
+What if that plant didn't even grow here? What if the recipe book would have told Chef that the darned thing only grew on Madaska, or the Nordic Ice Sheets? Then this was useless from the start.
 
 And sure, it started raining. Oh well, rainforest, was to be expected.
 

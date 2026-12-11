@@ -6,6 +6,7 @@ date: 2023-05-24
 uniqueID: "the-suffocating-skybread"
 
 book: true
+reviewed: true
 timeperiod: 'Het Tweede Conflict'
 cycle: 'De Keten van Voedsel'
 bundle: "piraten-grasgranaten"

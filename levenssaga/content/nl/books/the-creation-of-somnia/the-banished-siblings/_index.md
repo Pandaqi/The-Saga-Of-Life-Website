@@ -6,6 +6,7 @@ date: 2022-11-01
 uniqueID: "the-banished-siblings"
 
 book: true
+reviewed: true
 timeperiod: 'Het Zwarte Gat'
 cycle: 'Het Ontstaan van Somnia'
 bundle: "droomdinos-knuffelgoden"

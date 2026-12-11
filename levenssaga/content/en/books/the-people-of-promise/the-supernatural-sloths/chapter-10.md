@@ -2,7 +2,7 @@
 title: Epilogue
 weight: 10
 ---
-Didrik and Ismaraldah ran around in a frenzy, then left immediately. The Goddess of Time had now spend _a lot of time_ with the Curse and feared she would forget Didrik any second. She mumbled about a plan, almost had an argument about how dreadful the plan was, then stopped herself because she didn't want her last moments with Didrik to be a fight.
+Didrik and Ismaraldah ran around in a frenzy, then left immediately. The Goddess of Time had now spent _a lot of time_ with the Curse and feared she would forget Didrik any second. She mumbled about a plan, almost had an argument about how dreadful the plan was, then stopped herself because she didn't want her last moments with Didrik to be a fight.
 
 Ismaraldah only had a short message for the sloths.
 
@@ -92,7 +92,7 @@ The sloths had removed their wishes. They now simply accepted the Curse was ther
 
 They'd have to discuss this. But Sotho felt certain that glassman would get permission.
 
-For when he looked a little longer, through the window, all he saw were _happily sleeping sloths_ all over Slumberland. Him and Lothan yawned too and knew a blissful, content nap was coming.
+For when he looked a little longer, through the window, all he saw were _happily sleeping sloths_ all over Slumberland. He and Lothan yawned too and knew a blissful, content nap was coming.
 
 Jacintah laughed at them. "It was one of the final wisdoms Ardex wrote down, before he ..."
 

@@ -96,7 +96,7 @@ Alixaders leger bestudeerde de hemel. Wat was dat?
 
 Ze stonden op de grens richting de eerste Tamli koning, hun paleis vaag zichtbaar aan de horizon. Gupra had ooit geprobeerd met een verrassingsaanval binnen te dringen en de koning te doden, nog voordat iemand een alarm kon laten afgaan. Gek genoeg ging het alarm toen al af op het moment dat hij een voet over de grens zette.
 
-_Gupra noemde het duistere magie, beste lezer. Maar het was simpelweg een group bewakers die toevallig de verkeerde route hadden gelopen die avond, en toen een scheur in de alarmbel die het willekeurig liet afgaan. Hij begon bijna te geloven in die geesten van Ashorra._
+_Gupra noemde het duistere magie, beste lezer. Maar het was simpelweg een groep bewakers die toevallig de verkeerde route hadden gelopen die avond, en toen een scheur in de alarmbel die het willekeurig liet afgaan. Hij begon bijna te geloven in die geesten van Ashorra._
 
 Alixader had een andere strategie. Zijn gigantische leger stampte over de grens en verwoestte alles in hun pad, waardoor niets anders overbleef dan een rechte weg naar het paleis.
 

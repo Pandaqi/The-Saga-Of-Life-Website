@@ -32,7 +32,7 @@ This is a rather incomplete and incorrect summary of the story surrounding Isis 
 
 * **Jaco** (jackal): outcast because of crimes. (His direct reason for banishment---supposedly abducting Anniwe---is not. But everything after that is true.) Though he wants to better his life, especially since he is indirectly guilty of wiping out the royal family.
 * **Gidi** (dune gazelle): the only surviving member of that royal family. Keeps mixing up the items in Jaco's bag. Not necessarily the smartest, but has a good heart and works well together. Often starts sentences with "oh".
-* **Halek** (desert fox; fennec; Shadowshifter): not necessarily a good or bad creature. Shadowshifters started because food was so hard to find in the Floria desert, but it slowly became a cruel group of monsters in which he was stuck. Secretly has a lot of appreciation/respect for Jaco. (The reason for fennics being banished to Floria is also mentioned---the supposed poisoning of someone important---and will be revealed in a later story.)
+* **Halek** (desert fox; fennec; Shadowshifter): not necessarily a good or bad creature. Shadowshifters started because food was so hard to find in the Floria desert, but it slowly became a cruel group of monsters in which he was stuck. Secretly has a lot of appreciation/respect for Jaco. (The reason for fennecs being banished to Floria is also mentioned---the supposed poisoning of someone important---and will be revealed in a later story.)
 
 ## Other
 In this first cycle of the Saga of Life, we mainly see animals that are herbivores, scavengers or omnivores. I didn't want to start with stories where characters literally devour each other. Those will surely come later, because the vast majority of nature consists of carnivores.

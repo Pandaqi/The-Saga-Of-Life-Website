@@ -23,7 +23,7 @@ Ardex looked ... exhausted?
 
 They all looked at each other. Farshar was the first to speak. "Thanks to Eeris' help only three people died last winter. We could've _all_ died from starvation. Why would you stop that, oh demigod?"
 
-Ardex smiled. "And the Jagu Tribe? Whom she helped by giving them a magical stone that keeps their food from spoling? Are you happy about that too?"
+Ardex smiled. "And the Jagu Tribe? Whom she helped by giving them a magical stone that keeps their food from spoiling? Are you happy about that too?"
 
 "Please," Helera begged, "tell us where Misha is. That's all we ask."
 

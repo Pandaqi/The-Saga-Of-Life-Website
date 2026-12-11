@@ -10,7 +10,7 @@ Well, no male Connido wanted to be close to that. _Nobody_ wanted to get close. 
 
 Or so she thought.
 
-As she fled a fish much larger then her, she swam deeper and deeper into the sea. To the bottom that lacked sunlight---except one growing dot of light. She was confused. Was she going the wrong way? Was a luminescent creature coming at her?
+As she fled a fish much larger than her, she swam deeper and deeper into the sea. To the bottom that lacked sunlight---except one growing dot of light. She was confused. Was she going the wrong way? Was a luminescent creature coming at her?
 
 Slowing down was impossible. She hadn't seen the beast that chased her, but it bit around itself ferociously and created streams of air bubbles complicating her escape. So she raced to the dot of light, hoping it was her salvation.
 

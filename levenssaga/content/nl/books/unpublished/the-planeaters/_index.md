@@ -7,6 +7,7 @@ url: "books/CYCLUSHIER/de-planeters"
 uniqueID: "the-planeaters"
 
 book: true
+reviewed: false
 timeperiod: 'De Ruimtereis'
 cycle: 'Het Ontstaan van Somnia'
 bundle: 'musketiers-planetiers'

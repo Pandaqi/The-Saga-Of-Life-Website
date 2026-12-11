@@ -67,7 +67,7 @@ Eeris plaatste haar weer op de grond, een teleurgestelde blik op haar gele gezic
 
 "Voor," zei Cosmo.
 
-"Tegen," zei Darus. "De inslag van zo'n asteroïde is verschrikkelijk. Het steen heeft eeuwen nodig om te herstellen!"
+"Tegen," zei Darus. "De inslag van zo'n asteroïde is verschrikkelijk. De steen heeft eeuwen nodig om te herstellen!"
 
 Iedereen keek naar Feria. Haar stem gaf de doorslag.
 

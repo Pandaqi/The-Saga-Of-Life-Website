@@ -73,9 +73,9 @@ Bitz haalde de klink uit de deur en perste de gasfles erin. Hij plakte alles nau
 
 De bever met het brilletje kon een paar seconden genieten van dit enorme compliment. Hij had ieders ongelijk bewezen. Binnenkort was hij de belangrijkste wetenschapper van zijn vaderland!
 
-Maar daarna sprong een raam aan diggelen en vlogen een pinguïn en een papagaai de ruimte in.
+Maar daarna sprong een raam aan diggelen en vlogen een pinguïn en een papegaai de ruimte in.
 
-De prijskat nam meteen zijn wapen in de bek: een geweer dat afschoot als je hard erop beet met sterke kaken. Hij schoot naar de papagaai. Die tolde in de lucht en prikte zijn snavel als een scherpe mespunt in zijn vacht. De commandant schreeuwde en sloeg zijn nagels uit.
+De prijskat nam meteen zijn wapen in de bek: een geweer dat afschoot als je hard erop beet met sterke kaken. Hij schoot naar de papegaai. Die tolde in de lucht en prikte zijn snavel als een scherpe mespunt in zijn vacht. De commandant schreeuwde en sloeg zijn nagels uit.
 
 Bitz liet de pinguïn op zich afkomen, maar opende op het laatste moment de deur. Pin rolde bij Dannis naar binnen. 
 
@@ -87,7 +87,7 @@ Dannis ging er misschien van uit dat Bitz het gas niet durfde loslaten zolang di
 
 Dannis had zijn wrede hart opnieuw onderschat.
 
-Terwijl Pin opkrabbelde en reikte naar Dannis' poot, sloeg Bitz de dop van de fles. De commandant had de papagaai tegen de muur gedrukt en opende zijn bek om hem op te vreten. 
+Terwijl Pin opkrabbelde en reikte naar Dannis' poot, sloeg Bitz de dop van de fles. De commandant had de papegaai tegen de muur gedrukt en opende zijn bek om hem op te vreten. 
 
 Het gas verspreidde razendsnel door de kamer. Het was grotendeels onzichtbaar, hoewel het soms groen of geel leek. Het rook vaag naar mosterd.
 
@@ -95,7 +95,7 @@ Bitz trok de commandant mee en rende de kamer uit.
 
 De gaswalmen sloegen Pin in het gezicht. Hij kreunde en kokhalsde, terwijl zijn vinnen houvast zochten bij zijn val naar de grond.
 
-Dannis nam een grote hap adem, sloot zijn mond, en dook door het gas. Zijn voorpoten landden rondom Pin. Door achteruit te trappen schoof hij de pinguïn de kamer uit, weg van het gas. De papagaai hielp het laatste stukje door met zijn klauwen Pin naar buiten te dragen.
+Dannis nam een grote hap adem, sloot zijn mond, en dook door het gas. Zijn voorpoten landden rondom Pin. Door achteruit te trappen schoof hij de pinguïn de kamer uit, weg van het gas. De papegaai hielp het laatste stukje door met zijn klauwen Pin naar buiten te dragen.
 
 Daar vielen ze op de modderige grond vol scherpe stenen, terwijl rook opsteeg uit de kamer alsof iemand iets had laten aanbranden. 
 

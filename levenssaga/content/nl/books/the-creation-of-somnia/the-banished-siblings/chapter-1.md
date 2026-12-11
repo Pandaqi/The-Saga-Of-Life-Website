@@ -101,7 +101,7 @@ Ardex haakte zijn slagtand om Darus' poot. Een steen uit de ruimte sloeg in op z
 
 De zon veranderde weer plotseling van kant en ging nu definitief onder.
 
-De gaten in de grond waren nauwelijks te onderscheiden van het steen. Darus zuchtte. Zijn voorpoot maakte een sierlijke boog en trok daarmee stenen omhoog---zodat hij er comfortabel tegenaan kon liggen. Hij wankelde op zijn poten en keek vermoeid uit de ogen.
+De gaten in de grond waren nauwelijks te onderscheiden van de steen. Darus zuchtte. Zijn voorpoot maakte een sierlijke boog en trok daarmee stenen omhoog---zodat hij er comfortabel tegenaan kon liggen. Hij wankelde op zijn poten en keek vermoeid uit de ogen.
 
 "Zou je wat licht bij willen schijnen?"
 
@@ -127,6 +127,6 @@ Hij had zijn ogen nog niet gesloten of Ardex trok hem omhoog.
 
 Stofjes dwarrelden door Ardex' zicht. Hij keek omlaag. Zijn voorpoten veranderden langzaam in kleine rode snippers die als sterren om hem heen draaiden. _Dit hoort niet,_ dacht hij rustig, tot hij zich niet meer kon inhouden. _Ik ga dood. Ik ga dood. Ik moet de rest vinden, snel, snel, snel._
 
-Met elke voetstap schoot lava als een fontein omhoog. Urenlang rende hij onvermoeibaar door en al die tijd zag hij niks. Helemaal niks. Geen heuvel, geen rivier, geen plant, geen insecten. Het schemerde alweer toen hij iets in de verte zag: een ronde bolling in het steen.
+Met elke voetstap schoot lava als een fontein omhoog. Urenlang rende hij onvermoeibaar door en al die tijd zag hij niks. Helemaal niks. Geen heuvel, geen rivier, geen plant, geen insecten. Het schemerde alweer toen hij iets in de verte zag: een ronde bolling in de steen.
 
 Hij was bang dat hij per ongeluk in een cirkel had gelopen en terug was bij zijn broer---totdat de bolling groeide tot iets op twee poten.

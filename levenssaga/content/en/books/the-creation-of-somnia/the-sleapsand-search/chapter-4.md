@@ -89,7 +89,7 @@ When she jumped closer, the ground cracked.
 
 Meogg jumped onto the rock and examined it upside down. Now she recognized the scratches as marks from a bird's claw.
 
-Claes carefully lifted her off of it. "Cosmo had to flee from his ... pursuers. He must've went deeper and deeper into the island, activating any security he could find along the way."
+Claes carefully lifted her off of it. "Cosmo had to flee from his ... pursuers. He must've gone deeper and deeper into the island, activating any security he could find along the way."
 
 "That rock is hollow on the inside and there are planks under this mud," said Meogg quickly. She felt the Sigri taking effect, sending a burst of energy through her muscles.
 

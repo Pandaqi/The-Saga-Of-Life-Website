@@ -6,6 +6,7 @@ date: 2023-06-09
 uniqueID: "the-planeats"
 
 book: true
+reviewed: true
 timeperiod: 'De Ruimtereis'
 cycle: 'De Keten van Voedsel'
 bundle: "rampstallen-ruimteknallen"

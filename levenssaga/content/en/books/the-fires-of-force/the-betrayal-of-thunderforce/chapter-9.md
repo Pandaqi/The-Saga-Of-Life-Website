@@ -36,7 +36,7 @@ _Indeed, dear reader, even as Empero unleashed terror on his own folk, his mind 
 
 Empero noticed that his Living Torches burned in different colors. They were orange and red---mostly, magical beings could burn in different colors. But thunder was bright yellow, as was the sun.
 
-But ... different things burned at different temperatures. The heat seemed to determine the color and intensity of the light. As Empero unleashed terror on his own folk, his curious mind made a connection. _All_ things have a temperature. So, logically, shouldn't _all_ things always be emitting light? It's just that much of the light is in a color that they eyes of wolves and foxes can't _see_.
+But ... different things burned at different temperatures. The heat seemed to determine the color and intensity of the light. As Empero unleashed terror on his own folk, his curious mind made a connection. _All_ things have a temperature. So, logically, shouldn't _all_ things always be emitting light? It's just that much of the light is in a color that the eyes of wolves and foxes can't _see_.
 
 "Eureka!" he yelled. "Call Sinnika here. Tell my teacher to come---I have new knowledge for him!"
 

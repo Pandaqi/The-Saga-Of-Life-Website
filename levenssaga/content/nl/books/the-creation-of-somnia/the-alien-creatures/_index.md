@@ -6,6 +6,7 @@ date: 2022-11-01
 uniqueID: "the-alien-creatures"
 
 book: true
+reviewed: true
 timeperiod: "De Ruimtereis"
 cycle: "Het Ontstaan van Somnia"
 bundle: "raketten-ruimtewezens"

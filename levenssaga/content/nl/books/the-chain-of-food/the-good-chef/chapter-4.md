@@ -7,7 +7,7 @@ Chef had Amor altijd druk en overweldigend gevonden, want haar neus moest ineens
 
 Maar ze hield ervan.
 
-Steeds opnieuw wilde ze uit haar kar stappen om een praatje te maken met iemand die iets lekkers bakte. Hun recepten leren. Even bijkletsen met die papagaai die ze een keer had geholpen om nootjes te roosteren. 
+Steeds opnieuw wilde ze uit haar kar stappen om een praatje te maken met iemand die iets lekkers bakte. Hun recepten leren. Even bijkletsen met die papegaai die ze een keer had geholpen om nootjes te roosteren. 
 
 Maar ze wilde Minneka niet nog bozer maken. En nu ze wist dat het om de Leeuwenkoning ging, wist ze ook dat ze véél te weinig tijd hadden om helemaal onderin Traferia te komen.
 

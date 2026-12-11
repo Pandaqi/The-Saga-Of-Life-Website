@@ -85,6 +85,6 @@ Bella rolde door en bereikte Gulvi als eerst. Ze wilde hem optillen, maar zijn h
 
 Bella keek omhoog. Waar ze eerst alle sterren kon zien, was de lucht nu wazig. Het vulde zich met water in gasvorm. Eén grote grijze wolk hing als schild om hen heen.
 
-Het lava kroop hun kant op, als een vurig monster dat niets liever deed dan dolfijnen vreten. _Water en vuur,_ dacht ze, _dat kan nooit een goede combinatie zijn._
+De lava kroop hun kant op, als een vurig monster dat niets liever deed dan dolfijnen vreten. _Water en vuur,_ dacht ze, _dat kan nooit een goede combinatie zijn._
 
 "... omhoog ..." Het was Gulvi's laatste woord. Zijn ogen vielen dicht en hij stopte met bewegen.

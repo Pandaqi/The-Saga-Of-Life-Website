@@ -23,7 +23,7 @@ Pin ijsbeerde zenuwachtig over het dek. "Je denkt ook nooit als een soldaat, mak
 
 Dannis schudde zijn hoofd. "Ik heb nog nooit iemand zo boos gezien over het feit dat we _succes na succes boeken_."
 
-Om Dannis' punt te onderstrepen, kwam hun papagaai eindelijk terug. "Goed nieuws! De Apenheer benoemt je officieel tot Eerste Eilandzoeker!"
+Om Dannis' punt te onderstrepen, kwam hun papegaai eindelijk terug. "Goed nieuws! De Apenheer benoemt je officieel tot Eerste Eilandzoeker!"
 
 Dannis deed een vreugdesprongetje, waardoor hij het stuur losliet en het schip plotseling opzij draaide. Hij herstelde zich snel, nog altijd met een glimlach van oor tot oor. "Dat betekent dat ik dingen mag vragen, toch?"
 
@@ -39,11 +39,11 @@ Dannis deed een vreugdesprongetje, waardoor hij het stuur losliet en het schip p
 
 "Dat, eh, ja, dat ook."
 
-De papagaai zuchtte diep. Hij leek vijftig jaar ouder te zijn geworden sinds hij meeging met deze missie. "Moet ik weer hélemaal terugvliegen. En al die tijd de boodschap juist onthouden! Hè, je moet mij niet raar aankijken als hij dadelijk _vijfhonderd_ soldaten stuurt ofzo. En dan moet ik jullie weer opzoeken god weet waar. En dan---"
+De papegaai zuchtte diep. Hij leek vijftig jaar ouder te zijn geworden sinds hij meeging met deze missie. "Moet ik weer hélemaal terugvliegen. En al die tijd de boodschap juist onthouden! Hè, je moet mij niet raar aankijken als hij dadelijk _vijfhonderd_ soldaten stuurt ofzo. En dan moet ik jullie weer opzoeken god weet waar. En dan---"
 
 "We kunnen aan land gaan en proberen zo'n Telefoon te gebruiken," zei Dannis.
 
-Pin pakte snel de papagaai en gooide hem de lucht in, zodat hij wel moest vliegen. "We gaan _niet_ aan land in Duivenland! We wachten, hier, op zee."
+Pin pakte snel de papegaai en gooide hem de lucht in, zodat hij wel moest vliegen. "We gaan _niet_ aan land in Duivenland! We wachten, hier, op zee."
 
 ___
 
@@ -51,7 +51,7 @@ Wachten was verschrikkelijk. Pin had na een week spijt van keuze. Nog liever aan
 
 Dannis dacht er hetzelfde over. Terwijl Pin over de rand hing, op zoek naar vissen in het water, trok Dannis met zijn mond zeewier omhoog. Beide waren niet zo succesvol.
 
-Toen de papagaai eindelijk terugkwam, had hij _vijfhonderd_ soldaten meegenomen. 
+Toen de papegaai eindelijk terugkwam, had hij _vijfhonderd_ soldaten meegenomen. 
 
 Ze waren verspreid over meerdere schepen. Pin knikte en bromde instemmend. "Ze hebben allemaal moderne wapens. Die apen daar hebben dat nieuwe geweer waarover ik vertelde, weet je nog makker? Oh! Oh! Die vossen hebben zo'n net dat ze aan hun staart kunnen doen, waarmee ze kogels kunnen _slingeren_. De Apenheer heeft ons goede soldaten gestuurd."
 
@@ -59,7 +59,7 @@ Ze waren verspreid over meerdere schepen. Pin knikte en bromde instemmend. "Ze h
 
 "Waarvoor hebben jullie _zoveel_ soldaten nodig?" vroeg een geïrriteerde aap. 
 
-Pas toen de papagaai op Dannis' schouder landde, herinnerde de aap dat hij nu sprak met de Eerste Eilandzoeker. "Ik bedoel, met alle respect, u heeft nu al vele levens gered met de eilandvondsten. Maar de Apenheer zei dat de laatste tien eilanden compleet _verlaten_ waren. Dus wat is het plan?"
+Pas toen de papegaai op Dannis' schouder landde, herinnerde de aap dat hij nu sprak met de Eerste Eilandzoeker. "Ik bedoel, met alle respect, u heeft nu al vele levens gered met de eilandvondsten. Maar de Apenheer zei dat de laatste tien eilanden compleet _verlaten_ waren. Dus wat is het plan?"
 
 "Als ik gelijk heb, zijn er onlangs een paar grote eilanden ontstaan vlakbij de kust."
 

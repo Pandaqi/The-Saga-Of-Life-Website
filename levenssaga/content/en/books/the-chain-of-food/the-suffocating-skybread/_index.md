@@ -5,6 +5,7 @@ date: 2023-05-24
 uniqueID: "the-suffocating-skybread"
 
 book: true
+reviewed: true
 timeperiod: 'The Second Conflict'
 cycle: 'The Chain of Food'
 bundle: "polishedpirates-fertilefires"

@@ -13,7 +13,7 @@ Research shows that people during this period probably had _more_ free time than
 
 Then why did we switch to agriculture about 10,000 years ago? Because it had a few major advantages.
 
-* You control your food source. (You don't depend on weather, coincedence, competition, etcetera.)
+* You control your food source. (You don't depend on weather, coincidence, competition, etcetera.)
 * You can create a _surplus_ of food. This means people are free to do _other_ jobs besides gathering food! For the first time, specialization or jobs appeared.
 * It can be used almost everywhere, if you have the space and prepare the earth.
 
@@ -36,9 +36,9 @@ The specific plant they domesticated depended on their environment.
 
 * South Asia: rice
 * Mexio: mais
-* South Amerika (Andes): potatoes
+* South America (Andes): potatoes
 * Mesopotamia (Middle East): Grain
-* West Afrika: Yam
+* West Africa: Yam
 
 This story tries to show a few of the different theories and how it evolved in different places. Later stories, though, will also _show_ this (as we visit different continents and folks).
 
@@ -71,7 +71,7 @@ But hey, more on that in the upcoming stories :)
 ## Characters
 
 * **Quili**: active and always seeing opportunities, which does make here a naive loudmouth with anger attacks. (She would really like to "bite in the tail" of a lot of animals.) Doubts the king and his usefulness.
-* **Epoh**: silent, shy, unsure, responds to everyting with "what do I know, what do I know". Lets herself be commanded by others. Wants to "be normal" and not draw attention, which is why she heavily dislikes Quili's idea about the garden.
+* **Epoh**: silent, shy, unsure, responds to everything with "what do I know, what do I know". Lets herself be commanded by others. Wants to "be normal" and not draw attention, which is why she heavily dislikes Quili's idea about the garden.
 * **Didrik**: our favorite time-traveling sun badger, who sometimes says things from a different time period or place. Talks and acts loosely. If needed, he's always strong, fast, and helpful.
 * **Tibbowe**: a good king, full of love for his wife and loyalty to the gods. We don't really get to know him in this story, but we will in later stories.
 * **Gossin**: thinks the Gosti are amazing and everyone else stupid. Lies about being scared of blood, for he's actually a spy of the enemy. Gosti are the only animal species who are **split**: half are behind the gods, the other half against them.

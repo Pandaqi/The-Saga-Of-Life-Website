@@ -70,7 +70,7 @@ Pi drew a second sword from an unknown origin.
 
 Arap went silent. He lowered the sword, but never fully put it away.
 
-"A compromise. Once we reach Lovelily, let us plunder. But everything we take, captain, we give to you. So that you can continue being being a foolish charity rescue boat. For believe me, Pi, as your best friend: once we're home, the king will take _everything_ we've done away from us."
+"A compromise. Once we reach Lovelily, let us plunder. But everything we take, captain, we give to you. So that you can continue being a foolish charity rescue boat. For believe me, Pi, as your best friend: once we're home, the king will take _everything_ we've done away from us."
 
 _We have no food, no weapons, nothing,_ Pi had to agree with him. Part of the crew was severely wounded, but they had no medicine. He'd worked all his life to reach this position. Highest-ranking captain. Considered a hero, once he got home.
 
@@ -108,7 +108,7 @@ _What is this?_ Pi thought. It felt uncomfortable. Goosebumps traveled the skin 
 
 _How ... how does this work? This is no attack. This is no fight. These creatures have no idea that an army walks with them. These creatures ..._
 
-All around him, animals chatted, went on their daily business, or let their children play amongst the flowers. This was no trap too. This was a village that did nothing wrong, but just happened to be in the hands of the enemy. Barely so, the way it was located at what felt like a cliff at the end of the world.
+All around him, animals chatted, went on their daily business, or let their children play amongst the flowers. This was no trap either. This was a village that did nothing wrong, but just happened to be in the hands of the enemy. Barely so, the way it was located at what felt like a cliff at the end of the world.
 
 A village that regularly hosted buccaneers, precisely _because_ there was no strict policing. A village that also hosted slave traders, for they could do as they liked here.
 
@@ -200,4 +200,4 @@ The Council was the only location on the king's list with which he fully agreed.
 
 As the owner pushed his fishing boat off the shore, still surprised, Pi made this decision.
 
-He'd conquer the Council, return home, _demand_ his reward, and live the rest of his live in comfort on some remote island where nothing happened. Wife, children, a bit of land, and _nothing_ to do with fighting, war or deadly danger.
+He'd conquer the Council, return home, _demand_ his reward, and live the rest of his life in comfort on some remote island where nothing happened. Wife, children, a bit of land, and _nothing_ to do with fighting, war or deadly danger.

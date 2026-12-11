@@ -65,7 +65,7 @@ Pardon? Hij had een dief tegengehouden! Hij had een veel effectievere manier om 
 
 Maar ze mocht niks meer zeggen tegen Larsh. Ze liep door en herinnerde haarzelf aan alles dat ze zou missen als ze werd weggestuurd. Langs de straten stonden bankjes van klei om uit te rusten. Naast elke bank waren gaten gegraven. Soms plaatsten ze een vaas erin die als prullenbak werkte, soms plaatsten ze een boom, soms een waterput. De stad had bijna duizend waterputten en ze waren allemaal aangelegd door die eerste architecten, alsof ze de toekomst perfect hadden voorspeld.
 
-Die gasten waren sowieso geobsedeerd met water. Alle huizen hadden een afvoer voor smerig water. Die kwamen uit op een een tunnel die onder de stad door liep, richting een vertakking van de Indus. Ergens lag een berg smerigheid---maar het was nooit in hun mooie stadje.
+Die gasten waren sowieso geobsedeerd met water. Alle huizen hadden een afvoer voor smerig water. Die kwamen uit op een tunnel die onder de stad door liep, richting een vertakking van de Indus. Ergens lag een berg smerigheid---maar het was nooit in hun mooie stadje.
 
 Maar het grootste bewijs was natuurlijk het Grote Badhuis.
 

@@ -8,6 +8,7 @@ date: 2023-04-18
 uniqueID: "the-fleshfeasters"
 
 book: true
+reviewed: true
 timeperiod: 'De Eerste Stappen'
 cycle: 'De Keten van Voedsel'
 bundle: "planteneters-vleesvreters"

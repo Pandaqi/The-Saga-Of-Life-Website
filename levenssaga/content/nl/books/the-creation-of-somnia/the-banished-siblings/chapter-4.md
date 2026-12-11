@@ -5,7 +5,7 @@ weight: 4
 
 De meteoor brandde in hun rug. Hij kroop dichterbij en kon nu elke seconde de planeet ontmoeten in een gewelddadige botsing. Darus sloeg zijn staart hard tegen de grond. "Kom op!"
 
-Hij sloeg nog een keer. Het steen achter hem krulde omhoog. Het katapulteerde Ardex, die ternauwernood op zijn poten landde en ineens vóór Darus rende. Hij mepte nog een keer zijn staart en het steen rees zó hoog dat hij de top niet meer kon zien.
+Hij sloeg nog een keer. De steen achter hem krulde omhoog. Het katapulteerde Ardex, die ternauwernood op zijn poten landde en ineens vóór Darus rende. Hij mepte nog een keer zijn staart en de steen rees zó hoog dat hij de top niet meer kon zien.
 
 Zijn staart bleef op en neer gaan. Met elke klap scheurde een nieuwe berg door de grond naar boven, als een zwaard door een vel papier.
 
@@ -89,7 +89,7 @@ Nu pas realiseerde hij dat dit niet slecht was, maar juist heel goed.
 
 "Dat er waterstof in zit. Maar ... we hebben de zuurstof nodig."
 
-"Als we genoeg stenen in de lava gooien, moet het waterstof smelten met het zuurstof tot _water_. Dat is _lichter_. Dat komt omhoog en dan maken we een atmosfeer!"
+"Als we genoeg stenen in de lava gooien, moet de waterstof smelten met de zuurstof tot _water_. Dat is _lichter_. Dat komt omhoog en dan maken we een atmosfeer!"
 
 "Geweldig! Goed plan! Doe het!" riep Ardex alsof hij coach was van een sportteam.
 

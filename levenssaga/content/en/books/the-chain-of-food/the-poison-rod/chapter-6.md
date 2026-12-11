@@ -58,7 +58,7 @@ He found his pair of eyes. They blinked and came down. The Gosti had grown large
 
 "Yes."
 
-"They moved closer and closer tot he gods, near the Throne. We haven't seen them in a while." The Gosti leaned forward and whispered. "But that path is _littered_ with crocodiles, I tell you!"
+"They moved closer and closer to the gods, near the Throne. We haven't seen them in a while." The Gosti leaned forward and whispered. "But that path is _littered_ with crocodiles, I tell you!"
 
 The gray Gosti yelled: "Now you say _crocodile_ again!"
 
@@ -76,7 +76,7 @@ _Crocodile?_
 
 _Crocodile!?_
 
-False alarms. All of them. Yet the alarm kept rining. And when that happened, you stopped noticing when the alarm was right for once.
+False alarms. All of them. Yet the alarm kept ringing. And when that happened, you stopped noticing when the alarm was right for once.
 
 A bright green blur exploded from the Longneck and landed on top of him. He immediately knew he was defeated. His body froze from the cold and the fear, while his attackers was much bigger and stronger. _We'll never get back our poison,_ he thought sadly, _for not a single on of us will EVER defeat a crocodile. And they know, which is why they play along with the prophecy: easy meat._
 

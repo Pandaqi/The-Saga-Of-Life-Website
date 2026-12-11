@@ -103,6 +103,6 @@ Stapvoets bewogen ze naar het donkere einde. "Wat is de hal van de waarheid?"
 
 "En wij gaan daar nu doorheen?" Ze slikte en keek hem indringend aan. Hij haalde zijn schouders op en liep met straffe pas verder. "Het is maar een legende, joh, en wij zijn geen dode zielen. Daarnaast ga ik ervanuit dat jouw ziel licht is."
 
-Ze moest rennen om hem bij te blijven. "Ik weet niet of ik dat allemaal over heb voor een stukje tekst. Zelfs al vinden we mischien Isis." 
+Ze moest rennen om hem bij te blijven. "Ik weet niet of ik dat allemaal over heb voor een stukje tekst. Zelfs al vinden we misschien Isis." 
 
 Jaco schreeuwde in paniek. "Pas op!" 

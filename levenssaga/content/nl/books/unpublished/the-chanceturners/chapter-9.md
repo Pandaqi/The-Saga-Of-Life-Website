@@ -146,7 +146,7 @@ Door de verscheurde gordijnen sprongen twee kleine figuren de kamer in,
 gevolgd door een gigantische wolf.
 
 "Welke idioot gooide net een zwaard naar buiten? Ik was bijna mijn hoofd
-kwijt!" Zeze trok enkele bladeren uit haar mondhoeken, terwijl Oudehink een stuk gordijn van zich afgooide. Ze namen plaats ahter de koning.
+kwijt!" Zeze trok enkele bladeren uit haar mondhoeken, terwijl Oudehink een stuk gordijn van zich afgooide. Ze namen plaats achter de koning.
 
 Roge's intrede niet veel later deed de hele kamer schudden. "We komen u helpen, geachte koning."
 

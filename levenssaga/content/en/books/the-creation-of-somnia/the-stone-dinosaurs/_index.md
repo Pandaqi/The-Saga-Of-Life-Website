@@ -5,6 +5,7 @@ date: 2022-11-01
 uniqueID: "the-stone-dinosaurs"
 
 book: true
+reviewed: true
 timeperiod: "The First Steps"
 cycle: "The Creation of Somnia"
 bundle: "dreamdinos-animalgods"
@@ -25,7 +26,7 @@ readability:
     lines: 1245
     score: 6
 
-blurb: "Dinosaurs control the world. Huge, strong, fast, unbeatable. So when Donte warns them for an asteroid that will hit Somnia soon and destroy even the mighty dinosaurs, nobody listens to him ... "
+blurb: "Dinosaurs control the world. Huge, strong, fast, unbeatable. So when Donte warns them of an asteroid that will hit Somnia soon and destroy even the mighty dinosaurs, nobody listens to him ... "
 
 ---
 

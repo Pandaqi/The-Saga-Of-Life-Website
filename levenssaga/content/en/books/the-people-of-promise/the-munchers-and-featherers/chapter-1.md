@@ -151,7 +151,7 @@ Misha quickly grabbed her basket, which lay broken on the ground, and threw some
 
 "Look at Kesho," Misha whined at full volume. "Laying in the mud, helpless, fear in his eyes. If anybody should be allowed to hunt with you, it should be---"
 
-Her eyes followed a black spot zooming through the sky, accompanied by a buzzing sound as if a storm was coming. Before the could react, a sharp _arrow_ pierced through Misha's basket. Two more landed before Kesho's feet.
+Her eyes followed a black spot zooming through the sky, accompanied by a buzzing sound as if a storm was coming. Before they could react, a sharp _arrow_ pierced through Misha's basket. Two more landed before Kesho's feet.
 
 He shook his head. They should've grabbed the mammoth and returned to camp! But no, curiosity killed the Gosti again.
 

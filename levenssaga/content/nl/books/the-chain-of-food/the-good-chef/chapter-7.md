@@ -91,7 +91,7 @@ In het voorbijgaan verzamelde Chef alle lianen die ze tegenkwam. De ruwe planten
 
 "Wiehaaaaa," schreeuwde Chef. Ze sprong van de laatste boom met tientallen lianen in haar klauwen. 
 
-De voorwielen van de kar hingen al boven de afgrond. Minneka probeerde door het vensterbank te klimmen. Zelfs als ze vrij kwam, waren alle ingrediënten in die kar verloren. 
+De voorwielen van de kar hingen al boven de afgrond. Minneka probeerde door de vensterbank te klimmen. Zelfs als ze vrij kwam, waren alle ingrediënten in die kar verloren. 
 
 Chef kon het niet laten gebeuren.
 
@@ -135,7 +135,7 @@ Toen de bloemen de Saurzee raakten, explodeerden ze tot een pilaar van water en 
 
 Daarna werden ze uitgespuugd en vlogen, met kar en al, terug de hoogte in.
 
-Chef klapte terug op het steen, een paar meter van de rand. Een kletsnatte Minneka plofte naast haar. 
+Chef klapte terug op de steen, een paar meter van de rand. Een kletsnatte Minneka plofte naast haar. 
 
 "Je bent echt gestoord." Ze spuugde een waterval uit haar mond. "Je zou kunnen zeggen ... dat je een Zeezot bent."
 

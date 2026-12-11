@@ -84,7 +84,7 @@ Socipi liet teleurgesteld zijn hoofd hangen. Met een druk op de knop opende Solo
 
 "Ik vergeet nooit iets."
 
-"Jawel. Als je zijn bevel opvolgt, en alles geheim houdt, dan negeer je het bevel van je ouders. Je ouders willen dat je eerlijk bent. Dat je alles alles vertelt, en op tijd thuis bent. Waarom vind jij een schildpad die je net hebt ontmoet belangrijker dan je ouders?"
+"Jawel. Als je zijn bevel opvolgt, en alles geheim houdt, dan negeer je het bevel van je ouders. Je ouders willen dat je eerlijk bent. Dat je alles vertelt, en op tijd thuis bent. Waarom vind jij een schildpad die je net hebt ontmoet belangrijker dan je ouders?"
 
 Slupper probeerde de heuvels te tellen, maar het was te donker. "Hij is een kompaan! Hij heeft vrede gesticht, meegevochten, jarenlang onderzoek gedaan. Mijn ouders zeggen dat ik naar school moet _gewoon omdat het moet_."
 

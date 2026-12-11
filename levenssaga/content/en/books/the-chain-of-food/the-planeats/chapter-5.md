@@ -22,7 +22,7 @@ They bound its entrance to their own exit. This created a narrow bridge between 
 
 He ran forward to stop his father. The doors had already opened and Kirren stepped away, gun raised. 
 
-Arren couldn't reach him. He was smart enough not to yell and give their presence away now. Him and Jannih followed the soldiers at a distance.
+Arren couldn't reach him. He was smart enough not to yell and give their presence away now. He and Jannih followed the soldiers at a distance.
 
 The spaceship interior looked remarkably like theirs. It was slightly bigger, the corridors wider, and the electronics more elegantly hidden behind walls and switches. Here, too, emergency lights were on. Unless the creatures on this rocket had far better eyes than humans and this was their normal brightness.
 
@@ -76,7 +76,7 @@ The space was filled with an assortment of plants. A colorful and natural image 
 
 The sound they'd heard before, the soft humming, came from the _plants_. Then it must be the Singing Flowers, right? That was Eeris' Heavenmatter.
 
-"That head wound needs proper care," whispered AR-BOT. "Heavy blood loss. The hearbeat of the girl has been dropping steadily."
+"That head wound needs proper care," whispered AR-BOT. "Heavy blood loss. The heartbeat of the girl has been dropping steadily."
 
 Arren walked at the girl, but father stopped him. "Find the control room. First get the ship under control."
 

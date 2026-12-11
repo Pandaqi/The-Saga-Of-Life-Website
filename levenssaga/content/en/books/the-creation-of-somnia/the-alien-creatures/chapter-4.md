@@ -63,7 +63,7 @@ Everyone dove down to further dig out the tree. The hard rock made this difficul
 
 But that was enough.
 
-They looked at a drawing they didn't understand. Maybe a rabbit, but not really either. A small animal with human hands. It _did_ had the same style and design as the drawings on their own human spaceship. 
+They looked at a drawing they didn't understand. Maybe a rabbit, but not really either. A small animal with human hands. It _did_ have the same style and design as the drawings on their own human spaceship. 
 
 It wasn't a tree; it was a crashed rocket, with the pointy end down.
 

@@ -5,6 +5,7 @@ date: 2024-06-12
 uniqueID: "the-run-of-bar-bar"
 
 book: true
+reviewed: true
 timeperiod: 'Het Kompaanschap'
 cycle: 'De Beschavingen van Belofte'
 bundle: "barbaren-hekshaarden"

@@ -13,7 +13,7 @@ The metal cleaved his appearance diagonally from top to bottom. Nobody would rec
 
 Ardex was mostly disappointed with himself---until he realized he was _still alive_ and felt fine.
 
-"What parents lock up their kid after being born?" Ardex roared. He fed his own rage, raised his inner fires higher and higher, knowing the strength it lend him. "What parents see their kid as evil and nothing but evil?"
+"What parents lock up their kid after being born?" Ardex roared. He fed his own rage, raised his inner fires higher and higher, knowing the strength it lent him. "What parents see their kid as evil and nothing but evil?"
 
 What had Gaia's sword done?
 
@@ -95,7 +95,7 @@ But would he ever win? _Could_ he win? Could an immortal god die?
 
 And what then?
 
-"Last chance, Oeros!" Arex roared. "Help me and end this fight!"
+"Last chance, Oeros!" Ardex roared. "Help me and end this fight!"
 
 Oeros didn't come. He was probably standing in a dark corner, mumbling _Zyme_.
 

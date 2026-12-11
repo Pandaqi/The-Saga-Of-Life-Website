@@ -22,7 +22,7 @@ Eeris tripped and fell flat. Ardex wasn't sure if she did it on purpose to make 
 
 "What? Oh, turn the water to steam." Bella could talk in such weird ways sometimes. Cosmo was also guilty of that. They probably found themselves very clever. He hid the Firering under his bright orange paw and blew at a part containing many Movelings. As soon as the heat evaporated the water, all the Movelings spun away from each other. As if they played hide and seek and had only ten heartbeats to find a new hiding place.
 
-"So it's no coincidence," Bella said. Lost in thought, she tapped a stone against her chin, then asked Darus to write down a new sentencein her book. "_Movelings seem to feel warmth and flee from it._"
+"So it's no coincidence," Bella said. Lost in thought, she tapped a stone against her chin, then asked Darus to write down a new sentence in her book. "_Movelings seem to feel warmth and flee from it._"
 
 "Warmth?" Ardex said. "My fire breath is hot enough to burn _anything_! Please have some respect for---"
 
@@ -42,7 +42,7 @@ Some Movelings were stuck in the ice. But most shot in different directions agai
 
 "But ... they have no eyes. No ears. They are blobs made from a few cells. How do they do this?"
 
-"We still think too far," Eeris said. "We want big, complicated animals like ourselves. But life starts small and simpel. You can still see things without having something we'd recognize as an _eye_."
+"We still think too far," Eeris said. "We want big, complicated animals like ourselves. But life starts small and simple. You can still see things without having something we'd recognize as an _eye_."
 
 Gulvi surfaced. The cold stayed for a while, but once it's gone, all Movelings fell still again. Ardex noticed he called the Movelings _stupid_ in his thoughts. Why did they not search their own food, like sunlight or oxygen!? Why did they not do anything? Did they not understand they would just die now?
 

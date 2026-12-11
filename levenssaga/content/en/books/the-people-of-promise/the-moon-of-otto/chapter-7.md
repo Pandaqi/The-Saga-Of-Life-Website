@@ -6,7 +6,7 @@ Clear blue skies became dark grey thunderclouds. Soft waves became high floods. 
 
 Until she suddenly disappeared completely.
 
-Within a few heartbeats, the ship started shaking uncontrollably. Sailors fell overboard, joined by barrels and rope. The deck flooded. Enra and Chonib held each other tighly and rolled with the waves, left to right, right to left.
+Within a few heartbeats, the ship started shaking uncontrollably. Sailors fell overboard, joined by barrels and rope. The deck flooded. Enra and Chonib held each other tightly and rolled with the waves, left to right, right to left.
 
 Olombos landed next to them. The splashes from his heavy footfalls soaked Enra. The others screamed for their king; Enra couldn't find the lion anymore.
 
@@ -54,13 +54,13 @@ Chonib stood on Enra's shoulders. She could follow the battle in the city by wat
 
 _Our archers._ Even after all that had happened, they couldn't help but see Ottojon as _their group_. Their empire. Their community.
 
-_Of course, dear reader, Chonib was talking about handguns. An Kina invention from long ago which they had not traded with Otto on purpose. Thanks to discoverers like Olombos, these new technologies reached the countries of Origina instead._
+_Of course, dear reader, Chonib was talking about handguns. A Kina invention from long ago which they had not traded with Otto on purpose. Thanks to discoverers like Olombos, these new technologies reached the countries of Origina instead._
 
 The only reason Otto still won was his sheer _number_ of soldiers. All the boys who'd been brainwashed and put into Devirma the past 500 years.
 
 Chonib kissed Enra on his cheek. Even locked in a cell together, for all those years, he'd never told her he left here. Never answered her love with more than a hug. All eyes on revenge against Otto.
 
-And still she didn't give up. "We can life in freedom together. Walk away together, if you want."
+And still she didn't give up. "We can live in freedom together. Walk away together, if you want."
 
 "I go alone," said Enra, as _always_. Chonib should have become despondent long ago and she didn't even understand herself why that hadn't happened. "The last time we traveled together we _both nearly died_."
 

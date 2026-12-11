@@ -18,7 +18,7 @@ Could her employer be the king of Floria? As far as Chef knew, that barren deser
 
 When daylight returned, they reached the Green Path. Ever since the Loveline fell, it continued all the way to Amor, and even deeper into Traferia.
 
-Traferia. The place where she lost her little sister. The place that brought her the best of memories---and the worst. The place where the King of Lions ruled over a good and peaceful rainforest, she assumed. Everyone eagerly awaited the moment they finally received a child who could succede him. Yes, nothing but praise for the Lions.
+Traferia. The place where she lost her little sister. The place that brought her the best of memories---and the worst. The place where the King of Lions ruled over a good and peaceful rainforest, she assumed. Everyone eagerly awaited the moment they finally received a child who could succeed him. Yes, nothing but praise for the Lions.
 
 Just as all animals they passed had nothing but praise for Chef. Rabbits, horses, foxes, dogs, other Primas, they all recognized her wagon and waved. Minneka hid even deeper inside her cloak to draw no attention.
 
@@ -56,7 +56,7 @@ He shook again. Minneka could not hold on. She twisted through the air and lande
 
 Chef jumped outside.
 
-The elephant froze and stopped trumpetting.
+The elephant froze and stopped trumpeting.
 
 "CHEF! What are you doing here? Traveling with a ... filthy fennec?"
 
@@ -84,7 +84,7 @@ Minneka and Chef looked at each other.
 
 "Oh come on," Chef said. "It's an illusion. They stole that from the pyramid builders, who also feel you by pretending their pyramids have no entrance."
 
-Chef close her eyes, also walked into the tree, and discovered it was indeed nothing more than a convincing painting.
+Chef closed her eyes, also walked into the tree, and discovered it was indeed nothing more than a convincing painting.
 
 Two heartbeats later, all scents had changed to fresh flowers and running water. She stood inside a fenced-off field overflowing with Bumpbarachts, also hiding a waterfall that crested the Fruitgard city wall and ended here.
 

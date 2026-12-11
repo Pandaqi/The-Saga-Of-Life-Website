@@ -86,7 +86,7 @@ Some Movelings had died anyway. Some lay still in the water, not larger or small
 
 "And add this," Darus said. "_Darus' theory about oxygen coming from magic seems more and more correct. Oh how brilliant he is._"
 
-A silhouet appeared on the horizon. It raced closer, across the beach, until it stopped before Bella.
+A silhouette appeared on the horizon. It raced closer, across the beach, until it stopped before Bella.
 
 It was Ardex. Eyes open wide, he studied the water for ... something. "Have you, erm, seen a big round stone?"
 

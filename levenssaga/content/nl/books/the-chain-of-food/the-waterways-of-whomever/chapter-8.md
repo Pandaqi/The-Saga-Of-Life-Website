@@ -3,13 +3,13 @@ title: "De Wisselvlag"
 weight: 8
 ---
 
-De papagaai met de houten poot bleef niet lang op Barbala. 
+De papegaai met de houten poot bleef niet lang op Barbala. 
 
 Widagai sprak als eerste Paunet aan. Hulp? Aan de oh zo geweldige kapitein Pi? Dat klonk als een avontuur. Alleen had Paunet, zoals altijd, andere plannen, die inhielden dat hij brave, saaie Pi nóóit wilde tegenkomen.
 
 Dus hij vertelde niks over het schip dat hij bouwde. Hij vertelde alleen over het dreigement dat hij had gekregen, het valse bericht dat de oorlog voorbij was, en de rare dingen die hij sindsdien had gezien.
 
-Toen vloog Widagai naar de president. Na een gesprek van misschien een uurtje, vertrok hij alweer. Paunet wist niet wat de president had gezegd, maar de papagaai leek ervan ondersteboven en was even vergeten hoe hij moest vliegen.
+Toen vloog Widagai naar de president. Na een gesprek van misschien een uurtje, vertrok hij alweer. Paunet wist niet wat de president had gezegd, maar de papegaai leek ervan ondersteboven en was even vergeten hoe hij moest vliegen.
 
 _Gelukkig,_ dacht Paunet. _Mijn schip is nog altijd van mij._
 
@@ -69,7 +69,7 @@ Ze begreep niet dat het hem juist extra motivatie had gegeven om de zee op te ga
 
 Paula knikte. 
 
-"Maar dat betekent ... dat die papagaai ook niet ... en Pi dus ook niet ..." mompelde Paunet, terwijl hij zijn gedachten probeerde te sorteren.
+"Maar dat betekent ... dat die papegaai ook niet ... en Pi dus ook niet ..." mompelde Paunet, terwijl hij zijn gedachten probeerde te sorteren.
 
 Paula bleef knikken. "Toen ik merkte dat al mijn dreigementen je niks deden, ben ik weer gestopt."
 

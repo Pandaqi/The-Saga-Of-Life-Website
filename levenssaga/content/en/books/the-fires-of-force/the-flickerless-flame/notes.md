@@ -79,7 +79,7 @@ Greece cut itself into many city states, each with independent rule. The result 
 
 Most wars, most strife, most problems in history were _civil wars_ and _family affairs_. Multiple groups or cities that belonged together turning on _each other_. Sumer succumbed to it. Greece did. The Roman Republic did. (And Ancient Egypt followed as a result.) It is, unfortunately, not unthinkable that it happens again in our lifetime. Civil war in the United States, for example, has been brewing, and it fits the characteristics of that cycle perfectly.
 
-And so, as I continued planning and writing the Saga of Life, I leaned more into the dysfunctional side of the family of godchildren. Their thrones weren't just some fun invention anymore, they were the heart of their own "city state", were they increasingly prefer their _own_ laws and ideas over whatever Ardex or Bella thinks everyone should do. 
+And so, as I continued planning and writing the Saga of Life, I leaned more into the dysfunctional side of the family of godchildren. Their thrones weren't just some fun invention anymore, they were the heart of their own "city state", did they increasingly prefer their _own_ laws and ideas over whatever Ardex or Bella thinks everyone should do. 
 
 My younger self thought Greece had it all figured out. Now I know they had figured out _some things_, but the only times they really "united" was against a common enemy (Persians and later Romans). Hence, my choice to keep the godchildren as a mirror image of Ancient Greece. Hence, the buildup to the First Conflict era of the Saga of Life.
 

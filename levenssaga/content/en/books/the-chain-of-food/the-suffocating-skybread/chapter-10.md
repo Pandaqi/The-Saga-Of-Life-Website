@@ -38,7 +38,7 @@ They joked about the animals they recognized in the clouds. About patterns in th
 
 Watching the endless fields of grain, Dannis and Pin knew they'd find food when they came home.
 
-They also knew _home_ didn't mean the same thing for both. An antilope could not live on the Southern Icesheets, and a penguin could not live on the rainy island of Casbrita.
+They also knew _home_ didn't mean the same thing for both. An antelope could not live on the Southern Icesheets, and a penguin could not live on the rainy island of Casbrita.
 
 They purposely took the long way home, with many suspicious flat tires and family members in faraway forests they just had to visit.
 

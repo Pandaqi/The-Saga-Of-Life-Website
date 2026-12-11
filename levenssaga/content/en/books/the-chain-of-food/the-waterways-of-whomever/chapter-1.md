@@ -26,7 +26,7 @@ Thorngold licked the corners of his mouth. "And _that's_ why we plunder it. A te
 
 Widagai put the binoculars away. The other boat seemed smaller than them and carried no weapons. They could easily attack it.
 
-"Maybe we're lucky this time," said the parrot. "But what if we don't meet any smaller boats ever again? We can never come ashore again. We'd have to still our hunger with a diferent boat every month."
+"Maybe we're lucky this time," said the parrot. "But what if we don't meet any smaller boats ever again? We can never come ashore again. We'd have to still our hunger with a different boat every month."
 
 Thorngold grinned. "There is _always_ a smaller boat."
 
@@ -108,7 +108,7 @@ All the animals who had been under water, even if only for a brief second, squea
 
 "I call it a successful mission," said Thorngold.
 
-"Succes!?"
+"Success!?"
 
 Without touching the water, he impaled two barrels with his horn and brought them onto their own ship. "It be a simple calculation, parrot. Our ship is still intact and now we have free food and gold."
 
@@ -118,7 +118,7 @@ Without touching the water, he impaled two barrels with his horn and brought the
 
 Thorngold turned around---and day suddenly turned into night. The sun darkened and Widagai struggled to distinguish their own ship from the wreckage of _The Sting_.
 
-A battle ship towered over them, at an astounding length of at least _fourty meters_. Like a whale eating a tiny goldfish, simply by accident, because he hadn't even spotted the tiny fish.
+A battle ship towered over them, at an astounding length of at least _forty meters_. Like a whale eating a tiny goldfish, simply by accident, because he hadn't even spotted the tiny fish.
 
 Thorngold bravely turned around his cannon, but realized it was useless.
 

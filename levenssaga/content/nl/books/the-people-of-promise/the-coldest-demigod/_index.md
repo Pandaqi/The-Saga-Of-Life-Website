@@ -8,6 +8,7 @@ date: 2023-10-01
 uniqueID: "the-coldest-demigod"
 
 book: true
+reviewed: true
 timeperiod: 'Het Zwarte Gat'
 cycle: 'De Beschavingen van Belofte'
 bundle: "godenzonen-stamdromen"

@@ -26,7 +26,7 @@ It was the wrong choice and they were hopelessly defeated.
 
 Most of all, though, I wanted to write this story because the empire _existed for so long_ and has had _such a tremendous influence on history_.
 
-The city of Istanbul was called Constantinopel first and belonged to the Byzantian Empire---until the Ottomans conquered it, of course. Columbus probably would _not_ have sought a different route overseas if the Ottoman Empire hadn't been squeezing their trade. The Renaissance probably would _not_ have happened if Venice (and other Mediterranean states) hadn't become filthy rich thanks to their trade with the sultans.
+The city of Istanbul was called Constantinople first and belonged to the Byzantine Empire---until the Ottomans conquered it, of course. Columbus probably would _not_ have sought a different route overseas if the Ottoman Empire hadn't been squeezing their trade. The Renaissance probably would _not_ have happened if Venice (and other Mediterranean states) hadn't become filthy rich thanks to their trade with the sultans.
 
 All those conflicts that still linger in the middle east are a _direct_ consequence of this empire and how it fell apart.
 

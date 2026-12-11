@@ -5,6 +5,7 @@ date: 2024-11-26
 uniqueID: "the-dwellers-of-holed"
 
 book: true
+reviewed: true
 timeperiod: "The Envoyage"
 cycle: "The People of Promise"
 bundle: "memorysins-horrigins"

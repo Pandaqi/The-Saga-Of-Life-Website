@@ -66,7 +66,7 @@ Fuja spilled his tea, slapped him in the face and walked away.
 
 Her expression became unreadable. She blushed while furious. Then she ran away.
 
-Jefizon tried to follow, but learned how right Fuja was. What was the last time he had _ran_? His stamina was terrible. Fuja had no such troubles.
+Jefizon tried to follow, but learned how right Fuja was. What was the last time he had _run_? His stamina was terrible. Fuja had no such troubles.
 
 By the time he reached another square, placed before an imposing church, she'd already made a ruckus. One lonely Casbrita soldier guarded the square and was now peppered by snow balls. The attackers yelled that Casbrita had to disappear and that they wouldn't pay any of the taxes.
 
@@ -110,7 +110,7 @@ Their next plan was even better. Jefizon and Fuja had collected the information.
 
 Midnight. Disguised as natives, thanks to Fuja. Partially to hide their true identities, partially to show Casbrita that they were _also_ still furious at them.
 
-Everyone wanted Wasserbox to lead. But Ajay insisted, as leader of the _Children of Freedom_, that he'd do so. Bardams never participated in the fighting, which caused even more squibbling among them. In the end, his spot was taken up by the slave rhino: Pikan. 
+Everyone wanted Wasserbox to lead. But Ajay insisted, as leader of the _Children of Freedom_, that he'd do so. Bardams never participated in the fighting, which caused even more squabbling among them. In the end, his spot was taken up by the slave rhino: Pikan. 
 
 Which could not be his real name, Jefizon knew, because rhino names always contained an "r". But he didn't resist, because Pikan was clearly the strongest of them all.
 
@@ -152,4 +152,4 @@ When he resurfaced, Fuja suddenly gave him a kiss.
 
 "_This,_" she whispered, "is what we should do more often."
 
-_And then, dear reader, Casbrita obviously came with a devestating reaction to this treachery. Because for some reason, some animals can't just let something happen without feeling the incredibl desire to take even greater revenge._
+_And then, dear reader, Casbrita obviously came with a devastating reaction to this treachery. Because for some reason, some animals can't just let something happen without feeling the incredibl desire to take even greater revenge._

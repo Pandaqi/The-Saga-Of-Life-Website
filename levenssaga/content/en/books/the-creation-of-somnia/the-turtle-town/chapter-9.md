@@ -143,7 +143,7 @@ Slupper nodded carefully. He remained his guide, all those years his only friend
 
 "I know something better. Ask him to come up and make this beautiful city an island again."
 
-Solomon nodded and fell flat on the ground. Whispering, he seemed to massage the city. While his fins circled and slappend, he mumbled words like _Abrahon_ and _Midterra_. For a while, nothing happened. Until they heard a hellish noise and the entire room tilted.
+Solomon nodded and fell flat on the ground. Whispering, he seemed to massage the city. While his fins circled and slapped, he mumbled words like _Abrahon_ and _Midterra_. For a while, nothing happened. Until they heard a hellish noise and the entire room tilted.
 
 The floor pushed against their shells. At a rapid pace they, together with the entire city, were lifted up, as if they stood in a strong current that only went upwards. They stood stock still, and yet their world spun, swaying as if they stood on a ship.
 

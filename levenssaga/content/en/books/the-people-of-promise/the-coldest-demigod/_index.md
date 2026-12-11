@@ -7,6 +7,7 @@ date: 2023-10-01
 uniqueID: "the-coldest-demigod"
 
 book: true
+reviewed: true
 timeperiod: 'The Black Hole'
 cycle: 'The People of Promise'
 bundle: 'godseams-tribedreams'

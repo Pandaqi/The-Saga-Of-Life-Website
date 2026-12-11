@@ -81,7 +81,7 @@ She leaped away. The ship already gained speed. She felt the gusts of wind along
 
 She stopped. Her feet thanked her by completely collapsing and doing nothing anymore. 
 
-_What am I doing?_ she thought. _If we don't managed to claim the island, we have no where to go. And I just destroyed our seafaring home._
+_What am I doing?_ she thought. _If we don't manage to claim the island, we have nowhere to go. And I just destroyed our seafaring home._
 
 A sandy bird landed on her head.
 

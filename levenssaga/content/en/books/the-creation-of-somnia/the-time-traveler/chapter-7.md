@@ -155,7 +155,7 @@ He was the first to speak. "What do you need me for?"
 
 Ismaraldah grinned and very quickly kissed him. _I'm the luckiest badger in the world,_ he thought.
 
-Jacintah was less pleased with the course of events. "As always I'm left standing alone. You two frolick along, merrily betraying the apes. I'm going my own way."
+Jacintah was less pleased with the course of events. "As always I'm left standing alone. You two frolic along, merrily betraying the apes. I'm going my own way."
 
 "Wait! You heard what we said, right? If you leave now, the fighting won't stop."
 

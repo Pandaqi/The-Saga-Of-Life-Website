@@ -38,7 +38,7 @@ Lazpard sighed and scratched a wooden plank with his nails. "Fine! Fine. Come in
 
 The Yak continued cleaning the counter. He seemed nervous, which means he only increased the mess. "Yak yak, everyone is welcome! Come in, come in."
 
-Himnib had heard about a group of jackals who made _fake_ Companion Necklaces. They pretened to be Companions precisely _because_ everyone trusted them, because they had ended the First Conflict mostly peacefully.
+Himnib had heard about a group of jackals who made _fake_ Companion Necklaces. They pretended to be Companions precisely _because_ everyone trusted them, because they had ended the First Conflict mostly peacefully.
 
 Every animal species had _one_ official Companion. One animal who had approved of the peace accords. They were regularly called to the Council of Kame to vote on a new law. This meant _hundreds_ of votes. But it felt a lot more fair than "the gods decide".
 

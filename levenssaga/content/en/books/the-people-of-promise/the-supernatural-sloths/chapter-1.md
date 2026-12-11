@@ -85,7 +85,7 @@ _Of course, dear reader, the sloths did not understand a thing. Since the accide
 
 The animals ducked away. They hid behind their parents, covered themselves with leaves, or put in the _huge_ effort to climb their tree manually.
 
-Even Sotho cringed. So large! With such long arms! And that mouth filled with sharp teeth! He felt restless, but this ... this _humans_ was moving _all the time_! She had covered a huge distance in Slumberland in just a few minutes!
+Even Sotho cringed. So large! With such long arms! And that mouth filled with sharp teeth! He felt restless, but this ... this _human_ was moving _all the time_! She had covered a huge distance in Slumberland in just a few minutes!
 
 His thoughts filled with visions in which he was eaten or crushed by this _human_. He suddenly understood why they were the dominant species in the world.
 

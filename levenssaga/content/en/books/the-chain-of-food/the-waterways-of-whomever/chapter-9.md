@@ -16,7 +16,7 @@ Then the sea bandits came, the buccaneers, and it all stopped. The more valuable
 
 Only the richest empires, like Casbrita, owned a fleet strong enough to protect their most valuable ships. That had been Pi's job for years, using the _Adventure Galley_.
 
-The empires liked to sail tot he Caribean and back again, but _never_ across the Dolphin Pass. Because the Council of Kame was there, and it was regularly called the breeding ground for all that's dark.
+The empires liked to sail to the Caribbean and back again, but _never_ across the Dolphin Pass. Because the Council of Kame was there, and it was regularly called the breeding ground for all that's dark.
 
 And now his crew counted just three: him, Thorngold and Karlos. The longer the cat was out of water, the more Karlos returned to being his old self. There was _something_ in the water here---a curse, a gift, he didn't know---but maybe he could use it.
 

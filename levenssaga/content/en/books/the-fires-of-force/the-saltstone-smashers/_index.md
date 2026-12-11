@@ -5,6 +5,7 @@ date: 2025-03-12
 uniqueID: "the-saltstone-smashers"
 
 book: true # @TODO: at some point, switch all this to type: book (like I did with Pandaqi) as it's a much better system?
+reviewed: true
 timeperiod: "The First Steps"
 cycle: "The Fires of Force"
 bundle: "powerhomes-toolstones"

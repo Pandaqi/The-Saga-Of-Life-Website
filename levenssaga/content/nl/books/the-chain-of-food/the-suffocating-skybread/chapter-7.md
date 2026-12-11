@@ -21,7 +21,7 @@ In de chaos waren de Vrijdieven hun gevangenen compleet vergeten. Ze sprongen op
 
 Het vuur sloeg om zich heen, sneller dan Dannis kon bijhouden, en voor ze het wisten zaten ze er middenin. Links, rechts, overal ontstonden vuren van muur.
 
-Een auto kwam langs. Dannis waagde een sprong en duwde de bestuurders---drie bevers---ervan af. De papagaai hielp om Pins zware lichaam, dat totaal niet meewerkte, op het rijdende voertuig te krijgen. 
+Een auto kwam langs. Dannis waagde een sprong en duwde de bestuurders---drie bevers---ervan af. De papegaai hielp om Pins zware lichaam, dat totaal niet meewerkte, op het rijdende voertuig te krijgen. 
 
 "Waar is het stuur?!" 
 
@@ -107,7 +107,7 @@ Dannis en Pin renden naar de andere uitgang en sprongen even later op een grasve
 
 Hoe langer ze liepen, hoe meer Pin terugviel. Het mosterdgas had hem flink aangetast. Het voelde alsof zijn hele lichaam ziek was, maar uitrusten maakte het niet beter, het maakte alles _erger_.
 
-Hun papagaai landde op Pins schouder, die meteen een pijnkreet maakte.
+Hun papegaai landde op Pins schouder, die meteen een pijnkreet maakte.
 
 "Waar heb jij al die tijd gezeten?"
 
@@ -121,7 +121,7 @@ Dannis en Pin keken elkaar aan. "Tja, dan zal het lot van de oorlog wel weer in 
 
 "Een _heldhaftige, sterke_ pinguïn. Die honger heeft."
 
-"En, eh---" Dannis fronste naar de papagaai. "We hebben jouw naam nooit gevraagd."
+"En, eh---" Dannis fronste naar de papegaai. "We hebben jouw naam nooit gevraagd."
 
 "Beter van niet, de halve wereld zoekt mij nog voor piraterij. Een valse beschuldiging, aye!"
 

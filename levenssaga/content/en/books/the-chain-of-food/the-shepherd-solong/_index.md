@@ -5,6 +5,7 @@ date: 2023-05-04
 uniqueID: "the-shepherd-solong"
 
 book: true
+reviewed: true
 timeperiod: 'The Companionship'
 cycle: 'The Chain of Food'
 bundle: "himaherders-recipeturners"
@@ -16,7 +17,7 @@ godlink: ["Solong"]
 genre: ["Active", "Sad", "Family", "Society", "Magic", "Travel", "Educational", "Snackstory"]
 teaches: ["Shepherd's Life"]
 
-blurb: "The Companions aim to introduce a law that might make the Shepherds go extinct. Himnib races to he Council to vote against it, but suspicious unfortunate events make it hard to arrive in time."
+blurb: "The Companions aim to introduce a law that might make the Shepherds go extinct. Himnib races to the Council to vote against it, but suspicious unfortunate events make it hard to arrive in time."
 
 timeline:
   - yearstart: 50

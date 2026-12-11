@@ -5,6 +5,7 @@ date: 2024-11-26
 uniqueID: "the-supernatural-sloths"
 
 book: true
+reviewed: true
 timeperiod: "The Bruised Balance"
 cycle: "The People of Promise"
 bundle: "memorysins-horrigins"

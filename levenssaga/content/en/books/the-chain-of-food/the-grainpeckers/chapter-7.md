@@ -17,7 +17,7 @@ She tapped Didrik's shoulder. "We have to look for Epoh tomorrow."
 
 "Can't," he said sleepily. "I go fronty-front in the search for Darus his object."
 
-"Don't!" Quili said, much louder than anticipated. "I mean, what if something happens to you? What if we're unable to spot hte enemy again, and you'd be the first to ..."
+"Don't!" Quili said, much louder than anticipated. "I mean, what if something happens to you? What if we're unable to spot the enemy again, and you'd be the first to ..."
 
 "Oh, ah, don't worry, I only die in the distant future."
 

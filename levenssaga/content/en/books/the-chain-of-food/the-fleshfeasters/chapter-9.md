@@ -102,7 +102,7 @@ But their new visitors were no Fleshfeasters, but gods. Angry gods.
 
 "Stop! Now! Your goddess demands it!"
 
-Feria lept through the air as if her beautiful pink fox fur also contained wings. She landed precisely on top of the second tree trunk bridge. Most Fleshfeasters knew what was coming and slithered back into their hiding places, as if the water had turned to quicksand that swalloed them. Some attacked her, which only gained them sudden illness or heart troubles.
+Feria lept through the air as if her beautiful pink fox fur also contained wings. She landed precisely on top of the second tree trunk bridge. Most Fleshfeasters knew what was coming and slithered back into their hiding places, as if the water had turned to quicksand that swallowed them. Some attacked her, which only gained them sudden illness or heart troubles.
 
 _This is not a Feria asking questions,_ Magim thought. _This is a goddess giving demands. Please, please give the right demands._
 

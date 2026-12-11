@@ -8,6 +8,7 @@ date: 2023-04-21
 uniqueID: "the-poison-rod"
 
 book: true
+reviewed: true
 timeperiod: 'Het Wolkengezag'
 cycle: 'De Keten van Voedsel'
 bundle: "gifdieven-graanvliegen"

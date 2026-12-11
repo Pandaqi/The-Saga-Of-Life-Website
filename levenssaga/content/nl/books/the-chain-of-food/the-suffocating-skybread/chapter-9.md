@@ -3,7 +3,7 @@ title: "Stikstof"
 weight: 9
 ---
 
-Dannis, Pin en de papagaai zonder naam waren te laat. Onderweg ontmoetten ze weer de vijfhonderd soldaten die ze van de Apenheer hadden gekregen. Bij het zien van deze versterkingen, kregen de Godelieven juist _meer_ zin om aan te vallen.
+Dannis, Pin en de papegaai zonder naam waren te laat. Onderweg ontmoetten ze weer de vijfhonderd soldaten die ze van de Apenheer hadden gekregen. Bij het zien van deze versterkingen, kregen de Godelieven juist _meer_ zin om aan te vallen.
 
 De mist die hun kant op kwam, zagen ze als rook van de explosie van gisteren, of misschien onschuldige ochtenddauw.
 
@@ -53,7 +53,7 @@ Die waren al gestikt.
 
 Pins wereld zag groen, geel, grijs. Het gas was overal om hem heen. Als je het probeerde te ontwijken, blies het weer in je rug. Zijn lichaam brandde opnieuw, en hij perste zijn snavel op elkaar tegen de pijn.
 
-De papagaai probeerde het gas terug te blazen, maar zijn vleugelslagen waren veel te zwak. Zeker tegenover de machtige adelaars met hun magie.
+De papegaai probeerde het gas terug te blazen, maar zijn vleugelslagen waren veel te zwak. Zeker tegenover de machtige adelaars met hun magie.
 
 Dannis riep naar Pin, riep om zijn vriend, riep om genade. Het voelde alsof zijn staart werd afgehakt. Hij durfde niet om te kijken, bang het gas in te ademen, bang het in zijn ogen te krijgen. 
 

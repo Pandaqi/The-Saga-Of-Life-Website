@@ -5,6 +5,7 @@ date: 2022-11-01
 uniqueID: "the-great-bustairs"
 
 book: true
+reviewed: true
 timeperiod: "The Cloudtority"
 cycle: "The Creation of Somnia"
 bundle: "wings-traitors"

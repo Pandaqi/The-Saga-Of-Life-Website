@@ -6,6 +6,7 @@ date: 2022-11-01
 uniqueID: "the-pearl-pyramid"
 
 book: true
+reviewed: true
 timeperiod: 'De Vondst van Floria'
 cycle: 'Het Ontstaan van Somnia'
 bundle: "schildpadden-schaduwsluipers"

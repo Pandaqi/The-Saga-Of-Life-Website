@@ -16,7 +16,7 @@ Chef stumbled to her recipe book, which was close to falling off of the windowsi
 
 "Impossible. My recipe book knows _everything_."
 
-The fox smelled of mud and sweat. The smell clashed with the pleasant flowery scents from her wagon, and another recipe that bubbled and fizzed in the cauldron behind her. As Chef walked passed, she quickly dipped her finger into the liquid and tasted it. _Almost done. Perhaps a bit more rosemary._
+The fox smelled of mud and sweat. The smell clashed with the pleasant flowery scents from her wagon, and another recipe that bubbled and fizzed in the cauldron behind her. As Chef walked past, she quickly dipped her finger into the liquid and tasted it. _Almost done. Perhaps a bit more rosemary._
 
 What was a desert fox doing this far from Floria---this far from _desert_? The illness must be grave indeed, but she looked healthy as can be. Only her shadow was a bit odd, as if she secretly hid two foxes underneath her cloak.
 

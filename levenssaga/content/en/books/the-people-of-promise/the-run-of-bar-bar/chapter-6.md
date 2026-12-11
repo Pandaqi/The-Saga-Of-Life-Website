@@ -120,7 +120,7 @@ Wolfar pushed his father back. "My father, erm, hasn't slept well."
 
 "I won't say anything about the king, indeed," said Wenra, her face neutral now. "I declare that Wolfar is _guilty_ of the _murder_ of my man, Wodrik."
 
-Both sides of the isle exploded. The entire Council stood up, ready to storm the center of the room, as the supporters of Ginsea pushed at their back.
+Both sides of the aisle exploded. The entire Council stood up, ready to storm the center of the room, as the supporters of Ginsea pushed at their back.
 
 "According to rule 3.7.2," Ginsea yelled, "Wolfar is immediately sentenced to death. This court case requires a new judge, which can't be the king himself. And if the king is removed from the throne, his only surviving son would be the new king. And so I have spoken!"
 

@@ -51,7 +51,7 @@ He left his safe home and followed his other family along the river. They laughe
 His front paw was stuck in a thin wire.
 
 
-Hij verliet de veilige plek en volgde zijn andere familie langs de rivier. Ze lachten en speelden---hij _haatte_ het met zoveel vuur dat hij niet zag dat hij in een valstrik liep. He kept on limping for a while, a wooden stick hammering his back, until he simply couldn't move anymore. His heart jumped again and he stopped breathing. Frustrated, he bit at the wire and broke it quickly.
+He kept on limping for a while, a wooden stick hammering his back, until he simply couldn't move anymore. His heart jumped again and he stopped breathing. Frustrated, he bit at the wire and broke it quickly.
 
 Four light paws landed all around him.
 
@@ -135,7 +135,7 @@ Fonatos rolled onto all fours and jabbed with his left claw. The crocodile turne
 
 Nobody helped. Somewhere they still believed in the prophecy---ten against one would be cheating. But two animals did _not_ know the prophecy.
 
-Fonatos stared death in the eyes. Wide, yellow eyes with a narrow pupil, above a row of teeth that drew closer, and he couldn't leaves, stuck in the crocodile's grip, unable to break it with all his muscles and strength. He never wanted to feel that way again. All that fear, all that hate.
+Fonatos stared death in the eyes. Wide, yellow eyes with a narrow pupil, above a row of teeth that drew closer, and he couldn't leave, stuck in the crocodile's grip, unable to break it with all his muscles and strength. He never wanted to feel that way again. All that fear, all that hate.
 
 A rod came from above and hooked around a crocodile tooth. The creature was pulled back and lifted up. He thrashed until he broke free, while also breaking this second rod.
 

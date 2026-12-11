@@ -41,7 +41,7 @@ Vacht tegen vacht volgden ze Ardex naar de prachtige paleiszaal.
 
 Cosmo zag hoe Ardex zijn broertje nog steeds ontweek. Darus moest in zijn eentje een grote stenen troon, versierd met zijn mooiste diamanten, tegen de achterste muur drukken. _Ik denk dat Darus de dingen weer te licht opvat,_ dacht hij. _Maar we zijn veilig, voor nu. Dus ik laat het gaan._
 
-Ze waren de paleiszaal nog niet binnen, of iedereen schoot uit elkaar om hun eigen hoekje te bestuderen. Eeris had haar eigen bos van stenen bomen, die ze hoopte ooit te vervangen door echte bomen. Gulvi had een doolhof van riviertjes die eindigden in een zwembad in de hoek. Darus maakte een grote stenen troon van glimmende smaragden en duwde die tegen de achterste muuur.
+Ze waren de paleiszaal nog niet binnen, of iedereen schoot uit elkaar om hun eigen hoekje te bestuderen. Eeris had haar eigen bos van stenen bomen, die ze hoopte ooit te vervangen door echte bomen. Gulvi had een doolhof van riviertjes die eindigden in een zwembad in de hoek. Darus maakte een grote stenen troon van glimmende smaragden en duwde die tegen de achterste muur.
 
 Ardex plaatste slapende Bella erop. 
 

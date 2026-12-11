@@ -102,7 +102,7 @@ Bij de volgende deur probeerde ze een nieuwe tactiek. Die moest wel slagen, want
 
 Toen ze opkeek, keek ze recht in de ogen van de zwarte poes. Gestommel klonk achter haar in de gang. 
 
-"Felicia?" riep een stem. "Kom helpen. Dormas is _zwaar_. Hij moet vannacht nog nog naar dat ziekenhuis!"
+"Felicia?" riep een stem. "Kom helpen. Dormas is _zwaar_. Hij moet vannacht nog naar dat ziekenhuis!"
 
 Felicia ademde razendsnel in en uit. "Heksen? Heksen? Waar heb je het over? Ben _jij_ soms een heks?"
 

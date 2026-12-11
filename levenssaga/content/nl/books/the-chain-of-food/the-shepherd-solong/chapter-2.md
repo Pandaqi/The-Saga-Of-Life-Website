@@ -111,7 +111,7 @@ Hij bleef achter met de kleinste en zwakste schapen. Steeds vaker werd zijn kudd
 
 Misschien hadden ze gelijk: herders zijn een slechte invloed op de wereld en ongezond. _Nooit,_ dacht hij. _We verbruiken bijna niks, we vragen niks, en we regelen ons eigen eten. De meeste dieren zijn vergeten dat herders bestaan, zó weinig vallen we hen lastig._
 
-Behdiël stond bovenop het hek. Himnib gooide de kleinere schapen omoog. Ze zouden stuiteren op sterke wol en veilig de overkant bereiken.
+Behdiël stond bovenop het hek. Himnib gooide de kleinere schapen omhoog. Ze zouden stuiteren op sterke wol en veilig de overkant bereiken.
 
 Maar Barina kon niet gegooid. Ze was oud---nog ouder dan Himnib---en zag slecht. Ze moest omhoog geduwd alsof ze het hek _beklom_.
 

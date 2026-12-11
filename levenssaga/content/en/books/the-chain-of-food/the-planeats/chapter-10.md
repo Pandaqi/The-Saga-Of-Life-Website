@@ -10,7 +10,7 @@ After a few days, Arren's rocket broke loose from the safe herd. A decision that
 
 Arren felt naked without AR-BOT. But he also felt she was still with him. All the facts she'd told him were still in his head. The logical way in which she solved every problem helped him stay calm in every situation.
 
-Until father asked him for his next report. Him and Jannih had searched for proof that the Planeats followed them, but found none.
+Until father asked him for his next report. He and Jannih had searched for proof that the Planeats followed them, but found none.
 
 "Dad," Arren started. He fidgeted with the weird knobs on this spaceship, too large and too fine for human hands.
 
@@ -80,7 +80,7 @@ Father turned off the lights in the room. They didn't need to steer anymore and 
 
 "We'll be the first humans to colonize the Fairy System. And then ... I am going to sleep for a _long time_."
 
-Him and Jannih left the room too.
+He and Jannih left the room too.
 
 What he didn't see, as he closed the door and started some anecdote about fairies, was that one screen turned itself on again.
 

@@ -24,7 +24,7 @@ The people called for public rules, clearly stated, against all crime. Draco pro
 
 
 ## About Clansteads
-The unique thing about the Greeks (of antiquity), was that they had no king or emperor. It's also is why they never became a great empire (like Persia or Rome). 
+The unique thing about the Greeks (of antiquity), was that they had no king or emperor. It's also why they never became a great empire (like Persia or Rome). 
 
 They were subdivided into "city states" that each had their own culture, politics, rules, and so on. (Athens was the most influential. Sparta is another well-known one.)
 

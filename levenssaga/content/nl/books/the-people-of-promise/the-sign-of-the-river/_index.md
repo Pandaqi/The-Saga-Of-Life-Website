@@ -6,6 +6,7 @@ date: 2024-04-12
 uniqueID: "the-sign-of-the-river"
 
 book: true
+reviewed: true
 timeperiod: 'Het Wolkengezag'
 cycle: 'De Beschavingen van Belofte'
 bundle: "rivieren-koningsdieren"

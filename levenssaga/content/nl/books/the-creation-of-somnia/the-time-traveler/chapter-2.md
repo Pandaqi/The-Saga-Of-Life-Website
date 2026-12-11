@@ -115,7 +115,7 @@ De vos fronste. "Kom op. Er is weinig tijd. Doe je het of niet?"
 
 "Hmpf." Een echt antwoord bleef uit. Ismaraldah klom een boom in. De vos keek tevreden toen ze de wolvenlinie weer opzocht.
 
-Ze zat net comfortabel op een tak toen ze vanaf links gestamp en gesnuif hoorde. Zacht, alsof vlinders naast haar oren vlogen. Maar al die tijd bleef de grond onder haar leeg. Het geluid werd luider, totdat ze er last van had. En toen besefte ze wat er gebeurde: het geluid kwam helemaal niet van beesten op de grod.
+Ze zat net comfortabel op een tak toen ze vanaf links gestamp en gesnuif hoorde. Zacht, alsof vlinders naast haar oren vlogen. Maar al die tijd bleef de grond onder haar leeg. Het geluid werd luider, totdat ze er last van had. En toen besefte ze wat er gebeurde: het geluid kwam helemaal niet van beesten op de grond.
 
 Een zwerm grote duiven---meer dan ze kon tellen---vloog op haar af. Sommige hadden hun poten leeg, andere droegen fretten, wasbeerhonden en zelfs halfapen. Regelmatig lieten ze een van hun passagiers vallen en maakten zo een tweede linie soldaten. 
 

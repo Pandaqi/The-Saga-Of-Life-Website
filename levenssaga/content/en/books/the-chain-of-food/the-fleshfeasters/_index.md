@@ -5,6 +5,7 @@ date: 2023-04-18
 uniqueID: "the-fleshfeasters"
 
 book: true
+reviewed: true
 timeperiod: 'The First Steps'
 cycle: 'The Chain of Food'
 bundle: "planteaters-fleshfeasters"

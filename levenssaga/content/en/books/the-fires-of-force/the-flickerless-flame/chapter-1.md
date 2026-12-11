@@ -4,7 +4,7 @@ weight: 1
 ---
 Dilova ran the most unpredictable restaurant in all of Somnia. You didn't know when the food was ready, you didn't know what it would cost, and you didn't even know where to find it. 
 
-Still, she was overloaded with customers, especially since the Loveline blockade was lifted. Made a real show of it, the gods, they did. Few animals---this included Dilova, whom had always kept up her friendship with Cosmo---knew it had actually been a disaster out of their control. A disaster with a silver lining.
+Still, she was overloaded with customers, especially since the Loveline blockade was lifted. Made a real show of it, the gods, they did. Few animals---this included Dilova, who had always kept up her friendship with Cosmo---knew it had actually been a disaster out of their control. A disaster with a silver lining.
 
 She grabbed a few more nuts and threw them straight into a temporary forest fire. In her mind, a countdown started. Humming to herself, she flew away, collected more nuts and leaves, served a slab of meat to a grumpy wolf, and came back in time to collect her nuts. The fire moved on shortly afterwards, as if satisfied with a roasting well done.
 

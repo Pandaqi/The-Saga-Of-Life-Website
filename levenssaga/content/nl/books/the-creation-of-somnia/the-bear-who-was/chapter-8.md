@@ -7,7 +7,7 @@ De Blokkade van Barto kon wel eens een probleem worden. Het blokkeerde de hele H
 
 Hij rende naar de Onmogelijke Muur. Daar hoefde hij niet lang te zoeken om de kleine ingangen te vinden die de Bergdwalers gebruikten. Hij vond een passende grootte en kroop erdoorheen. De gang was nat en rook muf, de stenen ijskoud en ongeslepen. Maar hij negeerde de pijn. _Voor deze laatste keer,_ zei hij tegen zichzelf. _Ik haal de krijgers van Paraat. En dan ga ik ergens anders verder leven. Ergens waar je wordt begroet met een knuffel van Eeris in plaats van een stokslag._
 
-Na uren van donker en verdwalen---zo voelde het tenminste---kwam hij uit op de andere kant. En hij deed wat hij het beste kon: harder rennen dan dan de goden zelf.
+Na uren van donker en verdwalen---zo voelde het tenminste---kwam hij uit op de andere kant. En hij deed wat hij het beste kon: harder rennen dan de goden zelf.
 
 Hij vond snel het Groene Pad. Het was weer druk, maar alle wezens liepen in dezelfde richting als hij. Weg van de kust, weg van de Prijskatten, naar de veiligheid rond de Troon van de goden. Ze liepen zelfs bijna op hetzelfde tempo.
 

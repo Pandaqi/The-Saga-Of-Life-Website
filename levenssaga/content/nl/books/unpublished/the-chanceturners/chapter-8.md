@@ -71,11 +71,11 @@ niks kon hen op andere gedachten brengen. Vannacht zou de koning van
 Traferia vallen, al zouden ze het met hun leven bekopen.
 
 Kone sloeg met de bijl tegen het plafond. De lucht trilde zo hard dat
-alle wolven kippenvel kregen---maar het steen brak niet. Hij gooide de
+alle wolven kippenvel kregen---maar de steen brak niet. Hij gooide de
 bijl verder naar achter en raakte hetzelfde plekje een
 tweede keer. Weer echode een lage knal door de gangen.
 
-Een gaatje verscheen. Kone sloeg een derde keer, een vierde keer, een vijfde keer. Het steen brak nu in honderden scheurtjes, alsof er een
+Een gaatje verscheen. Kone sloeg een derde keer, een vierde keer, een vijfde keer. De steen brak nu in honderden scheurtjes, alsof er een
 groot spinnenweb doorheen was geweven. Hij wist dat het zover was. Hij
 gaf nog één duwtje met zijn grote vingertop en wierp zijn houten
 schild boven het hoofd.

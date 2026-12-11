@@ -13,7 +13,7 @@ Cosmo dacht erover om voorbij te vliegen en het te negeren. Maar zijn hart prote
 
 Misschien wilden de dieren tussen de wolken wonen. Dan kon Cosmo eindelijk samen met zijn wezens vliegen, in plaats van eenzaam erboven. Als hij dat nog honderd jaar moest doen, zou hij gek worden. _De vogelgod die stierf van eenzaamheid,_ zo zouden de dieren hem noemen. 
 
-De trap was al behoorlijk hoog. Cosmo vond het eigenlijk heel knap dat ze zoiets konden maken. Hier en daar waren tekeningen in het steen gebeiteld of zorgden bloemen voor decoratie. Buiten de troon van de goden kon hij niks bedenken dat hoger kwam.
+De trap was al behoorlijk hoog. Cosmo vond het eigenlijk heel knap dat ze zoiets konden maken. Hier en daar waren tekeningen in de steen gebeiteld of zorgden bloemen voor decoratie. Buiten de troon van de goden kon hij niks bedenken dat hoger kwam.
 
 Maar als ze nóg hoger kwamen zou dat hele slechte gevolgen hebben.
 

@@ -5,6 +5,7 @@ date: 2024-06-12
 uniqueID: the-illness-of-intellect
 
 book: true
+reviewed: true
 timeperiod: "The Founding of Floria"
 cycle: "The People of Promise"
 bundle: "barbarians-witchhunts"

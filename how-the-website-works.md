@@ -62,6 +62,7 @@ Each book has metadata:
 * `blurb` = the short description (you'd otherwise find at at the back of a book, for example) shown in summaries
 * `timeline` = rough indication of the year a story starts and finishes
 * `readability` = word counts and readability score for the book (as spit out by `translatehelp`)
+* `reviewed` = `true` if the story has had a full spelling and grammar check. Stories without this field, or with `false`, still need to be checked. Unpublished stories stay `false`.
 
 The actual content of its `_index.md` page is the little poem at the start of each story. 
 

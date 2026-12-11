@@ -5,6 +5,7 @@ date: 2024-04-12
 uniqueID: "the-sign-of-the-river"
 
 book: true
+reviewed: true
 timeperiod: 'The Cloudtority'
 cycle: 'The People of Promise'
 bundle: "rivers-conquerers"

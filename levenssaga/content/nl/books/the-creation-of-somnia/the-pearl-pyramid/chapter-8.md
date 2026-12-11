@@ -141,6 +141,6 @@ Gidi tuurde nog steeds in het water. Jaco tilde haar op en legde haar weer op zi
 
 Gidi legde haar kin weer tussen zijn zachte oren. Samen sjokten ze verder. Toen ze achterom keek, waren de schaduwen niets meer dan de vorm die je verwacht.
 
-Een brede trap leidde naar een grote opening zeker honderd meter dieper in de grond. Het was goed verlicht. Er lag geen stof op de treden, in tegenstelling tot de rest van de piramide, en het steen weerkaatste het fakkellicht perfect. De lucht was fris. Gidi voelde haar dichtgeknepen keel steeds meer loskomen en haar hart steeds rustiger slaan.
+Een brede trap leidde naar een grote opening zeker honderd meter dieper in de grond. Het was goed verlicht. Er lag geen stof op de treden, in tegenstelling tot de rest van de piramide, en de steen weerkaatste het fakkellicht perfect. De lucht was fris. Gidi voelde haar dichtgeknepen keel steeds meer loskomen en haar hart steeds rustiger slaan.
 
 Halverwege de trap hoorden ze ineens gebrom en gebrul. Met elke trede werd het geluid luider. _Ik dacht dat we alle woestijnvossen hadden gevangen._

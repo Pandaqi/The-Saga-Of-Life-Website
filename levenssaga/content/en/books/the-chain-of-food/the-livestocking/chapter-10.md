@@ -134,7 +134,7 @@ The men frowned. "So that, erm, you can ... say your goodbyes ... to a refrigera
 
 Elize nodded and pushed away the tears.
 
-"I hope your happier out there," she mumbled. The door opened slightly further. She reached inside and felt a soft, warm ball of fur.
+"I hope you're happier out there," she mumbled. The door opened slightly further. She reached inside and felt a soft, warm ball of fur.
 
 "Come back sometimes, okay?"
 

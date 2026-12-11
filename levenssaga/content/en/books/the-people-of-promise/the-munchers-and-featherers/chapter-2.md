@@ -121,7 +121,7 @@ Jagu looked at his children. The prince shook his head, but the princess vigorou
 
 "They are Gosti," Jambir said. "They are smart. We can learn from each other's ways! Look how strong they---"
 
-"Yes, yes, very believable from the mouth of a _a Gosti_," the prince said. Without looking, he scratched Jambir's face again.
+"Yes, yes, very believable from the mouth of a _Gosti_," the prince said. Without looking, he scratched Jambir's face again.
 
 The king had only furious eyes for his son. "Behave yourself!"
 

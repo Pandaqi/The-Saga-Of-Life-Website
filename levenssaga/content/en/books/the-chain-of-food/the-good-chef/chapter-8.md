@@ -20,7 +20,7 @@ Chef's head dropped in her hands. Exhausted, she sought support from the windows
 
 "If only you had a recipe book now," Minneka said with a grin. "If only you had listened to a wise fox who spoke of---"
 
-"Yes, yes, rub it in." Chef looked outside. At the setting sun and the red glow it casted on the shiny white palace on the horizon. "I thought I was a better chef. That I could do without it. But that book knew _everything_ ... and I apparently knew nothing."
+"Yes, yes, rub it in." Chef looked outside. At the setting sun and the red glow it cast on the shiny white palace on the horizon. "I thought I was a better chef. That I could do without it. But that book knew _everything_ ... and I apparently knew nothing."
 
 Minneka frowned. "Wait. You didn't know? You never realized?"
 
@@ -28,7 +28,7 @@ Minneka frowned. "Wait. You didn't know? You never realized?"
 
 Her cloak fell of her shoulders. "That book is not a _recipe book_, Chef. You were in the possession of the _Book of Meaning_! And you placed it on your windowsill, naked and unguarded. You basically _invited_ thieves to come and get it!"
 
-"The Book of ... where did I heart that name before?"
+"The Book of ... where did I hear that name before?"
 
 "It's one of the Heavenly Objects! The Book belonged to Bella, goddess of Wisdom. The King of Lions would have paid you a million Soliduri to get that book!"
 

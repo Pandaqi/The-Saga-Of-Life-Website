@@ -5,6 +5,7 @@ date: 2024-04-12
 uniqueID: "the-gupramils"
 
 book: true
+reviewed: true
 timeperiod: 'The First Conflict'
 cycle: 'The People of Promise'
 bundle: "rivers-conquerers"

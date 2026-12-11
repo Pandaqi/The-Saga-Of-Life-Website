@@ -26,7 +26,7 @@ _And that, dear reader, is obviously a recipe for more conflicts. Something vict
 
 Then she'd shake her head, snuggle up to Enra, and paint the moon once more.
 
-Jaco, the sort-of-king of Floria, kept buying the paintings on the advise of an energetic gazelle. To hang on the walls of a pyramid or something.
+Jaco, the sort-of-king of Floria, kept buying the paintings on the advice of an energetic gazelle. To hang on the walls of a pyramid or something.
 
 He still laughed when he remembered that Enra had kept his identity secret for so long, for both himself and others, as Demigod of the Sun. 
 

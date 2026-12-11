@@ -7,6 +7,7 @@ url: "books/CYCLUSHIER/de-kanskeerders"
 uniqueID: "the-chanceturners"
 
 book: true
+reviewed: false
 timeperiod: 'Het Eerste Conflict'
 cycle: 'Het Ontstaan van Somnia'
 bundle: 'kanskeerders-uilenbezorgers'

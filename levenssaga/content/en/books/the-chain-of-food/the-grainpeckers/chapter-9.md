@@ -48,20 +48,6 @@ This was a disaster. "Is it far?"
 
 "Because I can barely _lift_ my claws."
 
-
-
-
-
-Het werkte minder goed als iedereen te moe was om de formatie aan te houden.
-
-De groep slingerde door het woud alsof ze allemaal slaapwandelden. De leeuwen aan de buitenkant liepen steeds naar binnen toe, waardoor Gosti werden geplet en halsoverkop naar buiten moesten rollen. Toen Quili het tempo wilde verhogen, begaven haar voorpoten het en dook haar snuit als een schep in het zand. De andere dieren reageerden natuurlijk veel te laat en schepten even later met haar mee. Deze formatie kon de grond geweldig omwoelen, maar als ze een vijand tegenkwamen ...
-
-En wat als Darus' hemelvoorwerp beveiliging had? Ze had gehoord dat andere magische plekken vaak een test hadden die je moest doorstaan.
-
-Dit was rampzalig. "Is het nog ver?"
-
-"Ik dacht dat we er al waren?" zei een Gosti verbaasd. "Waarom zijn we anders aan het graven?"
-
 Their bellies rumbled so consistently, that it took a while for Quili to notice that the sky was rumbling too. A thunderstorm was coming. The first raindrops fell. It would turn into a heavy rainstorm that could last for _days_. The name Rainforest, which some animals used, was used more and more by her as well.
 
 "Almost there," the lion bellowed over the patter of raindrops. The roar was answered by someone far away. They must have drawn close to the other army, but the curtain of heavy rain made it impossible to see further than one lion's length.

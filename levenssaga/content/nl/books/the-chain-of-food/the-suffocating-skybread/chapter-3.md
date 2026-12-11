@@ -37,7 +37,7 @@ Dannis leerde snel dat niet _alle_ vogels de eilanden maakten. De meeste vogels 
 
 Hij probeerde het uit te leggen, maar de zin "jullie poep is het enige dat zorgt voor genoeg eten" hielp niet.
 
-Ze wisten wel wat hij bedoelde. "Je bent op zoek naar adelaars," zeiden de kolibries, zenuwachtig in het bijzin van Pin. De meeste dieren konden meteen zien of iemand een vleeseter was---maar welk vlees ze _precies_ aten was minder duidelijk. Op de wilde oceaan, onbeheerd en afgelegen, waren geen regels over dat je mededieren niet mocht opeten. 
+Ze wisten wel wat hij bedoelde. "Je bent op zoek naar adelaars," zeiden de kolibries, zenuwachtig in het bijzijn van Pin. De meeste dieren konden meteen zien of iemand een vleeseter was---maar welk vlees ze _precies_ aten was minder duidelijk. Op de wilde oceaan, onbeheerd en afgelegen, waren geen regels over dat je mededieren niet mocht opeten. 
 
 "Ik eet alleen vis," zei Pin met een glimlach. "Een pescotariër, zoals de apen zeggen." _Hoewel mijn maag steeds meer roept dat elk stukje vlees mag._
 
@@ -53,7 +53,7 @@ Dannis bedankte de vogels en speurde het luchtruim af naar adelaars.
 
 Toen ze die eenmaal vonden, bereikten ze het eerste eiland binnen een paar dagen. Afgelegen en onbewaakt. De Vrijdieven hadden geen kans en kwamen veel te laat. 
 
-Ze hadden een derde bemanningslid meegekregen. Een papagaai met praatjes die beweerde voor de legendarische kapitein Pi te hebben gewerkt. Pin hoorde het gebabbel aan, zolang hij zijn werk maar deed. Zodra ze het eiland vonden, moest hij terugvliegen om de Apenheer een deel van het leger te laten sturen.
+Ze hadden een derde bemanningslid meegekregen. Een papegaai met praatjes die beweerde voor de legendarische kapitein Pi te hebben gewerkt. Pin hoorde het gebabbel aan, zolang hij zijn werk maar deed. Zodra ze het eiland vonden, moest hij terugvliegen om de Apenheer een deel van het leger te laten sturen.
 
 _Je denkt misschien, beste lezer, dat ze gewoon die Telefoon hadden kunnen gebruiken. Maar in deze tijd betekende een telefoon een kastje aan de muur, die vastzat met een draad. Draadloos bellen was er niet bij, zeker niet op zee._
 
@@ -115,7 +115,7 @@ De kapitein knikte razendsnel. Samen tilden ze alle snurkende wezens terug naar 
 
 Pin trok zijn helm nog strakker en keerde zijn rug. Met vinnen over elkaar keek hij naar het vijandelijke schip aan de horizon.
 
-Hun papagaai kwam terug. Hij had moeite om in de lucht te blijven, want in zijn snavel hing een zware emmer vol vissen. Toen hij die op het eiland plaatste, was Pins humeur plotseling verbeterd, en de emmer binnen een kwartier leeg.
+Hun papegaai kwam terug. Hij had moeite om in de lucht te blijven, want in zijn snavel hing een zware emmer vol vissen. Toen hij die op het eiland plaatste, was Pins humeur plotseling verbeterd, en de emmer binnen een kwartier leeg.
 
 "Goed nieuws! De Apenheer bedankt jullie voor alle eilanden! Als je zo doorgaat, benoemt hij je misschien wel tot Eerste Eilandzoeker!"
 

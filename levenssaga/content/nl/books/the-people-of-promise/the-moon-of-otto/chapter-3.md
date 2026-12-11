@@ -96,7 +96,7 @@ Ze begon de Maan af te lezen. Otto stond naast haar, opgerold zoals alleen een s
 
 Otto stond versteld. Hij keek plotseling naar de deuropening en glibberde ernaartoe. 
 
-Enra stopte met ademhalen en perste zijn lichaam nog dieper in het steen.
+Enra stopte met ademhalen en perste zijn lichaam nog dieper in de steen.
 
 Otto sloot de deur met een klap. De stemmen werden doffer, slechter te verstaan. "Er is iets niet goed in je hoofd. Daarom vergeef ik deze uitspraken. Iedereen pakt meer als ze meer kunnen krijgen, jij ook als je ... normaal was."
 

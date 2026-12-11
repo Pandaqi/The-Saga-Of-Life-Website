@@ -10,7 +10,7 @@ An enemy that took bites out of planets. He was certain now. The thought made Ar
 
 Along the way, they kept stumbling upon new planets. The bites taken out of them grew _smaller_ every time. Larger and larger parts of these planets were still intact. The life on such planets, both animals and planets, also grew _smaller_. Father, however, refused to land on any of them.
 
-"You were almost dead, Arren!" he screamed when they were alone int he control room. The spaceship slept; Arren had only come to deliver his new report.
+"You were almost dead, Arren!" he screamed when they were alone in the control room. The spaceship slept; Arren had only come to deliver his new report.
 
 "She ..." He couldn't give away that AR-BOT had helped him communicate with _dogs_. "They weren't evil. I felt it."
 
@@ -40,7 +40,7 @@ Father turned the wheel. He looked remarkably like a pirate of old sailing the S
 
 "Ask the robot, and it would have told the truth, with the exact numbers and details about how likely everyone is to _die_. And it would have made the spaceship a war zone. You must be human to understand humans. Any other thought is madness."
 
-They passed the next planet. It only had a tiny bite at the top. If there were creatures here, they were too small too see.
+They passed the next planet. It only had a tiny bite at the top. If there were creatures here, they were too small to see.
 
 The pursuer closed in on them. They'd hoped for more time, but a collision was due any moment now. Their spaceship barely held weapons, and even if they had them, they had no electricity to use their full capability.
 

@@ -5,6 +5,7 @@ date: 2022-11-01
 uniqueID: "the-time-traveler"
 
 book: true
+reviewed: true
 timeperiod: "The Second Conflict"
 cycle: "The Creation of Somnia"
 bundle: "sleepsorcerers-timefolders"

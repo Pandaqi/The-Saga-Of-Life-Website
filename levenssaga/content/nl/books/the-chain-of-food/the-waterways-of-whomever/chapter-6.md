@@ -95,4 +95,4 @@ Hij zou met het grootste schip ooit de zee op gaan, koste wat kost. Sterker nog,
 
 Een puntje uit de hemel stortte in de golven, vlak voor zijn snavel.
 
-Een papagaai met een houten poot landde in paniek op het strand.
+Een papegaai met een houten poot landde in paniek op het strand.

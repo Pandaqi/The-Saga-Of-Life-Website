@@ -73,7 +73,7 @@ De kikkers kwamen voorzichtig op de Sigribiet af, achterdochtig, maar té nieuws
 
 Claes bracht de kaart heel even tevoorschijn uit zijn eigen lichaam, keek twee seconden, en verstopte het weer. Al snel stond hij bij een paarszwarte uitstekende steen, duidelijk van ander materiaal dan de standbeelden. Hij hurkte en tikte met zandvingers ertegenaan.
 
-Meogg schoof naast hem. "Oké, er zitten krassen op het steen. Wat betekent dat?"
+Meogg schoof naast hem. "Oké, er zitten krassen op de steen. Wat betekent dat?"
 
 Claes schuurde er opnieuw langs. Nu hoorde Meogg het ook. Een soort holle echo, niet hoe een steen hoort te klinken. Toen ze dichterbij sprong kraakte de grond.
 

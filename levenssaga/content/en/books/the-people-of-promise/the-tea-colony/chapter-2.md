@@ -60,11 +60,11 @@ Ajay nodded, his face hardened. "Victories demand hard decisions."
 
 Jefizon shook his head. "That's just a great way to chase away any potential rebels."
 
-More animals entered. This café was the meeting place of the _Children of Freedom_, and by now the group had grown to include the entire neighborhood. A boycot only worked if _everyone_ participated. If they all refused to drink tea from Casbrita, their oppressors would not earn anything and would have to remove their taxes. 
+More animals entered. This café was the meeting place of the _Children of Freedom_, and by now the group had grown to include the entire neighborhood. A boycott only worked if _everyone_ participated. If they all refused to drink tea from Casbrita, their oppressors would not earn anything and would have to remove their taxes. 
 
 They weren't going to live without tea, of course! That would be madness! For now, they filled this hole by smuggling tea from the Lowlands into Elwar.
 
-A table in the center of the room was cleared and covered in rows of paper. Papers that told everyone which goods to boycot now, and which inhabitants they suspected to ignore that. Most of the names had checkmarks. The non-checkmarks would ... receive a visit tonight.
+A table in the center of the room was cleared and covered in rows of paper. Papers that told everyone which goods to boycott now, and which inhabitants they suspected to ignore that. Most of the names had checkmarks. The non-checkmarks would ... receive a visit tonight.
 
 If you didn't look too closely, you'd think that this neighborhood had formed its own little government and police.
 
@@ -90,7 +90,7 @@ Ajay walked past him and grabbed the native. The female monkey shivered and forg
 
 Ajay froze. He let her go and stomped back this chair near the window. "Did anyone follow you? The stench of a native sticks out. You probably didn't---"
 
-"I did. I am familiar with the Casbrita Parliament. You may think you can win, but they will never surrender. The more you boycot, the more they'll try to control you. You are living in _heavenly freedom_ now compared to what the colonies will suffer in a year's time."
+"I did. I am familiar with the Casbrita Parliament. You may think you can win, but they will never surrender. The more you boycott, the more they'll try to control you. You are living in _heavenly freedom_ now compared to what the colonies will suffer in a year's time."
 
 Wasserbox sat down calmly besides the table flooded with paper. All those present kept their distance, except Jefizon. He fell into the chair next to the old general and asked if all the events he read about were true. Wasserbox claimed they were.
 

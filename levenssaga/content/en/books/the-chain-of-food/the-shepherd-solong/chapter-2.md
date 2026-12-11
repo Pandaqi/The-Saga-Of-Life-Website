@@ -24,7 +24,7 @@ His heart wanted to go after his missing sheep, surely stolen. Maybe they still 
 
 Don't doubt. Doubt leads to delay.
 
-He turned to Foenix. If he crossed that entire country, all the way until Sommer, he would soon reach the Council of Kame. He could take the route along the Dophin Pass. Even though Gulvi wasn't around anymore to guard it, that body of water was still a safe and busy area.
+He turned to Foenix. If he crossed that entire country, all the way until Sommer, he would soon reach the Council of Kame. He could take the route along the Dolphin Pass. Even though Gulvi wasn't around anymore to guard it, that body of water was still a safe and busy area.
 
 His walking cane sunk deeper into the snow. His herd ran down the final stretch of the mountain, which meant a steep downward slope.
 

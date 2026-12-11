@@ -92,7 +92,7 @@ A small platoon of soldiers investigated. It was not much of a police force, but
 
 They stomped through the ash. They kicked aside some wooden beams and collected shards of shattered glass for reuse. The home had been damaged so badly that they initially couldn't figure out where the front entrance had been. 
 
-"Accident," they ruled. They only recovered only a handful of large gold coins, given to the jeweler as a pity prize.
+"Accident," they ruled. They recovered only a handful of large gold coins, given to the jeweler as a pity prize.
 
 "Accident? I took all the necessary precautions! All my ... my jewelry ... my ..."
 

@@ -55,7 +55,7 @@ They both poked their heads back out, but the procession of lions and wolves had
 
 "Yes, I'm certain. Are _you_ certain we're in the right place?" Arrows flew over the black panda's head. She quickly shut the door.
 
-They lay on a soft bench---the clock's only seating---and studied the large collection of clocks covering the entire wall. The white panda put her fluffy paw on a specific one, a turqouise clock with three hands. 
+They lay on a soft bench---the clock's only seating---and studied the large collection of clocks covering the entire wall. The white panda put her fluffy paw on a specific one, a turquoise clock with three hands. 
 
 "Oh, whoops, just kidding. We're in Baroke, near the Apire. That's not right. We need to get to Floria!"
 

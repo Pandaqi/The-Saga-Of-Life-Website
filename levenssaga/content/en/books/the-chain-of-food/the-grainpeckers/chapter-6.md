@@ -2,7 +2,7 @@
 title: Defeated
 weight: 6
 ---
-_My garden! My garden!_ Cosmo took her and the rabbits in his claws and zoomed to the camp. He was fast, and still most of camp had already been destroyed. Several elephants didn't fight: they carried whatever tents and weapons remained in baskets on their back.
+_My garden! My garden!_ Cosmo took her and the rabbits in his claws and zoomed to the camp. He was fast, and still most of the camp had already been destroyed. Several elephants didn't fight: they carried whatever tents and weapons remained in baskets on their back.
 
 Fifty hungry soldiers, with barely any power left in their paws, had to divide their attention. A part kept the enemy at bay. The other part tried to sneak away. Far away enough that they could build a new camp in the dark woods without being seen. Quili saw it all happen from up high---she hoped the enemy soldiers below did not notice.
 

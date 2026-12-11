@@ -90,7 +90,7 @@ She climbed onto the Hespryhound. She could barely see Alix in the distance. He 
 
 "What is it?"
 
-Her Hespryhound sighed. He know how she was. Feria could never just let things happen without interfering. "You'll make it worse. Just let him fall on his face."
+Her Hespryhound sighed. He knew how she was. Feria could never just let things happen without interfering. "You'll make it worse. Just let him fall on his face."
 
 "You know the gods can do a lot of _good_ by interfering."
 

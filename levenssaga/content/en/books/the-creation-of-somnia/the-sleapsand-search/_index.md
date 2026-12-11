@@ -5,6 +5,7 @@ date: 2022-11-01
 uniqueID: "the-sleapsand-search"
 
 book: true
+reviewed: true
 timeperiod: "The Seafarship"
 cycle: "The Creation of Somnia"
 bundle: "sleepsorcerers-timefolders"

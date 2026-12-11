@@ -6,6 +6,7 @@ date: 2023-05-15
 uniqueID: "the-good-chef"
 
 book: true
+reviewed: true
 timeperiod: 'De Vondst van Floria'
 cycle: 'De Keten van Voedsel'
 bundle: "himaherders-receptversnellers"

@@ -30,7 +30,7 @@ Everyone clamored for justice. Beings both within and without Amor asked Ardex t
 
 Alix the Alchemist came down to study his catch, but was disappointed. Feria tried to pull him away from Ruby, sensing she was still dangerous. He ignored her, asked about a chameleon, and learned that he was passionately helping the firefighting efforts now---because of course he was. He left at once, asking his son to join.
 
-Mmhmmhmm hastily created a new tunnel. Imperfect, small, but it was enough. Him and Wilplink held each other tightly, then used the tunnel to escape the clutches of the angry townsfolk and return to their hideout.
+Mmhmmhmm hastily created a new tunnel. Imperfect, small, but it was enough. He and Wilplink held each other tightly, then used the tunnel to escape the clutches of the angry townsfolk and return to their hideout.
 
 ___
 

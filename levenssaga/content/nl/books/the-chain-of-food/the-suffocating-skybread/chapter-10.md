@@ -3,7 +3,7 @@ title: "Epiloog"
 weight: 10
 ---
 
-Pin moest worden gedragen. Zelf droeg hij een lap voor zijn linkeroog die niks meer zag. Hun papagaai grapte dat hij nu een piraat leek; Pin kon er niet om lachen. 
+Pin moest worden gedragen. Zelf droeg hij een lap voor zijn linkeroog die niks meer zag. Hun papegaai grapte dat hij nu een piraat leek; Pin kon er niet om lachen. 
 
 De zwarte band van zijn helm stond permanent onder zijn kin gedrukt, erin gebrand door het gas. Hetzelfde was waar voor veel soortgenoten, waardoor ze nu de bijnaam Stormbandpinguïns krgen. Ook daarom kon hij op het moment niet lachen.
 
@@ -31,7 +31,7 @@ Hij deed Dannis een medaille om. Hij wilde hetzelfde doen bij Pin, maar die duwd
 
 De pinguïn trok zijn vleugels op. "Ik ga naar huis. Houd me niet tegen."
 
-Niet veel later stonden ze op een auto, op weg naar huis. Ze reden langs velden glanzend in de zon. Langs volle graanvelden en eindeloos maïs. Het proces om zelf kunstmest te maken was doorgegeven aan alle gebieden van de Godelieven. Door het overvloed aan voedsel ging het aantal dieren nóg sneller omhoog. Tot een eeuw geleden waren er hoogstens een miljard dieren; ineens was dat aantal keer twee gegaan.
+Niet veel later stonden ze op een auto, op weg naar huis. Ze reden langs velden glanzend in de zon. Langs volle graanvelden en eindeloos maïs. Het proces om zelf kunstmest te maken was doorgegeven aan alle gebieden van de Godelieven. Door de overvloed aan voedsel ging het aantal dieren nóg sneller omhoog. Tot een eeuw geleden waren er hoogstens een miljard dieren; ineens was dat aantal keer twee gegaan.
 
 Ze maakten grappen over dieren die ze zagen in de wolken. Over patronen in de graanvelden die iets zouden voorstellen. Pin beweerde dan dat buitenaardse wezens die maakten---Dannis lachte hem natuurlijk uit. Maar dan hoopte hij stiekem dat de goden inderdaad terugkwamen om al deze narigheid te stoppen. Dat ze nog leefden, zich al die eeuwen op een andere planeet schuil hielden, en het Tweede Conflict morgen nog beëindigden.
 

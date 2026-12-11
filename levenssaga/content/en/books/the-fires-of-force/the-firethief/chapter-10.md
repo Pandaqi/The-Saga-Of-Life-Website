@@ -4,7 +4,7 @@ weight: 10
 ---
 For hours and hours, Chamtaid and helpers had carried leaky buckets of water. Not much was left when they reached the fire, but enough to slowly fight back the flames. Dilova's restaurant was saved. So were most of the homes in Amor, except the largest ones in the Richersoul district.
 
-One might wonder why they didn't carry water using objects that did _not_ leak. That might have had something to do with a wayward fox spell that drifted through he firefighting efforts. They tried cups, they tried carts, they tried everything, but they _all_ leaked at exactly the same rate and in exactly the same way. While some had wanted to give up, a chameleon shrugged and kept going anyway, and soon the only occupation in Amor had been that of a firefighter.
+One might wonder why they didn't carry water using objects that did _not_ leak. That might have had something to do with a wayward fox spell that drifted through the firefighting efforts. They tried cups, they tried carts, they tried everything, but they _all_ leaked at exactly the same rate and in exactly the same way. While some had wanted to give up, a chameleon shrugged and kept going anyway, and soon the only occupation in Amor had been that of a firefighter.
 
 Still, Amor saw many casualties. Food became even more scarce. Materials were lacking to rebuild most homes, as they had been used to create weapons or repair the city wall after another fight.
 

@@ -41,7 +41,7 @@ That is also the reason why today there is little left to find in Sparta of the 
 
 I consciously chose _not_ to tell what was happening outside the original continent (where the gods have their Throne), such as Preza.
 
-This will came, don't worry. The ancient Greeks were crushed between the Persians on the one hand and the emerging Romans on the other. Both groups, as represented in the world of the _Saga of Life_, you will eventually get to know very well.
+This will come, don't worry. The ancient Greeks were crushed between the Persians on the one hand and the emerging Romans on the other. Both groups, as represented in the world of the _Saga of Life_, you will eventually get to know very well.
 
 Within a cycle, however, I prefer to stay on the same continent. That reads much simpler. In fact, the geography of the world is subtly designed to keep the animals in place for the first few eras. Well, not so subtle anymore now that I've told you. 
 

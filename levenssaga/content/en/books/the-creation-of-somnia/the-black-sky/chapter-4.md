@@ -35,7 +35,7 @@ They stomped across the area. Slowly, humans emerged from little gates and doors
 
 It was only a small group, shrunk further when most boarded a windowless vehicle and departed. The animals could walk on, unseen, toward the cabin with the many lights.
 
-They moved slowly, for the wind grow hot and sticky, sometimes sending gusts fierce enough enough to blow back Akoa's ears. _A storm approaches,_ Prince thought. _That's why the humans have all gone home. But then the next rocket could be a long wait._
+They moved slowly, for the wind grow hot and sticky, sometimes sending gusts fierce enough to blow back Akoa's ears. _A storm approaches,_ Prince thought. _That's why the humans have all gone home. But then the next rocket could be a long wait._
 
 The lighted building stood deserted as well. All still burned and beeped, with many screens full of symbols Prince recognized as their alphabet the humans had adopted and adapted. "_Stolen and ruined,_" Pika had said upon learning this.
 

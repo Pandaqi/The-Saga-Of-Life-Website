@@ -102,15 +102,15 @@ En de koning had sterk bevolen---gecommandeerd---dat het werd verwoest.
 
 _Niet stilstaan midden op het plein, dat valt ook op._ De groep liep de herberg in, alsof ze dat altijd deden.
 
-Tegelijkertijd met hen vloog een papagaai door een open raam. Pi keek hoopvol op, maar het was niet Widagai.
+Tegelijkertijd met hen vloog een papegaai door een open raam. Pi keek hoopvol op, maar het was niet Widagai.
 
 "Kleintocht is gevallen! Kleintocht is gevallen!" De herberg werd stil. Pi en zijn veertig bemanningsleden gingen héél snel ergens zitten. Wisten ze dat _nu_ pas? Duurde het zo lang voordat berichten aankwamen?
 
-"Een wrede aanval. Nauwelijks overlevenden, volgens een hond met een kruiwagen. Het dorp is onbewoonbaar." De papagaai slikte voordat hij de boodschap verder las. "Men is bang dat de aanvaller doortrekt naar boven. Hij zou zomaar Matenhaven of Liefdeslelie kunnen aanvallen."
+"Een wrede aanval. Nauwelijks overlevenden, volgens een hond met een kruiwagen. Het dorp is onbewoonbaar." De papegaai slikte voordat hij de boodschap verder las. "Men is bang dat de aanvaller doortrekt naar boven. Hij zou zomaar Matenhaven of Liefdeslelie kunnen aanvallen."
 
 "Kunnen ze ons _een keer_ met rust laten?" verzuchtte de vrouw achter de bar.
 
-"Wie is de aanvaller?" vroeg een stem achterin. De papagaai toverde een tweede perkament tevoorschijn. Het bevatte overal zwarte krassen en een grote beloning. Dit perkament had Pi eerder gezien, op dat gestolen schip.
+"Wie is de aanvaller?" vroeg een stem achterin. De papegaai toverde een tweede perkament tevoorschijn. Het bevatte overal zwarte krassen en een grote beloning. Dit perkament had Pi eerder gezien, op dat gestolen schip.
 
 Het had _zijn_ gezicht, een nog grotere beloning, en in dikke letters "WREDE ZEEROVER".
 
@@ -120,7 +120,7 @@ Alle hoofden draaiden naar Pi.
 
 "Grijp hem!"
 
-"Stop! Ik---" Pi werd door Arap uit zijn stoel getrokken en naar buiten geduwd. Zijn bemanning trok de zwaarden en dook als een zwerm wespen de herberg in, stekend in alle richtingen. Dier na dier ging naar de grond. De papagaai vloog door het raam en alarmeerde de rest van de haven.
+"Stop! Ik---" Pi werd door Arap uit zijn stoel getrokken en naar buiten geduwd. Zijn bemanning trok de zwaarden en dook als een zwerm wespen de herberg in, stekend in alle richtingen. Dier na dier ging naar de grond. De papegaai vloog door het raam en alarmeerde de rest van de haven.
 
 Pi stond buiten, terwijl zijn bemanning de hele herberg uitruimde en vervolgens plunderde. Achterin het gebouw werd de schatkist met goud gevonden. Altijd goed gevuld voor zo'n succesvolle winkel. 
 

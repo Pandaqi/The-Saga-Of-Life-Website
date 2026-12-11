@@ -27,7 +27,7 @@ Casjara pulled a small dagger from her boot and pointed it toward Mindy. "What a
 
 Jacintah fell silent. She gracefully sprang from the tree and walked right up to Casjara, no hint of fear in her body. 
 
-"You may know my sister, Ismaraldah. She can travel through time. Don't ask why, but she insists Mindy is _meant_ to be on this planet, otherwise the timeline is mssed up."
+"You may know my sister, Ismaraldah. She can travel through time. Don't ask why, but she insists Mindy is _meant_ to be on this planet, otherwise the timeline is messed up."
 
 With one swift claw she even slapped the dagger from Casjara's strong hands. 
 

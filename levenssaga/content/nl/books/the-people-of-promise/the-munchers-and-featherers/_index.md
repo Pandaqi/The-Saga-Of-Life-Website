@@ -6,6 +6,7 @@ date: 2023-10-03
 uniqueID: "the-munchers-and-featherers"
 
 book: true
+reviewed: true
 timeperiod: 'De Eerste Stappen'
 cycle: 'De Beschavingen van Belofte'
 bundle: "godenzonen-stamdromen"

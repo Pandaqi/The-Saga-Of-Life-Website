@@ -5,6 +5,7 @@ date: 2024-11-26
 uniqueID: "the-supernatural-sloths"
 
 book: true
+reviewed: true
 timeperiod: 'De Breekbare Balans'
 cycle: 'De Beschavingen van Belofte'
 bundle: "vergeetverven-grotsterven"

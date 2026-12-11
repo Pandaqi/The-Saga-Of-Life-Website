@@ -4,7 +4,7 @@ weight: 3
 ---
 Dannis and Pin could not win the island. They were glad to escape with their fur still on their back. Once the beavers realized the Godesweets had only sent _two_ animals, they didn't just defend the island, they actively tried to kill Dannis.
 
-Fortunately an antilope, despite what the name suggested, was quite good at loping. Panting heavily, he stormed back into the Godesweets camp, where Pin immediately jumped off his back to find the Ape Lord.
+Fortunately an antelope, despite what the name suggested, was quite good at loping. Panting heavily, he stormed back into the Godesweets camp, where Pin immediately jumped off his back to find the Ape Lord.
 
 "The Freethieves have arrived! They took an island along the shore of Seahorse Beach!"
 
@@ -140,7 +140,7 @@ They tracked the eagles again and followed them for a week, but found no island.
 
 They had entered war territory now. For a while, they followed the shoreline of Balkze. This entire war started because the Ghostlands wanted to conquer Balkze, which means Dannis had no idea who _currently_ held the territory.
 
-When they finally found the next island, deep inside Freethieves territory, it was ungarded and untouched.
+When they finally found the next island, deep inside Freethieves territory, it was unguarded and untouched.
 
 This surprised Pin. It surprised him even more that they could wait for _weeks_, until the Ape Lord had sent reinforcements to steal the _guayn_, and still no enemy appeared to have spotted it.
 

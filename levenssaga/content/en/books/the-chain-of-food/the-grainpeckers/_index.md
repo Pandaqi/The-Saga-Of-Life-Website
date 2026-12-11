@@ -5,6 +5,7 @@ date: 2023-04-29
 uniqueID: "the-grainpeckers"
 
 book: true
+reviewed: true
 timeperiod: 'The First Conflict'
 cycle: 'The Chain of Food'
 bundle: "poisonthieves-grainfleas"

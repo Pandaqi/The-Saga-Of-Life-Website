@@ -3,11 +3,11 @@ title: "Het rekenwonder"
 weight: 6
 ---
 
-Stofwolken vielen van het plafond. Een zacht geratel. De keien aan beide uiteindes van de gang bewogen langzaam naar elkaar toe. De woestijnvossen renden naar de andere kant en duwden tegen het steen---maar tegenhouden was onmogelijk. Beide stenen slopen alsmaar sneller naar elkaar, alsof ze magneten waren.
+Stofwolken vielen van het plafond. Een zacht geratel. De keien aan beide uiteindes van de gang bewogen langzaam naar elkaar toe. De woestijnvossen renden naar de andere kant en duwden tegen de steen---maar tegenhouden was onmogelijk. Beide stenen slopen alsmaar sneller naar elkaar, alsof ze magneten waren.
 
 "Maak ons los!" riep Jaco. "Zo kunnen we niet rennen."
 
-Halek stond doodstil en ademde snel. Hij keek achterom, maar zijn kameraden krasten zinloos in het steen en gaven de moed al op. Met zijn nagel sneed hij het touw in tweeën.
+Halek stond doodstil en ademde snel. Hij keek achterom, maar zijn kameraden krasten zinloos in de steen en gaven de moed al op. Met zijn nagel sneed hij het touw in tweeën.
 
 Jaco wrikte zich los en liet zowel Halek als Gidi op zijn rug. *Waarom doet hij dat,* vroeg Gidi haarzelf. *Hij is de vijand!*
 
@@ -33,7 +33,7 @@ Iedereen stond opeengepakt middenin de gang, als een dierlijke piramide. Jaco ke
 
 Gidi greep de fakkel in haar bek en smeet deze omhoog. De eindeloze stofwolken maakten het lastig om te blijven kijken.
 
-Dus Halek sprong en kleefde als een spin aan het plafond. Ook hij speurde het steen af voor een onthullende tekening. De andere woestijnvossen keken bevroren toe. De grote keien kropen dichterbij. Ze moesten hun staart intrekken om niet vast te zitten. Het geluid van stenen die over stenen schuren was ondraaglijk luid, als nagels die over een bord krassen. 
+Dus Halek sprong en kleefde als een spin aan het plafond. Ook hij speurde de steen af voor een onthullende tekening. De andere woestijnvossen keken bevroren toe. De grote keien kropen dichterbij. Ze moesten hun staart intrekken om niet vast te zitten. Het geluid van stenen die over stenen schuren was ondraaglijk luid, als nagels die over een bord krassen. 
 
 De kei duwde tegen Jaco's achterpoten. "Daar! Achter dat vierkant steekt een valkenhoofd opzij!"
 
@@ -89,7 +89,7 @@ Ze aten de laatste kruimels uit Jaco's tas en gooiden deze opzij. Alle negen vos
 
 "Ja! We hebben nu de kans om de schaduwsluipers voor eens en voor altijd te stoppen."
 
-Nu pas keerde Halek zich om en schudde zijn hoofd. "Wie denk je dt je bent? Dat je het recht hebt een hele diersoort uit te roeien? Ik had jullie moeten vermoorden en deze vervloekte piramide moeten verlaten."
+Nu pas keerde Halek zich om en schudde zijn hoofd. "Wie denk je dat je bent? Dat je het recht hebt een hele diersoort uit te roeien? Ik had jullie moeten vermoorden en deze vervloekte piramide moeten verlaten."
 
 Zijn kwijlende bek verraadde dat hij dit nog steeds overwoog. Maar Jaco keek grijnzend naar Gidi. "Hoe noemen we dit?"
 

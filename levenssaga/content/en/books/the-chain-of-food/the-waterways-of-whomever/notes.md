@@ -67,7 +67,7 @@ This wasn't the case for our specific characters, such as William Kidd, though. 
 
 Of course there were "sea bandits" far before Willim Kidd and Blackbeard entered the stage. Even in the oldest written texts we can find, there's proof of people who build ships ... and thus people who attack those ships for their own gain.
 
-Hopefully the story clarifies this. That's why I consistantly chose the word "buccaneer" until they finally start using the word "pirate" (at the epilogue).
+Hopefully the story clarifies this. That's why I consistently chose the word "buccaneer" until they finally start using the word "pirate" (at the epilogue).
 
 The difference, though, is that those buccaneers were very rare creatures in the old days. Because what were you most likely to encounter at sea?
 

@@ -18,7 +18,7 @@ Ajay looked away. "I've been thinking. I've decided it's impossible."
 
 Jefizon frowned. "That is your conclusion after leading successful rebels for years? You had a _native_ under your command! An ex-slave!"
 
-"Yes, and you would choose your love for Fuja over Elwar," Ajay said bitterly. "When it comes down to the write, you'll drop your gun to save the girl. Because _ego_ always comes first."
+"Yes, and you would choose your love for Fuja over Elwar," Ajay said bitterly. "When it comes down to the wire, you'll drop your gun to save the girl. Because _ego_ always comes first."
 
 He pointed at the horizon, which showed a hint of the coast. "And Fracclin? His secret missions was to convince the Frambozi to aid us in the war against Casbrita. But what did I hear? All that time, he's just been partying and seducing women."
 

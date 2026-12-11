@@ -63,7 +63,7 @@ You will not see a fox building and using a hammer in the wild, of course not. B
 
 _Why have no other animals developed advanced brains like humans?_ They might have! It's quite likely that, randomly, babies are born with much more brainpower than their parents. Which should technically allow them to be more clever and think up better plans about how to survive. Perhaps, right now, a really clever crab is born at the bottom of the ocean.
 
-As this story aims to illustrate, however, brains are _expensive_. Our human brain requires more energy, all day everyday, than our muscles. Our brain is always thinking and sapping energy, while our muscles only need it for bursts of exercise. 
+As this story aims to illustrate, however, brains are _expensive_. Our human brain requires more energy, all day every day, than our muscles. Our brain is always thinking and sapping energy, while our muscles only need it for bursts of exercise. 
 
 As such, _unless_ you can immediately turn that larger brain into an advantage, you are actually at a disadvantage. You require more food, but have nothing to show for it. Which is why it's unlikely such a specimen survives, bears children, and passes on those "clever genes".
 
@@ -92,7 +92,7 @@ Two formulas are "demonstrated" in this story. They'll be covered more times lat
 * F = ma => _Force is equal to mass times acceleration._
 * W = Fd => _Energy ("Work") is equal to force times distance._
 
-This is why levers work. The _Conservation of Energy_ states that, whatever happens, the amount of energy in a (closed) system should stay the same. If you push on a seesaw, you energy should stay the same when it comes to how the seesaw responds.
+This is why levers work. The _Conservation of Energy_ states that, whatever happens, the amount of energy in a (closed) system should stay the same. If you push on a seesaw, your energy should stay the same when it comes to how the seesaw responds.
 
 Now, a regular seesaw is _symmetrical_: it can move the same distance on both sides. As such, if you push it down 10 centimeters, it will go up 10 centimeters on the other side.
 
@@ -110,7 +110,7 @@ Conservation of Energy is not some annoying limitation we have to work with. It'
 
 I had no time to talk more about _force_ and _acceleration_ in this story. That's a shame, but I'll try to handle that in later stories.
 
-All you need to know is that "mechanical energy" or "motion energy" is the most visible and easy to understand type of energy. Because it talkes about how _entire objects move_. Such as a lever to push away a boulder. Such as a soccer player swinging their leg.
+All you need to know is that "mechanical energy" or "motion energy" is the most visible and easy to understand type of energy. Because it talks about how _entire objects move_. Such as a lever to push away a boulder. Such as a soccer player swinging their leg.
 
 Though the terminology can get a bit confusing. 
 

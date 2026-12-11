@@ -111,7 +111,7 @@ De eigenaar duwde de kar snel naar de volgende straat. De wolven, die al naar he
 
 De biggen leefden, maar hadden nog steeds niet bewogen of hun ogen geopend. Bar-Bar kon er slechts één tillen, en was verbaasd toen een beer de andere optilde.
 
-Een berin met glanzende vacht en lieve ogen. Bar-Bar voelde een speciale aur om haar heen die hij associeerde met magie. Een halfgod dus, kind van de originele geden.
+Een berin met glanzende vacht en lieve ogen. Bar-Bar voelde een speciale aur om haar heen die hij associeerde met magie. Een halfgod dus, kind van de originele goden.
 
 "Ik ben Solong, Berenherder en Kompaan. Weet een van jullie waar Himnib is? Ik had hem al dagen geleden moeten ontmoeten vlak buiten Amor."
 

@@ -92,7 +92,7 @@ She stepped towards the object.
 
 Sotho's breath caught.
 
-As her fingertip touched the object, Mindy mumbled again. "Who knows. Maybe _this_ magical object will finally fulfill my wish of communciation between animals."
+As her fingertip touched the object, Mindy mumbled again. "Who knows. Maybe _this_ magical object will finally fulfill my wish of communication between animals."
 
 Sotho _understood_. He _understood_ what she said, but only when her fingertips touched it. She spoke of a wish. Her biggest wish was to understand the sloths, not kill or conquer them.
 

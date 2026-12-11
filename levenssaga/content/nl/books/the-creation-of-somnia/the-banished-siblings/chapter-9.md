@@ -17,7 +17,7 @@ Ze duwde haar vossenhoofd onder Gulvi. Darus deed hetzelfde. Eeris boog haar nek
 
 Bella telde af. Tot het moment dat ze allemaal tegelijkertijd Gulvi de lucht in slingerden.
 
-De kleine dolfijn vloog  als een raket richting de grijze lucht. Hij werd opgeslokt door de wolken, net zoals eerst alles werd opgeslokt door het lava in de planeet---tot de goden hem niet meer zagen.
+De kleine dolfijn vloog  als een raket richting de grijze lucht. Hij werd opgeslokt door de wolken, net zoals eerst alles werd opgeslokt door de lava in de planeet---tot de goden hem niet meer zagen.
 
 Maar hij bleef weg. "Heb ... hebben we hem te hoog gegooid?"
 
@@ -49,7 +49,7 @@ Gulvi ging recht op een scherp stuk steen af. Eeris gooide haar poten voor haar 
 
 "Jawel," zei Bella. "Je kan water bijsturen."
 
-Gulvi's staart raakte bijna het steen. Het water uit de zee steeg op, groeide als een reusachtige plant van druppels, en greep Gulvi in diens bladeren. De val werd verzacht en even later kwam Gulvi lachend boven water. Hij draaide rondjes en rekte zijn vinnen uit. Zijn donkerblauwe ogen keken rond. 
+Gulvi's staart raakte bijna de steen. Het water uit de zee steeg op, groeide als een reusachtige plant van druppels, en greep Gulvi in diens bladeren. De val werd verzacht en even later kwam Gulvi lachend boven water. Hij draaide rondjes en rekte zijn vinnen uit. Zijn donkerblauwe ogen keken rond. 
 
 "Water! Meer water!" piepte hij. Hij zwom razendsnel weg in de richting die hij leuk vond, ook al riep Bella dat hij terug moest komen. Zo maakte Gulvi de eerste rivieren. _Hij blijft een klein kind,_ dacht Feria glimlachend. _Hopelijk kan hij Hanah vinden._
 

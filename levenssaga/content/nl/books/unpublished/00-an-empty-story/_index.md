@@ -7,6 +7,7 @@ date: 2023-06-15
 uniqueID: "english-title-here"
 
 book: true
+reviewed: false
 timeperiod: "TIJDPERK HIER"
 cycle: "CYCLUS HIER"
 bundle: "BUNDEL-HIER"

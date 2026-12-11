@@ -90,7 +90,7 @@ aan de hand is en waarom het steeds meer verandertin ijs. Maar hij is al maanden
 overal zijn. Ga nu snel, de tweeling is al honderd hele
 boomlengtes vooruitgevlogen. En ik wil slapen."
 
-"Slapen!" Iedereen keek naar Lissy die op Eeris' nek plaatsam en meteen sliep.
+"Slapen!" Iedereen keek naar Lissy die op Eeris' nek plaatsnam en meteen sliep.
 
 "Haar eerste woordje! Haar eerste woordje!" 
 

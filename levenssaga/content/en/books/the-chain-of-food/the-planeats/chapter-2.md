@@ -98,7 +98,7 @@ Father circled the room. He tapped people on the shoulder to make them resume wo
 
 Father placed his hand on her mouth and took her out of the room. Arren heard them whisper about "no need to sow fear".
 
-"I've made some inquiries, with myself," said AR-BOT with a voice that sounded like she was smiling. "The interplanetary army is called HERO now. They're not exactly _nearby_, but their communication channel is not blocked yet. Shall I sent a message?"
+"I've made some inquiries, with myself," said AR-BOT with a voice that sounded like she was smiling. "The interplanetary army is called HERO now. They're not exactly _nearby_, but their communication channel is not blocked yet. Shall I send a message?"
 
 "Yes!" yelled Arren enthusiastically. The entire room looked at him funny. "Yes, good job everyone! Go on! Work it!" 
 

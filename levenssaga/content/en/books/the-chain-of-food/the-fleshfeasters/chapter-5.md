@@ -48,7 +48,7 @@ The squid washed ashore, half its tentacles on land, half like seaweed just unde
 
 Something like that didn't just appear. These were once tiny squids who happened to be able to eat meat particles. And after thousands of years they'd grown to be ... these monsters. Why did they pretend Fleshfeasters were a new thing? Why had she never noticed this? Her fellow gods spoke of their CARN mission, to find any meat eaters before it gets out of hand, so why did they not find _this_?
 
-Gulvi should have seen. As a dolphin, he swum through these waters all day. Or did he not think it was an issue? He'd always been best friends with his little sister Hanah. She might have convinced him to _let it be_. Let nature do whatever it does.
+Gulvi should have seen. As a dolphin, he swam through these waters all day. Or did he not think it was an issue? He'd always been best friends with his little sister Hanah. She might have convinced him to _let it be_. Let nature do whatever it does.
 
 How could you do that, if it meant even _gods_ had to fear the sharp teeth and claws of their own creations? If you couldn't even walk the beach safely?
 

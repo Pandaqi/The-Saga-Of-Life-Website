@@ -5,6 +5,7 @@ date: 2023-04-21
 uniqueID: "the-poison-rod"
 
 book: true
+reviewed: true
 timeperiod: 'The Cloudtority'
 cycle: 'The Chain of Food'
 bundle: "poisonthieves-grainfleas"

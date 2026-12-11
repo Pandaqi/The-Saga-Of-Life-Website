@@ -6,6 +6,7 @@ date: 2025-08-12
 uniqueID: "the-dragon-powder"
 
 book: true
+reviewed: true
 timeperiod: "The Founding of Floria"
 cycle: "The Fires of Force"
 bundle: "thunderkings-dragonwings"

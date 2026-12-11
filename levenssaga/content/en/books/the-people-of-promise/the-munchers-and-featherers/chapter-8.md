@@ -17,7 +17,7 @@ And her _own tribe_ had already seemingly forgotten what had happened to her? Th
 
 Misha tore apart all the plants in her vicinity, then jumped and stalked away. "That's enough. _Enough!_"
 
-Farshar wanted to follow her but couldn't get up quickly enough with his hands tied. In the blink of an eye, Misha fade into darkness. Only now did her parents notice Kesho was also missing.
+Farshar wanted to follow her but couldn't get up quickly enough with his hands tied. In the blink of an eye, Misha faded into darkness. Only now did her parents notice Kesho was also missing.
 
 Their sight was obstructed further by Jagu's immense body.
 
@@ -71,7 +71,7 @@ And yet, Misha was the only creature with a second shadow due to Ardex' faint gl
 
 "I went ... I went looking for Jambir ..."
 
-In the distance, claps and cheers sounded again. They sung and danced. Several jaguar children joined the games and the princess loudly told a funny story to some interested deer.
+In the distance, claps and cheers sounded again. They sang and danced. Several jaguar children joined the games and the princess loudly told a funny story to some interested deer.
 
 Misha wanted to rip off her ears so she didn't have to hear it.
 

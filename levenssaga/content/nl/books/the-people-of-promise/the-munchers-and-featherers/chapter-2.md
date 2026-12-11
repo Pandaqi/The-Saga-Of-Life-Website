@@ -69,7 +69,7 @@ Hij verzamelde zijn laatste beetje energie en rende langs de rivier, náár de s
 
 Een jaguar rende langs hem. De koning van het kamp.
 
-Even later renden zijn twee kinderen---de prins en prinses---langs Jambir aan beide kanten. Ze leken beide sprekend op de koning, maar hadden bijzondere afwijkingen. De prins had veel kortere poten en en snuit die eruitzag alsof hij was ingedeukt. De prinses had vlekken in haar vacht waar geen haar groeide en haar ene oog was flink kleiner dan de andere.
+Even later renden zijn twee kinderen---de prins en prinses---langs Jambir aan beide kanten. Ze leken beide sprekend op de koning, maar hadden bijzondere afwijkingen. De prins had veel kortere poten en snuit die eruitzag alsof hij was ingedeukt. De prinses had vlekken in haar vacht waar geen haar groeide en haar ene oog was flink kleiner dan de andere.
 
 Maar als je ook maar _iets_ hardop zei over deze afwijkingen ... tja, je kon wel raden wat de straf zou zijn van de koning.
 
