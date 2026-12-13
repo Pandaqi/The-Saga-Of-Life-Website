@@ -11,4 +11,4 @@ uniqueID: "poisonthieves-grainfleas"
 purchaseURL: ""
 ---
 
-About that time when animals became _venomous_, but lost it for mysterious reasons and had to recover their Venomous Fangs. And that time a war depleted all food resources and the most useless soldiers were tasked with inventing a miracle solution.
+About that time when animals became _venomous_, but lost it for mysterious reasons and had to recover their Venomous Fangs. And that time when a war depleted all food resources and the most useless soldiers were tasked with inventing a miracle solution.

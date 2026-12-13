@@ -11,4 +11,4 @@ uniqueID: "godseams-tribedreams"
 purchaseURL: ""
 ---
 
-About that time the first son of the Chiefgods, Ardex, was born under unexpected and terrifying circumstances. And that time two different tribes ran into each other and had to either live together or die together.
+About that time when the first son of the Chiefgods, Ardex, was born under unexpected and terrifying circumstances. And that time when two different tribes ran into each other and had to either live together or die together.

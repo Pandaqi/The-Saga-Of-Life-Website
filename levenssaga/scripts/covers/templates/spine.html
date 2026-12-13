@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="{{LANG}}">
+<head>
+<meta charset="utf-8">
+<title>{{TITLE}} — spine</title>
+<style>
+  @font-face { font-family: "Gentium Book Plus"; src: url("{{FONT_REGULAR}}") format("woff2"); font-weight: 400; font-style: normal; }
+  @font-face { font-family: "Gentium Book Plus"; src: url("{{FONT_BOLD}}") format("woff2"); font-weight: 700; font-style: normal; }
+  @font-face { font-family: "Gentium Book Plus"; src: url("{{FONT_ITALIC}}") format("woff2"); font-weight: 400; font-style: italic; }
+  @font-face { font-family: "Camelot Caps"; src: url("{{FONT_DISPLAY}}") format("woff2"); font-weight: 400; font-style: normal; }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: {{L}}px; height: {{S}}px; background: transparent; overflow: hidden; }
+  body { color: {{TEXT_COLOR}}; font-family: "Gentium Book Plus", Georgia, serif; }
+
+  .number {
+    position: absolute; left: {{NUMBER_X}}px; top: 50%; transform: translateY(-50%);
+    font-size: {{NUMBER_SIZE}}px; font-weight: 700; line-height: 1;
+    color: {{NUMBER_COLOR}}; white-space: nowrap;
+  }
+  .title {
+    position: absolute; left: {{TITLE_X}}px; top: 50%; transform: translateY(-50%);
+    font-size: {{TITLE_SIZE}}px; font-style: italic; line-height: 1;
+    white-space: nowrap;
+  }
+  .initial { font-family: "Camelot Caps", Georgia, serif; font-style: normal; }
+  .amp { font-style: italic; }
+</style>
+</head>
+<body>
+  <div class="number">{{NUMBER}}</div>
+  <div class="title"><span class="initial">{{TITLE_1_INIT}}</span>{{TITLE_1_REST}} <span class="amp">&amp;</span> <span class="initial">{{TITLE_2_INIT}}</span>{{TITLE_2_REST}}</div>
+  <script>
+    // The title is one line on the spine. If it is too long, shrink it in
+    // clear 10% steps; the template's author and emblem stay untouched.
+    // Measure after the real fonts load, not with the fallback font.
+    document.fonts.ready.then(function () {
+      var title = document.querySelector(".title");
+      var base = parseFloat(getComputedStyle(title).fontSize);
+      [1, 0.9, 0.8, 0.7].some(function (step) {
+        title.style.fontSize = Math.round(base * step) + "px";
+        return title.getBoundingClientRect().right <= {{L}} - 20;
+      });
+    });
+  </script>
+</body>
+</html>

@@ -11,4 +11,4 @@ uniqueID: "moonstall-wonderfall"
 purchaseURL: ""
 ---
 
-Over die keer dat een gigantisch rijk eeuwenlang in het zonlicht stapte, maar zich in duisternis liet leiden door een onbetrouwbare maan. En die keer dat een kolonie rebelleerde om van haar onderdrukkers af te komen, hopend op hulp van een mythisch wonder, om zo het volgende gigantische rijk te stichten.
+Over die tijd toen een gigantisch rijk eeuwenlang in het zonlicht stapte, maar zich in duisternis liet leiden door een onbetrouwbare maan. En die tijd toen een kolonie rebelleerde om van haar onderdrukkers af te komen, hopend op hulp van een mythisch wonder, om zo het volgende gigantische rijk te stichten.

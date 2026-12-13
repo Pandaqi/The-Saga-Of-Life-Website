@@ -151,7 +151,7 @@
   {{- $page_schema = dict "@type" "CollectionPage" "name" .Title "description" $description "url" .Permalink "inLanguage" $lang "isPartOf" (dict "@type" "WebSite" "name" $site_title "url" $site_url) -}}
 {{- end -}}
 {{- $graph = $graph | append $page_schema }}
-<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@graph" $graph | jsonify }}</script>
+<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@graph" $graph | jsonify | safeJS }}</script>
 
 <!-- Styles and fonts -->
 {{- if eq .Type "timeline" -}}

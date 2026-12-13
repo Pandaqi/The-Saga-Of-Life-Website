@@ -1,0 +1,252 @@
+{
+  "_rule": "cycle first, then time-period pairs: 1-2, 3-4, 5-6, 7-8, 9-10",
+  "en": {
+    "dreamdinos-animalgods": {
+      "number": 1,
+      "title": "Dreamdinos & Animalgods",
+      "cycle": "The Creation of Somnia",
+      "cycle_number": 1,
+      "pair": 1
+    },
+    "wings-traitors": {
+      "number": 2,
+      "title": "Wings & Traitors",
+      "cycle": "The Creation of Somnia",
+      "cycle_number": 1,
+      "pair": 2
+    },
+    "turtles-shadowshifters": {
+      "number": 3,
+      "title": "Turtles & Shadowshifters",
+      "cycle": "The Creation of Somnia",
+      "cycle_number": 1,
+      "pair": 3
+    },
+    "sleepsorcerers-timefolders": {
+      "number": 4,
+      "title": "Sleepsorcerers & Timefolders",
+      "cycle": "The Creation of Somnia",
+      "cycle_number": 1,
+      "pair": 4
+    },
+    "rockets-aliens": {
+      "number": 5,
+      "title": "Rockets & Aliens",
+      "cycle": "The Creation of Somnia",
+      "cycle_number": 1,
+      "pair": 5
+    },
+    "planteaters-fleshfeasters": {
+      "number": 6,
+      "title": "Planteaters & Fleshfeasters",
+      "cycle": "The Chain of Food",
+      "cycle_number": 2,
+      "pair": 1
+    },
+    "poisonthieves-grainfleas": {
+      "number": 7,
+      "title": "Poison Thieves & Grain Fleas",
+      "cycle": "The Chain of Food",
+      "cycle_number": 2,
+      "pair": 2
+    },
+    "himaherders-recipeturners": {
+      "number": 8,
+      "title": "Himaherders & Recipeturners",
+      "cycle": "The Chain of Food",
+      "cycle_number": 2,
+      "pair": 3
+    },
+    "polishedpirates-fertilefires": {
+      "number": 9,
+      "title": "Polished Pirates & Fertile Fires",
+      "cycle": "The Chain of Food",
+      "cycle_number": 2,
+      "pair": 4
+    },
+    "horrorstables-spacefables": {
+      "number": 10,
+      "title": "Horror Stables & Space Fables",
+      "cycle": "The Chain of Food",
+      "cycle_number": 2,
+      "pair": 5
+    },
+    "godseams-tribedreams": {
+      "number": 11,
+      "title": "Godseams & Tribedreams",
+      "cycle": "The People of Promise",
+      "cycle_number": 3,
+      "pair": 1
+    },
+    "rivers-conquerers": {
+      "number": 12,
+      "title": "Rivers & Conquerers",
+      "cycle": "The People of Promise",
+      "cycle_number": 3,
+      "pair": 2
+    },
+    "barbarians-witchhunts": {
+      "number": 13,
+      "title": "Barbarians & Witchhunts",
+      "cycle": "The People of Promise",
+      "cycle_number": 3,
+      "pair": 3
+    },
+    "moonstall-wonderfall": {
+      "number": 14,
+      "title": "Moonstall & Wonderfall",
+      "cycle": "The People of Promise",
+      "cycle_number": 3,
+      "pair": 4
+    },
+    "memorysins-horrigins": {
+      "number": 15,
+      "title": "Memorysins & Horrigins",
+      "cycle": "The People of Promise",
+      "cycle_number": 3,
+      "pair": 5
+    },
+    "powerhomes-toolstones": {
+      "number": 16,
+      "title": "Powerhomes & Toolstones",
+      "cycle": "The Fires of Force",
+      "cycle_number": 4,
+      "pair": 1
+    },
+    "firebreath-flametheft": {
+      "number": 17,
+      "title": "Firebreath & Flametheft",
+      "cycle": "The Fires of Force",
+      "cycle_number": 4,
+      "pair": 2
+    },
+    "thunderkings-dragonwings": {
+      "number": 18,
+      "title": "Thunderkings & Dragonwings",
+      "cycle": "The Fires of Force",
+      "cycle_number": 4,
+      "pair": 3
+    },
+    "goldgrabbers-jealousjabbers": {
+      "number": 19,
+      "title": "Goldgrabbers & Jealousjabbers",
+      "cycle": "Upcoming bundles",
+      "cycle_number": 0,
+      "pair": 1
+    },
+    "atomblast-genefast": {
+      "number": 20,
+      "title": "Atomblast & Genefast",
+      "cycle": "Upcoming bundles",
+      "cycle_number": 0,
+      "pair": 2
+    }
+  },
+  "nl": {
+    "droomdinos-knuffelgoden": {
+      "number": 1,
+      "title": "Droomdino's & Knuffelgoden",
+      "cycle": "Het Ontstaan van Somnia",
+      "cycle_number": 1,
+      "pair": 1
+    },
+    "vleugels-verraders": {
+      "number": 2,
+      "title": "Vleugels & Verraders",
+      "cycle": "Het Ontstaan van Somnia",
+      "cycle_number": 1,
+      "pair": 2
+    },
+    "schildpadden-schaduwsluipers": {
+      "number": 3,
+      "title": "Schildpadden & Schaduwsluipers",
+      "cycle": "Het Ontstaan van Somnia",
+      "cycle_number": 1,
+      "pair": 3
+    },
+    "dromenspelers-tijdverdelers": {
+      "number": 4,
+      "title": "Dromenspelers & Tijdverdelers",
+      "cycle": "Het Ontstaan van Somnia",
+      "cycle_number": 1,
+      "pair": 4
+    },
+    "raketten-ruimtewezens": {
+      "number": 5,
+      "title": "Raketten & Ruimtewezens",
+      "cycle": "Het Ontstaan van Somnia",
+      "cycle_number": 1,
+      "pair": 5
+    },
+    "planteneters-vleesvreters": {
+      "number": 6,
+      "title": "Planteneters & Vleesvreters",
+      "cycle": "De Keten van Voedsel",
+      "cycle_number": 2,
+      "pair": 1
+    },
+    "gifdieven-graanvliegen": {
+      "number": 7,
+      "title": "Gifdieven & Graanvliegen",
+      "cycle": "De Keten van Voedsel",
+      "cycle_number": 2,
+      "pair": 2
+    },
+    "himaherders-receptversnellers": {
+      "number": 8,
+      "title": "Himaherders & Receptversnellers",
+      "cycle": "De Keten van Voedsel",
+      "cycle_number": 2,
+      "pair": 3
+    },
+    "piraten-grasgranaten": {
+      "number": 9,
+      "title": "Piraten & Grasgranaten",
+      "cycle": "De Keten van Voedsel",
+      "cycle_number": 2,
+      "pair": 4
+    },
+    "rampstallen-ruimteknallen": {
+      "number": 10,
+      "title": "Rampstallen & Ruimteknallen",
+      "cycle": "De Keten van Voedsel",
+      "cycle_number": 2,
+      "pair": 5
+    },
+    "godenzonen-stamdromen": {
+      "number": 11,
+      "title": "Godenzonen & Stamdromen",
+      "cycle": "De Beschavingen van Belofte",
+      "cycle_number": 3,
+      "pair": 1
+    },
+    "rivieren-koningsdieren": {
+      "number": 12,
+      "title": "Rivieren & Koningsdieren",
+      "cycle": "De Beschavingen van Belofte",
+      "cycle_number": 3,
+      "pair": 2
+    },
+    "barbaren-hekshaarden": {
+      "number": 13,
+      "title": "Barbaren & Hekshaarden",
+      "cycle": "De Beschavingen van Belofte",
+      "cycle_number": 3,
+      "pair": 3
+    },
+    "maanplukken-wonderdrukken": {
+      "number": 14,
+      "title": "Maanplukken & Wonderdrukken",
+      "cycle": "De Beschavingen van Belofte",
+      "cycle_number": 3,
+      "pair": 4
+    },
+    "vergeetverven-grotsterven": {
+      "number": 15,
+      "title": "Vergeetverven & Grotsterven",
+      "cycle": "De Beschavingen van Belofte",
+      "cycle_number": 3,
+      "pair": 5
+    }
+  }
+}

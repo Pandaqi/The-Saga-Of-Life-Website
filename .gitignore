@@ -10,3 +10,7 @@ levenssaga/.hugo_build.lock
 levenssaga/resources/
 levenssaga/public/
 pagefind/
+
+# exports for books and book covers (extremely large files)
+deliverables/
+__pycache__/

@@ -11,4 +11,4 @@ uniqueID: "horrorstables-spacefables"
 purchaseURL: ""
 ---
 
-About that time when a farm treated animals so badly, they tried to flee no matter what. And that time humans discovered, in space, that the chain of food can always grow longer and humans aren't necessarily at the top.
+About that time when a farm treated animals so badly, they tried to flee no matter what. And that time when humans discovered, in space, that the chain of food can always grow longer and humans aren't necessarily at the top.

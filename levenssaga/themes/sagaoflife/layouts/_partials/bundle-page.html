@@ -4,11 +4,11 @@
 
 <article class="max-w-content mx-auto">
   <header class="text-center mb-6xl">
-    {{ with $cycle_page }}
-      <p class="section-metadata justify-center">
-        <a href="{{ .RelPermalink }}">{{ .Title }}</a>
-      </p>
-    {{ end }}
+    {{ $number := partial "func/bundle-number.html" . }}
+    <p class="section-metadata justify-center">
+      {{ (i18n "bundle" (dict "Count" 1)) | humanize }} {{ printf "%03d" $number }}
+      {{ with $cycle_page }}· <a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}
+    </p>
     <h1>{{ .Title }}</h1>
     <div class="start-poem italic">
       {{ .Content }}

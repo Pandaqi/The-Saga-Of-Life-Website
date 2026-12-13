@@ -11,4 +11,4 @@ uniqueID: "polishedpirates-fertilefires"
 purchaseURL: ""
 ---
 
-Over die ene keer dat iemand alle piraten wilde uitroeien op zee, maar stuitte op een onverwachte vijand. En die ene keer dat iemand een uitvinding deed die zowel de wereld een stuk mooier maakte als een stuk lelijker.
+Over die tijd toen iemand alle piraten wilde uitroeien op zee, maar stuitte op een onverwachte vijand. En die tijd toen iemand een uitvinding deed die zowel de wereld een stuk mooier maakte als een stuk lelijker.

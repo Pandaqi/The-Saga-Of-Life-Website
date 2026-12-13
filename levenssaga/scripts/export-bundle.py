@@ -10,6 +10,13 @@ The PDF is laid out with CSS paged media (page boxes, running headers, page
 counters). Chrome does the pagination, and PyMuPDF reads back the chapter start
 pages so the table of contents can show real page numbers.
 
+Every bundle gets one folder, with a subfolder per language that has it:
+
+    deliverables/rivers-conquerers/
+        manifest.json
+        en/rivers-conquerers-en.pdf
+        nl/rivieren-koningsdieren-nl.pdf
+
 Usage:
     scripts/export-bundle.sh rivers-conquerers
     scripts/export-bundle.sh rivers-conquerers --lang nl --size a5
@@ -21,20 +28,23 @@ from __future__ import annotations
 
 import argparse
 import html
+import json
 import os
 import re
 import shutil
 import subprocess
 import sys
 import tempfile
-from datetime import date
+from datetime import date, datetime
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import bundle_number  # noqa: E402  (one shared definition of the bundle number)
 
 ROOT = Path(__file__).resolve().parent.parent
 CHROME_DEFAULT = r"C:\Program Files\Google\Chrome\Application\chrome.exe"
 AUTHOR = "Tiamo Pastoor"
 SITE = {"en": "The Saga of Life", "nl": "De Levenssaga"}
-NOTE = {"en": "A bundle of two stories", "nl": "Een bundel van twee verhalen"}
 TOC_LABEL = {"en": "Table of Contents", "nl": "Inhoudsopgave"}
 SAGA_TEXT = {"en": "Story #{number} of the saga", "nl": "Verhaal #{number} van de saga"}
 COPYRIGHT = {
@@ -66,10 +76,7 @@ FONT_BOLD = ROOT / "themes/sagaoflife/static/css/gentium-book-plus-bold.woff2"
 FONT_ITALIC = ROOT / "themes/sagaoflife/static/css/gentium-book-plus-italic.woff2"
 FONT_BOLD_ITALIC = ROOT / "themes/sagaoflife/static/css/gentium-book-plus-bold-italic.woff2"
 FONT_DISPLAY = ROOT / "themes/sagaoflife/static/css/camelot-caps.woff2"
-LOGO = ROOT / "static/media/marketing/levenssaga-logo-color-detail.webp"
-BORDER = ROOT / "static/media/marketing/border-decoration.webp"
 SCENE_DIVIDER = ROOT / "static/media/print/scene-divider.png"
-COVER_TEMPLATE = ROOT / "scripts/export/cover.html"
 
 # Width x height in millimetres.
 PAGE_SIZES = {
@@ -117,11 +124,92 @@ def read_page(path: Path) -> tuple[dict[str, str], str]:
     return split_frontmatter(path.read_text(encoding="utf-8"))
 
 
+LANGS = ("en", "nl")
+
+
+def find_bundle_quiet(lang: str, slug: str) -> Path | None:
+    """Find a bundle by folder name, bundleSlug, uniqueID or translationKey."""
+    base = ROOT / "content" / lang / "bundle"
+    if not base.is_dir():
+        return None
+    matches = sorted(base.glob(f"*/{slug}/_index.md"))
+    if matches:
+        return matches[0]
+    for index in sorted(base.glob("*/*/_index.md")):
+        meta, _body = read_page(index)
+        if slug in (meta.get("uniqueID"), meta.get("bundleSlug"), meta.get("translationKey")):
+            return index
+    return None
+
+
 def find_bundle(lang: str, slug: str) -> Path:
-    matches = list((ROOT / "content" / lang / "bundle").glob(f"*/{slug}/_index.md"))
-    if not matches:
+    index = find_bundle_quiet(lang, slug)
+    if not index:
         fail(f"bundle '{slug}' not found for language '{lang}' in content/{lang}/bundle/")
-    return matches[0]
+    return index
+
+
+def shared_key(index: Path) -> str:
+    meta, _body = read_page(index)
+    return meta.get("uniqueID") or meta.get("translationKey") or index.parent.name
+
+
+def bundle_targets(slug: str, langs: tuple[str, ...]) -> list[tuple[str, Path]]:
+    """Find the same bundle in every requested language.
+
+    A bundle has its own slug per language, so the languages are matched on the
+    shared uniqueID: `rivers-conquerers` also finds `rivieren-koningsdieren`.
+    """
+    first = None
+    for lang in LANGS:
+        first = find_bundle_quiet(lang, slug)
+        if first:
+            break
+    if not first:
+        fail(f"bundle '{slug}' not found in content/*/bundle/")
+    key = shared_key(first)
+    targets: list[tuple[str, Path]] = []
+    seen: set[Path] = set()
+    for lang in langs:
+        index = find_bundle_quiet(lang, key) or find_bundle_quiet(lang, slug)
+        if index and index not in seen:
+            targets.append((lang, index))
+            seen.add(index)
+    if not targets:
+        fail(f"bundle '{slug}' has no version in: {', '.join(langs)}")
+    return targets
+
+
+def bundle_folder(index: Path) -> str:
+    """The folder name for this bundle in every language: its English slug."""
+    english = find_bundle_quiet("en", shared_key(index))
+    return (english or index).parent.name
+
+
+def pdf_pages(path: Path) -> int:
+    try:
+        import pymupdf
+    except ImportError:
+        return 0
+    try:
+        with pymupdf.open(path) as document:
+            return document.page_count
+    except Exception:
+        return 0
+
+
+def read_manifest(path: Path) -> dict:
+    if not path.is_file():
+        return {}
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+
+
+def write_manifest(path: Path, manifest: dict) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(manifest, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
 
 def find_stories(lang: str, slug: str) -> list[dict]:
@@ -323,32 +411,71 @@ def webp_to_png(chrome: str, work: Path, source: Path, target: Path, size: int =
     screenshot(chrome, work, page, target, 256, 256, transparent=True)
 
 
-def font_uri(path: Path) -> str:
-    return path.resolve().as_uri()
+def ensure_cover(lang: str, bundle_index: Path, lang_dir: Path, chrome: str) -> Path:
+    """Use the cover the cover pipeline made, or make it now.
+
+    The EPUB uses the smaller JPEG cover. The PDF is the print interior and
+    does not contain it: the printed cover is the wraparound file.
+    """
+    cover = lang_dir / "cover.png"
+    jpg = lang_dir / "cover.jpg"
+    if not cover.is_file():
+        from covers import data as cover_data, front as cover_front
+
+        config = cover_data.load_config()
+        bundle = cover_data.load_bundle(lang, bundle_index)
+        work = Path(tempfile.mkdtemp(prefix=f"cover-{bundle['slug']}-{lang}-"))
+        try:
+            image = cover_front.make_front(bundle, config, work, chrome)
+            cover_front.write_front(image, config, lang_dir)
+        finally:
+            shutil.rmtree(work, ignore_errors=True)
+        if not cover.is_file():
+            fail(f"could not generate a cover for {bundle['slug']} ({lang})")
+
+    if not jpg.is_file():
+        from PIL import Image
+
+        with Image.open(cover) as image:
+            image.convert("RGB").save(
+                jpg, "JPEG", quality=92, optimize=True, progressive=True, dpi=(300, 300)
+            )
+    return jpg
 
 
-def make_cover(work: Path, bundle_meta: dict[str, str], blurb: str, lang: str, chrome: str) -> Path:
-    template = COVER_TEMPLATE.read_text(encoding="utf-8")
-    replacements = {
-        "{{LANG}}": lang,
-        "{{SITE}}": html.escape(SITE[lang]),
-        "{{TITLE}}": html.escape(bundle_meta.get("title", "Untitled bundle")),
-        "{{CYCLE}}": html.escape(bundle_meta.get("cycle", "")),
-        "{{AUTHOR}}": html.escape(AUTHOR),
-        "{{NOTE}}": html.escape(NOTE[lang]),
-        "{{LOGO}}": LOGO.resolve().as_uri(),
-        "{{BORDER}}": BORDER.resolve().as_uri(),
-        "{{FONT_REGULAR}}": font_uri(FONT_REGULAR),
-        "{{FONT_BOLD}}": font_uri(FONT_BOLD),
-        "{{FONT_DISPLAY}}": font_uri(FONT_DISPLAY),
-    }
-    for key, value in replacements.items():
-        template = template.replace(key, value)
-    page = work / "cover.html"
-    page.write_text(template, encoding="utf-8")
-    cover = work / "cover.png"
-    screenshot(chrome, work, page, cover, 1600, 2400)
-    return cover
+def set_pdf_metadata(
+    pdf: Path,
+    bundle_meta: dict[str, str],
+    stories: list[dict],
+    lang: str,
+    number: int,
+    cycle: str,
+) -> None:
+    """Write the public metadata of the book into the PDF.
+
+    Chrome leaves the title from the HTML, but no author, subject or keywords.
+    The metadata names the series, the cycle and the bundle number, so a reader
+    or a store sees the same book as the website.
+    """
+    try:
+        import pymupdf
+    except ImportError:
+        fail("PyMuPDF is needed to write the PDF metadata. Run: pip install pymupdf")
+
+    document = pymupdf.open(pdf)
+    story_titles = [story["meta"].get("title", "") for story in stories]
+    document.set_metadata({
+        "title": bundle_meta.get("title", "Untitled bundle"),
+        "author": AUTHOR,
+        "subject": f"{SITE[lang]} · {cycle} · Bundle {number:03d}",
+        "keywords": ", ".join([SITE[lang], AUTHOR, cycle, *story_titles]),
+        "creator": AUTHOR,
+        "producer": "Rode Panda",
+    })
+    temp = pdf.with_name(pdf.stem + "-meta.pdf")
+    document.save(str(temp), garbage=3, deflate=True)
+    document.close()
+    shutil.move(str(temp), str(pdf))
 
 
 # ---------------------------------------------------------------------------
@@ -445,13 +572,6 @@ PDF_CSS = """
 }
 
 /* Front matter and story openers carry no running header or page number. */
-@page cover {
-  margin: 0;
-  @top-center { content: none; }
-  @top-right { content: none; }
-  @bottom-center { content: none; }
-}
-
 @page front {
   @top-center { content: none; }
   @top-right { content: none; }
@@ -508,19 +628,11 @@ p {
 
 a { color: inherit; text-decoration: none; }
 
-/* Cover -------------------------------------------------------------- */
-.cover {
-  page: cover;
-  margin: 0;
-  padding: 0;
-  background: #f6ecd8;
-}
-
-.cover img {
-  display: block;
-  width: {{WIDTH}}mm;
-  height: {{HEIGHT}}mm;
-  object-fit: cover;
+/* A blank first page keeps the copyright page on a left page in the print
+   interior. The printed cover is the wraparound file, not a page here. */
+.blank-page {
+  page: blank;
+  height: {{TEXT_HEIGHT}}mm;
 }
 
 /* Title page --------------------------------------------------------- */
@@ -870,7 +982,7 @@ def build_pdf_html(
     css = css.replace("{{CHAPTER_PAGES}}", "\n\n".join(chapter_pages + chapter_class_css))
 
     parts = []
-    parts.append('<section class="cover"><img src="cover.png" alt="" /></section>')
+    parts.append('<section class="blank-page"></section>')
     parts.append('<section class="copyright-page"><div class="copyright">')
     year = date.today().year
     for line in COPYRIGHT[lang]:
@@ -1009,20 +1121,26 @@ def heading_pages(pdf: Path, labels: list[str], min_size: float = 13) -> list[in
         page_number = None
         for index in range(search_from, document.page_count):
             page = document[index]
+            blocks = []
             for block in page.get_text("dict")["blocks"]:
                 if block.get("type") != 0:
+                    continue
+                size = max(
+                    (span["size"] for line in block["lines"] for span in line["spans"]),
+                    default=0,
+                )
+                if size < min_size:
                     continue
                 text = " ".join(
                     span["text"]
                     for line in block["lines"]
                     for span in line["spans"]
                 )
-                text = re.sub(r"\s+", " ", text).strip()
-                size = max(
-                    (span["size"] for line in block["lines"] for span in line["spans"]),
-                    default=0,
-                )
-                if size >= min_size and text == label:
+                blocks.append(re.sub(r"\s+", " ", text).strip())
+            # A heading that wraps is split over two blocks, so the whole page
+            # of heading-sized text is joined as well.
+            for text in (" ".join(blocks), *blocks):
+                if text == label:
                     page_number = index + 1
                     break
             if page_number:
@@ -1179,7 +1297,19 @@ body {
   margin: 0 5%;
 }
 
-p { margin: 0 0 0.7em; text-indent: 0; }
+p { margin: 0; text-indent: 1.5em; }
+
+p.chapter-first { text-indent: 0; }
+
+p.chapter-first::first-letter {
+  float: left;
+  margin: 0.04em 0.06em 0 0;
+  font-family: "Camelot Caps", Georgia, serif;
+  font-size: 5em;
+  line-height: 0.78;
+  /* Inherit the reader's text colour, so the cap stays visible in dark mode. */
+  color: inherit;
+}
 
 h1, h2, h3 {
   font-family: "Gentium Book Plus", Georgia, serif;
@@ -1198,8 +1328,8 @@ h1 {
 h2 {
   page-break-before: always;
   break-before: page;
-  margin: 1.5em 0 0.3em;
-  font-size: 1.35em;
+  margin: 1.2em 0 0.3em;
+  font-size: 2.2em;
 }
 
 /* The table of contents already prints its own chapter numbers, so the
@@ -1210,6 +1340,7 @@ nav img { display: none; }
 nav h1 { page-break-before: avoid; break-before: avoid; text-align: left; }
 
 .title-page { text-align: center; margin-top: 15%; }
+.title-page p, .bundle-blurb p, .story-start p, .story-meta p { text-indent: 0; }
 .title-page h1 { page-break-before: avoid; break-before: avoid; }
 .title-page .cycle { font-size: 1.1em; font-style: italic; margin: 0 0 2em; }
 
@@ -1381,23 +1512,34 @@ def build_epub(
     lang: str,
     cover: Path,
     target: Path,
+    series_index: int,
 ) -> None:
     document = make_epub_markdown(bundle_meta, blurb, stories, lang, work)
     (work / "epub.md").write_text(document, encoding="utf-8")
     css = work / "epub.css"
     css.write_text(EPUB_CSS.replace("{{FONT_FACES}}", font_faces("../fonts/")), encoding="utf-8")
+    plain_blurb = " ".join(blurb.split())
+    metadata = [
+        "--metadata", f"title={bundle_meta.get('title', 'Untitled bundle')}",
+        "--metadata", f"toc-title={TOC_LABEL[lang]}",
+        "--metadata", f"author={AUTHOR}",
+        "--metadata", f"lang={lang}",
+        "--metadata", f"date={date.today().isoformat()}",
+        "--metadata", f"publisher={SITE[lang]}",
+        "--metadata", f"rights=Copyright {date.today().year} {AUTHOR}",
+    ]
+    if plain_blurb:
+        metadata += ["--metadata", f"description={plain_blurb}"]
+    if bundle_meta.get("cycle"):
+        metadata += ["--metadata", f"subject={bundle_meta['cycle']}"]
     run([
         "pandoc", "epub.md",
         "--output", str(target),
         "--standalone",
         "--toc", "--toc-depth=2",
         "--split-level=2",
-        "--metadata", f"title={bundle_meta.get('title', 'Untitled bundle')}",
-        "--metadata", f"toc-title={TOC_LABEL[lang]}",
-        "--metadata", f"author={AUTHOR}",
-        "--metadata", f"lang={lang}",
-        "--metadata", f"date={date.today().isoformat()}",
-        "--epub-cover-image=cover.png",
+        *metadata,
+        "--epub-cover-image=cover.jpg",
         "--epub-title-page=false",
         "--epub-embed-font", str(FONT_REGULAR.resolve()),
         "--epub-embed-font", str(FONT_BOLD.resolve()),
@@ -1406,20 +1548,114 @@ def build_epub(
         "--epub-embed-font", str(FONT_DISPLAY.resolve()),
         "--css", str(css),
     ], work)
-    fix_epub_package(target)
+    fix_epub_package(target, SITE[lang], series_index)
 
 
-def fix_epub_package(target: Path) -> None:
-    """Declare the metadata prefixes that the package uses.
+def _strip_tags(value: str) -> str:
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", value))).strip()
+
+
+def _nav_entries(nav: str) -> list[dict]:
+    """Read the story and chapter links from Pandoc's flat navigation."""
+    anchors = re.findall(r'<a\b[^>]*href="([^"]+)"[^>]*>(.*?)</a>', nav, re.S)
+    entries: list[dict] = []
+    has_icons = any("<img" in inner for _href, inner in anchors)
+    for href, inner in anchors:
+        title = _strip_tags(inner)
+        if not title:
+            continue
+        is_chapter = bool(re.match(r"^\d+\.\s", title))
+        if (has_icons and "<img" in inner) or (not has_icons and not is_chapter):
+            entries.append({"title": title, "href": href, "chapters": []})
+        elif is_chapter and entries:
+            entries[-1]["chapters"].append({"title": title, "href": href})
+    return entries
+
+
+def _rebuild_nav(nav: str, entries: list[dict]) -> str:
+    heading = re.search(r"<h1[^>]*>(.*?)</h1>", nav, re.S)
+    heading_text = _strip_tags(heading.group(1)) if heading else "Table of Contents"
+    lines = ['<nav epub:type="toc" id="toc">', f"<h1>{html.escape(heading_text)}</h1>", "<ol>"]
+    for entry in entries:
+        lines.append(
+            f'<li><a href="{html.escape(entry["href"], quote=True)}">'
+            f'{html.escape(entry["title"])}</a>'
+        )
+        if entry["chapters"]:
+            lines.append("<ol>")
+            for chapter in entry["chapters"]:
+                lines.append(
+                    f'<li><a href="{html.escape(chapter["href"], quote=True)}">'
+                    f'{html.escape(chapter["title"])}</a></li>'
+                )
+            lines.append("</ol>")
+        lines.append("</li>")
+    lines += ["</ol>", "</nav>"]
+    new = "\n".join(lines)
+    replaced, count = re.subn(
+        r'<nav\b[^>]*epub:type="toc"[^>]*>.*?</nav>', new, nav, count=1, flags=re.S
+    )
+    if count:
+        return replaced
+    return re.sub(r"<nav\b[^>]*>.*?</nav>", new, nav, count=1, flags=re.S)
+
+
+def _rebuild_ncx(ncx: str, entries: list[dict]) -> str:
+    lines = ["<navMap>"]
+    order = 0
+    for entry in entries:
+        order += 1
+        lines.append(f'<navPoint id="navPoint-{order}" playOrder="{order}">')
+        lines.append(f'<navLabel><text>{html.escape(entry["title"])}</text></navLabel>')
+        lines.append(f'<content src="{html.escape(entry["href"], quote=True)}"/>')
+        for chapter in entry["chapters"]:
+            order += 1
+            lines.append(f'<navPoint id="navPoint-{order}" playOrder="{order}">')
+            lines.append(f'<navLabel><text>{html.escape(chapter["title"])}</text></navLabel>')
+            lines.append(f'<content src="{html.escape(chapter["href"], quote=True)}"/>')
+            lines.append("</navPoint>")
+        lines.append("</navPoint>")
+    lines.append("</navMap>")
+    result = re.sub(
+        r"<navMap\b[^>]*>.*?</navMap>", "\n".join(lines), ncx, count=1, flags=re.S
+    )
+    return re.sub(
+        r'<meta name="dtb:depth" content="\d+"\s*/>',
+        '<meta name="dtb:depth" content="2" />',
+        result,
+        count=1,
+    )
+
+
+def _mark_first_paragraph(text: str) -> str:
+    """Give the first text paragraph of a chapter the drop-cap class."""
+    for match in re.finditer(r"<p\b([^>]*)>(.*?)</p>", text, re.S):
+        if "chapter-divider" in match.group(2):
+            continue
+        attrs = match.group(1)
+        if 'class="' in attrs:
+            attrs = attrs.replace('class="', 'class="chapter-first ', 1)
+        else:
+            attrs = attrs + ' class="chapter-first"'
+        return text[:match.start()] + f"<p{attrs}>" + match.group(2) + "</p>" + text[match.end():]
+    return text
+
+
+def fix_epub_package(target: Path, series_title: str, series_index: int) -> None:
+    """Declare the metadata prefixes and the series that the package uses.
 
     Pandoc writes an EPUB 3.0 package that uses dcterms: and schema:, but
     EPUB 3.0 does not reserve those prefixes, so a strict reader can refuse
-    the whole book. Declaring them costs nothing and keeps every reader happy.
+    the whole book. The series block makes the bundle part of the saga in
+    every store and reader that understands it.
     """
     import zipfile
 
     with zipfile.ZipFile(target) as source:
         entries = [(info, source.read(info.filename)) for info in source.infolist()]
+
+    nav_data = next((data for info, data in entries if info.filename.endswith("nav.xhtml")), None)
+    nav_entries = _nav_entries(nav_data.decode("utf-8")) if nav_data else []
 
     missing = "dcterms: http://purl.org/dc/terms/"
     changed = False
@@ -1437,6 +1673,31 @@ def fix_epub_package(target: Path) -> None:
                     count=1,
                 )
                 changed = True
+            if series_index > 0 and "belongs-to-collection" not in text:
+                series = html.escape(series_title)
+                block = (
+                    f'    <meta property="belongs-to-collection" id="saga-series">{series}</meta>\n'
+                    '    <meta refines="#saga-series" property="collection-type">series</meta>\n'
+                    f'    <meta refines="#saga-series" property="group-position">{series_index}</meta>\n'
+                    f'    <meta name="calibre:series" content="{series}"/>\n'
+                    f'    <meta name="calibre:series_index" content="{series_index}"/>\n'
+                )
+                text = text.replace("</metadata>", block + "</metadata>", 1)
+                changed = True
+            data = text.encode("utf-8")
+        elif info.filename.endswith((".xhtml", ".ncx")):
+            text = data.decode("utf-8")
+            if info.filename.endswith("nav.xhtml") and nav_entries:
+                text = _rebuild_nav(text, nav_entries)
+                changed = True
+            elif info.filename.endswith("toc.ncx") and nav_entries:
+                text = _rebuild_ncx(text, nav_entries)
+                changed = True
+            elif info.filename.endswith(".xhtml") and "<h2" in text:
+                marked = _mark_first_paragraph(text)
+                if marked != text:
+                    text = marked
+                    changed = True
             data = text.encode("utf-8")
         patched.append((info, data))
 
@@ -1457,35 +1718,49 @@ def human_size(path: Path) -> str:
     return f"{size / 1024:.1f} KB" if size < 1024 * 1024 else f"{size / (1024 * 1024):.2f} MB"
 
 
-def main() -> None:
-    parser = argparse.ArgumentParser(description="Export one Saga of Life bundle to PDF and/or EPUB.")
-    parser.add_argument("bundle", help="bundle slug, e.g. rivers-conquerers")
-    parser.add_argument("--lang", choices=("en", "nl"), default="en")
-    parser.add_argument("--format", choices=("epub", "pdf", "both"), default="both")
-    parser.add_argument("--size", choices=tuple(PAGE_SIZES), default="half-letter",
-                        help="PDF page size: half-letter (5.5x8.5in, default), letter, a4, a5")
-    parser.add_argument("--out", default="exports", help="output directory (default: exports/)")
-    parser.add_argument("--cover", help="use this image as the cover instead of generating one")
-    parser.add_argument("--keep-work", action="store_true", help="keep the temporary working directory")
-    args = parser.parse_args()
-
-    if not shutil.which("pandoc"):
-        fail("pandoc not found on PATH")
-
-    bundle_index = find_bundle(args.lang, args.bundle)
+def export_language(
+    lang: str,
+    bundle_index: Path,
+    args: argparse.Namespace,
+    chrome: str,
+    out_dir: Path,
+) -> dict:
+    """Build the EPUB and/or PDF for one language, and describe it for the manifest."""
     bundle_meta, bundle_body = read_page(bundle_index)
     if not bundle_meta.get("title"):
         fail(f"bundle page has no title: {bundle_index}")
-    stories = find_stories(args.lang, args.bundle)
+    slug = bundle_index.parent.name
+    stories = find_stories(lang, slug)
     if len(stories) != 2:
-        print(f"WARNING: bundle '{args.bundle}' has {len(stories)} stories, not 2.", file=sys.stderr)
+        print(f"WARNING: bundle '{slug}' has {len(stories)} stories, not 2.", file=sys.stderr)
 
-    out_dir = (ROOT / args.out).resolve()
-    out_dir.mkdir(parents=True, exist_ok=True)
-    base = f"{args.bundle}-{args.lang}"
+    lang_dir = out_dir / lang
+    lang_dir.mkdir(parents=True, exist_ok=True)
+    base = f"{slug}-{lang}"
+    record = bundle_number.bundle_record(lang, slug)
+    number = record.get("number", 0) or bundle_number.bundle_number(lang, slug)
+    entry: dict = {
+        "lang": lang,
+        "slug": slug,
+        "title": bundle_meta.get("title", ""),
+        "number": number,
+        "cycle": bundle_meta.get("cycle", ""),
+        "cycle_number": record.get("cycle_weight") or 0,
+        "period_pair": record.get("pair") or 0,
+        "stories": [
+            {
+                "title": story["meta"].get("title", ""),
+                "uniqueID": story["meta"].get("uniqueID") or story["dir"].name,
+                "timeperiod": story["meta"].get("timeperiod", ""),
+            }
+            for story in stories
+        ],
+        "files": {},
+        "page_count": 0,
+        "generated": datetime.now().isoformat(timespec="seconds"),
+    }
 
-    chrome = chrome_path()
-    work = Path(tempfile.mkdtemp(prefix="saga-export-"))
+    work = Path(tempfile.mkdtemp(prefix=f"saga-export-{base}-"))
     try:
         (work / "icons").mkdir()
         for story in stories:
@@ -1493,39 +1768,91 @@ def main() -> None:
             if icon:
                 target = work / "icons" / f"{story['meta'].get('uniqueID') or story['dir'].name}.png"
                 webp_to_png(chrome, work, icon, target)
-        saga = saga_numbers(args.lang)
+        saga = saga_numbers(lang)
         for story in stories:
-            story["export"] = story_export_data(story, args.lang, work, chrome, saga)
+            story["export"] = story_export_data(story, lang, work, chrome, saga)
         shutil.copy2(SCENE_DIVIDER, work / "scene-divider.png")
         (work / "fonts").mkdir(exist_ok=True)
         for font in (FONT_REGULAR, FONT_BOLD, FONT_ITALIC, FONT_BOLD_ITALIC, FONT_DISPLAY):
             shutil.copy2(font, work / "fonts" / font.name)
 
-        if args.cover:
-            cover_source = Path(args.cover).resolve()
-            if not cover_source.exists():
-                fail(f"cover image not found: {cover_source}")
-            cover = work / "cover.png"
-            shutil.copy2(cover_source, cover)
-        else:
-            cover = make_cover(work, bundle_meta, bundle_body, args.lang, chrome)
+        cover_source = ensure_cover(lang, bundle_index, lang_dir, chrome)
+        cover = work / "cover.jpg"
+        shutil.copy2(cover_source, cover)
+        cover_png = lang_dir / "cover.png"
+        if cover_png.is_file():
+            entry["files"]["cover_png"] = f"{lang}/{cover_png.name}"
+        cover_pdf = lang_dir / "cover.pdf"
+        if cover_pdf.is_file():
+            entry["files"]["cover_pdf"] = f"{lang}/{cover_pdf.name}"
+        cover_jpg = lang_dir / "cover.jpg"
+        if cover_jpg.is_file():
+            entry["files"]["cover_jpg"] = f"{lang}/{cover_jpg.name}"
 
-        print(f"Bundle: {bundle_meta['title']} ({args.lang})")
+        print(f"Bundle: {bundle_meta['title']} ({lang})")
         print("Stories: " + ", ".join(s["meta"].get("title", "?") for s in stories))
 
         if args.format in ("epub", "both"):
-            target = out_dir / f"{base}.epub"
-            build_epub(work, bundle_meta, bundle_body, stories, args.lang, cover, target)
+            target = lang_dir / f"{base}.epub"
+            build_epub(work, bundle_meta, bundle_body, stories, lang, cover, target, number)
             print(f"EPUB: {target} ({human_size(target)})")
+            entry["files"]["epub"] = f"{lang}/{target.name}"
         if args.format in ("pdf", "both"):
-            target = out_dir / f"{base}.pdf"
-            build_pdf(work, bundle_meta, bundle_body, stories, args.lang, args.size, target, chrome)
+            target = lang_dir / f"{base}.pdf"
+            build_pdf(work, bundle_meta, bundle_body, stories, lang, args.size, target, chrome)
+            set_pdf_metadata(target, bundle_meta, stories, lang, number, bundle_meta.get("cycle", ""))
             print(f"PDF:  {target} ({human_size(target)}) [{args.size}]")
+            entry["files"]["pdf"] = f"{lang}/{target.name}"
+            entry["page_count"] = pdf_pages(target)
+            entry["page_size"] = args.size
     finally:
         if args.keep_work:
             print(f"Work directory kept: {work}")
         else:
             shutil.rmtree(work, ignore_errors=True)
+    return entry
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description="Export one Saga of Life bundle to PDF and/or EPUB.")
+    parser.add_argument("bundle", help="bundle slug, e.g. rivers-conquerers")
+    parser.add_argument("--lang", choices=("all", *LANGS), default="all",
+                        help="language to export, or all that have this bundle (default)")
+    parser.add_argument("--format", choices=("epub", "pdf", "both"), default="both")
+    parser.add_argument("--size", choices=tuple(PAGE_SIZES), default="half-letter",
+                        help="PDF page size: half-letter (5.5x8.5in, default), letter, a4, a5")
+    parser.add_argument("--out", default=str(ROOT.parent / "deliverables"),
+                        help="output directory (default: deliverables/ at the repository root)")
+    parser.add_argument("--keep-work", action="store_true", help="keep the temporary working directory")
+    args = parser.parse_args()
+
+    if not shutil.which("pandoc"):
+        fail("pandoc not found on PATH")
+
+    langs = LANGS if args.lang == "all" else (args.lang,)
+    targets = bundle_targets(args.bundle, langs)
+    out_dir = (ROOT / args.out).resolve() / bundle_folder(targets[0][1])
+    manifest_file = out_dir / "manifest.json"
+    manifest = read_manifest(manifest_file)
+    manifest["bundle"] = out_dir.name
+    manifest.setdefault("languages", {})
+
+    chrome = chrome_path()
+    for lang, index in targets:
+        entry = export_language(lang, index, args, chrome, out_dir)
+        # A run that builds only one format must not forget the other one.
+        previous = manifest["languages"].get(lang, {})
+        files = {**previous.get("files", {}), **entry["files"]}
+        entry["files"] = {kind: path for kind, path in files.items() if (out_dir / path).is_file()}
+        entry["page_count"] = entry["page_count"] or previous.get("page_count", 0)
+        entry["page_size"] = entry.get("page_size") or previous.get("page_size", "")
+        manifest["languages"][lang] = entry
+        manifest["title"] = manifest.get("title") or entry["title"]
+
+    manifest["updated"] = datetime.now().isoformat(timespec="seconds")
+    write_manifest(manifest_file, manifest)
+    print(f"\nFolder: {out_dir}")
+    print(f"Manifest: {manifest_file}")
 
 
 if __name__ == "__main__":

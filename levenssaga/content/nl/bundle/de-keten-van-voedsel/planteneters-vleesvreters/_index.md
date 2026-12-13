@@ -11,4 +11,4 @@ uniqueID: "planteaters-fleshfeasters"
 purchaseURL: ""
 ---
 
-Over die ene keer dat de goden moesten vechten om te overleven omdat hun levensvormen maar niks wilden _doen_. En die ene keer dat een mysterieuze groep met scherpe tanden het land teisterde door iets ondenkbaars te doen: _andere dieren opeten_.
+Over die tijd toen de goden moesten vechten om te overleven omdat hun levensvormen maar niks wilden _doen_. En die tijd toen een mysterieuze groep met scherpe tanden het land teisterde door iets ondenkbaars te doen: _andere dieren opeten_.

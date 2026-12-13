@@ -11,4 +11,4 @@ uniqueID: "dreamdinos-animalgods"
 purchaseURL: ""
 ---
 
-De eerste bundel van de Levenssaga. Over die keer dat de goden landden op Somnia en probeerden leven te maken, en die keer dat dinosaurussen probeerden een meteoriet tegen te houden voordat deze hen zou vernietigen.
+De eerste bundel van de Levenssaga. Over die tijd toen de goden landden op Somnia en probeerden leven te maken, en die tijd toen dinosaurussen probeerden een meteoriet tegen te houden voordat deze hen zou vernietigen.
