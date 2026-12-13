@@ -11,4 +11,4 @@ uniqueID: "horrorstables-spacefables"
 purchaseURL: ""
 ---
 
-Over die tijd toen dieren zo slecht werden behandeld, dat ze probeerden te vluchten van de boerderij. En die tijd toen men ontdekte dat, in de ruimte, de voedselketen altijd langer kan worden en de mensen niet bovenaan staan.
+Over die tijd waarin dieren zo slecht werden behandeld, dat ze probeerden te vluchten van de boerderij. En die tijd waarin men ontdekte dat, in de ruimte, de voedselketen altijd langer kan worden en de mensen niet bovenaan staan.

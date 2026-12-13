@@ -77,6 +77,7 @@ FONT_ITALIC = ROOT / "themes/sagaoflife/static/css/gentium-book-plus-italic.woff
 FONT_BOLD_ITALIC = ROOT / "themes/sagaoflife/static/css/gentium-book-plus-bold-italic.woff2"
 FONT_DISPLAY = ROOT / "themes/sagaoflife/static/css/camelot-caps.woff2"
 SCENE_DIVIDER = ROOT / "static/media/print/scene-divider.png"
+LOGO = ROOT / "static/media/marketing/levenssaga-logo-black-white-simple.webp"
 
 # Width x height in millimetres.
 PAGE_SIZES = {
@@ -309,6 +310,23 @@ def saga_numbers(lang: str) -> dict[str, tuple[int, int]]:
     return {story_id: (position + 1, len(order)) for position, story_id in enumerate(order)}
 
 
+def taxonomy_icon(lang: str, kind: str, name: str) -> Path | None:
+    """Find the icon of a cycle or time period through its shared ID.
+
+    The Dutch pages have Dutch titles but the icon files are named after the
+    English `uniqueID` (the-chain-of-food, the-people-of-promise, ...). Using
+    the localized title as the file name lost every Dutch icon.
+    """
+    slug = slugify(name)
+    page = ROOT / "content" / lang / kind / slug / "_index.md"
+    icon_id = slug
+    if page.exists():
+        meta, _body = read_page(page)
+        icon_id = meta.get("uniqueID") or slug
+    source = ROOT / "static/media" / f"{kind}-icons" / f"{icon_id}.webp"
+    return source if source.exists() else None
+
+
 def story_export_data(story: dict, lang: str, work: Path, chrome: str, saga: dict[str, tuple[int, int]]) -> dict:
     """Cycle, time period and saga number for the story opener."""
     meta = story["meta"]
@@ -320,11 +338,13 @@ def story_export_data(story: dict, lang: str, work: Path, chrome: str, saga: dic
         "number": 0,
     }
     for kind, name in (("cycle", data["cycle"]), ("timeperiod", data["period"])):
-        slug = slugify(name)
-        source = ROOT / f"static/media/{kind}-icons/{slug}.webp"
-        if not name or not source.exists():
+        if not name:
             continue
-        target = work / "icons" / f"{kind}-{slug}.png"
+        source = taxonomy_icon(lang, kind, name)
+        if not source:
+            print(f"WARNING: no {kind} icon for '{name}' ({lang})", file=sys.stderr)
+            continue
+        target = work / "icons" / f"{kind}-{source.stem}.png"
         if not target.exists():
             webp_to_png(chrome, work, source, target, 256)
         data["cycle_icon" if kind == "cycle" else "period_icon"] = target.relative_to(work).as_posix()
@@ -505,6 +525,14 @@ def css_string(value: str) -> str:
     return '"' + value.replace("\\", "\\\\").replace('"', '\\"') + '"'
 
 
+def logo_width_mm() -> float:
+    """The logo at its native 300 DPI size, so it never looks pixelated."""
+    from PIL import Image
+
+    with Image.open(LOGO) as image:
+        return round(image.width / 300 * 25.4, 2)
+
+
 def page_geometry(size: str) -> dict[str, float]:
     # Margins scale with the page, so A4 keeps a readable column too. The inner
     # margin is larger than the outer one to leave room for the binding.
@@ -589,8 +617,10 @@ PDF_CSS = """
   @bottom-center { content: none; }
 }
 
-/* A blank page only exists to push a section to a right-hand page. */
+/* A blank page only exists to push a section to a right-hand page. It has no
+   margin, so page one can centre the logo on the physical page. */
 @page blank {
+  margin: 0;
   @top-center { content: none; }
   @top-right { content: none; }
   @bottom-center { content: none; }
@@ -628,11 +658,21 @@ p {
 
 a { color: inherit; text-decoration: none; }
 
-/* A blank first page keeps the copyright page on a left page in the print
-   interior. The printed cover is the wraparound file, not a page here. */
-.blank-page {
+/* Page one carries only the simple logo, centred. It keeps the copyright
+   page on a left page. The printed cover is the wraparound file, not a page
+   here. The logo is shown at its native 300 DPI size. */
+.first-page {
   page: blank;
-  height: {{TEXT_HEIGHT}}mm;
+  height: {{HEIGHT}}mm;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.first-page img {
+  width: {{LOGO_WIDTH}}mm;
+  height: auto;
+  display: block;
 }
 
 /* Title page --------------------------------------------------------- */
@@ -947,6 +987,7 @@ def build_pdf_html(
         "{{OUTER}}": f"{geometry['outer']}",
         "{{INNER}}": f"{geometry['inner']}",
         "{{TEXT_HEIGHT}}": f"{geometry['text_height']}",
+        "{{LOGO_WIDTH}}": f"{logo_width_mm()}",
     }.items():
         css = css.replace(key, value)
 
@@ -982,7 +1023,7 @@ def build_pdf_html(
     css = css.replace("{{CHAPTER_PAGES}}", "\n\n".join(chapter_pages + chapter_class_css))
 
     parts = []
-    parts.append('<section class="blank-page"></section>')
+    parts.append('<section class="first-page"><img src="logo.webp" alt="" /></section>')
     parts.append('<section class="copyright-page"><div class="copyright">')
     year = date.today().year
     for line in COPYRIGHT[lang]:
@@ -1069,6 +1110,8 @@ def stamp_header_icons(pdf: Path, icons: dict[str, Path], top_limit: float) -> N
     document = pymupdf.open(pdf)
     size = 10.5
     for page in document:
+        # Page one is a right-hand page, so even indexes are right pages.
+        right_page = page.number % 2 == 0
         for block in page.get_text("dict")["blocks"]:
             if block.get("type") != 0 or block["bbox"][1] > top_limit:
                 continue
@@ -1078,9 +1121,18 @@ def stamp_header_icons(pdf: Path, icons: dict[str, Path], top_limit: float) -> N
             icon = next((path for title, path in icons.items() if text.startswith(title + " · ")), None)
             if not icon:
                 continue
-            x0, y0, _x1, y1 = block["bbox"]
+            x0, y0, x1, y1 = block["bbox"]
             middle = (y0 + y1) / 2
-            rect = pymupdf.Rect(x0 - size - 3, middle - size / 2, x0 - 3, middle + size / 2)
+            # The header sits at the outside edge. Mirror the icon: left of the
+            # text on a left page, right of the text on a right page.
+            if right_page:
+                rect = pymupdf.Rect(
+                    x1 + 3, middle - size / 2, x1 + 3 + size, middle + size / 2
+                )
+            else:
+                rect = pymupdf.Rect(
+                    x0 - size - 3, middle - size / 2, x0 - 3, middle + size / 2
+                )
             page.insert_image(rect, filename=str(icon), keep_proportion=True)
             break
 
@@ -1161,6 +1213,9 @@ def build_pdf(
     target: Path,
     chrome: str,
 ) -> None:
+    if not LOGO.is_file():
+        fail(f"logo not found: {LOGO}")
+    shutil.copy2(LOGO, work / "logo.webp")
     geometry = page_geometry(size)
 
     blurb_html = md_to_html(blurb.strip(), work, "bundle-blurb") if blurb.strip() else ""

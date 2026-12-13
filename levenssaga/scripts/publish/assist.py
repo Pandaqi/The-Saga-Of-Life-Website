@@ -19,8 +19,15 @@ uploads the interior and the D2D wraparound:
     python scripts/publish/assist.py rivers-conquerers --lang en --platform d2d --edition ebook
     python scripts/publish/assist.py rivers-conquerers --lang en --platform d2d --edition paperback
 
-Use --all to fill every book in deliverables/*/publish.json, and --limit N for a
-first test.
+The default daily flow is one book in one language, all its editions:
+
+    python scripts/publish/assist.py --next
+
+The finished editions are saved in deliverables/.publish-state.json, so a
+later run skips everything that already reached the review page. The run stops
+at once when a store is signed out. Use --next-target to print the next
+`slug lang` without opening the browser. --all fills every book and is only for
+special cases.
 
 The selectors live in scripts/publish/selectors.json, because the stores
 change their pages. Edit that file, not this script.
@@ -41,8 +48,13 @@ EXPORTS = BASE.parent / "deliverables"
 sys.path.insert(0, str(BASE / "scripts"))
 from covers import data as cover_data  # noqa: E402
 DEFAULT_SELECTORS = Path(__file__).resolve().with_name("selectors.json")
+STATE_FILE = EXPORTS / ".publish-state.json"
 D2D_BOOKS = "https://draft2digital.com/book"
 KDP_BOOKS = "https://kdp.amazon.com/en_US/bookshelf"
+PLATFORM_EDITIONS = {
+    "d2d": ("ebook", "paperback"),
+    "kdp": ("ebook", "paperback", "hardcover"),
+}
 UPLOAD_FILES = (
     "interior_pdf",
     "epub",
@@ -96,9 +108,50 @@ WRAP_HINTS = (
 INTERIOR_SKIP = ("print book inside", "print book price", "print book approval")
 
 
+class NotLoggedIn(Exception):
+    """The store session ended. Stop the whole run and keep the saved state."""
+
+
 def fail(message: str) -> None:
     print(f"ERROR: {message}", file=sys.stderr)
     raise SystemExit(1)
+
+
+def load_state() -> dict:
+    if not STATE_FILE.is_file():
+        return {"done": {}}
+    try:
+        state = json.loads(STATE_FILE.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {"done": {}}
+    state.setdefault("done", {})
+    return state
+
+
+def save_state(state: dict) -> None:
+    state["updated"] = datetime.now().isoformat(timespec="seconds")
+    STATE_FILE.parent.mkdir(parents=True, exist_ok=True)
+    STATE_FILE.write_text(json.dumps(state, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+
+
+def state_key(platform: str, edition: str, slug: str, lang: str) -> str:
+    return f"{platform}:{edition}:{slug}:{lang}"
+
+
+def is_done(state: dict, platform: str, edition: str, slug: str, lang: str) -> bool:
+    record = state["done"].get(state_key(platform, edition, slug, lang)) or {}
+    return record.get("status") == "review"
+
+
+def mark_done(
+    state: dict, platform: str, edition: str, slug: str, lang: str, log_dir: Path
+) -> None:
+    state["done"][state_key(platform, edition, slug, lang)] = {
+        "status": "review",
+        "at": datetime.now().isoformat(timespec="seconds"),
+        "log": str(log_dir),
+    }
+    save_state(state)
 
 
 def page_text(page) -> str:
@@ -306,11 +359,22 @@ def _has_book_form(page) -> bool:
 
 
 def _login_page(page) -> bool:
+    """True when this page asks for a login, not just when it mentions one."""
     try:
-        text = (page.url + " " + page.title()).lower()
+        url = page.url.lower()
+        title = page.title().lower()
     except Exception:  # noqa: BLE001
-        text = page.url.lower()
-    return any(word in text for word in ("login", "signin", "sign-in", "sign in"))
+        url, title = page.url.lower(), ""
+    if any(word in url for word in ("login", "signin", "sign-in", "/ap/signin")):
+        return True
+    if any(word in title for word in ("sign in", "log in", "login")):
+        return True
+    try:
+        if page.locator("input[type=password]").first.is_visible():
+            return True
+    except Exception:  # noqa: BLE001
+        pass
+    return False
 
 
 def _go_to_books(page, platform: str) -> None:
@@ -321,7 +385,15 @@ def _go_to_books(page, platform: str) -> None:
     )
     page.wait_for_timeout(1500)
     if _login_page(page):
-        fail("The store is not logged in. Log in in the Chrome window, then run again.")
+        raise NotLoggedIn(
+            f"{'Draft2Digital' if platform == 'd2d' else 'Amazon KDP'} is not logged in."
+        )
+
+
+def ensure_login(page, platform: str) -> None:
+    """Open the bookshelf and stop the run at the first sign of a login page."""
+    page.bring_to_front()
+    _go_to_books(page, platform)
 
 
 def _click_book(page, title: str) -> bool:
@@ -356,7 +428,7 @@ def choose_edition(
     """
     if platform == "d2d":
         if _login_page(page):
-            fail("Draft2Digital is not logged in. Log in in the Chrome window, then run again.")
+            raise NotLoggedIn("Draft2Digital signed out during the run.")
         if fresh:
             _go_to_books(page, "d2d")
 
@@ -605,6 +677,10 @@ def run_flow(
         except Exception:  # noqa: BLE001
             pass
         page.wait_for_timeout(1200)
+        if _login_page(page):
+            raise NotLoggedIn(
+                f"{'Draft2Digital' if platform == 'd2d' else 'Amazon KDP'} signed out during the flow."
+            )
         forbidden = visible_forbidden(page)
         if forbidden:
             path = screenshot(page, log_dir, platform, lang, f"step-{step:02d}-final")
@@ -647,26 +723,104 @@ def run_flow(
             page.wait_for_load_state("networkidle", timeout=15000)
         except Exception:  # noqa: BLE001
             pass
+        if _login_page(page):
+            raise NotLoggedIn(
+                f"{'Draft2Digital' if platform == 'd2d' else 'Amazon KDP'} signed out during the flow."
+            )
     print(f"Stopped after {max_pages} pages without finding the final page.")
     return "limit"
 
 
-def all_targets(platform: str, edition: str, lang: str) -> list[tuple[str, str]]:
-    """Every bundle and language in deliverables with the files this run needs."""
-    targets: list[tuple[str, str]] = []
-    for path in sorted(EXPORTS.glob("*/publish.json")):
+def publish_books() -> list[dict]:
+    """Every bundle and language with a publish.json, in publication order."""
+    books: list[dict] = []
+    for path in EXPORTS.glob("*/publish.json"):
         try:
             publish = json.loads(path.read_text(encoding="utf-8"))
         except (OSError, ValueError):
             continue
         slug = publish.get("bundle") or path.parent.name
+        number = publish.get("number") or 0
         for code, entry in (publish.get("languages") or {}).items():
-            if lang != "all" and code != lang:
+            books.append({
+                "slug": slug,
+                "lang": code,
+                "number": number,
+                "order": 0 if code == "en" else 1,
+                "files": entry.get("files") or {},
+            })
+    books.sort(key=lambda book: (book["number"], book["order"], book["slug"]))
+    return books
+
+
+def selected_platforms(platform: str) -> tuple[str, ...]:
+    return tuple(PLATFORM_EDITIONS) if platform == "all" else (platform,)
+
+
+def selected_editions(platform: str, edition: str) -> tuple[str, ...]:
+    if edition == "all":
+        return PLATFORM_EDITIONS[platform]
+    return (edition,) if edition in PLATFORM_EDITIONS[platform] else ()
+
+
+def book_jobs(
+    book: dict, platform: str, edition: str, require_files: bool = True
+) -> list[tuple[str, str, str, str]]:
+    jobs: list[tuple[str, str, str, str]] = []
+    for one_platform in selected_platforms(platform):
+        for one_edition in selected_editions(one_platform, edition):
+            needed = edition_files(one_platform, one_edition)
+            if require_files and not all(book["files"].get(key) for key in needed):
                 continue
-            files = entry.get("files") or {}
-            if all(files.get(key) for key in edition_files(platform, edition)):
-                targets.append((slug, code))
-    return targets
+            jobs.append((book["slug"], book["lang"], one_platform, one_edition))
+    return jobs
+
+
+def job_done(state: dict, job: tuple[str, str, str, str]) -> bool:
+    slug, lang, platform, edition = job
+    return is_done(state, platform, edition, slug, lang)
+
+
+def next_book(platform: str, edition: str, lang: str = "all") -> dict | None:
+    """The first book with an edition that is not yet at the review page."""
+    state = load_state()
+    for book in publish_books():
+        if lang != "all" and book["lang"] != lang:
+            continue
+        jobs = book_jobs(book, platform, edition, require_files=False)
+        if any(not job_done(state, job) for job in jobs):
+            return book
+    return None
+
+
+def planned_jobs(args) -> list[tuple[str, str, str, str]]:
+    """The exact edition jobs for this command, in store and book order."""
+    if args.next or args.next_target:
+        book = next_book(args.platform, args.edition, args.lang)
+        return book_jobs(book, args.platform, args.edition, require_files=False) if book else []
+
+    state = load_state()
+    if args.all:
+        jobs: list[tuple[str, str, str, str]] = []
+        books = 0
+        for book in publish_books():
+            if args.lang != "all" and book["lang"] != args.lang:
+                continue
+            found = book_jobs(book, args.platform, args.edition, require_files=True)
+            if not found or all(job_done(state, job) for job in found):
+                continue
+            jobs.extend(found)
+            books += 1
+            if args.limit and books >= args.limit:
+                break
+        return jobs
+
+    _path, publish = load_publish(args.bundle)
+    slug = publish.get("bundle") or args.bundle
+    for book in publish_books():
+        if book["slug"] == slug and book["lang"] == args.lang:
+            return book_jobs(book, args.platform, args.edition, require_files=False)
+    fail(f"publish.json has no '{args.lang}' entry for '{slug}'")
 
 
 def process_one(
@@ -713,7 +867,7 @@ def process_one(
             if key in available_files
         }
 
-    print(f"Bundle: {publish.get('title')} ({lang}) · {publish.get('number', 0):03d}")
+    print(f"Bundle: {publish.get('title')} ({lang}) · {(publish.get('number') or 0):03d}")
     print(f"Platform: {platform} · edition: {edition}")
     print(f"Fields: {', '.join(k for k, v in values.items() if v and k != 'categories')}")
     print(f"Categories: {', '.join(values['categories']) or '(none)'}")
@@ -724,6 +878,7 @@ def process_one(
         print("Dry run: no browser connection, no changes.")
         return "dry"
 
+    ensure_login(page, platform)
     page = choose_edition(
         page,
         context,
@@ -731,7 +886,7 @@ def process_one(
         platform_selectors,
         platform,
         values["title"],
-        fresh=args.all,
+        fresh=False,
     )
     page.bring_to_front()
     print(f"Form: {page.title()} — {page.url}")
@@ -748,6 +903,9 @@ def process_one(
     print(f"\nResult: {result}")
     print(f"Log: {log_dir}")
     if result == "final":
+        mark_done(
+            load_state(), platform, edition, publish.get("bundle", slug), lang, log_dir
+        )
         print("The assistant stopped before the final Publish button. Review the page and publish yourself.")
     else:
         print("The assistant stopped early. Check the screenshots and the store page.")
@@ -760,9 +918,14 @@ def main() -> None:
         description="Fill a store's book setup and stop before Publish.",
     )
     parser.add_argument("bundle", nargs="?", help="bundle slug, e.g. rivers-conquerers")
-    parser.add_argument("--lang", default="en", choices=("all", "en", "nl"))
-    parser.add_argument("--platform", default="kdp", choices=("kdp", "d2d"))
-    parser.add_argument("--edition", default="paperback", choices=("paperback", "hardcover", "ebook"))
+    parser.add_argument("--lang", default=None, choices=("all", "en", "nl"))
+    parser.add_argument("--platform", default=None, choices=("all", "kdp", "d2d"))
+    parser.add_argument("--edition", default=None,
+                        choices=("all", "paperback", "hardcover", "ebook"))
+    parser.add_argument("--next", action="store_true",
+                        help="do the next book (all its editions) and save that it is at the review page")
+    parser.add_argument("--next-target", action="store_true",
+                        help="print the slug and language of the next book, then exit")
     parser.add_argument("--all", action="store_true",
                         help="run every bundle and language in deliverables/*/publish.json")
     parser.add_argument("--limit", type=int, default=0,
@@ -780,31 +943,50 @@ def main() -> None:
 
     if args.all and args.bundle:
         parser.error("give one bundle or --all, not both")
-    if not args.all and not args.bundle:
-        parser.error("give a bundle or use --all")
-    if args.all and args.file:
+    if args.next and args.bundle:
+        parser.error("give one bundle or --next, not both")
+    if args.next and args.all:
+        parser.error("use --next or --all, not both")
+    if args.next_target and (args.bundle or args.all):
+        parser.error("--next-target asks for the next book; give no bundle")
+    if not (args.all or args.next or args.next_target or args.bundle):
+        parser.error("give a bundle, --next or --all")
+    if (args.all or args.next) and args.file:
         parser.error("--file works with one bundle only")
-    if not args.all and args.lang == "all":
-        parser.error("--lang all works with --all; give en or nl for one bundle")
+    if args.file and (args.edition == "all" or args.platform == "all"):
+        parser.error("--file needs one edition and one platform")
+    if args.bundle and args.lang == "all":
+        parser.error("--lang all works with --next or --all; give en or nl for one bundle")
+
+    batch = args.all or args.next or args.next_target
+    if args.lang is None:
+        args.lang = "all" if batch else "en"
+    if args.platform is None:
+        args.platform = "all" if batch else "kdp"
+    if args.edition is None:
+        args.edition = "all" if batch else "paperback"
     if args.platform == "d2d" and args.edition == "hardcover":
-        fail("Draft2Digital has no hardcover. Use --edition ebook or paperback.")
+        fail("Draft2Digital has no hardcover. Use --edition ebook, paperback or all.")
 
     selectors = json.loads(Path(args.selectors).read_text(encoding="utf-8"))
-    targets = (
-        all_targets(args.platform, args.edition, args.lang)
-        if args.all
-        else [(args.bundle, args.lang)]
-    )
-    if args.all:
-        if args.limit > 0:
-            targets = targets[:args.limit]
-        if not targets:
-            fail("No books with the needed files. Run the build steps first.")
-        print(f"Books: {len(targets)}")
+    jobs = planned_jobs(args)
+    if args.next_target:
+        if not jobs:
+            print("DONE")
+            return
+        slug, lang, _platform, _edition = jobs[0]
+        print(f"{slug} {lang}")
+        return
+
+    state = load_state()
+    jobs = [job for job in jobs if not job_done(state, job)]
+    if not jobs:
+        print("All requested editions are already at the review page.")
+        return
     if args.dry_run:
-        for slug, lang in targets:
-            print(f"\n=== {slug} ({lang}) ===")
-            process_one(None, None, slug, lang, args.platform, args.edition, args, selectors)
+        for slug, lang, platform, edition in jobs:
+            print(f"\n=== {slug} ({lang}) · {platform} · {edition} ===")
+            process_one(None, None, slug, lang, platform, edition, args, selectors)
         return
 
     try:
@@ -831,22 +1013,28 @@ def main() -> None:
         page.bring_to_front()
         print(f"Tab: {page.title()} — {page.url}")
 
-        if not args.all:
-            process_one(context, page, args.bundle, args.lang, args.platform, args.edition, args, selectors)
-            return
-
-        failures: list[str] = []
-        for index, (slug, lang) in enumerate(targets, start=1):
-            print(f"\n=== {index}/{len(targets)}: {slug} ({lang}) ===")
+        finished = 0
+        for index, (slug, lang, platform, edition) in enumerate(jobs, start=1):
+            print(f"\n=== {index}/{len(jobs)}: {slug} ({lang}) · {platform} · {edition} ===")
             try:
-                process_one(context, page, slug, lang, args.platform, args.edition, args, selectors)
+                result = process_one(
+                    context, page, slug, lang, platform, edition, args, selectors
+                )
+            except NotLoggedIn as error:
+                print(f"\nSTOP: {error}")
+                print("Log in, then run the same command again. Finished editions are skipped.")
+                break
             except SystemExit as error:
-                print(f"FAILED: {slug} ({lang}): {error}")
-                failures.append(f"{slug} ({lang})")
+                print(f"\nSTOP: this edition failed: {error}")
+                print("Fix the page, then run the same command again. Finished editions are skipped.")
+                break
+            if result != "final":
+                print("\nSTOP: the flow did not reach the review page.")
+                print("Fix the page, then run the same command again. Finished editions are skipped.")
+                break
+            finished += 1
             page = context.pages[-1] if context.pages else page
-        print(f"\nDone. {len(targets) - len(failures)}/{len(targets)} reached the review page.")
-        if failures:
-            print("Failed: " + ", ".join(failures))
+        print(f"\nDone. {finished}/{len(jobs)} edition(s) reached the review page.")
 
 
 if __name__ == "__main__":

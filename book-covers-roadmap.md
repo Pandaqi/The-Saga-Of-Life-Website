@@ -74,9 +74,10 @@ deliverables/rivers-conquerers/
 * `manifest.json` records the slug, title, bundle number, both stories, the
   files, the PDF page size and the page count. The cover scripts and the upload
   assistant read it; no page count is typed by hand.
-* The PDF is the **interior only**. Page 1 is blank, page 2 is the copyright
-  page, page 3 is the title page, page 5 starts the first story. The printed
-  cover is the wraparound file, not a page in the PDF.
+* The PDF is the **interior only**. Page 1 holds the simple black-and-white
+  Saga logo at its native 300 DPI size, centred. Page 2 is the copyright page,
+  page 3 is the title page, page 5 starts the first story. The printed cover
+  is the wraparound file, not a page in the PDF.
 * The EPUB uses the smaller `cover.jpg` as its standard cover image. The cover
   is not a page inside the book.
 * The EPUB table of contents has the two story openers at the top level and each
@@ -256,30 +257,34 @@ passwords, two-step codes and captchas stay with the user.
    cover in `static/media/covers/`, and rebuilds the site unless `--no-build`
    is given.
 
-### Flow for one bundle
+### Flow for one book per day
 
-1. Export the interior and EPUB, then make the cover and both wraparounds.
-2. Run `scripts/publish-json.sh <bundle>` and fill in the ISBNs, categories and
-   final prices.
-3. Run `scripts/publish/launch-chrome.sh kdp` (or `d2d`), log in, and open the
-   bookshelf or dashboard.
-4. Run `python scripts/publish/assist.py <bundle> --lang en --platform kdp`.
-   Add `--edition paperback|hardcover|ebook` for the edition; paperback is the
-   default. The assistant runs to the review page and stops before Publish.
-5. Check the preview, price and royalty. Press Publish yourself.
-6. Run `scripts/publish/after-publish.sh <bundle> --url "..."`.
+A book is one bundle in one language. The stores allow only a few new books a
+day, so the default command does exactly one book, all its editions: D2D ebook
+and paperback, then KDP ebook, paperback and hardcover.
+
+1. Run `scripts/publish/launch-chrome.sh d2d`, log in to D2D, and open KDP in a
+   second tab.
+2. Run `bash scripts/publish-all.sh`. It builds the next book, refreshes
+   `publish.json`, and fills every edition up to the review page. It stops as
+   soon as a store is signed out or one edition fails.
+3. Check each preview, price and royalty. Press Publish yourself.
+4. Run the same command the next day. The finished editions are in
+   `deliverables/.publish-state.json`, so it skips them and starts the next
+   book.
+5. Run `scripts/publish/after-publish.sh <bundle> --url "..."` when the store
+   links are ready.
 
 Quick checks:
 
 ```bash
-scripts/publish-json.sh rivers-conquerers
-python scripts/publish/assist.py rivers-conquerers --lang en --platform kdp --dry-run
-python scripts/publish/assist.py rivers-conquerers --lang en --platform kdp --list-tabs
+bash scripts/publish-all.sh --dry-run
+python scripts/publish/assist.py --next-target
+python scripts/publish/assist.py --next --dry-run
+python scripts/publish/assist.py rivers-conquerers --lang en --platform kdp --edition ebook --dry-run
 ```
 
-Still open: which store first (D2D has one project for ebook and print; Amazon
-has three titles per language), whether the hardcover goes to D2D at all, and
-the live selector check against the current KDP and D2D pages.
+Still open: the live selector check against the current KDP and D2D pages.
 
 ---
 

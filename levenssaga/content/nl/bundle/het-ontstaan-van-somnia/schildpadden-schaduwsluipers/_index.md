@@ -11,4 +11,4 @@ uniqueID: "turtles-shadowshifters"
 purchaseURL: ""
 ---
 
-Over die tijd toen schildpadden zwommen door een onderwaterstad die steeds raardere geheimen liet verschijnen. En die tijd toen een schatzoeker door de woestijn werd achtervolgd, om in te breken bij een vervloekte piramide ... waar hij veel meer kreeg dan waarvoor hij kwam.
+Over die tijd waarin schildpadden zwommen door een onderwaterstad die steeds raardere geheimen liet verschijnen. En die tijd waarin een schatzoeker door de woestijn werd achtervolgd, om in te breken bij een vervloekte piramide ... waar hij veel meer kreeg dan waarvoor hij kwam.

@@ -11,4 +11,4 @@ uniqueID: "wings-traitors"
 purchaseURL: ""
 ---
 
-Over die tijd toen de wezens een gigantische trap bouwden die de goden versteld liet staan, en die tijd toen een van die goden werd ontvoerd ... met serieuze gevolgen.
+Over die tijd waarin de wezens een gigantische trap bouwden die de goden versteld liet staan, en die tijd waarin een van die goden werd ontvoerd ... met serieuze gevolgen.

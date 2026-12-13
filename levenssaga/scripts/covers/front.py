@@ -152,6 +152,76 @@ def build_html(
     return template
 
 
+def title_band(config: dict) -> tuple[int, int]:
+    """The top and bottom of the two title lines, in canvas pixels."""
+    layout = config["front"]["layout"]
+    width, height = render.canvas_size(config)
+    line = layout["title_size"] * width * layout["title_line_height"]
+    top = round(layout["title_top"] * height)
+    bottom = top + round(2 * line + layout["middle_height"] * height)
+    return top, bottom
+
+
+def title_margins(content_png: Path, config: dict) -> tuple[int, int, int]:
+    """Measure the free space left and right of the title, in pixels.
+
+    The content layer has no background, so its alpha channel is exactly the
+    text. The title band holds both title lines and the author line between
+    them. The returned limit is the smallest margin the design allows.
+    """
+    width, height = render.canvas_size(config)
+    top, bottom = title_band(config)
+    with Image.open(content_png) as image:
+        alpha = image.convert("RGBA").getchannel("A")
+        box = alpha.crop((0, top, width, bottom)).getbbox()
+    if not box:
+        render.fail("the front cover title did not render")
+    left, right = box[0], width - box[2]
+    limit = round(config["front"]["layout"]["title_min_margin"] * width)
+    return left, right, limit
+
+
+def check_title_fit(content_png: Path, bundle: dict, config: dict) -> None:
+    """Stop when a bundle title reaches the unsafe edge of the cover."""
+    left, right, limit = title_margins(content_png, config)
+    if min(left, right) < limit:
+        render.fail(
+            f"the title '{bundle['title']}' is too wide for the front cover: "
+            f"{min(left, right)}px free at the closest edge, the minimum is {limit}px. "
+            "Shorten the title or lower front.layout.title_size in config.json."
+        )
+
+
+def render_content(bundle: dict, config: dict, work: Path, chrome: str) -> Path:
+    """Draw the title, author, numbers, story icons and story titles."""
+    front = config["front"]
+    width, height = render.canvas_size(config)
+    periods = [story["period"] for story in bundle["stories"] if story.get("period")]
+    icons_dir = work / "icons"
+    icons_dir.mkdir(exist_ok=True)
+    icon_size = round(front["layout"]["circle_size"] * width)
+    icon_files: list[Path | None] = []
+    for story in bundle["stories"][:2]:
+        if not story["icon"]:
+            print(f"WARNING: no icon for story '{story['uniqueID']}'", file=sys.stderr)
+            icon_files.append(None)
+            continue
+        if story["icon_low_res"]:
+            print(
+                f"WARNING: '{story['uniqueID']}' has no print-resolution icon; "
+                "the 64px website icon will look soft in print.",
+                file=sys.stderr,
+            )
+        target = icons_dir / f"{story['uniqueID']}-white.png"
+        icon_files.append(render.ink_image(story["icon"], target, icon_size, front["text_color"]))
+
+    number_color = config["period_tints"].get(
+        str(periods[-1] if periods else 2), front["text_color"]
+    )
+    page_html = build_html(bundle, config, icon_files, number_color)
+    return render.render_html(page_html, work, "front-content", width, height, chrome)
+
+
 def make_front(
     bundle: dict,
     config: dict,
@@ -176,29 +246,8 @@ def make_front(
     if not background_path.is_file():
         render.fail(f"background not found: {background_path}")
 
-    icons_dir = work / "icons"
-    icons_dir.mkdir(exist_ok=True)
-    icon_size = round(front["layout"]["circle_size"] * width)
-    icon_files: list[Path | None] = []
-    for story in bundle["stories"][:2]:
-        if not story["icon"]:
-            print(f"WARNING: no icon for story '{story['uniqueID']}'", file=sys.stderr)
-            icon_files.append(None)
-            continue
-        if story["icon_low_res"]:
-            print(
-                f"WARNING: '{story['uniqueID']}' has no print-resolution icon; "
-                "the 64px website icon will look soft in print.",
-                file=sys.stderr,
-            )
-        target = icons_dir / f"{story['uniqueID']}-white.png"
-        icon_files.append(render.ink_image(story["icon"], target, icon_size, front["text_color"]))
-
-    number_color = config["period_tints"].get(
-        str(periods[-1] if periods else 2), front["text_color"]
-    )
-    page_html = build_html(bundle, config, icon_files, number_color)
-    content_png = render.render_html(page_html, work, "front-content", width, height, chrome)
+    content_png = render_content(bundle, config, work, chrome)
+    check_title_fit(content_png, bundle, config)
 
     # The art has soft alpha at its edges, but it is already a finished dark
     # image: flattening it on itself keeps the drawn colours exactly.

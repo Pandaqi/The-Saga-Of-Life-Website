@@ -42,10 +42,10 @@ def _paragraphs(text: str) -> str:
 def about_text(text: str, lang: str) -> str:
     """Continue the heading's ellipsis with the bundle blurb.
 
-    Every blurb starts with "About that time when" or "Over die tijd toen".
+    Every blurb starts with "About that time when" or "Over die tijd waarin".
     The heading already says "About that time" / "Over die tijd". The body
-    keeps "when" / "toen" and starts at the ellipsis, so the two halves read
-    "About that time … when …" and "Over die tijd … toen …".
+    keeps "when" / "waarin" and starts at the ellipsis, so the two halves read
+    "About that time … when …" and "Over die tijd … waarin …".
     """
     pattern = ABOUT_START.get(lang)
     rest = pattern.sub("", text, count=1) if pattern else text

@@ -11,4 +11,4 @@ uniqueID: "godseams-tribedreams"
 purchaseURL: ""
 ---
 
-Over die tijd toen de eerste godenzoon, Ardex, werd geboren onder angstaanjagende omstandigheden. En die tijd toen twee verschillende stammen op elkaar botsten en moesten samenleven of samen ten onder gaan.
+Over die tijd waarin de eerste godenzoon, Ardex, werd geboren onder angstaanjagende omstandigheden. En die tijd waarin twee verschillende stammen op elkaar botsten en moesten samenleven of samen ten onder gaan.

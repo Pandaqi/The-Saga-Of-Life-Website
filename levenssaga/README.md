@@ -135,9 +135,11 @@ page size and the page count of every language; the cover scripts and the
 upload assistant read it.
 
 The script uses the bundle blurb, story blurbs, chapter Markdown, story icons
-and the site fonts. The PDF is the **interior only**: page 1 is blank, page 2 is
-the copyright page, page 3 is the title page. The generated front cover is not
-a page inside the PDF. The EPUB uses that cover as its cover image.
+and the site fonts. The PDF is the **interior only**: page 1 holds the simple
+black-and-white Saga logo, page 2 is the copyright page, page 3 is the title
+page. The logo is drawn at its native 300 DPI size and centred. The generated
+front cover is not a page inside the PDF. The EPUB uses that cover as its
+cover image.
 
 The PDF metadata is the bundle title only, with creator `Tiamo Pastoor` and
 producer `Rode Panda`. The EPUB gets title, author, date, language, subject,
@@ -152,6 +154,7 @@ are for the store; the PDF and EPUB themselves have no ISBN yet.
 
 ```bash
 scripts/make-cover.sh --list
+scripts/make-cover.sh --check-titles
 scripts/make-cover.sh rivers-conquerers
 scripts/make-cover.sh rivers-conquerers --lang nl --opacity 0.8
 scripts/make-cover.sh rivers-conquerers --edition paperback --pages 149
@@ -179,8 +182,11 @@ positions, sizes, colours and the overlay opacity live in
 and spine text come from `templates/back.html` and `templates/spine.html`.
 
 The two front title words sit at ±0.1W and are never shrunk. The offset leaves
-room for the longest English and Dutch titles. The front background is picked
-from the two time periods; `--variant 12|34|56|78|910` overrides it. The spine uses the
+room for the longest English and Dutch titles. Every front build measures the
+title and stops with an error when a title comes closer than 0.08W to the
+cover edge. `--check-titles` runs that check on all 35 titles and prints the
+free space for each. The front background is picked from the two time periods;
+`--variant 12|34|56|78|910` overrides it. The spine uses the
 supplied `spine-background-overlay.webp` at its native size and a row-by-row
 colour blend from the back's right edge to the front's left edge, so both seams
 match the finished covers. The story icons, number and title sit in the top
@@ -237,38 +243,46 @@ python scripts/publish/assist.py rivers-conquerers --lang en --platform d2d --ed
 Amazon supports ebook, paperback and hardcover. KDP hardcover is made from the
 paperback title on the bookshelf.
 
-### Every book in one command
+### One book per day
 
-Build all bundles, then fill every D2D and KDP listing up to the final Publish
-button:
+Build and fill the next book, all its editions, up to the final Publish button:
 
 ```bash
 scripts/publish/launch-chrome.sh d2d
 bash scripts/publish-all.sh
 ```
 
-The full build can take a long time: every bundle gets a PDF, an EPUB, a front
-cover, a KDP paperback wrap, a D2D paperback wrap, a KDP hardcover wrap and a
-`publish.json`. The upload part runs every bundle and language that has a
-`publish.json` and the needed files. It never clicks Publish, Release or
-Submit. You still click the final button for each book. `publish-all.sh` keeps
-Himaherders English-only for now, as before.
+One book means one bundle in one language: D2D ebook + paperback and KDP ebook
++ paperback + hardcover. That is 2 D2D books and 3 KDP books, under the daily
+limit of both stores. The run stops before every final Publish button; you
+click that yourself.
 
-Use the parts when you need to rebuild or upload only one group:
+The command saves each finished edition in
+`../deliverables/.publish-state.json`. The next day it starts at the next book
+and skips everything already at the review page. If a store is signed out, or
+one edition fails, the run stops at once. Log in or fix the page, then run the
+same command again: finished editions are skipped.
 
 ```bash
-bash scripts/publish-all.sh --build      # build only
-bash scripts/publish-all.sh --upload     # upload only
-bash scripts/publish-all.sh --dry-run    # show the plans, no browser
-python scripts/publish/assist.py --all --platform d2d --edition ebook --lang all
-python scripts/publish/assist.py --all --platform d2d --edition paperback --lang all
-python scripts/publish/assist.py --all --platform kdp --edition ebook --lang all
-python scripts/publish/assist.py --all --platform kdp --edition paperback --lang all
-python scripts/publish/assist.py --all --platform kdp --edition hardcover --lang all
+bash scripts/publish-all.sh --dry-run    # show the next book's plan
+bash scripts/publish-all.sh --build      # rebuild every bundle only
+bash scripts/publish-all.sh --upload     # upload every bundle only (rare)
+bash scripts/publish-all.sh --all        # build and upload every bundle (rare)
+python scripts/publish/assist.py --next --dry-run
+python scripts/publish/assist.py --next-target
 ```
 
-`--all` starts each book from the store's bookshelf. `--limit N` stops after N
-books, which is useful for a first test.
+`--next-target` prints the next `slug lang` and does nothing else. `--next`
+does that one book. `--all` starts each book from the store's bookshelf, and
+`--limit N` stops after N books. `publish-all.sh` keeps Himaherders
+English-only for now, as before.
+
+Use a single edition when you need to retry one step:
+
+```bash
+python scripts/publish/assist.py rivers-conquerers --lang en --platform d2d --edition ebook
+python scripts/publish/assist.py rivers-conquerers --lang en --platform kdp --edition paperback
+```
 
 1. `publish-json.sh` writes `../deliverables/<bundle>/publish.json`: title,
    marketing description, keywords, categories, ISBN fields, print options,

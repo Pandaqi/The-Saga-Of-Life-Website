@@ -64,7 +64,8 @@
       "story_title_bottom": 0.6140,
       "story_title_size": 0.0300,
       "story_title_width": 0.2350,
-      "story_title_line_height": 1.20
+      "story_title_line_height": 1.20,
+      "title_min_margin": 0.0800
     }
   },
   "back": {

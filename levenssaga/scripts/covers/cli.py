@@ -45,6 +45,43 @@ def list_bundles(config: dict) -> None:
             print(f"     low-resolution icon: {', '.join(missing)}")
 
 
+def check_titles(config: dict, only: str | None = None) -> None:
+    """Measure every bundle title and stop when one is too wide."""
+    chrome = render.chrome_path()
+    rows = []
+    for lang in data.LANGS:
+        for index in sorted((data.ROOT / "content" / lang / "bundle").glob("*/*/_index.md")):
+            meta, _body = data.read_page(index)
+            if meta.get("bundle") != "true":
+                continue
+            bundle = data.load_bundle(lang, index)
+            if only and only not in (bundle["slug"], bundle["key"]):
+                continue
+            work = Path(tempfile.mkdtemp(prefix=f"titles-{bundle['slug']}-{lang}-"))
+            try:
+                content = front.render_content(bundle, config, work, chrome)
+                left, right, limit = front.title_margins(content, config)
+            finally:
+                shutil.rmtree(work, ignore_errors=True)
+            rows.append((min(left, right), left, right, limit, bundle["title"], lang, bundle["key"]))
+
+    if not rows:
+        render.fail("no bundle titles found")
+    rows.sort()
+    width, _height = render.canvas_size(config)
+    print(f"{len(rows)} titles on a {width}px wide cover; minimum free edge {rows[0][3]}px\n")
+    print(f"{'edge':>5} {'left':>5} {'right':>5}  {'lang':<3} title")
+    for edge, left, right, _limit, title, lang, key in rows:
+        print(f"{edge:>5} {left:>5} {right:>5}  {lang:<3} {title}  [{key}]")
+    tightest = rows[0]
+    if tightest[0] < tightest[3]:
+        render.fail(
+            f"the title '{tightest[4]}' is too wide: {tightest[0]}px free, "
+            f"the minimum is {tightest[3]}px. Shorten it or lower title_size."
+        )
+    print(f"\nAll titles fit. Closest edge: {tightest[0]}px ({tightest[0] / width:.1%} of the width).")
+
+
 def _normalise_languages(bundles: dict[str, Path], languages: list[str]) -> list[str]:
     if not languages or "all" in languages:
         return [lang for lang in data.LANGS if lang in bundles]
@@ -185,6 +222,8 @@ def main() -> None:
     parser.add_argument("--out", help="output folder (default: deliverables at the repository root)")
     parser.add_argument("--keep-work", action="store_true", help="keep the temporary working folder")
     parser.add_argument("--list", action="store_true", help="list all bundles, numbers and page counts")
+    parser.add_argument("--check-titles", action="store_true",
+                        help="measure every front title and flag any that is too wide")
     args = parser.parse_args()
 
     config = data.load_config()
@@ -195,8 +234,11 @@ def main() -> None:
     if args.list:
         list_bundles(config)
         return
+    if args.check_titles:
+        check_titles(config, args.bundle)
+        return
     if not args.bundle:
-        parser.error("give a bundle slug, or use --list")
+        parser.error("give a bundle slug, or use --list or --check-titles")
     if args.pages is not None and args.pages <= 0:
         parser.error("--pages must be a positive number")
 
