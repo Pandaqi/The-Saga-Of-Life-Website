@@ -3,7 +3,7 @@ title: "De goddelijke giraffe"
 weight: 3
 ---
 
-"Die stouteriken ook." Isi lachte. "Ach, ze zijn vast een stukje
+De tweeling was alweer uit het zicht verdwenen. "Die stouteriken ook." Isi lachte. "Ach, ze zijn vast een stukje
 vooruitgevlogen."
 
 "Dit is verschrikkelijk! Dit is mijn schuld! Waarom luisteren ze

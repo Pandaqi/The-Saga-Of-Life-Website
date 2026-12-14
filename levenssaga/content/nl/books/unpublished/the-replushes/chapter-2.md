@@ -3,6 +3,8 @@ title: "Het vliegende circus"
 weight: 2
 ---
 
+Lissy was als eerste losgeraakt en zweefde nu boven hun hoofden.
+
 "Pevy, haal haar omlaag!"
 
 "Maar hoe---" Hij zakte door zijn pootjes en hapte naar adem. "Jij begint

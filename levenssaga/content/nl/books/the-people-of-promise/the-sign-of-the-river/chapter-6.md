@@ -3,7 +3,7 @@ title: "Eigenbewijs"
 weight: 6
 ---
 
-Larsh nam het nieuws niet al te best op.
+Larsh nam het nieuws over zijn vernietigde vloot niet al te best op.
 
 "Je moest ze _tegenhouden_, niet _vernietigen_! Als Sumiser dit ontdekt ..."
 

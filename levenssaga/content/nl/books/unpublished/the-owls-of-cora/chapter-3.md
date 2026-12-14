@@ -3,7 +3,7 @@ title: "De Aanslag"
 weight: 3
 ---
 
-Willi zag het gebeuren en het was alsof de tijd vertraagde.
+De Verzamelboom explodeerde, en Willi zag het gebeuren. Het was alsof de tijd vertraagde.
 
 Een zwarte substantie verspreidde zich langs de muren. Planken werden scheefgetrokken, stapels brieven plakten aan elkaar vast als één brief met een boodschap zo lang als een boek.
 

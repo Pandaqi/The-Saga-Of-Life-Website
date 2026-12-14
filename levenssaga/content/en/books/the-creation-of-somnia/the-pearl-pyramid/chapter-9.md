@@ -3,7 +3,7 @@ title: "Osiris and the King"
 weight: 9
 ---
 
-Jaco took each step very carefully, as if he still saw traps everywhere. Every time a noise came from the room, he paused. The ruckus would cease a few beats later and he would creep forward again.
+Jaco crept down the last staircase very carefully, as if he still saw traps everywhere. Every time a noise came from the room, he paused. The ruckus would cease a few beats later and he would creep forward again.
 
 A shrill bang. Three shards fell through the opening onto the bottom step of the stairs. A vague round shadow appeared but did not move.
 

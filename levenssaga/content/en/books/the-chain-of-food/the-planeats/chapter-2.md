@@ -2,7 +2,7 @@
 title: Helping Howl
 weight: 2
 ---
-Arren ran through the corridors when all the lights shut off. The busy crowd froze for two seconds, then became panicked. Arren was pushed every which way by shoulders, arms and legs, as if he were a feather in a whirlwind. Suddenly they _did_ respect his status, by pulling on his sleeve and demanding an explanation.
+Father's order to flee to Nibuwe still hung in the air when all the lights shut off. Arren ran through the corridors, and the busy crowd froze for two seconds before it became panicked. Arren was pushed every which way by shoulders, arms and legs, as if he were a feather in a whirlwind. Suddenly they _did_ respect his status, by pulling on his sleeve and demanding an explanation.
 
 "We're turning around," he said curtly. "Everything shuts down to save fuel and electricity."
 

@@ -3,7 +3,7 @@ title: "Eerste Eilandzoeker"
 weight: 3
 ---
 
-Dannis en Pin konden het eiland niet winnen. Ze waren al blij dat ze konden ontsnappen. Toen de bevers doorhadden dat de Godelieven maar _twee_ dieren hadden gestuurd, probeerden ze niet alleen het eiland te pakken, maar ook Dannis te vermoorden.
+Dannis en Pin konden het eiland dat ze hadden gevonden niet winnen. Tien bevers tegen één antilope en één pinguïn was een hopeloze strijd, dus ze waren al blij dat ze konden ontsnappen. Toen de bevers doorhadden dat de Godelieven maar _twee_ dieren hadden gestuurd, probeerden ze niet alleen het eiland te pakken, maar ook Dannis te vermoorden.
 
 Gelukkig was een antilope, ondanks wat de naam suggereerde, best wel goed in lopen. Zwaar hijgend stormde hij het kamp van de Godelieven in, waar Pin meteen van zijn rug sprong en de Apenheer opzocht.
 

@@ -2,7 +2,7 @@
 title: Maybemountains
 weight: 3
 ---
-Darus had made his new mountains in no time. Along the Nightriver, which was often called the Nightswamp instead during this time period. The Maybemountains were easy to cross for gods, but not for the small land dwelling animals. Frankly, they were stony hills, no more.
+Darus had made the small mountains Feria asked for in no time. They rose along the Nightriver, which was often called the Nightswamp instead during this time period. The Maybemountains were easy to cross for gods, but not for the small land dwelling animals. Frankly, they were stony hills, no more.
 
 Feria, however, couldn't leave behind the animals who now saw her as their guardian angel. So she took them with her on her journey to the Throne, with Darus, even if it meant a much slower journey. These creatures never had to do anything else than slowly eat plants---so they couldn't _do_ anything else. The pace was adjusted to the slowest of the group: a bearded dragon with an infected leg who could barely take a step.
 

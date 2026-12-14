@@ -3,7 +3,7 @@ title: "The Hall of Truth"
 weight: 4
 ---
 
-He grabbed her hind legs, dropped the torch, and dove flat to the ground. She followed involuntarily. "The Florisian Faith liked to string invisible wires at eye level. If you walk into them you go blind---or even worse, lose your nose."
+Jaco grabbed Gidi's hind legs, dropped the torch, and dove flat to the ground. She followed involuntarily. "The Florisian Faith liked to string invisible wires at eye level. If you walk into them you go blind---or even worse, lose your nose."
 
 "How is not being able to smell worse than not being able to see!?"
 

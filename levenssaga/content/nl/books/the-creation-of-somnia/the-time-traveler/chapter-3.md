@@ -3,7 +3,7 @@ title: "Kameraden zonder Koning"
 weight: 3
 ---
 
-Een grijze gedaante stond voor haar, met puntige vacht en plompe poten. Zijn grote klauwen waren angstaanjagend scherp, maar zijn gezicht lief en zacht. Ismaraldah rolde op haar voorpoten. _Waarom komt zijn stem bekend voor?_ dacht ze. _Waarom voelt het alsof ik hem al jaren ken?_
+Een grijze gedaante stond voor Ismaraldah, met puntige vacht en plompe poten. Zijn grote klauwen waren angstaanjagend scherp, maar zijn gezicht lief en zacht. Ismaraldah rolde op haar voorpoten. _Waarom komt zijn stem bekend voor?_ dacht ze. _Waarom voelt het alsof ik hem al jaren ken?_
 
 "Een zonnedas? In Baroke? Jullie leven toch in Traferia?"
 

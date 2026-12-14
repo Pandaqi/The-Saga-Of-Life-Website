@@ -3,7 +3,7 @@ title: "Fight of the Gods"
 weight: 9
 ---
 
-Oeros was just in time to pull the entire group back to the Heavenly Palace. Ardex felt his Father tug for a little longer, trying to pull Gaia and him apart, but he didn't let him. In his rage he even blew the Chiefgod far away from him.
+The fight had destroyed the planet. Oeros was just in time to pull Ardex and Gaia back to the Heavenly Palace. Ardex felt his Father tug for a little longer, trying to pull Gaia and him apart, but he didn't let him. In his rage he even blew the Chiefgod far away from him.
 
 Ardex studied the environment. Oeros had moved the fight to the largest area outside of the palace. His magic would be strongest here, and there was almost nothing to destroy.
 

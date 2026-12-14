@@ -3,7 +3,7 @@ title: De verstoten rivier
 weight: 6
 ---
 
-Simmo en zijn groep braken de boom af om de raket eronder te onthullen---totdat ze voetstappen hoorden. Geen mensenvoeten, maar een verzameling dierenpoten. _Heb ik weer. Er is hier helemaal niks om achter te verstoppen,_ dacht hij. 
+De boom was helemaal geen boom, maar een neergestorte raket. Simmo en zijn groep scheurden hem open om de brandstof binnenin te bereiken---totdat ze voetstappen hoorden. Geen mensenvoeten, maar een verzameling dierenpoten. _Heb ik weer. Er is hier helemaal niks om achter te verstoppen,_ dacht hij. 
 
 Dus hij trok zichzelf omhoog aan een tak. Vaia deed hetzelfde met een lagere tak, zodat haar dochter meekon. Met bolle spieren en verbeten gezichten trokken ze hun groepsleden mee de boom in. Het was een dorre boom met weinig bladeren, wat te verwachten was als je binnenkant een raket is. Simmo hoopte maar dat het genoeg was.
 

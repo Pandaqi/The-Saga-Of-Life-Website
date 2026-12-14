@@ -3,7 +3,7 @@ title: "Stikstof"
 weight: 9
 ---
 
-Dannis, Pin en de papegaai zonder naam waren te laat. Onderweg ontmoetten ze weer de vijfhonderd soldaten die ze van de Apenheer hadden gekregen. Bij het zien van deze versterkingen, kregen de Godelieven juist _meer_ zin om aan te vallen.
+De Godelieven waren al in de val gelopen. Dannis, Pin en de papegaai zonder naam waren te laat. Onderweg ontmoetten ze weer de vijfhonderd soldaten die ze van de Apenheer hadden gekregen. Bij het zien van deze versterkingen, kregen de Godelieven juist _meer_ zin om aan te vallen.
 
 De mist die hun kant op kwam, zagen ze als rook van de explosie van gisteren, of misschien onschuldige ochtenddauw.
 

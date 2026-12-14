@@ -2,7 +2,7 @@
 title: Leaf Thief
 weight: 9
 ---
-The purple flashes remained, together with one pile of stones, but the remainder of the gate crumbled to dust. Bella realized the truth: the gate could only come into existence _because_ of their desire to go home. Their desire _fed_ the gate. And if you took it away, only Ardex kept the gate alive, with his immovable desire to take revenge on Father.
+The gate that could bring them home was gone. Purple flashes remained, together with one pile of stones, but the rest had crumbled to dust. Bella realized the truth: the gate could only come into existence _because_ of their desire to go home. Their desire _fed_ the gate. And if you took it away, only Ardex kept the gate alive, with his immovable desire to take revenge on Father.
 
 Ardex' voice was dry and scrappy. A flame burned on his tongue, ready to erase the final Movelings. "The gate is disappearing! I decide: we go back to the palace. You too, Hanah."
 

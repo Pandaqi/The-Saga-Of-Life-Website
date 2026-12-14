@@ -2,7 +2,7 @@
 title: De Twee Opgevers
 weight: 8
 ---
-Een feest werd georganiseerd. De wolf bleef liever in de schaduwen, ver weg van die _vuile mensen_, maar ze wisten nu waar ze hem konden vinden en dat ze konden praten. Zo kregen ze toestemming een paar gloeilampen op te hangen in hun grot voor sfeerverlichting. Hij leverde zijn deel van de afspraak---genoeg voedsel voor de komende tijd---dus iedereen was blij.
+De Dwellers organiseerden een feest. De wolf bleef liever in de schaduwen, ver weg van die _vuile mensen_, maar ze wisten nu waar ze hem konden vinden en dat ze konden praten. Zo kregen ze toestemming een paar gloeilampen op te hangen in hun grot voor sfeerverlichting. Hij leverde zijn deel van de afspraak---genoeg voedsel voor de komende tijd---dus iedereen was blij.
 
 Iedereen behalve Tibre. Jassia en haar man had hij ook niet meer gezien.
 

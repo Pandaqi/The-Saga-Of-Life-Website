@@ -3,7 +3,7 @@ title: "Zeeziek, hectiek"
 weight: 8
 ---
 
-Ze hing boven hem, haar mond wijd open. Brilmuis deed zijn ogen dicht. Zijn neus voelde nattigheid, en Emilia rolde van hem af.
+De poes Emilia hing boven Brilmuis, haar mond wijd open. Brilmuis deed zijn ogen dicht. Zijn neus voelde nattigheid, en Emilia rolde van hem af.
 
 "Jij bent ook snel bang zeg. Jeminee. Jeetje. Ik hoef alleen maar mijn nagel te laten zien, of je schept al op over je vriendjes. Poeh. Je kunt toch wel tegen een grapje?"
 

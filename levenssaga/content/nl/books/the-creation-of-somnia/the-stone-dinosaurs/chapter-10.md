@@ -3,7 +3,7 @@ title: "Epiloog"
 weight: 10
 ---
 
-Donte zakte door de knieën bij het zien van de standbeelden. Zijn broer stond daar, nog steeds groter dan hij, maar gehuld in steen. Het magma van de explosie had zich rondom zijn broer gewikkeld en was niet veel later afgekoeld en verhard.
+Nadat de asteroïde was ingeslagen, zakte Donte door de knieën bij het zien van de standbeelden. Zijn broer stond daar, nog steeds groter dan hij, maar gehuld in steen. Het magma van de explosie had zich rondom zijn broer gewikkeld en was niet veel later afgekoeld en verhard.
 
 De rest van het Dinonest vond hetzelfde lot. Zelfs eieren waren bewaard gebleven in stenen. En daar stond zijn vader. Rexes, de grootste van allemaal, nog steeds met scherpe tanden en woeste blik. Gehuld in dikke lagen steen, met diepe lijnen waardoorheen lava zal hebben gestroomd, een levensecht standbeeld dat handen nooit konden maken. En hij keek omhoog.
 

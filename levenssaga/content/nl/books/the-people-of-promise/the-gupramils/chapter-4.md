@@ -9,7 +9,7 @@ Ze hadden een plan gemaakt. De tijger Mero liep al weg om het leger aan te sture
 
 "Ik denk toch dat we die andere koning moeten aanvallen," zei hij, nu een sterke olifant van vijftien jaar.
 
-"De Eerste Koning, Are, is dichterbij, zijn paleis dicht bij de grens. Waarom moet ik dit steeds opnieuw uitleggen?" zei Gupra geïrriteerd.
+"De Eerste Koning, Areha, is dichterbij, zijn paleis dicht bij de grens. Waarom moet ik dit steeds opnieuw uitleggen?" zei Gupra geïrriteerd.
 
 "Ja, maar, ja, maar, dat weet ik wel. Maar mijn, eh, gevoel zegt dat we eerst de anderen moeten overwinnen."
 
@@ -87,7 +87,7 @@ Vanaf een heuveltop kon Ashorra ze zien aanstormen. Een leger van samengeraapte 
 
 Candya was het makkelijkst te zien, met zijn hoorn geschilderd in felle kleuren en lange stekelige ringen om zijn klauwen. Het leger achter hem was een zooitje ongeregeld.
 
-Are was meer verborgen, maar daadwerkelijk uitgerust voor een gevecht. Zijn leger was veel groter en getraind om in nette formaties te blijven.
+Areha was meer verborgen, maar daadwerkelijk uitgerust voor een gevecht. Zijn leger was veel groter en getraind om in nette formaties te blijven.
 
 Ardex stond plotseling naast Ashorra. Hij wenste dat de Vuurgod vaker op bezoek was geweest, maar hij werd steeds teruggeroepen naar Origina om zijn broers en zussen te helpen.
 
@@ -123,7 +123,7 @@ Ardex zette stukken hout en stof in brand, waarna ze ook omlaag werden gegooid. 
 
 "Nee!" riep Ashorra. "Waar is de derde koning? Er waren er drie toch?"
 
-Hij telde opnieuw. Are. Candya. Beeris was nergens te bekennen.
+Hij telde opnieuw. Areha. Candya. Beeris was nergens te bekennen.
 
 Ashorra had nog meer dan genoeg kogels en pijlen, maar Alixader was erdoorheen en stopte met zijn aanval van boven.
 

@@ -3,7 +3,7 @@ title: "Heldengevecht"
 weight: 8
 ---
 
-Dat was de druppel voor vader. Hij verontschuldigde zich, maande iedereen tot kalmte, en sleurde Arren hardhandig de ruimte uit, mompelend over _gehoorzaamheid_ en _je vergeet je plek_. Wat nog over was van de deuren, werd gesloten, zodat ze bijna alleen op de gang stonden.
+Arrens beschuldiging---_zij is de leider van de Delja_---was de druppel voor vader. Hij verontschuldigde zich, maande iedereen tot kalmte, en sleurde Arren hardhandig de ruimte uit, mompelend over _gehoorzaamheid_ en _je vergeet je plek_. Wat nog over was van de deuren, werd gesloten, zodat ze bijna alleen op de gang stonden.
 
 Wat moest hij zeggen? Zijn ogen ontweken die van vader.
 

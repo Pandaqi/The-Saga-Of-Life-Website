@@ -3,7 +3,7 @@ title: "Friend of the World"
 weight: 9
 ---
 
-The voice bounced off the walls of the room. Everyone searched for its creator. Slupper swam quickly through the opening, but the next room over was also empty. He heard stones shift; the group of four lights burned again.
+The strange voice bounced off the walls of the room. Slupper, Vivienne and Solomon searched for its creator. Slupper swam quickly through the opening, but the next room over was also empty. He heard stones shift; the group of four lights burned again.
 
 He turned around and saw a turtle jump on top of Solomon, trying to tie him up. 
 

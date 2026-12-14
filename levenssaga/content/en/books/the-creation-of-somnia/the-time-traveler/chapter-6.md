@@ -3,7 +3,7 @@ title: "Castle Commands"
 weight: 6
 ---
 
-Didrik stood on a pile of broken arrows. Jacintah ran grumpy circles. 
+Didrik stood on a pile of broken arrows, on the other side of the heath. Jacintah ran grumpy circles. 
 
 "So, we're on the other side. Do you see Ismaraldah here? 'Cause I don't see her. Do you see her? No, right?"
 

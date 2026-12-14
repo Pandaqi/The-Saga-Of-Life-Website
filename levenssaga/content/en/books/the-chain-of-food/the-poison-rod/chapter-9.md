@@ -2,7 +2,7 @@
 title: Foretold Foes
 weight: 9
 ---
-The hit to Ionadanaris' body wasn't too bad, but the hit to her thoughts was horrible. She had suspected her parents made crocodiles out to be much larger than they truly were. This one was even _larger_ than that, like a dinosaur crocodile. She didn't know how. But she froze, inside and out, and waited between two dirt hills until it was over.
+A large crocodile's tail had swept Ionadanaris off her paws. The hit to her body wasn't too bad, but the hit to her thoughts was horrible. She had suspected her parents made crocodiles out to be much larger than they truly were. This one was even _larger_ than that, like a dinosaur crocodile. She didn't know how. But she froze, inside and out, and waited between two dirt hills until it was over.
 
 No crocodile bite came. The gods waved their arms and kept the beast barely under control. She was happy to be alive, but also heard mother's voice. She _always_ heard mother's voice. 
 

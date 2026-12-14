@@ -2,7 +2,7 @@
 title: The Unseen Seeds
 weight: 5
 ---
-The godly fern waved a yelling desert fox high in the sky. As if it were a balancing scale which couldn't decide how heavy she was.
+The godly fern they had come to find waved a yelling desert fox high in the sky. As if it were a balancing scale which couldn't decide how heavy she was.
 
 Then it spit her out.
 

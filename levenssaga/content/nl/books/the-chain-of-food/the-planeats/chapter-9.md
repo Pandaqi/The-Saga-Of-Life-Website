@@ -3,7 +3,7 @@ title: "Voedingvraat"
 weight: 9
 ---
 
-Arren voelde de raket versnellen, terwijl hij opnieuw naar zijn werkkamer rende. De meeste ruimteschepen van HERO gingen mee op de vlucht. Nee---de meeste waren opgevreten door de Planeter. Een kleine achterhoede bleef schieten, terwijl de rest in paniek de rand van het Reuzenstelsel opzocht.
+Arren voelde de raket versnellen, terwijl hij opnieuw naar zijn werkkamer rende om AR-BOT weer aan te zetten. De meeste ruimteschepen van HERO gingen mee op de vlucht. Nee---de meeste waren opgevreten door de Planeter. Een kleine achterhoede bleef schieten, terwijl de rest in paniek de rand van het Reuzenstelsel opzocht.
 
 Niet omdat ze verwachtten dat de Planeters door die onzichtbare grens zouden stoppen met volgen. Omdat aan die andere kant geen menselijke beschaving was. De mensheid probeerde stapje voor stapje uit te breiden en Arrens raket was pas de eerste die het Reuzenstelsel mocht opzoeken. Daarachter, waarheen zij nu vluchtten, lag niks---voor zover zij wisten.
 

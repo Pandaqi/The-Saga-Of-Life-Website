@@ -3,7 +3,7 @@ title: "Epilogue"
 weight: 10
 ---
 
-Donte collapsed to his knees at the sight of the statues. His brother stood there, still taller than him, but encased in stone. The magma from the explosion had wrapped around his brother, then cooled, and hardened not long after.
+After the asteroid struck, Donte collapsed to his knees at the sight of the statues. His brother stood there, still taller than him, but encased in stone. The magma from the explosion had wrapped around his brother, then cooled, and hardened not long after.
 
 The rest of the Dino Nest met the same fate. Even eggs had been preserved in rock. 
 

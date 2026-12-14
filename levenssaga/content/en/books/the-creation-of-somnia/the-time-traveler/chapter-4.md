@@ -3,7 +3,7 @@ title: "Double Life"
 weight: 4
 ---
 
-A small ape carried Ismaraldah's Timecore on his back, as if it were a puny backpack instead of her _house_. He staggered under the weight. 
+The apes had marched Ismaraldah deep into their kingdom. A small ape carried her Timecore on his back, as if it were a puny backpack instead of her _house_. He staggered under the weight. 
 
 _What a wimp,_ she thought. _It's not even that heavy. Even Jacintah can lift it by now!_
 

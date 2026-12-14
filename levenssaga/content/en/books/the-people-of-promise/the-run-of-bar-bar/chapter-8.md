@@ -2,7 +2,7 @@
 title: The Flame of Revenge
 weight: 8
 ---
-Around midnight, led by a chorus of cackling chickens, four spies crept into the palace. Their first destination was the dungeons. If they freed all the animals, and made them part of the mission, they'd have a much better chance.
+Around midnight, led by a chorus of cackling chickens, four spies crept into the palace: Bar-Bar, Solong, the Tattlerat and prince Wolzam. Their first destination was the dungeons. If they freed all the animals, and made them part of the mission, they'd have a much better chance.
 
 They'd hoped to walk in easily like last time, but that was naïve.
 

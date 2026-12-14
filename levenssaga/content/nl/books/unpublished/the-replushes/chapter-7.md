@@ -3,6 +3,8 @@ title: "De Equi"
 weight: 7
 ---
 
+Lasso had de doos, met pluisjes en al, uit het raam gegooid. Nu vielen ze.
+
 "Laat de doos niet los!" Pevy riep instructies, maar
 de aandacht was ergens anders.
 

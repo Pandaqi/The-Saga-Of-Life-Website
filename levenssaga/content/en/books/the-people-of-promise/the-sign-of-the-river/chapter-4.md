@@ -2,7 +2,7 @@
 title: Twin Rivers
 weight: 4
 ---
-When the Gosti traders returned in Sumiser, with empty hands, there wasn't a heartbeat of doubt. All gathered their family, collected their most valuable belongings, and _ran for their lives_.
+The Gosti traders returned to Sumiser with empty hands. The Indus had refused to trade and warned them to flee. There wasn't a heartbeat of doubt. All gathered their family, collected their most valuable belongings, and _ran for their lives_.
 
 Fortunately, they were well-prepared, for their own river---the Tigres---had flooded unexpectedly again. Most possessions had already washed away. The waves were also kind enough to take away the dead or dry harvest from before.
 

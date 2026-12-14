@@ -3,7 +3,7 @@ title: "Into the trees"
 weight: 6
 ---
 
-Mami regretted asking Cosmo to drop her off at a treetop. The plan was to learn climbing, to move safely _above_ the dinosaurs. But she couldn't climb at all. After sitting still for an hour, she slid down the tree trunk to walk on the familiar earth.
+Mami had asked Cosmo to leave her on a treetop, so she could learn climbing and move safely _above_ the dinosaurs. Now she regretted it. She couldn't climb at all. After sitting still for an hour, she slid down the tree trunk to walk on the familiar earth.
 
 Above her, Cosmo pretended to slow down the asteroid. When the trees were a bit further apart, she could see how Darus stood on a hill in the distance, pretending he wanted to break the asteroid into pieces. Groups gathered around him. Creatures who watched in wonder as this great wolf god demonstrated his powers.
 

@@ -3,7 +3,7 @@ title: "Years Lost"
 weight: 4
 ---
 
-Ardex would not even look at his parents. He spit a fireball as large as the entire room. One that burned Gaia's colorful gowns and reminded Oeros of the black spots on his body from touching Ardex all those years ago.
+Ardex had spent years locked in a cage, tested like a monster. He would not even look at his parents now. He spit a fireball as large as the entire room. One that burned Gaia's colorful gowns and reminded Oeros of the black spots on his body from touching Ardex all those years ago.
 
 Then he turned around and walked away, through the opening that had been closed to him all those years.
 

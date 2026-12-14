@@ -3,7 +3,7 @@ title: "A False Memory"
 weight: 6
 ---
 
-His eyes had to adjust to the darkness, even more than his ears to the silence. The lack of glowing coral and brightly colored fish gave the ravine a lifeless look. The passage narrowed until it became a tunnel.
+Slupper's eyes had to adjust to the darkness, even more than his ears to the silence. The lack of glowing coral and brightly colored fish gave the ravine a lifeless look. The passage narrowed until it became a tunnel.
 
 Solomon seemed to know the place and swam straight in. The tunnel was gigantic, much wider than the city's streets. On either side lay old wreckage. Ships were flattened, swords and spears brutally bent.
 

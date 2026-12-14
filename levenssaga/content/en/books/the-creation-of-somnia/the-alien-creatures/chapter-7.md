@@ -3,7 +3,7 @@ title: "Idi the Astronaut"
 weight: 7
 ---
 
-The animals wouldn't say where their precious Mindy was. Simmo had to search for the other person who saw Mindy as a lifelong hero: Hera.
+The animals wouldn't say where the legendary astronaut Mindy was. Simmo had to search for the other person who saw Mindy as a lifelong hero: Hera.
 
 His group ran with him, though the older man protested. "We need to take the fuel and get out of here! Don't be so stupid!"
 

@@ -3,7 +3,7 @@ title: "De Planeters"
 weight: 5
 ---
 
-Het andere ruimteschip reageerde niet op pogingen tot communicatie. Een deel van de radio's was verplaatst naar een andere kamer, waar ze nog steeds probeerden iemand te bereiken. Zonder succes.
+Het ruimteschip dat tegen hen was gebotst, reageerde niet op pogingen tot communicatie. Een deel van de radio's was verplaatst naar een andere kamer, waar ze nog steeds probeerden iemand te bereiken. Zonder succes.
 
 Kapitein Kirren observeerde lange tijd hoe het ruimteschip tolde, samen met de crew. Er zat geen patroon in.
 

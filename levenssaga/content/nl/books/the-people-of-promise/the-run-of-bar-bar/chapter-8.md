@@ -2,7 +2,7 @@
 title: De Vlam van Wraak
 weight: 8
 ---
-Zo rond middernacht, onder een koor van kakelende kippen, slopen vier spionnen het paleis in. De eerste bestemming was de kerkers. Met al die dieren bevrijd, en deel van de missie, stonden ze al sterker. 
+Zo rond middernacht, onder een koor van kakelende kippen, slopen vier spionnen het paleis in: Bar-Bar, Solong, de Roddelrat en prins Wolzam. De eerste bestemming was de kerkers. Met al die dieren bevrijd, en deel van de missie, stonden ze al sterker. 
 
 Ze hadden gehoopt zo binnen te kunnen lopen, maar dat bleek naïef.
 

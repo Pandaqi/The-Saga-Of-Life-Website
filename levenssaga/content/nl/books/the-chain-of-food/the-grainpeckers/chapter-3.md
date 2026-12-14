@@ -3,7 +3,7 @@ title: "Koningskameraad"
 weight: 3
 ---
 
-Quili kon de verleiding niet weerstaan. Ze sloop terug naar de tuin, plantte snel het tweede zaadje, en rende weer terug naar veiligheid. Er liep een vijand rond. Een spion die je nooit zag---vast weer die _magie_---maar die altijd een zaadje achterliet. Expres? Of per ongeluk? Het maakte nu niet veel uit, want verdwijnen wilde ze zeker niet.
+Quili kon de verleiding niet weerstaan. Ze sloop met het tweede zaadje terug naar de tuin, plantte het snel, en rende weer terug naar veiligheid. Er liep een vijand rond. Een spion die je nooit zag---vast weer die _magie_---maar die altijd een zaadje achterliet. Expres? Of per ongeluk? Het maakte nu niet veel uit, want verdwijnen wilde ze zeker niet.
 
 Ze liep onbewust naar de tent van de koning om daar, toevallig, dicht in de buurt te slapen. 
 

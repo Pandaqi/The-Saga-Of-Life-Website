@@ -2,7 +2,7 @@
 title: Er Is Een Licht
 weight: 8
 ---
-Het Devirma programma had inmiddels een eigen gebouw gekregen. Hoe langer een jongen bij het leger hoorde, hoe hoger de afdeling waarop ze sliepen. 
+De jongens van het Devirma-programma, die Otto van hun families had gestolen, hadden inmiddels een eigen gebouw gekregen. Hoe langer een jongen bij het leger hoorde, hoe hoger de afdeling waarop ze sliepen. 
 
 Enra stond nu bij de ingang op de begane grond zijn eigen twijfels te verjagen.
 

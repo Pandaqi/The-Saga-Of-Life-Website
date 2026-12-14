@@ -3,7 +3,7 @@ title: "To Fall Far from the Tree"
 weight: 9
 ---
 
-Dilova used everything she had learned. How to steer. That she had enough time and could slowly let the wind catch her wings. That she could tuck in her little foot to reduce drag. She believed she could fly.
+Dilova used everything she had learned to catch her falling father. How to steer. That she had enough time and could slowly let the wind catch her wings. That she could tuck in her little foot to reduce drag. She believed she could fly.
 
 And she flew.
 

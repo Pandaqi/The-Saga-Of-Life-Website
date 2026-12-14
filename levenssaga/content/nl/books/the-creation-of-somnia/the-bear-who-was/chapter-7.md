@@ -3,7 +3,7 @@ title: "De gevangenis"
 weight: 7
 ---
 
-Als Cosmo het op zijn veren had, was hij niet bij te houden, zelfs niet voor Leion. 
+De goden renden westwaarts, richting de Prijskatten. Als Cosmo het op zijn veren had, was hij niet bij te houden, zelfs niet voor Leion. 
 
 Eeris probeerde hem uit de lucht te trekken en gilde. "Rustig aan!"
 

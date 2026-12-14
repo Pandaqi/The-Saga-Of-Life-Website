@@ -3,7 +3,7 @@ title: "Het lot"
 weight: 9
 ---
 
-Didrik duwde zijn klauwen in de grond en weigerde verder te lopen. Hij was er klaar mee. "Ismaraldah heeft gelijk," fluisterde Didrik. "Jij trekt altijd je eigen plan."
+Achter de conifeer duwde Didrik zijn klauwen in de grond en weigerde verder te lopen. Hij was klaar met Jacintahs plannen. "Ismaraldah heeft gelijk," fluisterde Didrik. "Jij trekt altijd je eigen plan."
 
 "Zij ook. Bewaar je kritiek voor later!"
 

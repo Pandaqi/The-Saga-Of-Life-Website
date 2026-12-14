@@ -2,7 +2,7 @@
 title: Holed Ends Again
 weight: 9
 ---
-On their way to the Linecave they met the wolf again. He seemed startled, although they could hardly read dog body language. The intruder was still confused and wounded.
+On their way to the Linecave, the Dwellers met the wolf again. He seemed startled, although they could hardly read dog body language. The intruder was still confused and wounded.
 
 He barked at them to hurry up with delivering lightbulbs. He growled at Jassia's bear, who still clutched that special lightbulb to his chest. Then the wolf continued, a bag of food between his teeth, in the direction of their caves.
 

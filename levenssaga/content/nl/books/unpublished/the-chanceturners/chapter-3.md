@@ -3,7 +3,7 @@ title: "Hongerige wolven slapen niet"
 weight: 3
 ---
 
-De ruzie uit de hoofdkamer bereikte zelfs de gevangenis, in de vorm van trillende muren. De kanskeerders schoten tegelijk wakker. Ergens anders was iets aan de hand, iets dat alle aandacht eiste. De fakkel op de gang was uit: maanlicht door het dakraampje moest voor zicht in het duister zorgen.
+De wolven in de hoofdkamer schreeuwden zo hard dat de muren van de gevangenis trilden. De kanskeerders schoten tegelijk wakker. Ergens anders was iets aan de hand, iets dat alle aandacht eiste. De fakkel op de gang was uit: maanlicht door het dakraampje moest voor zicht in het duister zorgen.
 
 Wilplink rommelde in zijn rugzakje van klimop.
 

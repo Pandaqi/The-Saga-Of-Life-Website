@@ -2,7 +2,7 @@
 title: Broken Bites
 weight: 3
 ---
-As the spaceship neared the planet, maps were consulted. Paper maps of the solar system, because _of course_ Arren's father owned those. Reluctantly, he admitted that they were a benefit now, with all electricity off.
+As the spaceship neared the hole-riddled planet they had just found, maps were consulted. Paper maps of the solar system, because _of course_ Arren's father owned those. Reluctantly, he admitted that they were a benefit now, with all electricity off.
 
 "There's not supposed to be a planet here," he concluded. "So we're pursued by a roaring enemy who can _move_ entire planets?"
 

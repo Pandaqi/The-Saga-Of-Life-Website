@@ -3,7 +3,7 @@ title: Klauwen in de Nacht
 weight: 5
 ---
 
-Het duurde een tijd voordat de Roddelrat en Bar-Bar hun omhelzing eindigden. De tijd was gekomen. Het was nu of nooit voor de missie, en ze hadden geen andere barbaren gevonden die hun leven ervoor wilden riskeren. Alleen Solong deed mee.
+Het duurde een tijd voordat de Roddelrat en Bar-Bar hun omhelzing eindigden. De tijd voor de missie was gekomen. Het was nu of nooit, en ze hadden geen andere barbaren gevonden die hun leven ervoor wilden riskeren. Alleen Solong deed mee.
 
 Ze liepen door het drukke kamp, terwijl ze onbewust het moment nog eventjes uitstelden.
 

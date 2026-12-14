@@ -2,7 +2,7 @@
 title: Hungry Thoughts
 weight: 2
 ---
-The wolf Darus, God of Stone, inspected the fractured boulder and concluded he was going insane. He turned back to his siblings to tell them.
+The wolf Darus, God of Stone, inspected the fractured boulder that had blocked off a den and concluded he was going insane. Nothing he knew of could break it. He turned back to his siblings to tell them.
 
 "I can't explain it," he said. "I would need to charge myself, collecting energy for many days, before I'd be able to destroy a boulder of this size. You sure, Feria? None of our animals have magic themselves?"
 

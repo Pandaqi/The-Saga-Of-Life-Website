@@ -2,7 +2,7 @@
 title: De Kwade Mensenval
 weight: 7
 ---
-Sotho en Lothan kwamen buiten adem terug in Luiland en werden daarom belachelijk gemaakt. Sotho gebruikte de onrust in zijn poten om zelf in een boom te klimmen en er weer vanaf te vallen, zodat Lothan de lift kon nemen en andere luiaards kon verzamelen. Want Lothan zag eruit alsof hij elk moment weer in slaap kon vallen, ook al was het zeldzaam dat het ook lukte.
+Sotho en Lothan kwamen buiten adem terug in Luiland na hun tocht naar het mensenkamp, en werden daarom belachelijk gemaakt. Sotho gebruikte de onrust in zijn poten om zelf in een boom te klimmen en er weer vanaf te vallen, zodat Lothan de lift kon nemen en andere luiaards kon verzamelen. Want Lothan zag eruit alsof hij elk moment weer in slaap kon vallen, ook al was het zeldzaam dat het ook lukte.
 
 Zoals meestal spraken ze af in Boomtoren 22, praktisch het hart van Luiland. De helft kwam niet eens opdagen. Ze blieven liever alleen in hun boomhut, proberend te slapen, maar zonder succes. Ze stuurden alleen een bericht via hun Boodschappenboom: _Ga mijn relatie met jullie niet opbranden voor DAT._
 

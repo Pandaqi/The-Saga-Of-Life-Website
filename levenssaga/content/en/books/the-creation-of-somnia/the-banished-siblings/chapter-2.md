@@ -3,7 +3,7 @@ title: "The Wise Bear"
 weight: 2
 ---
 
-A raccoon, taller than him, stood on her hind legs and stuck out a flat paw. She looked magnificent: her black-and-white fur gleamed in the evening sun and her large bead-like eyes glistened.
+The swelling turned out to be a raccoon. She was taller than Ardex, stood on her hind legs and stuck out a flat paw. She looked magnificent: her black-and-white fur gleamed in the evening sun and her large bead-like eyes glistened.
 
 "_Bella_?" Ardex' panting made him incomprehensible.
 

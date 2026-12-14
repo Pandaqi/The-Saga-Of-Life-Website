@@ -3,7 +3,7 @@ title: "Blaadfanaat"
 weight: 9
 ---
 
-De paarse lichtflitsen bleven overeind, net als één stapel stenen, maar de rest van de poort brokkelde tot gruis. Bella besefte de waarheid: de poort was alleen maar ontstaan omdat zij zo terug naar huis verlangden. Hun verlangen _voedde_ de poort. En als je het weghaalde, hield alleen Ardex de poort nog overeind, met zijn onverzetbare wil om wraak te nemen op vader.
+De poort die hen thuis kon brengen, was weg. De paarse lichtflitsen bleven overeind, net als één stapel stenen, maar de rest was tot gruis gebrokkeld. Bella besefte de waarheid: de poort was alleen maar ontstaan omdat zij zo terug naar huis verlangden. Hun verlangen _voedde_ de poort. En als je het weghaalde, hield alleen Ardex de poort nog overeind, met zijn onverzetbare wil om wraak te nemen op vader.
 
 Ardex' stem was droog en schuurde vanwege de brandende vlam op zijn tong, klaar om de laatste Beweeglingen uit te wissen. "De poort verdwijnt alweer! Ik beslis: we gaan samen naar het Hemelpaleis. Jij ook, Hanah."
 

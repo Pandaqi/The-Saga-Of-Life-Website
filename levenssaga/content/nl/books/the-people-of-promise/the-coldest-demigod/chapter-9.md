@@ -3,7 +3,7 @@ title: "Godengevechten"
 weight: 9
 ---
 
-Oeros had net genoeg tijd om de hele groep terug te brengen naar het Hemelpaleis. Ardex voelde zijn Vader nog langer trekken, alsof hij Gaia en hem uit elkaar wilde halen, maar stond het niet toe. In zijn woede blies hij de oppergod zelfs bij hem vandaan.
+Het gevecht had de planeet verwoest. Oeros had net genoeg tijd om de hele groep terug te brengen naar het Hemelpaleis. Ardex voelde zijn Vader nog langer trekken, alsof hij Gaia en hem uit elkaar wilde halen, maar stond het niet toe. In zijn woede blies hij de oppergod zelfs bij hem vandaan.
 
 Ardex had een fractie van een hartslag om de omgeving te bestuderen. Oeros had het gevecht wijselijk verplaatst naar de grootste open plek buiten het paleis, waar zijn magie nog het sterkst was, maar ook nauwelijks iets om te vernielen.
 

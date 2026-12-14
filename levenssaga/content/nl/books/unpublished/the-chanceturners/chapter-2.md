@@ -3,7 +3,7 @@ title: "De Boze Wolven"
 weight: 2
 ---
 
-Het luik in de deur sloeg zo hard open dat het eruit viel. 
+Het luik in de celdeur sloeg zo hard open dat het eruit viel. 
 
 "Wie deed dat?" schreeuwde de wolfbewaker aan de andere kant. Zijn grote gloeiende ogen tuurden door de gevangenis.
 

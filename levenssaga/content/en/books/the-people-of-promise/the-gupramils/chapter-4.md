@@ -2,13 +2,13 @@
 title: Capery Chokepoint
 weight: 4
 ---
-As the years continued, Gupra's skin discolored, more gray and more bleak. He had an endless dilemma: he had to keep Ashorra close to prevent anyone else from trying to "solve" this problem, but the boy was insane and never useful.
+Years passed. Gupra's skin discolored, more gray and more bleak. He had an endless dilemma: he had to keep Ashorra close to prevent anyone else from trying to "solve" this problem, but the boy was insane and never useful.
 
 They'd made a plan. Tiger Mero already walked away to command the army. But no, Ashorra wanted to speak up.
 
 "I still think we must attack the other king," he said, now a strong elephant at fifteen years old.
 
-"The First King, Are, is closer, just like his palace," Gupra repeated annoyedly. "Why do I need to explain this again?"
+"The First King, Areha, is closer, just like his palace," Gupra repeated annoyedly. "Why do I need to explain this again?"
 
 "Oh, yes, but, yes, I know. But my, eh, gut feeling tells me to first conquer the others."
 
@@ -86,7 +86,7 @@ Ashorra could see them coming from the hilltop. An army of assembled soldiers, b
 
 Candya was easiest to see, his horn painted in bright colors and long thorny rings on his claws. The army behind him was disorganized and distracted.
 
-Are stayed more hidden, but was actually prepared for a fight. His army was larger and trained to walk in neat formations.
+Areha stayed more hidden, but was actually prepared for a fight. His army was larger and trained to walk in neat formations.
 
 Ardex suddenly appeared next to Ashorra. He wished the God of Fire had been around more, but he was always called back to help his siblings on Origina.
 
@@ -108,7 +108,7 @@ He swallowed. A black blur came at him. Their archers already stopped and aimed 
 
 Fortunately, half of them had already done so without command. What was his grandfather thinking? Pushing this on him?
 
-Ardex pushed his warm far against Ashorra's raw elephant hide. "Nothing can go wrong."
+Ardex pushed his warm fur against Ashorra's raw elephant hide. "Nothing can go wrong."
 
 The location was picked for being a choke point. If the Tamli wanted to save the hostages, they had to travel through the valley for a while. A thin corridor between stones, with tall walls on both sides.
 
@@ -122,7 +122,7 @@ Ardex set wood and cloth on fire, after which others threw the burning objects d
 
 "No! Stay back!" Ashorra yelled. "Where's the third king? There were three, right?"
 
-He counted again. Are. Candya. Beeris was nowhere to be found.
+He counted again. Areha. Candya. Beeris was nowhere to be found.
 
 Ashorra had more than enough cannonballs and arrows left. But Alixader had rushed through all supplies and stopped his attack from above.
 
@@ -166,6 +166,6 @@ She recognized him too and tried to smile sweetly. That was hard when archers we
 
 "I ... I will allow everyone to leave alive," Ashorra spoke with wavering voice. "If that elephant there becomes my wife."
 
-A shock ran through the army. Candya burst into loud, shaking laughter, nudging Are until he laughed with him. Beeris looked unfazed, as if he saw this coming. Gupra sank through his knees in misery.
+A shock ran through the army. Candya burst into loud, shaking laughter, nudging Areha until he laughed with him. Beeris looked unfazed, as if he saw this coming. Gupra sank through his knees in misery.
 
 "Yes! Yes, yes, yes, I accept!" she quickly yelled upwards.

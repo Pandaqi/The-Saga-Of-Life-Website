@@ -3,7 +3,7 @@ title: "Zaadjeszucht"
 weight: 2
 ---
 
-Quili ontmoette Epoh op de weg terug naar het kamp. Haar antwoord op de vraag waar Samson bleef was voorspelbaar.
+Quili ontmoette Epoh op de weg terug naar het kamp. Samson was in deze bossen verdwenen en had een onnatuurlijk groot zaadje achtergelaten. Haar antwoord op de vraag waar Samson bleef was voorspelbaar.
 
 "Ik weet het ook niet, ik weet het ook niet."
 

@@ -10,7 +10,7 @@ reviewed: true
 timeperiod: 'Het Eerste Conflict'
 cycle: 'De Beschavingen van Belofte'
 bundle: "rivieren-koningsdieren"
-character: ["Gupra", "Ashorra", "Marili", "Mero", "Ardex", "Alixader de Reus", "Are", "Beeris", "Candya"]
+character: ["Gupra", "Ashorra", "Marili", "Mero", "Ardex", "Alixader de Reus", "Areha", "Beeris", "Candya"]
 prequel: ["De Koudste Godenzoon"]
 refers: ["Ismaraldah", "Didrik", "Tamli", "Gupramils", "Eerste Conflict", "Troon van de Toekomst", "Bella's Ziekte", "Preza", "Prijskatten", "Himabergen", "Vuurring", "Vlamvreter", "Doodkameraden", "Garda", "Origina", "Dolfijnenpas", "Gulvi", "Buhasme", "Prebuha", "Hennen"]
 happens: ["Gouden Eeuw van Schola", "Vervloeking van Vlamvreter", "Ontdekking Compana"]

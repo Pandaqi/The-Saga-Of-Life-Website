@@ -5,7 +5,7 @@ weight: 6
 
 Toen de volgende ochtend iedereen opstond, stond niet iedereen op. De meeste wezens bleven slapen, zeker de Gosti. Ook nadat men water over hun hoofd had gegooid, en hen had opgetild, en zelfs ondersteboven gedraaid. De wezens die wakker werden, konden een paar stappen zetten voordat ze vielen of steun zochten bij een boomstam.
 
-Dilova had niet hetzelfde gegeten en gedronken als de rest. Ze voelde zich prima. Nou, ja, dat was een groot woord, want ze was de hele nacht wakker gebleven in spanning om de missie die ze vandaag wilden doen. Door die angst had ze dan ook niet kunnen eten.
+Dilova had niet hetzelfde gegeten en gedronken als de rest. Ze voelde zich prima. Nou, ja, dat was een groot woord, want ze was de hele nacht wakker gebleven in spanning om de missie die ze vandaag hadden gepland: de eieren van Cosmo's troon terugstelen. Door die angst had ze dan ook niet kunnen eten.
 
 Haar vader zag ook ziek uit de ogen. Hij glimlachte naar Dilova en deed zijn gebruikelijke toespraak over de Oppergod, maar toen ze even alleen waren werd zijn gezicht strak en boos.
 

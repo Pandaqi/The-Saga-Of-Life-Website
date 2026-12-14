@@ -3,7 +3,7 @@ title: "The Falling Stars"
 weight: 8
 ---
 
-Mami wrapped her front legs around Donte's thick neck, as far as she could, and smiled wide. "Donte! Sweet Donte!"
+The small animal that had landed on Donte's head turned out to be Mami. She wrapped her front legs around his thick neck, as far as she could, and smiled wide. "Donte! Sweet Donte!"
 
 "Gosti? Sorry, you never told me your name."
 

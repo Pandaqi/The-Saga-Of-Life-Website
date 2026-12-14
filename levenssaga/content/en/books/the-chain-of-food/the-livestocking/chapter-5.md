@@ -2,7 +2,7 @@
 title: Escape Farm
 weight: 5
 ---
-Kuku tried to draw the escape plan. It had taken days before she came up with that solution, _and_ Harry was gone for a bit, which meant it was already Friday tomorrow.
+Kuku tried to draw her escape plan. It had taken days before she came up with that solution, _and_ Harry was gone for a bit, which meant it was already Friday tomorrow.
 
 For her first attempt, she dirtied her front paws and tried to paint on the bedroom floor. That was a mess. One of which Elize disapproved.
 

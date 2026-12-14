@@ -3,7 +3,7 @@ title: "Always greener"
 weight: 7
 ---
 
-Didrik was know certain it was a mistake to join forces with the pandas. All this meddling with time, place, and promises made him dizzy. 
+Didrik was now certain it was a mistake to join forces with the pandas. All this meddling with time, place, and promises made him dizzy. 
 
 It truly broke his brain. 
 

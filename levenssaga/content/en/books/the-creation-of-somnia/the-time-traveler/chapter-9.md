@@ -3,7 +3,7 @@ title: "Fate"
 weight: 9
 ---
 
-Didrik dug his claws into the ground and refused to continue. He was done. 
+Behind the conifer, Didrik dug his claws into the ground and refused to continue. He was done with Jacintah's plans. 
 
 "Ismaraldah is right," he whispered. "You always follow your own plan."
 

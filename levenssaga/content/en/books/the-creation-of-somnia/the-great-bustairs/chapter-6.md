@@ -5,7 +5,7 @@ weight: 6
 
 When everyone awoke the next morning, not everyone awoke. Most creatures stayed asleep, certainly the Gosti. Even after they'd received a downpour of water on their heads, lifted up, shaken, and even turned upside down. Those who _did_ wake up, could take mere steps before falling down or seeking support from a tree trunk.
 
-Dilova hadn't eaten and drunk the same as the rest. She felt fine. Well, that was a big word, because she had stayed awake all night anxiously awaiting the mission they wanted to do today. Because of that fear, she hadn't been able to eat.
+Dilova hadn't eaten and drunk the same as the rest. She felt fine. Well, that was a big word, because she had stayed awake all night anxiously awaiting the mission they had planned for today: stealing back the eggs from Cosmo's throne. Because of that fear, she hadn't been able to eat.
 
 Her father also looked sick. He smiled at Dilova and gave his usual speech about the Supreme God, but when they were alone for a moment, his face tensed.
 

@@ -2,7 +2,7 @@
 title: There Is A Light
 weight: 8
 ---
-The Devirma program had received their own building by now. The longer a boy belonged to this army, the higher the floor on which they slept. 
+The boys Otto had taken from their families---the Devirma---had received their own building by now. The longer a boy belonged to this army, the higher the floor on which they slept. 
 
 Enra now stood at the entrance, on the first floor, chasing his own doubt away.
 

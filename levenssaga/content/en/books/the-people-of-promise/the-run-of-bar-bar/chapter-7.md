@@ -2,7 +2,7 @@
 title: Barbarian against Barbarian
 weight: 7
 ---
-Surprise traveled through the Grapi tribes when the spies returned ... and had done _nothing_. Had they even arrived at the palace? Yes. Had they had the chance to kill the king? For sure.
+Surprise traveled through the Grapi tribes when the spies returned from Amor ... and had done _nothing_. Had they even arrived at the palace? Yes. Had they had the chance to kill the king? For sure.
 
 It made even less sense for those who stood behind the mission. The other animals nodded with satisfaction, as if they knew the peaceful soul of Asha would win out eventually.
 

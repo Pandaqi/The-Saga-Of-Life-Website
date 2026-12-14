@@ -3,7 +3,7 @@ title: "De herinnering van Parog"
 weight: 6
 ---
 
-De hele nacht hadden ze nagedacht, soms urenlang in stilte, soms pratend met elkaar. Claes zei keer op keer dat ze hun ogen moesten sluiten en moesten ontspannen. 
+De hele nacht hadden de kikkers en de Zandkoning nagedacht, soms urenlang in stilte, soms pratend met elkaar. Claes zei keer op keer dat ze hun ogen moesten sluiten en moesten ontspannen. 
 
 Meogg dacht eerst dat hij weer brulkikkers wilde laten slapen, wat blijkbaar zijn levensdoel was, maar dat was het niet. Het hielp. Hij wist enorm veel van dierenlichamen, van slapen en rusten. Meogg was blij dat ze even niet hoefde te springen en werd steeds afgeleid door de grappige dromen die ze bedacht.
 

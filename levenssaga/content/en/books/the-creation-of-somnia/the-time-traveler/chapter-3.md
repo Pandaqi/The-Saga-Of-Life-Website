@@ -3,7 +3,7 @@ title: "Comrades without King"
 weight: 3
 ---
 
-A gray figure stood before her, with spiky fur and floppy paws. His large claws were frighteningly sharp, but his face stood kind. Ismaraldah rolled onto her front paws. _Why does his voice sound familiar?_ she thought. _Why does it feel like I've known him for years?_
+A gray figure stood before Ismaraldah, with spiky fur and floppy paws. His large claws were frighteningly sharp, but his face stood kind. Ismaraldah rolled onto her front paws. _Why does his voice sound familiar?_ she thought. _Why does it feel like I've known him for years?_
 
 "A badger? In Baroke? Don't you guys live in Traferia?"
 

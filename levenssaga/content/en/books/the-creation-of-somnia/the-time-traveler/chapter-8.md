@@ -3,7 +3,7 @@ title: "Always Another Plan"
 weight: 8
 ---
 
-Didrik and Ismaraldah paid it no mind. They remained entangled in an intimate embrace, even forgetting that someone had been pounding on the door all that time.
+Didrik and Ismaraldah paid the banging on the door no mind. They remained entangled in an intimate embrace, even forgetting that someone had been pounding on it all that time.
  
 "She'll surely come to her senses," said Didrik. "Now we need to prepare for tomorrow. The fighting will finally stop."
 

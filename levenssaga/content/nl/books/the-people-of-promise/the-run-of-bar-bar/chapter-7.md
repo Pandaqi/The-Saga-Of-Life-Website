@@ -2,7 +2,7 @@
 title: Barbaar tegen Barbaar
 weight: 7
 ---
-Verbazing trok door de Grapi stammen toen de spionnen terugkwamen ... en _niks_ hadden gedaan. Waren ze wel in het paleis gekomen? Jazeker. Hadden ze de kans de koning te doden? Jazeker.
+Verbazing trok door de Grapi stammen toen de spionnen uit Amor terugkwamen ... en _niks_ hadden gedaan. Waren ze wel in het paleis gekomen? Jazeker. Hadden ze de kans de koning te doden? Jazeker.
 
 Het maakte de situatie nog onbegrijpelijker voor degene die achter de missie stonden. De rest knikte tevreden hun hoofd, alsof ze wisten dat de vredelievende ziel van Asha zou zegevieren.
 

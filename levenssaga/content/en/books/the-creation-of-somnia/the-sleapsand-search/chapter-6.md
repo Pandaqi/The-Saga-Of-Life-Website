@@ -3,7 +3,7 @@ title: "Parog's Memory"
 weight: 6
 ---
 
-All night they had thought, sometimes silently for hours, sometimes discussing. Claes repeatedly said they should close their eyes and relax.
+All night the frogs and the Sand King had thought, sometimes silently for hours, sometimes discussing. Claes repeatedly said they should close their eyes and relax.
 
 At first, Meogg thought he was trying to make bullfrogs sleep again, which was apparently his life's purpose. But that wasn't it. It helped. He was an expert at animal bodies, the process behind sleeping and resting. Meogg was happy she didn't have to jump for a bit and kept getting distracted by the funny dreams she imagined.
 

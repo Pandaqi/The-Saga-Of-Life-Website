@@ -3,7 +3,7 @@ title: "Epiloog"
 weight: 10
 ---
 
-Oeros was de eerste die hem kwam opzoeken. Voor Ardex' gevoel was er al een eeuwigheid verstreken, maar dat kon niet waar zijn, want Oeros eerste zin was: "Gaia is nu aan het bevallen van je zusje. Ons tweede kind."
+Oeros was de eerste die hem kwam opzoeken in zijn magische gevangenis. Voor Ardex' gevoel was er al een eeuwigheid verstreken, maar dat kon niet waar zijn, want Oeros eerste zin was: "Gaia is nu aan het bevallen van je zusje. Ons tweede kind."
 
 "Top." Ardex voelde zich nog steeds vreemd, zowel in zijn gedaante als in zijn hoofd. "Wanneer mag ik hieruit?"
 

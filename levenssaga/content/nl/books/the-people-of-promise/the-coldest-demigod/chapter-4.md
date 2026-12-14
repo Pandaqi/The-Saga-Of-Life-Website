@@ -3,7 +3,7 @@ title: "Vervlogen Jaren"
 weight: 4
 ---
 
-Ardex wilde zijn ouders niet eens aankijken. Hij spuugde een vuurbal zo groot als de kamer zelf. Eentje die Gaia's kleurrijke japon verbrande, en Oeros herinnerde aan de zwarte vlekken op zijn lichaam van toen hij Ardex jaren geleden eventjes had aangeraakt.
+Ardex had jarenlang in een kooi gezeten, als een monster getest. Nu wilde hij zijn ouders niet eens aankijken. Hij spuugde een vuurbal zo groot als de kamer zelf. Eentje die Gaia's kleurrijke japon verbrande, en Oeros herinnerde aan de zwarte vlekken op zijn lichaam van toen hij Ardex jaren geleden eventjes had aangeraakt.
 
 Daarna draaide hij om en liep weg, door de opening die al die jaren voor hem dicht had gezeten.
 

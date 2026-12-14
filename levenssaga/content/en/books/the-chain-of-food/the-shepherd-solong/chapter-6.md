@@ -2,7 +2,7 @@
 title: Behdo's Choice
 weight: 6
 ---
-Behdo's legs shivered with every step through the snow-covered mountains. They were almost done. In the distance, he thought he saw a cottage with a nice fire burning, and a large colorful sign that he couldn't read.
+Days earlier, Behdo's legs shivered with every step through the snow-covered mountains. They were almost done. In the distance, he thought he saw a cottage with a nice fire burning, and a large colorful sign that he couldn't read.
 
 But no, Himnib paused again. _The faster we're out of dreadful Hima,_ Behdo thought, _the ba-better_.
 

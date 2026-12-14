@@ -3,7 +3,7 @@ title: "Kastelenbevelen"
 weight: 6
 ---
 
-Didrik stond op een stapel van gebroken pijlen. Jacintah rende chagrijnig rondjes. "Zo, we zijn aan de overkant. Zie jij Ismaraldah hier? Want ik zie haar niet. Zie jij haar? Nee hè?"
+Didrik stond op een stapel gebroken pijlen, aan de andere kant van de heide. Jacintah rende chagrijnig rondjes. "Zo, we zijn aan de overkant. Zie jij Ismaraldah hier? Want ik zie haar niet. Zie jij haar? Nee hè?"
 
 "Je kent haar toch? Waarschijnlijk volgde ze de tegenstanders naar hun geheime schuilplaats."
 

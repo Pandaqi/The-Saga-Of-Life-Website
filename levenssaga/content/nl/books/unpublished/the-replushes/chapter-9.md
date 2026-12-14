@@ -3,7 +3,7 @@ title: "Een eigen land, een plek onder de boom"
 weight: 9
 ---
 
-Deze sprong voelde anders. Niet omdat de poortwachters stonden
+Ze sprongen van Lapins neus, recht op de poort van het apenrijk af. Deze sprong voelde anders. Niet omdat de poortwachters stonden
 te apegapen naar de pluiswolk. Ook niet omdat enkele paarden met
 hooikoorts niesten, of omdat ze rakelings de houten buizen van de poort
 ontweken.

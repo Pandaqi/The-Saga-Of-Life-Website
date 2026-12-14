@@ -3,7 +3,7 @@ title: "Het Gebroken Woud"
 weight: 3
 ---
 
-Chef en Minneka zakten uitgeput tegen de muur van hun kar. Chefs vacht zat onder de aarde. Ze had meteen wat zaadjes geplant en de stengels zorgvuldig van de Bultbarachten gehaald. 
+Chef en Minneka zakten uitgeput tegen de muur van hun kar, na hun bezoek aan de Bultbarachten. Chefs vacht zat onder de aarde. Ze had meteen wat zaadjes geplant en de stengels zorgvuldig van de Bultbarachten gehaald. 
 
 Minneka had haarzelf meteen gewassen en zat er weer fris en beeldschoon bij.
 

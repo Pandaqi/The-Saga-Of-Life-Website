@@ -2,7 +2,7 @@
 title: The Broken Woods
 weight: 3
 ---
-Chef and Minneka rested against the walls of the wagon, exhausted. Chef's fur was covered in dirt. She'd immediately planted a few seeds and carefully removed the stalks from the Bumpbarachts.
+Chef and Minneka rested against the walls of the wagon, exhausted from their visit to the Bumpbarachts. Chef's fur was covered in dirt. She'd immediately planted a few seeds and carefully removed the stalks from the Bumpbarachts.
 
 Minneka had washed herself immediately and looked pristine: fresh and beautiful.
 

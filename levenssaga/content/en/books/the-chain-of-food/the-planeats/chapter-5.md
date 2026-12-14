@@ -2,7 +2,7 @@
 title: The Planeats
 weight: 5
 ---
-The other spaceship did not react to attempts at communication. Some of the radios were moved to a different room, where they still tried to send out messages. Without success.
+The spaceship that had collided with them did not react to attempts at communication. Some of the radios were moved to a different room, where they still tried to send out messages. Without success.
 
 Captain Kirren observed the spinning spaceship for a while. The crew joined him. There was no pattern to it.
 

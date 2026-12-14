@@ -3,7 +3,7 @@ title: "Nooit meer honger"
 weight: 5
 ---
 
-De volgende eilanden hadden ook geen enkele tegenstander in de buurt. Dannis en Pin konden zonder problemen een vlag planten, een paar dagen wachten, en zelfs alvast beginnen met het afbreken. Zoveel _guaan_ hadden ze nog nooit in korte tijd gevangen.
+Er gingen weken voorbij. De volgende eilanden hadden ook geen enkele tegenstander in de buurt. Dannis en Pin konden zonder problemen een vlag planten, een paar dagen wachten, en zelfs alvast beginnen met het afbreken. Zoveel _guaan_ hadden ze nog nooit in korte tijd gevangen.
 
 Hun schip was nu ver verwijderd van de veilige havens van de Godelieven. Halverwege de Midterrazee, lagen ze nu langs de kust van Duivenland. Het land dat, samen met de republiek van Hongerbij, deze oorlog was begonnen. Dit is waar de adelaars heen vlogen, en alleen de adelaars maakten die eilanden.
 

@@ -2,7 +2,7 @@
 title: New Goal
 weight: 4
 ---
-Bitz had moved his entire laboratory to the commander's quarters. Then he demonstrated his process twice. They could hardly believe the was pulling ammonia from the _air_. It felt like magic---even to Bitz, who obviously understood the hard science.
+Bitz the beaver had done the impossible: he could make _guayn_ from nothing but air and water. He had moved his entire laboratory to the commander's quarters, then demonstrated his process twice. They could hardly believe he was pulling ammonia from the _air_. It felt like magic---even to Bitz, who obviously understood the hard science.
 
 Air and water went in; the magical substance _guayn_ came out. The reason they had been fighting for islands for decades. And now they could make it for free!
 

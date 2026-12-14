@@ -3,7 +3,7 @@ title: "Wereldvriend"
 weight: 9
 ---
 
-De stem kaatste tegen de muren van de kamer. Iedereen zocht waarvandaan het kwam. Slupper zwom snel door de opening, maar ook de kamer ernaast was leeg. Hij hoorde stenen verschuiven en het viertal lichtjes brandde weer. 
+De vreemde stem kaatste tegen de muren van de kamer. Slupper, Vivienne en Solomon zochten waarvandaan het kwam. Slupper zwom snel door de opening, maar ook de kamer ernaast was leeg. Hij hoorde stenen verschuiven en het viertal lichtjes brandde weer. 
 
 Hij draaide om en zag nog net hoe een schildpad bovenop Solomon sprong en hem probeerde vast te binden. "Socipi?"
 

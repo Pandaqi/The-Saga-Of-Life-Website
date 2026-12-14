@@ -3,7 +3,7 @@ title: "The Broken Promise"
 weight: 4
 ---
 
-Slupper shook his head. He wanted to tear up the leaf and throw it away---yet he held it tightly. "No way. This message is just another trick to get a date with me."
+Slupper shook his head. The leaf with Vivienne's warning lay in his fin; he wanted to tear it up and throw it away---yet he held it tightly. "No way. This message is just another trick to get a date with me."
 
 "You and a hyperactive fish will never happen. She only _pretended_ to like you to give us this info. You live a thousand years, she'll be dead in two."
 

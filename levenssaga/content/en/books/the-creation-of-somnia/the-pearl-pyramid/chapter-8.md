@@ -3,7 +3,7 @@ title: "The Unexpected Pearlmonster"
 weight: 8
 ---
 
-Halek didn't even react anymore, his face contorted by exhaustion and the toxic gas. The more tired he became, the more all the shadows morphed into shapes that resembled ... nothing. 
+The toxic gas in the maze had drained Halek completely. He didn't even react anymore, his face contorted by exhaustion. The more tired he became, the more all the shadows morphed into shapes that resembled ... nothing. 
 
 Jaco also struggled for air. "Such bright green moss is the perfect plant to conceal Gripglass."
 

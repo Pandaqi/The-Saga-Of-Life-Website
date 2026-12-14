@@ -3,7 +3,7 @@ title: "Wie niet sterk is"
 weight: 8
 ---
 
-Stap één, nee twee, anderhalf, nul, volgende stap, vluchten, kan geen stap meer zetten---Magim kon niet meer nadenken. Niet met Higgis vlak boven zijn hoofd die zijn tanden van elkaar haalde. Die gekke driehoekige tanden die dagen geleden de eerste aanwijzing hadden moeten zijn voor Magim. Toen hij zich nog steeds niet kon voorstellen dat een dier een ander zou eten.
+Stap één, nee twee, anderhalf, nul, volgende stap, vluchten, kan geen stap meer zetten---Magim kon niet meer nadenken. Niet met Higgis, zijn enige vriend, die vlak boven zijn hoofd zijn tanden van elkaar haalde. Die gekke driehoekige tanden die dagen geleden de eerste aanwijzing hadden moeten zijn voor Magim. Toen hij zich nog steeds niet kon voorstellen dat een dier een ander zou eten.
 
 Hij kon het nu zeker voorstellen, maar dat mocht niet zijn laatste gedachte zijn. _Laatste gedachte. Ik dacht dat we eeuwig leven hadden dankzij de goden, zolang je niks geks deed._ 
 

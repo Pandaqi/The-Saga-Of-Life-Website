@@ -3,7 +3,7 @@ title: "Wilde Robot"
 weight: 6
 ---
 
-Arren beukte tegen de deur van de stuurkamer. AR-BOT weigerde hem open te doen. Zijn vader draaide wel aan het stuur, maar hij had niet het idee dat het uitmaakte. AR-BOT had volledige controle en draaide de raket weg van het monster.
+Arren beukte tegen de deur van de stuurkamer. AR-BOT had hem buitengesloten en weigerde open te doen. Zijn vader draaide wel aan het stuur, maar hij had niet het idee dat het uitmaakte. AR-BOT had volledige controle en draaide de raket weg van het monster.
 
 Ze vlogen langszij de andere raket, toen het monster hapte.
 

@@ -3,7 +3,7 @@ title: "De Monstertest"
 weight: 3
 ---
 
-De prachtige wolkentuinen en versierde vertrekken die ze hadden ingericht voor Ardex werden al snel mooie vulkanen en lavabaden. Met elke vlammende hoest kreeg Ardex meer controle. Hij kon steeds langer, sneller en gerichter dingen vernielen. Hij was er zelf nogal trots op.
+Ardex, de pasgeboren god, kon zijn eigen vuur niet stoppen. De prachtige wolkentuinen en versierde vertrekken die ze voor hem hadden ingericht, werden al snel mooie vulkanen en lavabaden. Met elke vlammende hoest kreeg Ardex meer controle. Hij kon steeds langer, sneller en gerichter dingen vernielen. Hij was er zelf nogal trots op.
 
 Eenmaal bekomen van de schrik, haalden de oppergoden hem makkelijk bij. Ze hielden hem staande op de plek met een magische gevangenisspreuk.
 

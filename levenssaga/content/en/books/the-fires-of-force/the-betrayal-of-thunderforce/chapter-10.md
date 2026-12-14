@@ -2,7 +2,7 @@
 title: "Epilogue"
 weight: 10
 ---
-As Empero slept that night, seemingly unbothered by what he'd done, the Senate called a secret meeting. Without lighting any torches, speaking in whispers, purposely not inviting the clumsy elephants, they discussed their course of action.
+That night, after the last Krystian had burned, the Senate called a secret meeting. Empero slept through it, seemingly unbothered by what he'd done. Without lighting any torches, speaking in whispers, purposely not inviting the clumsy elephants, they discussed their course of action.
 
 In truth, it was not much of a discussion. Tresmo saw them go into the building and come out again before the moon had even moved.
 

@@ -2,7 +2,7 @@
 title: Darus' Helpers
 weight: 5
 ---
-Feria had no clue where Darus found them, but his helpers were indeed strong and happy to help. They kept asking if they could do any more, if there were more animals to move around, and didn't even mind traveling all the way to the other side of Origina.
+Darus had promised to find helpers who could move the planteaters. Feria had no clue where he found them, but his helpers were indeed strong and happy to help. They kept asking if they could do any more, if there were more animals to move around, and didn't even mind traveling all the way to the other side of Origina.
 
 Though that distance wasn't too great. The entire world was still connected as one continent: Volarde. This part, where the gods landed, had been dubbed Origina. But all other parts were currently close by and reachable by land.
 

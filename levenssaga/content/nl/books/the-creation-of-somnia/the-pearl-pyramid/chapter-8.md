@@ -3,7 +3,7 @@ title: "Het onverwachte parelmonster"
 weight: 8
 ---
 
-Halek reageerde niet eens meer, zijn gezicht vertrokken van vermoeidheid en het giftige gas. Hoe vermoeider hij werd, hoe meer alle schaduwen veranderden naar vormen die niks meer voorstelden. Ook Jaco zocht naar lucht. "Het groene mos is de perfecte plant om Grijpglas te verbergen."
+Het giftige gas in de doolhof had Halek compleet uitgeput. Hij reageerde niet eens meer, zijn gezicht vertrokken van vermoeidheid. Hoe vermoeider hij werd, hoe meer alle schaduwen veranderden naar vormen die niks meer voorstelden. Ook Jaco zocht naar lucht. "Het groene mos is de perfecte plant om Grijpglas te verbergen."
 
 "Grijpglas? Bestaat dat echt? Dat is een verhaaltje om kinderen bang te maken."
 

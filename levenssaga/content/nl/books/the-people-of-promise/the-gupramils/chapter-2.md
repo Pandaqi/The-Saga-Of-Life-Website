@@ -3,7 +3,7 @@ title: "Alixader de Reus"
 weight: 2
 ---
 
-Gupra maakte er een hele voorstelling van. Ashorra vond het dom. Dom, dom, dom.
+Gupra maakte van de komst van Alixader de Reus een hele voorstelling. Ashorra vond het dom. Dom, dom, dom.
 
 Alixader de Reus had half Preza platgebrand om die Prijskatten terug te drijven. De enige die de Prijskatten iets aan kon doen, geholpen door magie van de goden. Als Ashorra zou horen dat _deze persoon_ naar Schola kwam, nou, dan zou hij zijn muren ophogen en zijn leger erop afsturen!
 

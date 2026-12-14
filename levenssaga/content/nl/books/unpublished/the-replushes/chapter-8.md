@@ -3,7 +3,7 @@ title: "Het Apenrijk"
 weight: 8
 ---
 
-Alle paarden stonden meteen fier rechtop. Ze keken strak voor zich uit, alsof ze het volkslied gingen
+De hoorn klonk nog na over de heide. Alle paarden stonden meteen fier rechtop. Ze keken strak voor zich uit, alsof ze het volkslied gingen
 zingen. Hier en daar klonk geritsel. Isi zag niks. Het geritsel
 versterkte en het waaide steeds harder. Over de hele heide zag ze
 plantentoppen alle kanten op wuiven, alsof ze eindeloos naar elkaar

@@ -3,7 +3,7 @@ title: "Weapons of Kran"
 weight: 4
 ---
 
-The opening in the tower turned out to be an exit. Prince immediately smelled that nasty scent of gas and combustion that flowed through the pipes. He wanted out, wanted fresh air, but the other side of the wall was just as bad.
+The gap they had ducked into turned out to be an exit from the launch tower. Prince immediately smelled that nasty scent of gas and combustion that flowed through the pipes. He wanted out, wanted fresh air, but the other side of the wall was just as bad.
 
 Pinpin made the decision for him. He belly-slid through the round pipes, taking Pika with him. Akoa saw this as the perfect moment to nap and Prince used her back as his own vehicle.
 

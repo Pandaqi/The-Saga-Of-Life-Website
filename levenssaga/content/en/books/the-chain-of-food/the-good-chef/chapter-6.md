@@ -2,7 +2,7 @@
 title: The Toxinstruction
 weight: 6
 ---
-It wasn't strange that somebody knocked on her wagon door. It _was_ strange that they did so while the wagon was driving, around midnight.
+It wasn't strange that somebody knocked on Chef's wagon door. It _was_ strange that they did so while the wagon was driving, around midnight.
 
 Chef tapped the door ajar using her tail. She already felt Minneka's eyes on her, always alert.
 

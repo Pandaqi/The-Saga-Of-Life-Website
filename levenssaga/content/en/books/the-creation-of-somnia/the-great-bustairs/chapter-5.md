@@ -3,7 +3,7 @@ title: "The Chance Disasters"
 weight: 5
 ---
 
-This morning, the highest steps on the staircase were already swallowed by the clouds. That sight removed any doubt in the gods' hearts about their plan.
+This morning, the highest steps on the staircase were already swallowed by the clouds. That sight removed any doubt in the gods' hearts about their plan to sabotage the stairs.
 
 The piles of wood and stone were almost invitations. As if the animals knew someone would steal these and wanted to help them. But that could never be true, because the animals had also stationed guards around the stairs. It was too dark at night to work at the top, but the bottom could always be strengthened. Surrounded by fireflies and moonlight, they kept adding extra planks and stones, even around midnight.
 

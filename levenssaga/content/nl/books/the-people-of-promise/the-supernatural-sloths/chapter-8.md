@@ -2,7 +2,7 @@
 title: Maar Eén Oplossing
 weight: 8
 ---
-Sotho dacht dat de ogen van een tijdreizigster alles wel zo'n beetje hadden gezien. Dat ze konden voorspellen wat er gebeurde en niks haar verbaasde. Maar Ismaraldahs ogen glommen op dit moment slechts van angst en onwetendheid, als een pasgeboren kind, op zoek naar het bewijs dat ze de wereld niet was vergeten.
+De mensen waren weg, maar Luiland stond nog in brand. Sotho dacht dat de ogen van een tijdreizigster alles wel zo'n beetje hadden gezien. Dat ze konden voorspellen wat er gebeurde en niks haar verbaasde. Maar Ismaraldahs ogen glommen op dit moment slechts van angst en onwetendheid, als een pasgeboren kind, op zoek naar het bewijs dat ze de wereld niet was vergeten.
 
 Didrik hield haar vast. Ze keken elkaar in de ogen en glimlachten. Ze _kenden_ elkaar nog, dat was het belangrijkste.
 

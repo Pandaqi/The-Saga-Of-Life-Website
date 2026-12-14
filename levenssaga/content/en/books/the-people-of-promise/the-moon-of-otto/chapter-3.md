@@ -2,7 +2,7 @@
 title: Fallen Empire
 weight: 3
 ---
-For the longest time, Enra could peer through Chonib's open door unseen, until she finally caught him. The weapon training had exhausted him, and he accidentally kicked a vase. That made a mess and noise.
+For the longest time, Enra could peer unseen through the open door of Chonib, the bear who painted the moon. Then she finally caught him. The weapon training had exhausted him, and he accidentally kicked a vase. That made a mess and noise.
 
 Chonib laughed at him as she helped clean up the broken shards.
 

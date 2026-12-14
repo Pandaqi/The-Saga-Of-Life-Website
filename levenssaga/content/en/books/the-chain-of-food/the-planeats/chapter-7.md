@@ -2,7 +2,7 @@
 title: Fishy Friends
 weight: 7
 ---
-Arren's spaceship spun out of control. It twisted like a carnival attraction and made Arren throw up. He hoped it would only be a few seconds, but it kept going for minutes on end. It even seemed to _speed up_.
+With AR-BOT switched off, the spaceship spun out of control. It twisted like a carnival attraction and made Arren throw up. He hoped it would only be a few seconds, but it kept going for minutes on end. It even seemed to _speed up_.
 
 Come on, dad. Take control!
 

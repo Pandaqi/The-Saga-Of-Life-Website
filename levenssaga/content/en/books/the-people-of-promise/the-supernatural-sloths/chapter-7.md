@@ -2,7 +2,7 @@
 title: The Evil Humanfall
 weight: 7
 ---
-Sotho and Lothan arrived back in Slumberland out of breath---and were obviously made fun of because of it. Sotho used the unrest in his claws to climb a tree a manually and fall down, just to help Lothan take the elevator and gather all the other sloths. For Lothan looked like he could fall asleep any second, even if it was rare he actually succeeded.
+Sotho and Lothan arrived back in Slumberland out of breath from their trip to the human settlement---and were obviously made fun of because of it. Sotho used the unrest in his claws to climb a tree a manually and fall down, just to help Lothan take the elevator and gather all the other sloths. For Lothan looked like he could fall asleep any second, even if it was rare he actually succeeded.
 
 Like usual, they gathered in Treetower 22. Practically the heart and soul of Slumberland. Half of the sloths didn't actually come. They opted to stay in their tree home, sleeping, but not sleeping. They sent clear messages via the Message Tree: _I'm not going to burn my relationship with you for THAT nonsense._
 

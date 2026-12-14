@@ -3,7 +3,7 @@ title: "The Marathon"
 weight: 8
 ---
 
-Barto's Blockade could prove problematic. It blocked the entire High Hills from this side and while Leion could run fast, he couldn't climb over towering tree trunks. 
+Barto's Blockade could prove problematic. That wall of fallen tree trunks blocked the entire High Hills from this side, and while Leion could run fast, he couldn't climb over it. 
 
 Unfortunately, he had to take another, riskier route.
 

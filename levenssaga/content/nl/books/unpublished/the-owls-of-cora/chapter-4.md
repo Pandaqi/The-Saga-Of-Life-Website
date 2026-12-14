@@ -3,7 +3,7 @@ title: "De Drinkboom"
 weight: 4
 ---
 
-Het was een overbodige opmerking: iedereen kon de zwarte vlekken al van veraf zien. 
+Het was een overbodige opmerking van Roy: iedereen kon de zwarte vlekken van de Drinkboom al van veraf zien. 
 
 Poten vooruit en vleugels
 wapperend remde het viertal af voor de Drinkboom. Grote groepen

@@ -3,7 +3,7 @@ title: "Epiloog"
 weight: 10
 ---
 
-Slupper kwam de kamer binnen en het gesprek stopte meteen. *Ik had Socipi zelf moeten sturen, het is zijn idee én specialiteit om regels te breken,* dacht hij. Een grote leeuw en grijze uil keken geschrokken op. 
+Slupper kwam de hal van de Raad van Kame binnen en het gesprek stopte meteen. *Ik had Socipi zelf moeten sturen, het is zijn idee én specialiteit om regels te breken,* dacht hij. Een grote leeuw en grijze uil keken geschrokken op. 
 
 "Ik vertrouw erop dat u de juiste beslissing maakt."
 

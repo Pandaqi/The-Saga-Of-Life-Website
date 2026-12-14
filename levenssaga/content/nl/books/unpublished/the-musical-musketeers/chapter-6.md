@@ -3,7 +3,7 @@ title: "Dobberend tobben"
 weight: 6
 ---
 
-Tracie keek verschrikt om.
+Op de boot keek Tracie verschrikt om.
 
 "Vader! Hier heb je al die keren over verteld." Ze rende naar de railing. "Het is veel ... blauwer en mooier dan jij zei. Oh, en zie die meeuwen! Hoor ze zingen!"
 

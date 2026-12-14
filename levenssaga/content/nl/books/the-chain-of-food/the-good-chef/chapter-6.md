@@ -3,7 +3,7 @@ title: "De Gifstructie"
 weight: 6
 ---
 
-Dat iemand aanklopte bij de kar was niet gek. Dat ze het deden terwijl de kar aan het _rijden_ was, rond middernacht, was een eerste keer.
+Dat iemand bij de kar van Chef aanklopte, was niet gek. Dat ze het deden terwijl de kar aan het _rijden_ was, rond middernacht, was een eerste keer.
 
 Chef tikte met haar staart de deur open. Ze voelde Minneka's ogen al in haar rug branden, altijd waakzaam.
 

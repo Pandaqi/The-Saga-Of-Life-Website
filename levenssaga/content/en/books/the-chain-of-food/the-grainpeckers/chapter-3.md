@@ -2,7 +2,7 @@
 title: King's Companion
 weight: 3
 ---
-Quili couldn't resist the temptation. She snuck back to the garden, quickly planted the second seed, and ran back to safety. A terrible foe walked these parts. A spy you never saw---probably more of that _magic_---but who always left behind a superseed. On purpose? On accident? It didn't matter much, because she certainly didn't want to disappear.
+Quili couldn't resist the temptation. She took the second superseed back to the garden, quickly planted it, and ran back to safety. A terrible foe walked these parts. A spy you never saw---probably more of that _magic_---but who always left behind a superseed. On purpose? On accident? It didn't matter much, because she certainly didn't want to disappear.
 
 She subconsciously walked to the king's tent to, accidentally, sleep close to him.
 

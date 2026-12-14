@@ -2,7 +2,7 @@
 title: Maanfluisteringen
 weight: 1
 ---
-Ze kwamen in de nacht, eerder en met meer dan verwacht. Voor Chonib voelde het als gisteren dat ene Otto was opgestaan en ontevreden was met zijn kleine gebiedje. Hij bleek _zeer_ ontevreden. 
+Otto's leger kwam in de nacht, eerder en met meer dan verwacht. Voor Chonib voelde het als gisteren dat ene Otto was opgestaan en ontevreden was met zijn kleine gebiedje. Hij bleek _zeer_ ontevreden. 
 
 Chonib dacht dat ze tijd hadden. Dat er nog vele steden tussen hen en het Rijk van Otto lagen, als een soort schild. Maar in die korte tijd waren blijkbaar al die steden opgeslokt door de vechtlustige slangen.
 

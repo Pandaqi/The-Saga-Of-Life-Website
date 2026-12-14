@@ -2,7 +2,7 @@
 title: "Epilogue"
 weight: 10
 ---
-They had waited for multiple days, coughing and enduring on a tiny pocket of land around Tresmo. Permiox had done it. He'd _frozen_ the entire fire, causing it to burn forever, without actually burning. Keeping Tresmo locked in a cage of fire, but one would never actually change.
+The survivors had waited for multiple days, coughing and enduring on a tiny pocket of land around Tresmo. Permiox had done it. He'd _frozen_ the entire fire, causing it to burn forever, without actually burning. Keeping Tresmo locked in a cage of fire, but one would never actually change.
 
 A tree could not move. 
 

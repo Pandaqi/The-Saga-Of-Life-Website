@@ -2,7 +2,7 @@
 title: Bungler Pilot
 weight: 7
 ---
-The trails led to a cave. The longer they went on, the more they meandered. Piponre had clearly fallen several times. The intruder had too.
+Jassia and Tibre followed Piponre's trail. It led to a cave, and the longer they followed it, the more it meandered. Piponre had clearly fallen several times. The intruder had too.
 
 They worried they were walking in circles. But they had made no mistake: the footsteps _also_ walked in circles. An attempt to confuse them?
 

@@ -2,7 +2,7 @@
 title: The Pudding Race
 weight: 4
 ---
-As suddenly as the stones started falling from the sky, as suddenly they disappeared. Bella looked around her, dumbfounded. The sky was clear blue again, the water calm, no deadly rain in sight. Darus was playing already with the toy ball they found a few days ago.
+The stones that had chased the gods from the water stopped falling as suddenly as they started. Bella looked around her, dumbfounded. The sky was clear blue again, the water calm, no deadly rain in sight. Darus was playing already with the toy ball they found a few days ago.
 
 She found it odd. She assumed Hanah or Gulvi would have secretly taken the ball with them. They were _always_ in the play room of the Heavenly Palace. If only they hadn't been fooling around all day---they would have been stronger. Maybe they could have stopped Father!
 

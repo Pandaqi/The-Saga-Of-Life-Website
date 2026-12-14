@@ -2,7 +2,7 @@
 title: Stubborn Proof
 weight: 6
 ---
-Larsh did not take the news well. "You were supposed to _turn them around_, not _destroy them_! If Sumiser finds out we killed their fleet ..."
+Larsh did not take the news of his destroyed fleet well. "You were supposed to _turn them around_, not _destroy them_! If Sumiser finds out we killed their fleet ..."
 
 He didn't even let her back into the city. The wolves left the ship and carried whatever supplies remained back to the general storage. But she was pushed back by the crowds, back facing the river.
 

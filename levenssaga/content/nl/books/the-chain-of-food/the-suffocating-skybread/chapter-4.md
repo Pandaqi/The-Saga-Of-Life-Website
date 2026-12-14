@@ -3,7 +3,7 @@ title: "Nieuw doel"
 weight: 4
 ---
 
-Bitz had zijn hele laboratorium verplaatst naar de kamer van de commandant, en het proces twee keer voorgedaan. Ze konden moeilijk geloven dat hij ammoniak uit de _lucht_ haalde. Het voelde als magie---ook voor Bitz, die natuurlijk precies wist hoe het werkte.
+Bitz de bever had het onmogelijke gedaan: hij kon _guaan_ maken uit niets dan lucht en water. Hij had zijn hele laboratorium verplaatst naar de kamer van de commandant, en het proces twee keer voorgedaan. Ze konden moeilijk geloven dat hij ammoniak uit de _lucht_ haalde. Het voelde als magie---ook voor Bitz, die natuurlijk precies wist hoe het werkte.
 
 Lucht en water ging erin, het magische goedje _guaan_ kwam eruit. Datgene waarvoor ze al een eeuw vochten over eilanden. En nu konden ze het gratis maken!
 

@@ -3,7 +3,7 @@ title: De astronaut Idi
 weight: 7
 ---
 
-De dieren wilden niet zeggen waar Mindy was. Dus moest Simmo op zoek naar de andere persoon die Mindy haar hele leven als grote heldin had gezien: Hera.
+De dieren wilden niet zeggen waar de legendarische astronaut Mindy was. Dus moest Simmo op zoek naar de andere persoon die Mindy haar hele leven als grote heldin had gezien: Hera.
 
 Zijn groep rende met hem mee, maar de oudere man protesteerde. "We moeten de benzine pakken en wegwezen! Wees niet zo achterlijk!"
 

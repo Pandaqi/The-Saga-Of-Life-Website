@@ -3,7 +3,7 @@ title: "De Boom der Nood"
 weight: 6
 ---
 
-Naast hem vond een grote sneeuwverschuiving plaats. Een uil lag op de grond en maakte sneeuwengeltjes, hoewel die meteen weer dichtsneeuwden. Hij had een cape om zichzelf gewikkeld tegen de kou.
+Naast Willi vond een grote sneeuwverschuiving plaats. Een uil lag op de grond en maakte sneeuwengeltjes, hoewel die meteen weer dichtsneeuwden. Hij had een cape om zichzelf gewikkeld tegen de kou.
 
 "Ik dacht dat jij de Opperwolk ging ondervragen?"
 

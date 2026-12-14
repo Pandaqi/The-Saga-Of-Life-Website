@@ -3,7 +3,7 @@ title: "The Smart Olombos"
 weight: 5
 ---
 
-A tree spun out of the ground like a catapult and fired Holog. Meogg leaped, but didn't get high enough. Claes himself became a tree and positioned himself exactly where Holog would fall.
+Holog's leap into the dark woods had triggered the next security measure. A tree spun out of the ground like a catapult and fired him. Meogg leaped, but didn't get high enough. Claes himself became a tree and positioned himself exactly where Holog would fall.
 
 The worst was yet to come. A second tree, right next to where Holog landed, turned into a catapult and fired a heavy rock at the bridge. Meogg saw it coming but was powerless to stop it. The bridge was crushed and fell into the ravine as a rain of splinters.
 

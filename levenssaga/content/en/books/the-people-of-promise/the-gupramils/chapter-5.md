@@ -2,7 +2,7 @@
 title: Steadfast
 weight: 5
 ---
-Gupra didn't even do Ashorra the honor of telling it himself. The moment he and Marili returned to the capital, side by side, tiger Mero led them to a different place. 
+Schola had lost the battle, and Ashorra had won a wife with it. Gupra didn't even do him the honor of telling him what came next. The moment Ashorra and Marili returned to the capital, side by side, tiger Mero led them to a different place. 
 
 _He was madly in love and just followed Mero blindly, dear reader. Marili smiled and gave him kisses. But he couldn't read if Marili truly felt the same for him; a recurring issue that he never gave the attention it deserved._
 

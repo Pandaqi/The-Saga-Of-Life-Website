@@ -18,7 +18,7 @@ Queen? Soon? Ashorra was healthy and barely an adult. It would take centuries be
 
 She narrowed her eyes and whispered: "What ... are you suggesting?"
 
-Are opened the bag of money to reveal it didn't contain money at all. He gave her a glass vial containing an odorous liquid. "Oh dear, poison such as this could end someone's life quickly. It comes straight from the Poison Belt, source of the Poison Explosion. Let us hope it does not accidentally end up in someone's dinner."
+Areha opened the bag of money to reveal it didn't contain money at all. He gave her a glass vial containing an odorous liquid. "Oh dear, poison such as this could end someone's life quickly. It comes straight from the Poison Belt, source of the Poison Explosion. Let us hope it does not accidentally end up in someone's dinner."
 
 Marili's shaking trunk accepted the vial. Did she really want this? It would solve a lot. But---
 
@@ -26,7 +26,7 @@ The kings studied her, confused.
 
 "Is this not what you wanted? Your messages told us Ashorra had gone completely mad. That you were nearly driven mad yourself!" Beeris pushed his head against hers. "Don't tell me now that it was dramatic speech from a girl with a broken heart."
 
-Are pressed the poison more firmly into her grasp. "We had a vote, Marili. Gupra's actions had impressed the Tamli. A leader prepared to fast until his subjects have eaten? We agreed that cooperation with the Gupramils might be the best move anyway."
+Areha pressed the poison more firmly into her grasp. "We had a vote, Marili. Gupra's actions had impressed the Tamli. A leader prepared to fast until his subjects have eaten? We agreed that cooperation with the Gupramils might be the best move anyway."
 
 "Until your message came," Beeris said. "We could have worked together with Gupra. Ashorra the Insane has to be removed instantly."
 
@@ -42,7 +42,7 @@ Marili studied the bags that _did_ contain money. She hadn't seen that much mone
 
 Candya shook with laughter, as his massive body was prone to do. "Crazy Marili. _No rich without poor_!"
 
-Are supported him, tapping his own money. "You want this? You can have it, no problem. But not more, because then I think Candya is richer than I am, and I would never---"
+Areha supported him, tapping his own money. "You want this? You can have it, no problem. But not more, because then I think Candya is richer than I am, and I would never---"
 
 "Garbage kings!" Marili yelled. She threw the poison vial back. Beeris caught it dangerously between his jaws, incredibly lucky to not break it and die himself.
 

@@ -2,7 +2,7 @@
 title: Sigh of Seeds
 weight: 2
 ---
-Quili met Epoh on the way back to camp. Her answer to the question of where Samson had gone was predictable.
+Quili met Epoh on the way back to camp. Samson had vanished in these woods and left an unnaturally huge seed behind. Her answer to the question of where Samson had gone was predictable.
 
 "What do I know, what do I know."
 

@@ -2,7 +2,7 @@
 title: Brokkenpiloot
 weight: 7
 ---
-De sporen leidden, hoe kon het ook anders, naar een grot. Hoe langer ze liepen, hoe meer de sporen slingerden en afweken van hun lijn. Piponre was een paar keer gevallen. De indringer ook.
+Jassia en Tibre volgden het spoor van Piponre. Het leidde, hoe kon het ook anders, naar een grot. Hoe langer ze liepen, hoe meer de sporen slingerden en afweken van hun lijn. Piponre was een paar keer gevallen. De indringer ook.
 
 Na nog langer lopen, waren ze zeker dat ze in een cirkel waren gelopen. Maar ze hadden geen fout gemaakt: de voetstappen liepen _ook_ in die cirkel. Een poging om hen af te schudden?
 

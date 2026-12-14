@@ -2,7 +2,7 @@
 title: Spaceship Farm
 weight: 8
 ---
-It made Kuku endlessly nervous. It had been _days_ since she was bound, next to Hess, but Harry seemed unsure what to _do_ with her. After they'd pooped in the living room, he let them go outside, but didn't unchain them. The rope around her neck was tied to some metal pipes next to the backyard doors.
+The waiting made Kuku endlessly nervous. It had been _days_ since she was bound, next to Hess, but Harry seemed unsure what to _do_ with her. After they'd pooped in the living room, he let them go outside, but didn't unchain them. The rope around her neck was tied to some metal pipes next to the backyard doors.
 
 With each passing day, she grew more confident that Harry would not kill her. Now, however, she was _and_ inside a cage, _and_ chained, _and_ without her parents.
 

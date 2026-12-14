@@ -3,7 +3,7 @@ title: "De Namenoorlog"
 weight: 5
 ---
 
-Langzaam trok iedereen zich omhoog aan meubels, behalve Lissy---zij vloog als een stuiterbal heen en weer tussen
+De vloer was weer dicht en het hele gezin lag in een vreemde hut. Langzaam trok iedereen zich omhoog aan meubels, behalve Lissy---zij vloog als een stuiterbal heen en weer tussen
 grond en plafond. Iedereen fatsoeneerde zijn vacht en schudde grote vlokken stof als sneeuw van zich af.
 
 *Waar kwam het geluid vandaan?* Isi dacht in een donkere hoek gloeiende ogen te zien.

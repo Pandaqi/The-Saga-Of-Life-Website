@@ -3,7 +3,7 @@ title: "Hulpbrul"
 weight: 2
 ---
 
-Arren rende terug door de gangen toen alle lichten uitvielen. De drukke menigte was twee seconden stil, maar raakte daarna in paniek. Arren werd door schouders, armen, benen in alle richtingen geduwd, als een veertje in een windvlaag. Ineens hadden ze wél respect voor zijn status, door aan zijn mouw te trekken en een verklaring te eisen.
+Vaders bevel om direct om te keren en naar het Nibuwe stelsel te vluchten hing nog in de lucht toen alle lichten uitvielen. Arren rende terug door de gangen. De drukke menigte was twee seconden stil, maar raakte daarna in paniek. Arren werd door schouders, armen, benen in alle richtingen geduwd, als een veertje in een windvlaag. Ineens hadden ze wél respect voor zijn status, door aan zijn mouw te trekken en een verklaring te eisen.
 
 "We keren om," zei hij kortaf. "Alles gaat uit om brandstof en elektriciteit te besparen."
 

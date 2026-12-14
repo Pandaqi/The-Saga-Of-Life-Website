@@ -2,7 +2,7 @@
 title: At Death's Door
 weight: 7
 ---
-Annatas had los her bearings. They'd decided she had the best sense of direction in the entire group of Sumiseri. And with water nearby it was easy to find your path: just follow the current or the river. But in a sea with only sandhills, however, she also wasn't sure where the Indus civilization resided.
+Annatas had lost her bearings. They'd decided she had the best sense of direction in the entire group of Sumiseri. And with water nearby it was easy to find your path: just follow the current or the river. But in a sea with only sandhills, however, she also wasn't sure where the Indus civilization resided.
 
 "I'm sure we've been here before," her husband Perites said.
 

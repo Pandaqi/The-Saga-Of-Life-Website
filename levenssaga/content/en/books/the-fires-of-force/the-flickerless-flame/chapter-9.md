@@ -2,7 +2,7 @@
 title: Of Demigod Dilemma
 weight: 9
 ---
-Jaguars reached for Prebuha's throat as if the fires spurred them on. Smaller beings were kicked aside, even trampled, for the felines didn't even care. This was not a battle for space, or food, or self-defense. It was pure vengeance on Prebuha for something her ancestors had done long ago.
+The Jagu Tribe had come for revenge, and the fires only spurred them on. They reached for Prebuha's throat. Smaller beings were kicked aside, even trampled, for the felines didn't even care. This was not a battle for space, or food, or self-defense. It was pure vengeance on Prebuha for something her ancestors had done long ago.
 
 Alix wasn't available to save them this time.
 

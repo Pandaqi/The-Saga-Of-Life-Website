@@ -3,7 +3,7 @@ title: "De boom in"
 weight: 6
 ---
 
-Mami had spijt dat ze Cosmo had gevraagd om haar bovenin een boom af te zetten. Het plan was om te leren klimmen, om veilig _boven_ de dinosaurussen te lopen. Maar ze kon helemaal niet klimmen. Dus na een uur stilzitten, liet ze haarzelf toch maar langs de boomstam naar de grond zakken.
+Mami had Cosmo gevraagd om haar bovenin een boom af te zetten, zodat ze kon leren klimmen en veilig _boven_ de dinosaurussen kon lopen. Nu had ze er spijt van. Ze kon helemaal niet klimmen. Dus na een uur stilzitten, liet ze haarzelf toch maar langs de boomstam naar de grond zakken.
 
 Boven haar deed Cosmo alsof hij de asteroïde probeerde af te remmen. Als de bomen wat verder uit elkaar stonden, kon ze zien hoe Darus in de verte op een heuvel stond en deed alsof hij de asteroïde in stukjes wilde breken. Groepjes verzamelden om hem heen. Wezens die met verwondering toekeken hoe deze grote wolvengod met krachten smeet.
 

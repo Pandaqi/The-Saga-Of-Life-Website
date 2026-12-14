@@ -3,7 +3,7 @@ title: "De slimme Olombos"
 weight: 5
 ---
 
-Een boom draaide als een katapult uit de grond en vuurde Holog af. Meogg sprong, maar kwam niet hoog genoeg. Claes werd zelf een boom een plaatste zich precies waar Holog zou vallen.
+Holog was het donkere bos in gesprongen en had daarmee de volgende beveiliging in gang gezet. Een boom draaide als een katapult uit de grond en vuurde hem af. Meogg sprong, maar kwam niet hoog genoeg. Claes werd zelf een boom een plaatste zich precies waar Holog zou vallen.
 
 Maar het ergste moest nog komen. Een tweede boom, vlak naast waar Holog neerkwam, werd een katapult en vuurde een zware steen naar de brug. Meogg zag het aankomen, maar kon niks meer doen. De brug werd verpletterd en viel als regen van houtsplinters in het ravijn.
 

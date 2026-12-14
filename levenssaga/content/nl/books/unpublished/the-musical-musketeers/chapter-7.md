@@ -3,7 +3,7 @@ title: "Het pianoplan"
 weight: 7
 ---
 
-"Dat klinkt zeer interessant." Uit de stapel spullen dook een strikje op, en even later het kleine hoofd dat er aan vast zat.
+Achter de stapel spullen klonk een stem. "Dat klinkt zeer interessant." Uit de stapel spullen dook een strikje op, en even later het kleine hoofd dat er aan vast zat.
 
 "Jij hoort te slapen!"
 

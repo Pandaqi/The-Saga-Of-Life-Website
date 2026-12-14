@@ -2,7 +2,7 @@
 title: De Thee Zee
 weight: 3
 ---
-Ajay en Jefizon keken vanachter het raam naar een afgezant van Casbrita, die omringd door soldaten de volgende nare wetten aankondigde. Achter hen zat Wasserbox, die een militaire plattegrond bestudeerde. Om hen heen liep Fuja, de inboorling die hij meebracht, die _altijd_ in het café aanwezig leek.
+Ajay en Jefizon keken vanachter het raam van hun café naar een afgezant van Casbrita, die omringd door soldaten de volgende nare wetten aankondigde. Achter hen zat Wasserbox, die een militaire plattegrond bestudeerde. Om hen heen liep Fuja, de inboorling die hij meebracht, die _altijd_ in het café aanwezig leek.
 
 De eerste wet verbood hen om nieuwe steden te stichten buiten de kolonies. De kolonies waren maar een piepklein stukje van Elwar; daarachter lag nog een heel continent aan lege grasvelden en heuvels. Casbrita was op zoveel land gestuit dat ze niet wisten wat ze ermee moesten doen.
 

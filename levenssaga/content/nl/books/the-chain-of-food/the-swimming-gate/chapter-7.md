@@ -3,7 +3,7 @@ title: "Geen ruimte"
 weight: 7
 ---
 
-Wat had hij die Hespryhond ooit aangedaan? Ardex dacht het honderd keer, maar vond geen antwoord. Had Hanah het beest betoverd en tegen hem opgezet? Zoiets zou ze nooit doen. Maar hij snapte ook niet waarom ze zo geheimzinnig was en niet allang iedereen had meegenomen, terug naar het Hemelpaleis.
+Wat had hij Feria's Hespryhond ooit aangedaan? Ardex dacht het honderd keer, maar vond geen antwoord. Had Hanah het beest betoverd en tegen hem opgezet? Zoiets zou ze nooit doen. Maar hij snapte ook niet waarom ze zo geheimzinnig was en niet allang iedereen had meegenomen, terug naar het Hemelpaleis.
 
 Hij zoefde over de volgende heuvel, versneld door vuurmagie. De Hespryhond leek er allemaal niks om te geven. Toen Feria hem maakte, geboren uit magie en liefde, was het een schattige puppy die iedereen de hele dag knuffelde. Het was ook haar eerste verzet tegen Vader, want hij wilde het eigenlijk niet. Hij bleef maar die _Zyme_ noemen: goden horen niet zelf, voor de lol, dingen te maken. Ze moeten helpen waar nodig en verder de wereld hun gang laten gaan. 
 

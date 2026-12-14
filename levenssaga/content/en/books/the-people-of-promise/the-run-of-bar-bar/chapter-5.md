@@ -2,7 +2,7 @@
 title: Claws in the Night
 weight: 5
 ---
-The Tattlerat and Bar-Bar took a while to let go of their embrace. The time had come. The mission was now or never, and they hadn't found more barbarians willing to put their life on the line for it. Only Solong was eager to join.
+The Tattlerat and Bar-Bar took a while to let go of their embrace. The time for the mission had come. The mission was now or never, and they hadn't found more barbarians willing to put their life on the line for it. Only Solong was eager to join.
 
 They walked through the busy camp, subconsciously delaying the inevitable for a little longer.
 

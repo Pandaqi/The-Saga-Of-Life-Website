@@ -3,7 +3,7 @@ title: "Voorspelde Vijanden"
 weight: 9
 ---
 
-De klap tegen haar lichaam was zachter dan ze had verwacht, maar de klap tegen haar gedachten was loeihard. Ze had het vermoeden dat haar ouders de krokodillen veel groter maakten in hun verhalen dan ze echt waren. Nou, deze was nóg groter dan dat, alsof het een dinosauruskrokodil was. Ze wist niet hoe dat kon. Maar ze bevroor van binnen en van buiten, en lag tussen twee modderhopen te wachten tot het voorbij was.
+De staart van een enorme krokodil had Ionadanaris van haar poten geveegd. De klap tegen haar lichaam was zachter dan ze had verwacht, maar de klap tegen haar gedachten was loeihard. Ze had het vermoeden dat haar ouders de krokodillen veel groter maakten in hun verhalen dan ze echt waren. Nou, deze was nóg groter dan dat, alsof het een dinosauruskrokodil was. Ze wist niet hoe dat kon. Maar ze bevroor van binnen en van buiten, en lag tussen twee modderhopen te wachten tot het voorbij was.
 
 Geen krokodillenbeet kwam. De goden zwaaiden met hun armen en hielden het beest in bedwang. Ionadanaris was blij het leven te hebben, maar ze hoorde ook meteen moeders stem. Ze hoorde _altijd_ moeders stem. _Je moet de krokodil alleen verslaan. Geen hulp. Geen valsspelen. Alleen dan komt het gif terug._
 

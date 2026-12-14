@@ -3,7 +3,7 @@ title: "Darus' hulpjes"
 weight: 5
 ---
 
-Feria wist niet waar Darus ze vandaan had, maar zijn hulpjes waren inderdaad groot en heel blij dat ze konden helpen. Ze vroegen steeds of ze nog meer konden doen, of er nog meer dieren te verplaatsen waren, en hadden zelfs geen problemen met helemaal naar de andere kant van Origina reizen. 
+Darus had beloofd om hulpjes te zoeken die de planteneters konden verplaatsen. Feria wist niet waar hij ze vandaan had, maar zijn hulpjes waren inderdaad groot en heel blij dat ze konden helpen. Ze vroegen steeds of ze nog meer konden doen, of er nog meer dieren te verplaatsen waren, en hadden zelfs geen problemen met helemaal naar de andere kant van Origina reizen. 
 
 Hoewel die afstand wel meeviel. De hele wereld zat nu nog aan elkaar, als één continent: Volarde. Dit stukje, waar de goden waren geland, hadden ze Origina genoemd. Maar alle andere stukken waren dichtbij en goed te bereiken. 
 

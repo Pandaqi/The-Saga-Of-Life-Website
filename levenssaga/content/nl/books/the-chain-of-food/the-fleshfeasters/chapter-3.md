@@ -3,7 +3,7 @@ title: Bijnabergen
 weight: 3
 ---
 
-Darus had in een mum van tijd zijn nieuwe bergen gemaakt. Langs de Nachtrivier, die in dit hete natte tijdperk vaker het Nachtmoeras kon worden genoemd. De Bijnabergen waren goed te overbruggen voor de goden, maar niet voor de kleine dieren op het land. Het waren stenige heuvels, niets meer.
+Darus had in een mum van tijd de kleine bergen gemaakt waar Feria om had gevraagd. Ze rezen langs de Nachtrivier, die in dit hete natte tijdperk vaker het Nachtmoeras kon worden genoemd. De Bijnabergen waren goed te overbruggen voor de goden, maar niet voor de kleine dieren op het land. Het waren stenige heuvels, niets meer.
 
 Maar de dieren die Feria als hun beschermengel zagen, kon ze niet achterlaten. Dus die nam ze mee op weg naar de Troon, samen met Darus, zelfs als het betekende dat ze véél langzamer liepen. Deze wezens hadden hun hele leven niets anders hoeven doen dan langzaam wat planten eten---dus ze konden niks anders. Het tempo werd aangepast aan de langzaamste van de groep: een Baarddraak met een infectie aan zijn been die nauwelijks een stap kon zetten.
 

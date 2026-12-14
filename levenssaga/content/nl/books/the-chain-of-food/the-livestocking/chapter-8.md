@@ -3,7 +3,7 @@ title: "Boerderij Ruimteschip"
 weight: 8
 ---
 
-Kuku werd er eindeloos zenuwachtig van. Het was nu al dagen geleden dat ze was vastgebonden, samen met Hess, maar Harry leek niet te weten wat hij met hen wilde. Nadat ze in de woonkamer hadden gepoept, mochten ze soms naar buiten. Hun lijn zat vast aan een stel spijkers naast de achterdeuren.
+Het wachten maakte Kuku eindeloos zenuwachtig. Het was nu al dagen geleden dat ze was vastgebonden, samen met Hess, maar Harry leek niet te weten wat hij met hen wilde. Nadat ze in de woonkamer hadden gepoept, mochten ze soms naar buiten. Hun lijn zat vast aan een stel spijkers naast de achterdeuren.
 
 Met elke dag had ze iets meer vertrouwen dat Harry haar niet ging vermoorden. Maar nu zat ze én in een hok, én vastgebonden, én zonder haar ouders. 
 

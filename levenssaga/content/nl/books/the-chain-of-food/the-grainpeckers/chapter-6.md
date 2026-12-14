@@ -3,7 +3,7 @@ title: "Verslagen"
 weight: 6
 ---
 
-_Mijn tuintje! Mijn tuintje!_ Cosmo greep haar en de konijnen in zijn poten en zoefde naar het kamp. Ze waren er snel, en toch was het al grotendeels afgebroken. Een paar olifanten deden niet mee met het vechten; ze tilden de paar tenten en wapens die ze nog hadden in een mand op de rug.
+Quili kon maar aan één ding denken: _Mijn tuintje! Mijn tuintje!_ Cosmo greep haar en de konijnen in zijn poten en zoefde naar het kamp. Ze waren er snel, en toch was het al grotendeels afgebroken. Een paar olifanten deden niet mee met het vechten; ze tilden de paar tenten en wapens die ze nog hadden in een mand op de rug.
 
 Vijftig hongerige soldaten, met nauwelijks kracht in hun poten, moesten ook nog hun aandacht verdelen. Een deel hield de vijand af. Een ander deel probeerde weg te sluipen. Ver weg genoeg, in dit donkere woud, dat ze ongezien een nieuw kamp konden opzetten. Quili zag dit allemaal duidelijk gebeuren van bovenaf---ze hoopte dat de soldaten op de grond het niet door hadden.
 

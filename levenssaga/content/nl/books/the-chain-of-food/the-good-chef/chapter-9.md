@@ -3,7 +3,7 @@ title: "De Verkeerde Keuze"
 weight: 9
 ---
 
-Chefs handen bewogen uit zichzelf. De ruwe bulten van de barachten werden afgewisseld met de gladde, glibberige stengels van de Zeezot. Regelmatig duwde ze haar vingers bijna in haar neusgat om te controleren wat ze deed.
+In de donkere kar bewogen Chefs handen alsof iemand anders ze bestuurde. De ruwe bulten van de barachten werden afgewisseld met de gladde, glibberige stengels van de Zeezot. Regelmatig duwde ze haar vingers bijna in haar neusgat om te controleren wat ze deed.
 
 _Nee,_ dacht ze, _dit ruikt verkeerd._ Ze gooide wat ze nu vasthad in een pot die ze op de tast had gevonden, en begon opnieuw.
 

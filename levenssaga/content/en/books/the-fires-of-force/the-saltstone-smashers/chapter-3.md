@@ -2,7 +2,7 @@
 title: The Final Fox
 weight: 3
 ---
-Feria had the keenest eyes and tracked the attacker into the dark forest. Darus had the swiftest feet. Following her directions, he tried to trap the Smasher with stone walls and rolling boulders, or with the trusted technique of a well-aimed bite.
+Feria had the keenest eyes and tracked the invisible Smasher into the dark forest. Darus had the swiftest feet. Following her directions, he tried to trap the Smasher with stone walls and rolling boulders, or with the trusted technique of a well-aimed bite.
 
 He did not catch anything.
 

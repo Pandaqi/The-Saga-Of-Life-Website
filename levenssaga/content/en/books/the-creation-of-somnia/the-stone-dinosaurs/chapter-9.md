@@ -3,7 +3,7 @@ title: "The fireflight"
 weight: 9
 ---
 
-The light came first, then the sound. A bright white circle grew above the horizon, accompanied by deafening booms in the distance only moments later.
+The asteroid struck. The light came first, then the sound. A bright white circle grew above the horizon, accompanied by deafening booms in the distance only moments later.
 
 "Don't look! Run!" 
 

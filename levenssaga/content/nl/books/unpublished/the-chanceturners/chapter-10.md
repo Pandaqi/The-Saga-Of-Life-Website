@@ -3,7 +3,7 @@ title: "Epiloog"
 weight: 10
 ---
 
-"Ik toost op de andersoortige engelen die ons
+Koning Tibbowe stond op. "Ik toost op de andersoortige engelen die ons
 koninkrijk hebben gered. Op een gelukzalige toekomst!"
 
 Het voltallige gezelschap hief het glas. Het feestmaal was officieel

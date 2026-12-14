@@ -3,7 +3,7 @@ title: "Hidden Traps"
 weight: 3
 ---
 
-The Sphinx seemed to fall asleep. The pauses between words grew even longer and the lights in the eyes already extinguished. "That is ... correct!"
+The Sphinx seemed to fall asleep now that Jaco and Gidi had answered his final riddle. The pauses between words grew even longer and the lights in the eyes already extinguished. "That is ... correct!"
 
 The Sphinx' head sank into the ground, revealing a long corridor inside its body. They ran inside---and the head immediately shot back into position. 
 

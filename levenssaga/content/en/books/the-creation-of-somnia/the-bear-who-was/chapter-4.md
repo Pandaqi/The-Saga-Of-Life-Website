@@ -3,7 +3,7 @@ title: "The Dire Demands"
 weight: 4
 ---
 
-It took five minutes before the gods noticed they weren't alone. Leion had tried his utmost to follow Tikidas' advice. He'd smeared himself with mud and stuck leaves against it. He didn't run at full speed, but at a snail's pace without sound.
+Leion had followed the gods for five minutes before they noticed they weren't alone. He had tried his utmost to follow Tikidas' advice. He'd smeared himself with mud and stuck leaves against it. He didn't run at full speed, but at a snail's pace without sound.
 
 _Five minutes was better than nothing, right?_ he thought. 
 

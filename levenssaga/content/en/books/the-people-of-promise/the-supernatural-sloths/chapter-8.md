@@ -2,7 +2,7 @@
 title: Only One Solution
 weight: 8
 ---
-Sotho thought that the eyes of a time traveler had probably seen everything. That they could predict what would happen at any time and nothing would surprise her. At that moment, however, Ismaraldah's eyes shone with nothing but fear and ignorance, like a newborn child, searching for proof she hadn't forgotten the world.
+The humans had withdrawn, but Slumberland still burned. Sotho thought that the eyes of a time traveler had probably seen everything. That they could predict what would happen at any time and nothing would surprise her. At that moment, however, Ismaraldah's eyes shone with nothing but fear and ignorance, like a newborn child, searching for proof she hadn't forgotten the world.
 
 Didrik held her. They found each other's eyes and smiled. They _knew_ each other still, that was most important.
 

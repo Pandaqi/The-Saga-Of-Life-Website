@@ -3,7 +3,7 @@ title: "Jong geleerd"
 weight: 5
 ---
 
-Zenuwachtig schuifelde Zeze heen en weer. 
+Zenuwachtig schuifelde de jonge wolvin Zeze heen en weer. 
 
 Ze had de gigantische voordeur van het paleis bereikt en aangeklopt. Ze liep over een blok gepolijst grijs gesteente, terwijl aan alle kanten ronde pilaren de lucht in prijkten. Samen hielden ze een enorme uitgehouwen driehoek omhoog. Daarop stond
 het woord "leeuw de Koning" in de oude leeuwentaal, eentje die alleen

@@ -3,7 +3,7 @@ title: "Hoge vogels kunnen ver vallen"
 weight: 9
 ---
 
-Dilova gebruikte alles dat ze had geleerd. Hoe ze moest sturen. Dat ze genoeg tijd had en rustig haar vleugels de wind kon laten vangen. Dat ze haar pootje kon intrekken om minder weerstand te krijgen. Ze geloofde dat ze kon vliegen.
+Dilova gebruikte alles wat ze had geleerd om haar vallende vader te vangen. Hoe ze moest sturen. Dat ze genoeg tijd had en rustig haar vleugels de wind kon laten vangen. Dat ze haar pootje kon intrekken om minder weerstand te krijgen. Ze geloofde dat ze kon vliegen.
 
 En ze vloog. 
 

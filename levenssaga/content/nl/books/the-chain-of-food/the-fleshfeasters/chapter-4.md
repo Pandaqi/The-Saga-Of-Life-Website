@@ -3,7 +3,7 @@ title: "Brandnestel"
 weight: 4
 ---
 
-Eerste stap: Vleesvreters ontwijken. Tweede stap: niet doodgaan. Derde stap: heel hard rennen, ook al wilden zijn poten dat echt niet. Alle andere stappen: Vleesvreters ontwijken.
+Magims eerste stap: Vleesvreters ontwijken. Tweede stap: niet doodgaan. Derde stap: heel hard rennen, ook al wilden zijn poten dat echt niet. Alle andere stappen: Vleesvreters ontwijken.
 
 Zijn poot deed zeer en zakte diep weg in de moerasgrond. Maar het grootste probleem was natuurlijk dat hij nooit van zijn leven had gerend. Misschien als klein kind, maar dat was lang geleden. Hij had het anderen wel eens zien doen---en op dit moment probeerde hij die bewegingen te imiteren.
 

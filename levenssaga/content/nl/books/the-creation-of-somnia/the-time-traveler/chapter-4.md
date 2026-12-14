@@ -3,7 +3,7 @@ title: "Dubbelleven"
 weight: 4
 ---
 
-Een kleine aap hield Ismaraldahs klok op zijn rug, alsof het een pietluttige rugtas was in plaats van haar huis. Hij wankelde onder het gewicht. _Wat een watje,_ dacht ze. _Zo zwaar is dat ding helemaal niet. Zelfs Jacintah kan hem inmiddels optillen!_
+De apen hadden Ismaraldah diep hun koninkrijk in gesleept. Een kleine aap hield haar klok op zijn rug, alsof het een pietluttige rugtas was in plaats van haar huis. Hij wankelde onder het gewicht. _Wat een watje,_ dacht ze. _Zo zwaar is dat ding helemaal niet. Zelfs Jacintah kan hem inmiddels optillen!_
 
 "Dat is mijn huis! Ik ben geen spionne. Vraag de Apenheer." 
 

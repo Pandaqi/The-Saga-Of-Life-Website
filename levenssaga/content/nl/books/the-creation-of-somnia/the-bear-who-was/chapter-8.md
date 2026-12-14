@@ -3,7 +3,7 @@ title: "De marathon"
 weight: 8
 ---
 
-De Blokkade van Barto kon wel eens een probleem worden. Het blokkeerde de hele Hoge Heuvels van deze kant en Leion kon rennen maar niet over torenhoge boomstammen klimmen. Dus er zat maar één ding op.
+De Blokkade van Barto kon wel eens een probleem worden. Die muur van omgevallen boomstammen blokkeerde de hele Hoge Heuvels aan deze kant, en hoewel Leion snel kon rennen, kon hij er niet overheen klimmen. Dus er zat maar één ding op.
 
 Hij rende naar de Onmogelijke Muur. Daar hoefde hij niet lang te zoeken om de kleine ingangen te vinden die de Bergdwalers gebruikten. Hij vond een passende grootte en kroop erdoorheen. De gang was nat en rook muf, de stenen ijskoud en ongeslepen. Maar hij negeerde de pijn. _Voor deze laatste keer,_ zei hij tegen zichzelf. _Ik haal de krijgers van Paraat. En dan ga ik ergens anders verder leven. Ergens waar je wordt begroet met een knuffel van Eeris in plaats van een stokslag._
 

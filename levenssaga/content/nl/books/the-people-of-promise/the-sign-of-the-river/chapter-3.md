@@ -3,7 +3,7 @@ title: "Ondervraging"
 weight: 3
 ---
 
-Prebuha sjokte door de kaarsrechte winkelstraten op weg naar haar eerste verdachte. Voor de verandering had ze best willen rennen, maar dat kon niet vanwege de grote menigte. 
+Prebuha sjokte door de kaarsrechte winkelstraten op weg om haar eerste verdachte te ondervragen over de dood van Larsh' vader. Voor de verandering had ze best willen rennen, maar dat kon niet vanwege de grote menigte. 
 
 Een nieuwe groep migranten was de stad binnengekomen. Ze werden begeleid naar een leegstaand Gebied. De muren die het omringden lieten allemaal hetzelfde symbool zien. Zodra ze daar woonden, kregen ze een Bulla met datzelfde symbool, om hun identiteit te bewijzen. Daarna mochten ze zelf hun leider kiezen en helemaal hun eigen ding doen.
 

@@ -3,7 +3,7 @@ title: "De Ongeziene Zaadjes"
 weight: 5
 ---
 
-De goddelijke varen wiebelde een gillende woestijnvos door de lucht. Alsof het een weegschaal was die maar niet kon bepalen hoe zwaar ze was. 
+De goddelijke varen waarvoor ze waren gekomen, wiebelde een gillende woestijnvos door de lucht. Alsof het een weegschaal was die maar niet kon bepalen hoe zwaar ze was. 
 
 Daarna spuugde het haar uit.
 

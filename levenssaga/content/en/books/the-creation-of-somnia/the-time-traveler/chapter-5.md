@@ -3,7 +3,7 @@ title: "Clock Recovery"
 weight: 5
 ---
 
-Zeze, a gray-haired, scarred she-wolf, led both the wolves and lions. They pushed their shields into the ground to make a high wall. Foxes jumped on top, growling towards the intruder coming their way. The ape general hung upside-down from his tree.
+Back on the heath, Zeze, a gray-haired, scarred she-wolf, led both the wolves and lions. They pushed their shields into the ground to make a high wall. Foxes jumped on top, growling towards the intruder coming their way. The ape general hung upside-down from his tree.
 
 "That's no enemy. That's a badger! What are they doing here?" 
 

@@ -2,7 +2,7 @@
 title: Never Hungry No More
 weight: 5
 ---
-The next Guayn Islands also lacked any defense. Dannis and Pin could plant their flag without trouble, wait a few days, even start breaking down the island themselves. They'd never caught _this much guayn_ in such a short time.
+Weeks passed. The next Guayn Islands also lacked any defense. Dannis and Pin could plant their flag without trouble, wait a few days, even start breaking down the island themselves. They'd never caught _this much guayn_ in such a short time.
 
 Their ship was far removed from the safe harbors of the Godesweets. They now anchored near the shore of Doveland, halfway the Midterra Sea. The country that, hand in hand with the republic of Hungerbee, started this war. This was the destination of the eagles, and only the eagles made those islands.
 

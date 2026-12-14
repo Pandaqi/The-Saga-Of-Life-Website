@@ -2,7 +2,7 @@
 title: Firebird Flutters
 weight: 8
 ---
-Before he started his explanation, Alix and Feria exchanged glances. They whispered their love for each other. Alix asked again if they shouldn't _freeze_ this situation, this love, this excitement and adventure, this ... this ... _being alive_. Feria responded in the same way: "but what if, tomorrow, we'd feel even more alive?"
+Before Alix started his lecture on fire, he and Feria exchanged glances. They whispered their love for each other. Alix asked again if they shouldn't _freeze_ this situation, this love, this excitement and adventure, this ... this ... _being alive_. Feria responded in the same way: "but what if, tomorrow, we'd feel even more alive?"
 
 Alix sighed and addressed the beings below.
 

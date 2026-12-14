@@ -3,7 +3,7 @@ title: "Altijd een stiekem plan"
 weight: 8
 ---
 
-Didrik en Ismaraldah besteedden er geen aandacht aan. Ze bleven lang verwikkeld in een innige omhelzing en vergaten zelfs dat al die tijd iemand op de deur bonsde.
+Didrik en Ismaraldah besteedden geen aandacht aan het gebons op de deur. Ze bleven lang verwikkeld in een innige omhelzing en vergaten zelfs dat al die tijd iemand erop bonsde.
 
 "Ze komt vast wel tot inkeer," zei Didrik. "We moeten ons nu voorbereiden op morgen. Het vechten stopt eindelijk."
 

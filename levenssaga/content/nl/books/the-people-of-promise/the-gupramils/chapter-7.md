@@ -3,7 +3,7 @@ title: "Gesloten Geesten"
 weight: 7
 ---
 
-Zijn onderdanen lachten Asherro nog lang uit. Verzonken in gedachten over Marili, was hij vergeten om zijn houten bruggen mee te nemen. Zijn voltallige leger staarde een dag naar een wijde rivier zonder een manier om eroverheen te komen. Eerst deed hij nog alsof het allemaal deel van het plan was en beweerde dat de rivier ondiep was. Toen meerdere soldaten bijna waren verdronken moest hij toch omdraaien en naar huis.
+De nieuwe koning werd nog lang uitgelachen door zijn onderdanen. Verzonken in gedachten over Marili was hij vergeten zijn houten bruggen mee te nemen. Zijn voltallige leger staarde een dag naar een wijde rivier zonder een manier om eroverheen te komen. Eerst deed hij nog alsof het allemaal deel van het plan was en beweerde dat de rivier ondiep was. Toen meerdere soldaten bijna waren verdronken moest hij toch omdraaien en naar huis.
 
 Sterker nog, de Tamli koningen waren gierend en brullend zonder weerstand een ander deel van Schola ingelopen en hadden een paar steden veroverend.
 
@@ -13,7 +13,7 @@ _Iedereen zal je herinneren als een voorbeeld van hoe het niet moet._
 
 _De volgende keer loop je in onhandigheid zelf tegen een speer van de tegenstander._
 
-Asherro kwam zijn paleis niet meer uit. Marili was juist altijd weg.
+Ashorra kwam zijn paleis niet meer uit. Marili was juist altijd weg.
 
 Ze bezocht zijn onderdanen, maakte rondjes door de stad, sprak met iedereen en vroeg wat ze nodig hadden. Ze drukte elk dier op het hart dat de koning te druk of ziek was om zelf te komen. Hij hoorde zijn soldaten praten over dat ze eigenlijk stiekem al een koningin hadden, en nog wel eentje "van de vijand".
 
@@ -25,7 +25,7 @@ Ook al waren zijn oorlogsplannen nogal hetzelfde: val de Tamli aan, blijf aanval
 
 Dat was hun fout geweest, ja. Denken dat één flinke klap in het gezicht van een Tamli koning ineens zou betekenen dat ze zich overgeven. Denken dat één of twee overwinningen genoeg waren om zijn lust naar wraak te vervullen.
 
-"We winnen langzaam grond in alle drie de gebieden," zei Ardex. Hij leek permanent uitgeput door het voortslepende Eerste Conflict. "We verliezen veel soldaten, Asherro."
+"We winnen langzaam grond in alle drie de gebieden," zei Ardex. Hij leek permanent uitgeput door het voortslepende Eerste Conflict. "We verliezen veel soldaten, Ashorra."
 
 "Ze moeten niet zo zeuren!" Hij verschoof een paar houten pionnen over de kaart. Elke pion stond voor tienduizenden soldaten; Ardex haalde er vier weg uit een gebied waar ze het gevecht hadden verloren. "Die paar stervelingen? Ze sterven voor een goede zaak. Ik weet zeker dat de Tamli er nog meer verliezen."
 
@@ -41,7 +41,7 @@ _De Tamli zijn duivels. Drijf ze weg, koste wat kost._
 
 Ardex gromde. "Hebben die stemmen in je hoofd dat gezegd?"
 
-"Misschien." Asherro zette nog wat pionnen in op het gebied van Beeris, de beste vechter. "Ik had gehoopt dat, als ik de geesten buitensloot, ik ook niet meer hun eindeloze stemmen hoefde te horen."
+"Misschien." Ashorra zette nog wat pionnen in op het gebied van Beeris, de beste vechter. "Ik had gehoopt dat, als ik de geesten buitensloot, ik ook niet meer hun eindeloze stemmen hoefde te horen."
 
 "Nee," zei Ardex streng, alsof hij een eigen kind toesprak. "Dat zijn niet de stemmen van andermans Dood. Die stemmen zijn van _jouw_ Dood."
 
@@ -51,7 +51,7 @@ Waarom zou ... maar ... zijn dood was in alles het tegenovergestelde van hem ...
 
 "Goede truc, Ardex. Werkt niet op mij. Bovendien kan ik echt niet ineens compleet omdraaien en stoppen met al mijn missies---dát zou pas zwakte en onzekerheid uitstralen. Een koning mag dat nooit doen. Geen enkele koning in de hele geschiedenis heeft het gedaan."
 
-"De geschiedenis van koningen is nog behoorlijk jong," zei Ardex. Hij liep rond de kaart en haalde nog meer pionnen weg. Ja, Asherro's idee van die nieuwe wet om meer soldaten te krijgen was écht nodig. Desnoods accepteerden ze meisjes en kinderen ook.
+"De geschiedenis van koningen is nog behoorlijk jong," zei Ardex. Hij liep rond de kaart en haalde nog meer pionnen weg. Ja, Ashorra's idee van die nieuwe wet om meer soldaten te krijgen was écht nodig. Desnoods accepteerden ze meisjes en kinderen ook.
 
 "Hier op Somnia leeft iedereen erg lang," zei de sabeltandtijger. "Mijn zusje Bella, godin van de Wijsheid, beweert dat het niet hoort. Dat olifanten maar een schamele 70 jaar horen te worden, geen 700. Jullie denken dat dit goed is; ik weet dat het niet zo is."
 

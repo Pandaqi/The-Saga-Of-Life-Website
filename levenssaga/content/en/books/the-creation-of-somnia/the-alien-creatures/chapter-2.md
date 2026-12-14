@@ -3,7 +3,7 @@ title: "The Space Ghosts"
 weight: 2
 ---
 
-When evening finally fell, Casjara already had ten soldiers for her army. At first there were twelve, until some mysteriously vanished. And that was apparently the limit in the eyes of the others.
+After the first murders in the colony, Casjara wasted no time. When evening fell, she already had ten soldiers for her army. At first there were twelve, until some mysteriously vanished. And that was apparently the limit in the eyes of the others.
 
 The colony was summoned around the landing spot of the rocket. That spot always grew into the central square of every colony, because a gigantic spaceship was easily visible from everywhere.
 

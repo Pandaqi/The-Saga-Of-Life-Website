@@ -3,7 +3,7 @@ title: "De wapens van Kran"
 weight: 4
 ---
 
-De opening in de toren bleek juist een uitgang. Prins rook meteen die nare geur van gas en verbranding die door de buizen trok. Hij wilde eruit, wilde frisse lucht, maar aan de andere kant van de muur was het net zo erg.
+De opening waar ze in waren gedoken, bleek een uitgang van de lanceringstoren. Prins rook meteen die nare geur van gas en verbranding die door de buizen trok. Hij wilde eruit, wilde frisse lucht, maar aan de andere kant van de muur was het net zo erg.
 
 Pinpin maakte de beslissing voor hem. Hij gleed uit en schoof op zijn buik door de ronde buizen, waarbij hij Pika meenam. Akoa zag dit als moment voor een dutje en Prins gebruikte haar rug als zijn eigen voertuig.
 

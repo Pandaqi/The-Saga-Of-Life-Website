@@ -2,7 +2,7 @@
 title: No Space
 weight: 7
 ---
-What had Ardex ever done to that Hespryhound? He thought it a hundred times, but found no answer. Had Hanah purposely turned the beast against him? No, she wouldn't do that. But he also didn't understand her secrecy and why she didn't already help them all back to the Heavenly Palace.
+What had Ardex ever done to Feria's Hespryhound? He thought it a hundred times, but found no answer. Had Hanah purposely turned the beast against him? No, she wouldn't do that. But he also didn't understand her secrecy and why she didn't already help them all back to the Heavenly Palace.
 
 He crested the next hill, sped up by firemagic. The Hespryhound didn't seem to care. When Feria made him, born out of magic and love, it was a cute puppy that wanted to hug all day. It was also her first resistance against Father, as he had expressly forbidden it. He kept saying _Zyme_: gods should not, just for fun, create life on their own. They had to help where needed and let nature be.
 

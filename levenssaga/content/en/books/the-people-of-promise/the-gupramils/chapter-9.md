@@ -2,7 +2,7 @@
 title: Ashorra the Only
 weight: 9
 ---
-Ashorra stormed his own battle field. He knew where they were, he knew what they were doing, because he had given the orders. So many soldiers. So many ghosts. So much blood. So many voices.
+Marili was gone, and Ashorra was certain the Tamli had taken her. He had marched his army into Candya's territory to get her back. Now he stormed his own battle field. He knew where they were, he knew what they were doing, because he had given the orders. So many soldiers. So many ghosts. So much blood. So many voices.
 
 He closed his eyes, dizzy and unsure on his paws.
 
@@ -22,7 +22,7 @@ He dashed at the danger. His double sword, sharp on both sides, twisted round an
 
 It motivated his own army. They yelled equally loudly and leapt at the enemy. They made progress---progress! Piece by piece, Candya's territory was taken and conquered.
 
-The Tamli king himself had to retreat. In the distance, behind a safe shield wall, he held an alarmed discussion with Are and Beeris.
+The Tamli king himself had to retreat. In the distance, behind a safe shield wall, he held an alarmed discussion with Areha and Beeris.
 
 "I am here!"
 

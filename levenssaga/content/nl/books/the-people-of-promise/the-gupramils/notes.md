@@ -34,7 +34,7 @@ Daarbuiten heb ik natuurlijk veel dingen veranderd of erbij verzonnen, om het ve
 
 De drie Tamli koningen natuurlijk. Neushoorns die zwemmen in goudstukken, handelaars, hoeven niet meer grond, maar willen wel hun eigen volk verdedigen. Hebben een rare magische bescherming waardoor ze nooit worden overwonnen.
 
-* **Are** (Neushoorn): ietwat kinderachtig en speels, maar kan het nog onderbouwen met gezond verstand en vaardigheid (vooral qua vechten) waar nodig.
+* **Areha** (Neushoorn): ietwat kinderachtig en speels, maar kan het nog onderbouwen met gezond verstand en vaardigheid (vooral qua vechten) waar nodig.
 * **Beeris** (Neushoorn): oudste, slimste, meest serieuze, neemt de leiding wanneer dat nodig is. Grootste leger, meest diplomatisch en daadkrachtig.
 * **Candya** (Neushoorn): erg kinderachtig, neemt niks serieus, de jongste.
 

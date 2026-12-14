@@ -3,6 +3,8 @@ title: "Allemaal afgewezen"
 weight: 4
 ---
 
+Eeris zei dat ze wist waar de tweeling was, maar Pevy vertrouwde haar niet.
+
 "Nou wordt het helemaal mooi! Heb je ook nog onze tweeling ontvoerd?"
 
 Pevy stormde terug.

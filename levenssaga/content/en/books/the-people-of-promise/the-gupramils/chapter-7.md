@@ -2,7 +2,7 @@
 title: Closed Ghosts
 weight: 7
 ---
-His subjects laughed at Asherro for a while. Lost in thought about Marili, he'd forgotten to take their wooden bridges with them. His entire army started at a wide river for a day without any way to cross it.
+The new king's subjects laughed at Ashorra for a while. Lost in thought about Marili, he had forgotten to take their wooden bridges with them. His entire army stood at a wide river for a day without any way to cross it.
 
 At first he pretended this was all part of the plan, and claimed the river was shallow. Once multiple soldiers nearly drowned, he had to turn around and go home.
 
@@ -10,7 +10,7 @@ Even worse, the Tamli kings had entered another part of Schola at the same time.
 
 _You're a failure. All will remember you as an example of how NOT to do it. Next time you'll stupidly walk right into an enemy spear by accident._
 
-Asherro stopped leaving the palace. Marili was always gone.
+Ashorra stopped leaving the palace. Marili was always gone.
 
 She visited his subjects, went on tours through the city, spoke with everyone and asked what they needed. She told everyone the king was too busy or too sick to come himself. 
 
@@ -24,7 +24,7 @@ Even so, his war tactics were repetitive: attack the Tamli, keep attacking, show
 
 Yes, yes, that had been grandfather's mistake. Thinking that _one_ big attack would suddenly mean the Tamli surrendered. Thinking one or two victories would be enough to still the desire for revenge.
 
-"We're slowly gaining ground in all three territories," Ardex said. He seemed permanently exhausted by the never-ending First Conflict. "We're losing soldiers, Asherro. A lot of them."
+"We're slowly gaining ground in all three territories," Ardex said. He seemed permanently exhausted by the never-ending First Conflict. "We're losing soldiers, Ashorra. A lot of them."
 
 "They should stop whining!" He moved a few wooden pawns over the map. Each pawn stood for ten thousand soldiers; Ardex took four pawns away from an area where they lost a battle. "A few deaths? They died for the right cause. I am sure the Tamli are losing _more_."
 
@@ -38,7 +38,7 @@ _Be the first to attack, otherwise you're dead already. The Tamli are devils. Co
 
 Ardex roared. "Did the voices in your head tell you that?"
 
-"Maybe." Asherro pushed a few more pawns into Beeris' territory, their strongest fighter and luckiest being so far. "Shutting out the ghosts was supposed to shut out the endless voices. But it didn't work."
+"Maybe." Ashorra pushed a few more pawns into Beeris' territory, their strongest fighter and luckiest being so far. "Shutting out the ghosts was supposed to shut out the endless voices. But it didn't work."
 
 "Of course not," Ardex spoke sternly, as if berating his own child. "Those aren't the voices of the Deaths of others. That voice is _your_ Death!"
 
@@ -48,7 +48,7 @@ Why would ... but ... his Death was his opposite in all ways ... so the voices w
 
 "Nice trick, Ardex. Won't work on me. Even if I was the fool you take me for, I can't just drop all the missions and completely change my views---_that_ shows weakness and uncertainty like nothing else. A king should never do that. No king in history has ever done it."
 
-"The history of kings is quite young," Ardex said. He walked around the map and took away even more pawns. Yes, Asherro's idea for the new law requiring all boys to become soldiers was really needed. He might even consider accepting girls and children.
+"The history of kings is quite young," Ardex said. He walked around the map and took away even more pawns. Yes, Ashorra's idea for the new law requiring all boys to become soldiers was really needed. He might even consider accepting girls and children.
 
 "Here on Somnia, everyone has a long lifespan," the saber-toothed tiger said. "My sister Bella, Goddess of Wisdom, claims this is not natural. Elephants should only live for a paltry 70 years, not 700. You think this longer life is good; I know it's not."
 

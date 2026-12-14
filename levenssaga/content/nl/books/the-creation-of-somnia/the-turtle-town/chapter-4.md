@@ -3,7 +3,7 @@ title: "De verbroken belofte"
 weight: 4
 ---
 
-Slupper schudde zijn hoofd. Hij wilde het blaadje verscheuren en weggooien. Toch hield hij hem stevig vast. "Nee joh. Dit bericht is weer een trucje om een afspraakje met mij te krijgen."
+Slupper schudde zijn hoofd. Het blaadje met Viviennes waarschuwing lag in zijn vin; hij wilde het verscheuren en weggooien. Toch hield hij het stevig vast. "Nee joh. Dit bericht is weer een trucje om een afspraakje met mij te krijgen."
 
 "Het wordt nooit wat tussen jou en een hyperactieve vis. Ze deed _alsof_ ze je leuk vond ofzo om deze informatie aan ons te geven. Jij leeft duizend jaar, zij is over twee jaar dood."
 

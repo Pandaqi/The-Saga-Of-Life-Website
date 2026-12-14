@@ -2,7 +2,7 @@
 title: Who Isn't Strong
 weight: 8
 ---
-Step one, no two, one and a half, zero, next step, flee, can't take a step anymore---Magim had lost the ability to think. Higgis hung above him, opening his jaws, showing the weird triangular teeth that should have been Magim's first clue long ago. When he still couldn't imagine that an animal would eat another animal.
+Step one, no two, one and a half, zero, next step, flee, can't take a step anymore---Magim had lost the ability to think. Higgis, his only friend, hung above him, opening his jaws, showing the weird triangular teeth that should have been Magim's first clue long ago. When he still couldn't imagine that an animal would eat another animal.
 
 Now he could imagine.
 

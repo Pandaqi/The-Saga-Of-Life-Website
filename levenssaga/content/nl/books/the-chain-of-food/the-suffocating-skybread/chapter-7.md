@@ -3,7 +3,7 @@ title: "De explosie"
 weight: 7
 ---
 
-Zijn lichaam stond in brand. Op alle plekken waar het gas Pin had aangeraakt, deed zijn huid pijn, pijn, pijn, alleen maar pijn. Zijn ogen voelden droog en alsof ze nooit meer open gingen. Zelfs zijn longen leken in brand te staan en maakten elke ademhaling zwaar. Hij hoorde stemmen, maar ze kwamen niet over het gepiep heen.
+Pin lag op de grond, zijn lichaam stond in brand. Op alle plekken waar het gas hem had aangeraakt, deed zijn huid pijn, pijn, pijn, alleen maar pijn. Zijn ogen voelden droog en alsof ze nooit meer open gingen. Zelfs zijn longen leken in brand te staan en maakten elke ademhaling zwaar. Hij hoorde stemmen, maar ze kwamen niet over het gepiep heen.
 
 Daardoor had hij pas laat door dat de echte wereld om hem heen óók in brand stond.
 

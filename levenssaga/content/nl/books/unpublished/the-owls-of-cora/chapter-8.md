@@ -3,7 +3,7 @@ title: "Te lezen of niet te lezen"
 weight: 8
 ---
 
-De eekhoorns waren klaar met hun reddingsmissie. Alle kuikens waren gezond en wel terug in de vleugels van hun ouders, hoewel Urbano niet wist of ze de komende maanden nog naar school durfden te gaan.
+De eekhoorns waren klaar met hun reddingsmissie. Alle kuikens uit de Drinkboom waren gezond en wel terug in de vleugels van hun ouders, hoewel Urbano niet wist of ze de komende maanden nog naar school durfden te gaan.
 
 Binnenin de Verzamelboom was het nog steeds een rotzooi van jewelste. Ze besloten maar van buitenaf de boom te beklimmen en de geheime vergaderkamer te betreden.
 

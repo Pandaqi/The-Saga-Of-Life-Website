@@ -3,7 +3,7 @@ title: "The Found City"
 weight: 3
 ---
 
-When Solomon looked at him like that, Slupper found him suspiciously similar to his teacher. But to _his_ tales, he did want to pay close attention. 
+Solomon looked at Slupper with the same piercing stare as his teacher. But to _his_ tales, he did want to pay close attention. 
 
 "Haven't you ever wondered how all the houses were built? How an underwater jungle can exist?"
 

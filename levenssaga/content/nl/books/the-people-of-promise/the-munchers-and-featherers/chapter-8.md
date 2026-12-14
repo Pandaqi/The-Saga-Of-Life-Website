@@ -3,7 +3,7 @@ title: "Jambirs Lot"
 weight: 8
 ---
 
-De onderhandeling was begonnen. Maar hoe meer Misha hoorde, hoe meer ze begreep dat de Jagu _alle_ macht hadden in deze onderhandeling. Ze wilde weg hier. Ze wilde Jambir zien, weten dat hij veilig was, en daarna die stomme Jagu de kop intrappen en hun hekken vernielen. Weg van deze nare plek. 
+De onderhandelingen tussen de Ashastam en koning Jagu waren begonnen. Maar hoe meer Misha hoorde, hoe meer ze begreep dat de Jagu _alle_ macht hadden in deze onderhandeling. Ze wilde weg hier. Ze wilde Jambir zien, weten dat hij veilig was, en daarna die stomme Jagu de kop intrappen en hun hekken vernielen. Weg van deze nare plek. 
 
 En haar _eigen stam_ was nu al vergeten wat Misha was overkomen? Ze hadden meteen moeten stoppen met eten toen Jagu zijn eisen stelde. Het was belachelijk---maar steeds meer stamleden leken te accepteren dat ze moesten gaan werken onder de koning.
 

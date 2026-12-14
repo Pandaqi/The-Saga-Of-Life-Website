@@ -2,7 +2,7 @@
 title: Food Vendetta
 weight: 9
 ---
-The spaceship accelerated as Arren ran back to his workroom. Most HERO spaceships fled. No---most had been _eaten_, the leftovers fled to the edge of the Giant System.
+The spaceship accelerated while Arren ran back to his workroom to switch AR-BOT on again. Most HERO spaceships fled. No---most had been _eaten_, the leftovers fled to the edge of the Giant System.
 
 Not because they expected the Planeats to stop following at that made-up boundary. Because there was no known human civilization on the other side. Humanity tried to expand step by step and Arren's spaceship was only the first to visit the Giant System. Behind it---as far as they knew---there was nothing.
 

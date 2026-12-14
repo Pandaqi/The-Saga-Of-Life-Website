@@ -3,7 +3,7 @@ title: "De onbekende hazelnoot"
 weight: 2
 ---
 
-Uit een tweede zijgang kwam een kleine eekhoorn lopen. Zijn buik was donkerbruin, in plaats van de normale witte kleur. In zijn linkerhand droeg hij een stok; zijn rechterhand droeg drie armbanden in verschillende kleuren.
+Uit een zijgang kwam een kleine eekhoorn lopen. Zijn buik was donkerbruin, in plaats van de normale witte kleur. In zijn linkerhand droeg hij een stok; zijn rechterhand droeg drie armbanden in verschillende kleuren.
 
 "Vergeef Emmett. Hij denkt dat hij net zo sterk en heldhaftig is als de apen, puur en alleen omdat hij er hetzelfde uitziet," fluisterde Urbano in Basio"s oor.
 

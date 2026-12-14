@@ -2,7 +2,7 @@
 title: The Tea Sea
 weight: 3
 ---
-Ajay and Jefizon sat behind the window again, looking at a Casbrita messenger that announced new idiotic laws on the town square. Behind them sat Wasserbox, who studied the military map. Fuja, the native he'd brought, walked around them and seemed ever present in the café.
+Ajay and Jefizon sat behind the window of their café, looking at a Casbrita messenger that announced new idiotic laws on the town square. Behind them sat Wasserbox, who studied the military map. Fuja, the native he'd brought, walked around them and seemed ever present in the café.
 
 The first new law made it illegal to found new cities outside of the colonies. The current colonies were just a tiny piece of Elwar; further from the coast, it was just empty hills and grass plains. Casbrita had stumbled into so much land they didn't know what to do with it.
 

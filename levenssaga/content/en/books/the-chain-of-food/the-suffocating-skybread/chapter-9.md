@@ -2,7 +2,7 @@
 title: Suffogen
 weight: 9
 ---
-Dannis, Pin and the parrot without name arrived too late. Along the way, they reunited with the five hundred soldiers that the Ape Lord had given them. Upon seeing the reinforcements, the Godesweets only felt _more_ eager to launch a surprise attack.
+The Godesweets had already walked into the trap. Dannis, Pin and the parrot without name arrived too late. Along the way, they reunited with the five hundred soldiers that the Ape Lord had given them. Upon seeing the reinforcements, the Godesweets only felt _more_ eager to launch a surprise attack.
 
 The mist that blew their way was explained as smoke from yesterday's explosion, or maybe innocent morning dew.
 

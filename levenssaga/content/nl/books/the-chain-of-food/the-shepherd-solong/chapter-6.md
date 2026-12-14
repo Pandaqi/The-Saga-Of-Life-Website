@@ -3,7 +3,7 @@ title: "Behdo's Beslissing"
 weight: 6
 ---
 
-Behdo's poten rilden bij elke stap in de besneeuwde bergen. Ze waren er bijna uit. Hij dacht in de verte al een hutje te zien met brandend vuur, en een groot bord met kleurrijke letters dat hij niet kon lezen. Maar Himnib bleef weer hangen. _Hoe sneller we uit Hima zijn,_ dacht Behdo, _hoe ba-beter_.
+Dagen eerder rilden Behdo's poten bij elke stap in de besneeuwde bergen. Ze waren er bijna uit. Hij dacht in de verte al een hutje te zien met brandend vuur, en een groot bord met kleurrijke letters dat hij niet kon lezen. Maar Himnib bleef weer hangen. _Hoe sneller we uit Hima zijn,_ dacht Behdo, _hoe ba-beter_.
 
 Himnib deed niet eens iets. Hij had zijn kudde losgelaten op een stuk plat steen waar paarse en gele bloemen groeiden en ... stond stil in het midden. Al urenlang. Dat deed hij heel vaak en Behdo werd er zenuwachtig van. 
 

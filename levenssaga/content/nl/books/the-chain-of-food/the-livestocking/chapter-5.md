@@ -3,7 +3,7 @@ title: "Boerderij Ontsnapping"
 weight: 5
 ---
 
-Kuku probeerde het ontsnappingsplan te tekenen. Het had dagenlang geduurd voordat ze deze oplossing bedacht, én Harry even uit de weg was, waardoor het morgen al vrijdag was. 
+Kuku probeerde haar ontsnappingsplan te tekenen. Het had dagenlang geduurd voordat ze deze oplossing bedacht, én Harry even uit de weg was, waardoor het morgen al vrijdag was. 
 
 Bij haar eerste poging maakte ze haar voorpoten vies en probeerde de slaapkamervloer te beschilderen. Dat werd een rotzooi. Eentje waarmee Elize ook niet bepaald blij was. 
 

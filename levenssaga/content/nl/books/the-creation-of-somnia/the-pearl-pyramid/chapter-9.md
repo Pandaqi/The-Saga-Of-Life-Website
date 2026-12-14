@@ -3,7 +3,7 @@ title: "Osiris en de Koning"
 weight: 9
 ---
 
-Jaco nam elke trede zeer voorzichtig, alsof hij nog steeds overal valstrikken zag. Hij stopte elke keer als geluid uit de kamer kwam. Telkens hield het lawaai enkele tellen later weer op en sloop hij verder.
+Jaco nam de laatste trap zeer voorzichtig, alsof hij nog steeds overal valstrikken zag. Hij stopte elke keer als geluid uit de kamer kwam. Telkens hield het lawaai enkele tellen later weer op en sloop hij verder.
 
 Een schelle klap. Drie scherven vielen door de opening op de onderste trede van de trap. Een vage ronde schaduw verscheen, maar bewoog niet.
 

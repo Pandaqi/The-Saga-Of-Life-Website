@@ -2,7 +2,7 @@
 title: Moonwhispers
 weight: 1
 ---
-They came in the night, more rapid and numerous than expected. Chonib felt it was only yesterday that someone named Otto slithered forward and was unsatisfied about his tiny territory. He turned out to be _very_ unsatisfied.
+Otto's army came in the night, more rapid and numerous than expected. Chonib felt it was only yesterday that someone named Otto slithered forward and was unsatisfied about his tiny territory. He turned out to be _very_ unsatisfied.
 
 She thought they had time. That many villages still separated them and the Empire of Otto, like a shield, but all those settlements had already been swallowed by the murderous snakes.
 

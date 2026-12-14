@@ -2,7 +2,7 @@
 title: The Explosion
 weight: 7
 ---
-His body was burning. Anywhere the gas had touched Pin, his skin hurt. Pain, pain, pain, endless pain. His eyes felt dry and would not open anymore. Even his longs were on fire and pretended to have forgotten how breathing worked. He heard voices, but they couldn't overrule the beeping in his ears.
+Pin lay on the ground, his body burning. Anywhere the gas had touched him, his skin hurt. Pain, pain, pain, endless pain. His eyes felt dry and would not open anymore. Even his longs were on fire and pretended to have forgotten how breathing worked. He heard voices, but they couldn't overrule the beeping in his ears.
 
 It delayed his realization that the real world around him was _also_ on fire.
 

@@ -3,7 +3,7 @@ title: "The Monster Test"
 weight: 3
 ---
 
-The beautiful cloudgardens and decorated rooms in Ardex' area quickly turned into beautiful volcanos and lava baths. With each flaming cough, Ardex gained more control. He could destroy things with increasing speed and precision.
+Ardex, the newborn god, could not stop his own fire. The beautiful cloudgardens and decorated rooms in his area quickly turned into beautiful volcanos and lava baths. With each flaming cough, Ardex gained more control. He could destroy things with increasing speed and precision.
 
 He was quite proud of it.
 

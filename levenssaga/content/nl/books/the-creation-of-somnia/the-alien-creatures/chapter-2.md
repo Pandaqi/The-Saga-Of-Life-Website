@@ -3,7 +3,7 @@ title: De ruimtegeesten
 weight: 2
 ---
 
-Toen de avond eindelijk viel, had Casjara al tien soldaten voor haar leger. Het waren er eerst twaalf. En dat was blijkbaar de limiet voor de rest. 
+Na de eerste moorden in de kolonie waste Casjara geen tijd. Toen de avond eindelijk viel, had ze al tien soldaten voor haar leger. Het waren er eerst twaalf. En dat was blijkbaar de limiet voor de rest. 
 
 De kolonie werd bijeengeroepen rond de landingsplek van de raket. Die plek groeide altijd tot het centrale plein van elke kolonie, want een gigantisch ruimteschip was goed te zien vanaf overal.
 

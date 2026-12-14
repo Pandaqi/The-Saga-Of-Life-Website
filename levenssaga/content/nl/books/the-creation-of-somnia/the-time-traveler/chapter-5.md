@@ -3,7 +3,7 @@ title: "De klok terugvinden"
 weight: 5
 ---
 
-Zeze, een wolvin met grijze haren en littekens overal, leidde zowel de wolven als de leeuwen. Ze duwden hun schilden in de grond om een hoge muur te maken. Vossen sprongen erbovenop en gromden richting de indringer die op hen afkwam. De apengeneraal hing ondersteboven uit zijn boom.
+Terug op de heide leidde Zeze, een wolvin met grijze haren en littekens overal, zowel de wolven als de leeuwen. Ze duwden hun schilden in de grond om een hoge muur te maken. Vossen sprongen erbovenop en gromden richting de indringer die op hen afkwam. De apengeneraal hing ondersteboven uit zijn boom.
 
 "Dat is geen vijand. Dat is een das! Wat doen die hier nou?" 
 

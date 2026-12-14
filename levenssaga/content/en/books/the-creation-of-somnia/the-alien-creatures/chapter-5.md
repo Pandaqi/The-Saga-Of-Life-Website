@@ -3,7 +3,7 @@ title: "The Theft"
 weight: 5
 ---
 
-Casjara had behaved herself exemplarily until evening fell. And she laughed when she noticed the captain fell for it.
+Casjara had behaved herself exemplarily since the standoff at the animal gate. She even laughed when she noticed the captain believed her act.
 
 Her arm hurt more any wound she had before. But she refused to wait any longer and had intentionally boxed with her sore arm for several hours."To keep it awake," she had said.
 

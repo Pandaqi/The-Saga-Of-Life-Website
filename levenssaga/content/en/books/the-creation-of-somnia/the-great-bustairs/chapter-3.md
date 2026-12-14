@@ -3,7 +3,7 @@ title: "The Guilty Shield"
 weight: 3
 ---
 
-When Eeris swung by this time, Dilova couldn't judge if it was good or bad news. It turned out to be no news at all. 
+When Eeris came to visit the staircase camp again, Dilova couldn't judge if it was good or bad news. It turned out to be no news at all. 
 
 She greeted everyone kindly. She didn't even look at the staircase and acted like it had always been there. She patiently listened to the complaints about the egg thief who was still active.
 

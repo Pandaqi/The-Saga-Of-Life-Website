@@ -3,7 +3,7 @@ title: "The Prison Cell"
 weight: 7
 ---
 
-When Cosmo spread his feathers and made haste, he couldn't be overtaken, not even by Leion. 
+The gods raced west, toward the Pricecats. When Cosmo spread his feathers and made haste, he couldn't be overtaken, not even by Leion. 
 
 Eeris shrieked as she tried to pull him from the sky. "Slow down!" 
 

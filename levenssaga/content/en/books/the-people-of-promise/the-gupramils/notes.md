@@ -33,6 +33,6 @@ Besides these truths I obviously invented and modified history to make the story
 
 And then we have our three Tamli kings, of course. Rhinos who swim in gold, true traders who don't desire more ground, but do want to protect their own folk. They seem to have a weird magical protection that always makes them _lucky_ and causes them to never be conquered.
 
-* **Are** (Rhino): somewhat childish and playful, but can still use common sense and (fighting) skill when needed.
+* **Areha** (Rhino): somewhat childish and playful, but can still use common sense and (fighting) skill when needed.
 * **Beeris** (Rhino): eldest, smartest, most serious, takes charge when needed. Has the largest army, but is also most diplomatic.
 * **Candya** (Rhino): youngest, very childish, does not take anything seriously.

@@ -3,7 +3,7 @@ title: De omgekeerde wereld
 weight: 4
 ---
 
-Na het vinden van één boom, was Simmo aandachtig op zoek naar meer. Toch stond hij versteld toen zijn groep iets tegenkwam dat leek op een bos. Want buiten het feit dat er veel planten op één plek stonden, leek de natuur op deze planeet totaal niet op die van zijn thuisplaneet.
+Simmo's groep had precies één boom gevonden op deze kale planeet. Nu was hij aandachtig op zoek naar meer. Toch stond hij versteld toen zijn groep iets tegenkwam dat leek op een bos. Want buiten het feit dat er veel planten op één plek stonden, leek de natuur op deze planeet totaal niet op die van zijn thuisplaneet.
 
 Alle planten hadden andere kleuren. Madeliefjes hadden roze bladeren en een rode knop. Paardenbloemen waren bijna zwart en bovendien zo groot dat je hun pluizige bollen met twee handen moest pakken. Planten groeiden veel schever en kruisten elkaar, alsof ze een muur wilden vormen rondom dit ene bos op een verder kale planeet.
 

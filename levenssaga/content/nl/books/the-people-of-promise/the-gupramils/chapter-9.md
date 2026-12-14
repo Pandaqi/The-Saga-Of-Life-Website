@@ -3,7 +3,7 @@ title: "Ashorra de Enige"
 weight: 9
 ---
 
-Ashorra denderde zijn eigen slagveld op. Hij wist waar ze waren, hij wist wat ze zouden doen, want hij had de bevelen gegeven. Zoveel soldaten. Zoveel geesten. Zoveel bloed. Zoveel stemmen.
+Marili was weg, en Ashorra wist zeker dat de Tamli haar hadden meegenomen. Hij was met zijn leger Candya's gebied binnengevallen om haar terug te halen. Nu denderde hij zijn eigen slagveld op. Hij wist waar ze waren, hij wist wat ze zouden doen, want hij had de bevelen gegeven. Zoveel soldaten. Zoveel geesten. Zoveel bloed. Zoveel stemmen.
 
 Hij sloot zijn ogen, duizelig en wiebelend op zijn poten.
 
@@ -25,7 +25,7 @@ Hij stormde recht op het gevaar af. Zijn dubbelzwaard, scherp aan twee kanten, d
 
 Het gaf zijn eigen leger moed. Ze brulden net zo hard als hij en doken op de tegenstander. Ze maakten vooruitgang---vooruitgang! Stuk voor stuk werd het gebied van Candya teruggewonnen.
 
-De Tamli koning zelf moest terugtrekken. In de verte, achter een veilige muur van schilden, overlegde hij paniekerig met de Are en Beeris.
+De Tamli koning zelf moest terugtrekken. In de verte, achter een veilige muur van schilden, overlegde hij paniekerig met Areha en Beeris.
 
 "Hier ben ik!"
 

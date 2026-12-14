@@ -2,7 +2,7 @@
 title: The Twin Quitters
 weight: 8
 ---
-They organized a feast. The wolf preferred to remain in the shadows, far away from those _filthy humans_, but at least they knew where to find him and how to talk to him. They received permission to hang a few lightbulbs in their cave, to set a nice mood. He delivered his part of the deal---enough food for the coming weeks---and everyone was happy.
+The Dwellers organized a feast. The wolf preferred to remain in the shadows, far away from those _filthy humans_, but at least they knew where to find him and how to talk to him. They received permission to hang a few lightbulbs in their cave, to set a nice mood. He delivered his part of the deal---enough food for the coming weeks---and everyone was happy.
 
 Everyone except Tibre. Jassia and her husband also hadn't been seen yet.
 

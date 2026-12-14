@@ -2,7 +2,7 @@
 title: Back To Shadows
 weight: 8
 ---
-Fonza had indeed awoken the entire neighborhood. Everyone would love to catch some witches and be rewarded for it. Aria considered taking the two cats into the skies, but that territory was ruled by the Crows. And so they ran through dark alles and unpredictable pathways through the River District.
+Fonza's screaming had awoken the entire neighborhood. Everyone would love to catch some witches and be rewarded for it. Aria considered taking the two cats into the skies, but that territory was ruled by the Crows. And so they ran through dark alles and unpredictable pathways through the River District.
 
 The beating drum of their pursuer's steps was never far away. Torches were lit up and distributed. The Crows had a hard time flying through the narrow alleys for an attack, but they could easily _follow_ where the trio went.
 

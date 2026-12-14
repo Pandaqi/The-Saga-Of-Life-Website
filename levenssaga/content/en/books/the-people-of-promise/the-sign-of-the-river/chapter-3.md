@@ -2,7 +2,7 @@
 title: Interrogation
 weight: 3
 ---
-Prebuha trudged through the perfectly straight shopping lanes on her way to her first suspect. She wanted to run, for a change, but couldn't due to the large crowds.
+Prebuha trudged through the perfectly straight shopping lanes on her way to question her first suspect about the death of Larsh' father. She wanted to run, for a change, but couldn't due to the large crowds.
 
 A new procession of migrants entered the city. They were led to an empty Region. The walls surrounding it all showed the same unique symbol. As soon as they lived there, they'd all receive a Bulla with the same symbol, to prove their identity. Then they were free to choose their own leader or run their Region however they wanted.
 

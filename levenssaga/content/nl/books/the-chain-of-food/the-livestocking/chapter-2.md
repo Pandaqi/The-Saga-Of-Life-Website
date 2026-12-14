@@ -3,7 +3,7 @@ title: "Boerderij Nachtkaars"
 weight: 2
 ---
 
-Elize klemde haarzelf vast aan Beatrix' rok en hing eraan met haar volle gewicht. "Niet sluiten! Niet sluiten! Alsjeblieft?"
+De inspectie was voorbij, en de boerderij was afgekeurd. Elize klemde zich vast aan Beatrix' rok en hing eraan met haar volle gewicht. "Niet sluiten! Niet sluiten! Alsjeblieft?"
 
 Haar mond werd een streep, terwijl haar lange rode nagels tegen het klembord tikten. "U heeft tegen mij gelogen. U bent getoetst op twintig punten en voldoet aan geen enkele! Ik heb geen keus."
 

@@ -3,7 +3,7 @@ title: "Tweelingsrivieren"
 weight: 4
 ---
 
-Toen de twee Gostihandelaars terugkwamen in Sumiser, met lege handen, was er geen hartslag twijfel. Iedereen zocht zijn familie, verzamelde alle belangrijke spullen, en zette het op een rennen.
+De twee Gostihandelaars kwamen met lege handen terug in Sumiser. De Indus hadden geweigerd te handelen en hen gewaarschuwd te vluchten. Er was geen hartslag twijfel. Iedereen zocht zijn familie, verzamelde alle belangrijke spullen, en zette het op een rennen.
 
 Gelukkig stonden ze er al klaar voor, want hun eigen rivier---de Tigres---was weer onverwacht overstroomd. De meeste bezittingen waren al weggespoeld. De golven hadden ook de dode, droge gewassen van daarvoor meegenomen.
 

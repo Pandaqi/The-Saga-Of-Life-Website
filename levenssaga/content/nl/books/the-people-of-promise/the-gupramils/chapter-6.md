@@ -19,7 +19,7 @@ Snel koningin? Ashorra was gezond en pas net volwassen. Het zou nog eeuwen duren
 
 Ze kneep haar ogen samen en fluisterde: "Wat ... suggereren jullie daarmee?"
 
-Are opende zijn geldzak om te onthullen dat er helemaal geen geld in zat. Hij overhandigde haar een glas met een stinkende vloeistof. "Poeh, gif zoals dit kan snel een einde maken aan een leven. Het komt rechtstreeks van de Gifgordel. Laten we hopen dat het niet zomaar in iemands avondeten terechtkomt."
+Areha opende zijn geldzak om te onthullen dat er helemaal geen geld in zat. Hij overhandigde haar een glas met een stinkende vloeistof. "Poeh, gif zoals dit kan snel een einde maken aan een leven. Het komt rechtstreeks van de Gifgordel. Laten we hopen dat het niet zomaar in iemands avondeten terechtkomt."
 
 Marili nam het goedje aan met een trillende slurf. Wilde ze dit echt? Het zou zoveel oplossen. Maar---
 
@@ -27,7 +27,7 @@ De koningen keken haar verbaasd aan.
 
 "Dit is toch wat je wilde? Je berichten aan ons vertelden dat Ashorra helemaal gek was geworden. Dat je wanhoop nabij was." Beeris duwde zijn kop tegen de hare. "Ga me nu niet vertellen dat het overdreven geratel was van een meisje met liefdesverdriet."
 
-Are duwde het gif steviger in Marili's greep. "We hadden een stemming, Marili. Gupra's actie had indruk gemaakt op heel Tamli. Een leider bereid om niet te eten totdat zijn onderdanen eten? We waren het erover eens dat we misschien toch samenwerking met de Gupramils moesten zoeken."
+Areha duwde het gif steviger in Marili's greep. "We hadden een stemming, Marili. Gupra's actie had indruk gemaakt op heel Tamli. Een leider bereid om niet te eten totdat zijn onderdanen eten? We waren het erover eens dat we misschien toch samenwerking met de Gupramils moesten zoeken."
 
 "Tot jouw bericht kwam," zei Beeris. "Met Gupra hadden we samen kunnen werken. Ashorra de Gekke moet zo snel mogelijk verwijderd."
 
@@ -43,7 +43,7 @@ Marili bestudeerde de geldzakken. Zoveel geld had ze in al die jaren niet eens g
 
 Candya schuddebuikte van het lachen. "Gekke Marili. _Geen rijkdom zonder armoede!_"
 
-Are viel hem bij, tikkend op zijn geldzak. "Wil je deze hebben? Je mag hem hebben hoor. Maar niet meer, want dan denk ik dat Candya meer goudstukken heeft dan ik, en dat zou ik niet---"
+Areha viel hem bij, tikkend op zijn geldzak. "Wil je deze hebben? Je mag hem hebben hoor. Maar niet meer, want dan denk ik dat Candya meer goudstukken heeft dan ik, en dat zou ik niet---"
 
 "Stelletje prutskoningen!" schreeuwde Marili. Ze gooide de fles met gif terug. Beeris ving hem gevaarlijk op in zijn bek.
 

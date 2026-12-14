@@ -3,7 +3,7 @@ title: "Jambir's Fate"
 weight: 8
 ---
 
-The negotiations had begun. The more Misha listened, the more she realized Jagu had _all_ the power here. She wanted to _go away_. Flee. Stop it. Kill them all. She wanted to see Jambir and know he was safe, then kick the king and tear down the fences.
+The negotiations between the Asha Tribe and King Jagu had begun. The more Misha listened, the more she realized Jagu had _all_ the power here. She wanted to _go away_. Flee. Stop it. Kill them all. She wanted to see Jambir and know he was safe, then kick the king and tear down the fences.
 
 And her _own tribe_ had already seemingly forgotten what had happened to her? They should've immediately stopped eating and left when Jagu told them his desires. It was absurd---most tribe members slowly accepted they had to go and work for the king.
 

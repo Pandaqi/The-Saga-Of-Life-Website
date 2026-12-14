@@ -3,7 +3,7 @@ title: De wijsbeer
 weight: 2
 ---
 
-Een wasbeer, groter dan hij, stond op haar achterpoten en stak haar vlakke hand vooruit. Ze zag er prachtig uit: haar zwart-witte vacht straalde in de avondzon en haar grote kraalachtige ogen glommen.
+De bolling bleek een wasbeer. Ze was groter dan hij, stond op haar achterpoten en stak haar vlakke hand vooruit. Ze zag er prachtig uit: haar zwart-witte vacht straalde in de avondzon en haar grote kraalachtige ogen glommen.
 
 "*Bella*?" Ardex' hijgen maakte hem onverstaanbaar.
 

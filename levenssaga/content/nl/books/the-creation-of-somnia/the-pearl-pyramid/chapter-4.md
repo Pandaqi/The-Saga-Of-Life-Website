@@ -3,7 +3,7 @@ title: "De hal van de waarheid"
 weight: 4
 ---
 
-Hij greep haar achterpoten vast, liet de fakkel vallen, en dook plat op de grond. Ze volgde onvrijwillig. "De Florische gelovigen vonden het leuk om onzichtbare draadjes te spannen op ooghoogte. Als je ertegenaan loopt raak je blind---of, nog erger, je verliest je neus."
+Jaco greep Gidi's achterpoten vast, liet de fakkel vallen, en dook plat op de grond. Ze volgde onvrijwillig. "De Florische gelovigen vonden het leuk om onzichtbare draadjes te spannen op ooghoogte. Als je ertegenaan loopt raak je blind---of, nog erger, je verliest je neus."
 
 "Hoe is niet kunnen ruiken erger dan niet kunnen zien?"
 

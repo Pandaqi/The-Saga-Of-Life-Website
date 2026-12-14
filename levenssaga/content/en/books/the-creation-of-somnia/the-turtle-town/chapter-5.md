@@ -3,7 +3,7 @@ title: "Years of Wisdom"
 weight: 5
 ---
 
-Slupper sat on a Pillar of Gibra, half out of the water, watching Solomon swim back from land. He had seen it for years; he still wasn't allowed to come along. 
+Years had passed. Slupper sat on a Pillar of Gibra, half out of the water, watching Solomon swim back from land. He had seen it for years; he still wasn't allowed to come along. 
 
 And so he waited on the Pillar, alone and undisturbed. _If only Socipi were here,_ he thought. _We'd climb to the top of this Gibra palace together._
 

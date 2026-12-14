@@ -2,7 +2,7 @@
 title: The Living Torches
 weight: 9
 ---
-Accounts about this dreadful period vary. Tresmo didn't experience most of it. 
+Accounts about the massacre of the Krystians vary. Tresmo didn't experience most of it. 
 
 Some historians, like Sinnika, write that Empero went on a mad spree. Whenever asked about anything, he now decided to blame the Krystians. This new religion had never been particularly liked, but actively murdering innocents because of their belief was unheard of for the Amor empire. It was a disgrace. It was terror.
 

@@ -3,7 +3,7 @@ title: "The Expelled River"
 weight: 6
 ---
 
-Simmo and his group ripped the tree apart to reveal the rocket underneath---until they heard footsteps. Not human feet, but a collection of animal paws. _Here we go again. There's nothing here to hide behind,_ he thought.
+The tree was not a tree at all, but a crashed rocket. Simmo and his group tore it apart to reach the fuel inside---until they heard footsteps. Not human feet, but a collection of animal paws. _Here we go again. There's nothing here to hide behind,_ he thought.
 
 So he pulled himself up on a branch. Vaia did the same on a lower branch, so her daughter could come along. With bulging muscles and gritted teeth, they hoisted up their companions into the sparse, leafless tree. 
 

@@ -3,7 +3,7 @@ title: "Een veilige haven"
 weight: 9
 ---
 
-Brilmuis keek langs Urbano, die nog steeds in dezelfde strakke houding stond. Emilia lag, zoals altijd, bovenop iemand anders, maar die leek er geen problemen mee te hebben. Ze had haar strikje afgedaan en zong zacht de melodie. Het waren niet de hazel-noten. Het waren vier nieuwe noten. Ze liepen omhoog, en dan weer omlaag. Op en neer, als een golvende rivier, of een schommelstoel in de zomerzon. Emilia"s buik bewoog langzaam op en neer, en haar ogen waren gesloten. Op het ritme van de melodie blies ze Tracie"s haren heen en weer, als veertjes in de wind.
+In de scheve piano keek Brilmuis langs Urbano, die nog steeds stram in de houding stond. Emilia lag, zoals altijd, bovenop iemand anders, maar die leek er geen problemen mee te hebben. Ze had haar strikje afgedaan en zong zacht de melodie. Het waren niet de hazel-noten. Het waren vier nieuwe noten. Ze liepen omhoog, en dan weer omlaag. Op en neer, als een golvende rivier, of een schommelstoel in de zomerzon. Emilia"s buik bewoog langzaam op en neer, en haar ogen waren gesloten. Op het ritme van de melodie blies ze Tracie"s haren heen en weer, als veertjes in de wind.
 
 Pas toen Urbano zijn houding niet meer vol kon houden liet hij los. Hij zakte als een zoutzak in elkaar.
 

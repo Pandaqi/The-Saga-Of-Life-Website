@@ -3,7 +3,7 @@ title: "Een valse herinnering"
 weight: 6
 ---
 
-Zijn ogen moesten wennen aan het duister, nog meer dan zijn oren aan de stilte. Het gebrek aan lichtgevend koraal en felgekleurde vissen gaf het ravijn een doods uiterlijk. De doorgang vernauwde, totdat het een tunnel werd.
+Slupper moest met zijn ogen wennen aan het duister, nog meer dan zijn oren aan de stilte. Het gebrek aan lichtgevend koraal en felgekleurde vissen gaf het ravijn een doods uiterlijk. De doorgang vernauwde, totdat het een tunnel werd.
 
 Solomon leek de plek te kennen en zwom meteen erin. De tunnel was gigantisch, veel breder dan de straten van de stad. Links en rechts lagen oude wrakstukken. Schepen waren platgestampt, zwaarden en speren bruut verbogen. 
 

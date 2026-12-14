@@ -9,9 +9,9 @@ De drie Tamli koningen haatten elkaar vanuit het diepst van hun hart. De Guprami
 
 Hij gromde en gooide bijna al zijn spullen, inclusief harnas, op een hoop. Daarna duwde Candya de tentflap opzij en stapte bijna in het kampvuur dat binnenin gaande was.
 
-"Ja, zit je lekker, Are? Op je gestolen rijkdommen?"
+"Ja, zit je lekker, Areha? Op je gestolen rijkdommen?"
 
-"Ik weet niet waar je het over hebt," zei Are. Hij grijnsde. "Oh, maar, ik zou je wel aanraden om dat pakhuis aan je grens beter te bewaken." 
+"Ik weet niet waar je het over hebt," zei Areha. Hij grijnsde. "Oh, maar, ik zou je wel aanraden om dat pakhuis aan je grens beter te bewaken." 
 
 "Ugh. Zolang je die sneeuwstormen maar bij je houdt."
 
@@ -27,11 +27,11 @@ Hij liep een rondje om de andere Tamli koningen. Stapels goudstukken waren met w
 
 "Onze spion onder de Gupramils is teruggekomen met moeilijke informatie."
 
-"_Moeilijke_ informatie? Wat moet dat betekenen?" Are probeerde een goudstuk te balanceren op de punt van zijn hoorn. Candya probeerde hetzelfde, maar dan met een _groter_ goudstuk.
+"_Moeilijke_ informatie? Wat moet dat betekenen?" Areha probeerde een goudstuk te balanceren op de punt van zijn hoorn. Candya probeerde hetzelfde, maar dan met een _groter_ goudstuk.
 
 Beeris sloeg ze allebei weg. "De Gupramils leiden een voortvarend koninkrijk. De dieren zijn tevreden en hebben vrijheid. De goden staan achter hen. Ardex is zelfs zo onder de indruk dat hij Alixader de Reus heeft getemd en verboden om zomaar door Schola te lopen met zijn leger."
 
-"Ardex? Die een gevecht _tegenhoudt_?" zei Are. "Weten we zeker dat het geen pop is die Ardex speelt? De vorige paar keer dat hij in mijn terrein kwam zijn hele huizen in rook opgegaan!"
+"Ardex? Die een gevecht _tegenhoudt_?" zei Areha. "Weten we zeker dat het geen pop is die Ardex speelt? De vorige paar keer dat hij in mijn terrein kwam zijn hele huizen in rook opgegaan!"
 
 Candya gooide munten in het vuur om te kijken welke het snelste smolt. "En wat dan nog?"
 
@@ -39,15 +39,15 @@ Candya gooide munten in het vuur om te kijken welke het snelste smolt. "En wat d
 
 De andere twee koningen fronsten en gluurden door de tentflap.
 
-"Nou, ja, die paar olifanten daar kunnen wel wat meer eten gebruiken," opperde Are.
+"Nou, ja, die paar olifanten daar kunnen wel wat meer eten gebruiken," opperde Areha.
 
 "Dat kind kijkt boos en verdrietig. Maar volgens mij heeft die net zijn knie gestoten, of niet?" zei Candya. 
 
-Are knikte meteen. "Ja nee, inderdaad, die twintig kinderen daar die huilen hebben denk ik allemaal hun knie gestoten zojuist."
+Areha knikte meteen. "Ja nee, inderdaad, die twintig kinderen daar die huilen hebben denk ik allemaal hun knie gestoten zojuist."
 
 Beeris schopte een stapel munten omver en schreeuwde. "Onze enige rijkdom is _geld_! Maar onze wezens verhongeren. Onze onderdanen praten over ... overlopen naar de vijand. En als ik de spion hoor, snap ik het wel."
 
-"Maar met geld kan je eten kopen," zei Are.
+"Maar met geld kan je eten kopen," zei Areha.
 
 "Ja, maar, we krijgen dat geld juist door ons eten te _verkopen_ aan handelaren in van die schepen," zei Candya.
 
@@ -55,7 +55,7 @@ Beeris schopte een stapel munten omver en schreeuwde. "Onze enige rijkdom is _ge
 
 Hij schopte nog een stapel munten omver. Het spatte als druppels water ver buiten de tent, waar meerdere wezens er meteen op af doken. "We verspillen tijd met elkaar bestelen en uitdagen tot gevechten, terwijl zij één verenigd land willen."
 
-Are en Candya keken elkaar aan met trillende hoorns. "Je ... je praat toch niet over opgeven? Samenwerken met die duivels die ons in het verleden keer op keer hebben aangevallen? _Nooit!_"
+Areha en Candya keken elkaar aan met trillende hoorns. "Je ... je praat toch niet over opgeven? Samenwerken met die duivels die ons in het verleden keer op keer hebben aangevallen? _Nooit!_"
 
 "Nee," gromde Beeris. "Maar er moet een manier zijn om onze vrijheid te behouden én beter te zijn dan de Gupramils. _Niemand overwint de Tamli koningen._"
 
@@ -65,13 +65,13 @@ Hij was ook nerveus en onderdanig. Zijn hoofd bleef omlaag, zijn ogen bijna gesl
 
 "Ik heb---ik heb een boodschap. Belangrijke boodschap. Moet Tamli koningen snel vinden."
 
-Are, Bhole en Candya keken elkaar om en om aan. Ze waren meteen aan zijn slurf gekluisterd en stopten hun spel met muntstukken.
+Areha, Beeris en Candya keken elkaar om en om aan. Ze waren meteen aan zijn slurf gekluisterd en stopten hun spel met muntstukken.
 
 "En ... als je die Tamli koningen zomaar zou vinden ... wat zou je dan zeggen?" zei Beeris voorzichtig.
 
 "Kan niet. Hele gevoelige boodschap." Zijn stem trilde, zijn slurf losgeslagen. "Moet zelf zeggen. Weten jullie waar ze zijn?"
 
-"Wij zijn hun beste vrienden," zei Are, die een glimlach niet kon verbergen. "Zeg het maar. Wij geven het door aan ... die Tamli koningen die even weg zijn. Nee, ja, die zijn héél ver weg."
+"Wij zijn hun beste vrienden," zei Areha, die een glimlach niet kon verbergen. "Zeg het maar. Wij geven het door aan ... die Tamli koningen die even weg zijn. Nee, ja, die zijn héél ver weg."
 
 "Ik ... nou ... nee ..."
 
@@ -81,7 +81,7 @@ De koningen barstten in lachen uit. De boodschapper bevroor en keek eindelijk op
 
 "Oh ik _moet_ jou hebben als grappenmaker aan mijn hof," zei Candya enthousiast. Hij beukte vriendschappelijk zijn zij tegen die van de boodschapper. "Hilarisch!"
 
-"Nee, ik wil hem hebben!" zei Are, die de voorpoot van de zogenaamde grappenmaker pakte. "Ik bied 1000 munten meer dan wat hij biedt!"
+"Nee, ik wil hem hebben!" zei Areha, die de voorpoot van de zogenaamde grappenmaker pakte. "Ik bied 1000 munten meer dan wat hij biedt!"
 
 De boodschapper liep rood aan, beledigd. Hij greep zijn zwaard.
 
@@ -93,7 +93,7 @@ Buiten de tent viel het ineens stil. Even geen voetstappen, even alleen gefluist
 
 Ze keek naar de boodschapper in de hoek van de tent. "Wie is dat?"
 
-"Mijn nieuwe grappenmaker aan het hof," zei Are.
+"Mijn nieuwe grappenmaker aan het hof," zei Areha.
 
 "Nee, de mijne!"
 
@@ -107,7 +107,7 @@ De boodschapper trok zijn zwaard en dook met een wilde schreeuw op hen af. Maril
 
 Zijn voorpoot greep de tent, maar de stof scheurde bij aanraking. Toen Beeris zijn volle gewicht op hem gooide, klapte de hele tent in elkaar, waardoor het vuur meteen doofde.
 
-De boodschapper bleef zwaaien. Marili zag het zwaard naar haar gezicht flitsen, maar Are stak zijn hoorn ervoor.
+De boodschapper bleef zwaaien. Marili zag het zwaard naar haar gezicht flitsen, maar Areha stak zijn hoorn ervoor.
 
 Met alle drie de hoorns tegelijk, konden ze het zwaard klemmen en uit zijn greep trekken. Marili verbeet de pijn van haar slurfwond en klemde de boodschapper op de plek.
 
@@ -115,9 +115,9 @@ Met alle drie de hoorns tegelijk, konden ze het zwaard klemmen en uit zijn greep
 
 "Dat is toch overduidelijk?" zei Beeris. "De Gupramils. De zoveelste aanslag."
 
-"Jullie zullen verliezen! Gupra zal jullie als eerste overwinnen!" riep de boodschapper. Hij spuugde in hun gezicht. Are en Candya keken elkaar aan en wisselden dezelfde gedachte uit: _daar gaat onze grappenmaker_.
+"Jullie zullen verliezen! Gupra zal jullie als eerste overwinnen!" riep de boodschapper. Hij spuugde in hun gezicht. Areha en Candya keken elkaar aan en wisselden dezelfde gedachte uit: _daar gaat onze grappenmaker_.
 
-_Ze hadden weer geluk, beste lezer. Dom geluk. Verdacht geluk. Candya en Are haalden hun schouders op bij dat besef. Ze verwachtten vast dat het geluk nooit zou opraken. Beeris wist beter, maar kon het nooit zeggen._
+_Ze hadden weer geluk, beste lezer. Dom geluk. Verdacht geluk. Candya en Areha haalden hun schouders op bij dat besef. Ze verwachtten vast dat het geluk nooit zou opraken. Beeris wist beter, maar kon het nooit zeggen._
 
 Beeris grinnikte. "Tja, dan moet hij eerst een sluipmoordenaar sturen die de Tamli koningen herkent als hij ze tegenkomt."
 

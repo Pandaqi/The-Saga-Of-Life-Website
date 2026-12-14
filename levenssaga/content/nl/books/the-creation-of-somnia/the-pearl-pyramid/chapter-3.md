@@ -3,7 +3,7 @@ title: "Verborgen valstrikken"
 weight: 3
 ---
 
-De Sfinx leek in slaap te vallen. De pauzes tussen woorden groeiden nog langer en de lichtjes in de ogen doofden al. "Dat is ... juist!"
+De Sfinx leek in slaap te vallen nu Jaco en Gidi zijn laatste raadsel hadden beantwoord. De pauzes tussen woorden groeiden nog langer en de lichtjes in de ogen doofden al. "Dat is ... juist!"
 
 Het hoofd van de Sfinx zakte in de grond en onthulde een lange gang binnenin zijn lichaam. Ze renden naar binnen en het hoofd schoot direct terug in positie. Achter hen krasten schaduwsluipers tevergeefs tegen het zand.
 

@@ -3,7 +3,7 @@ title: "Het schuldige schild"
 weight: 3
 ---
 
-Toen Eeris deze keer langskwam, kon Dilova niet inschatten of het goed of slecht nieuws was. Het bleek geen enkel nieuws. Ze begroette iedereen vriendelijk. Ze keek niet eens naar de trap en deed alsof die er altijd al stond. Geduldig hoorde ze het geklaag over de eierdief die nog steeds actief was. 
+Toen Eeris deze keer langskwam bij de bouw van de trap, kon Dilova niet inschatten of het goed of slecht nieuws was. Het bleek geen enkel nieuws. Ze begroette iedereen vriendelijk. Ze keek niet eens naar de trap en deed alsof die er altijd al stond. Geduldig hoorde ze het geklaag over de eierdief die nog steeds actief was. 
 
 Sinds die ene keer dat Dilova een tijdje kon vliegen---toen ze toevallig door de Spookvogel omhoog werd gezogen---zocht ze dag en nacht naar iets dat daarop leek. _Vader zei dat ik niet met de goden moest praten,_ dacht Dilova. _Dat ze nog veel sneller moesten werken nu Cosmo hen had ontdekt. Maar Eeris kan toch wel? Zij is anders dan die andere goden._
 

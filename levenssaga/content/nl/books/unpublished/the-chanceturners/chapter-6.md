@@ -3,7 +3,7 @@ title: "Kans verkeken"
 weight: 6
 ---
 
-Kone had zijn zicht terug en de drie kanskeerders aan tafel vastgebonden. Hij dreigde en dreigde over wat er zou gebeuren als ze niet meewerkten.
+Kone had zijn zicht terug. In een smalle zijgang vlakbij het paleis had hij de drie kanskeerders aan tafel vastgebonden. Hij dreigde en dreigde over wat er zou gebeuren als ze niet meewerkten.
 
 "Denk je dat hij het echt meent?" Tink fluisterde in Oudehinks oor.
 

@@ -3,7 +3,7 @@ title: "Foenixpoort"
 weight: 2
 ---
 
-De voorgestelde wet was verschrikkelijk, maar Himnib vreesde niet voor zichzelf. Hij was een Kompaan en mocht overal naartoe. Ook hadden drie andere herders een Kompanenketting voor Beren. Mocht alles mislukken, hoopte hij dat één van hen op tijd kwam. 
+De voorgestelde wet zou herders net als elke andere reiziger aan wet #2 binden. Verschrikkelijk, maar Himnib vreesde niet voor zichzelf. Hij was een Kompaan en mocht overal naartoe. Ook hadden drie andere herders een Kompanenketting voor Beren. Mocht alles mislukken, hoopte hij dat één van hen op tijd kwam. 
 
 Het was een schrale hoop. Al tientallen jaren was Himnib de _enige_ die verscheen. De andere herders bleven weg, of waren misschien wel ...
 

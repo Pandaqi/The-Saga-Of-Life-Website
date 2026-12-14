@@ -3,7 +3,7 @@ title: "De toevallige rampen"
 weight: 5
 ---
 
-Toen de goden zagen dat het einde van de trap al door de wolken werd opgeslokt, verdween hun onzekerheid over het plan.
+Toen de goden zagen dat het einde van de trap al door de wolken werd opgeslokt, verdween hun onzekerheid over het plan om de trap te saboteren.
 
 De stapels hout en steen waren bijna uitnodigingen. Alsof de dieren wisten dat iemand deze zou stelen en hen daarbij wilden helpen. Maar dat kon nooit waar zijn, want de dieren hadden ook bewakers neergezet rondom de trap. Het was 's nachts te donker om bovenin te werken, maar de onderkant kon altijd steviger. Omringd door vuurvliegjes en maanlicht, bleven ze zelfs rond middernacht extra planken en stenen toevoegen.
 

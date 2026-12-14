@@ -3,7 +3,7 @@ title: "Vastberaden"
 weight: 5
 ---
 
-Gupra had niet eens het fatsoen om het Ashorra zelf te vertellen. Het moment dat hij en Marili terugkwamen in de hoofdstad, zij aan zij, leidde tijger Mero hen naar een andere plek. 
+Schola had de slag verloren, en Ashorra had er een vrouw mee gewonnen. Gupra had niet eens het fatsoen om hem te vertellen wat er nu kwam. Op het moment dat Ashorra en Marili terugkwamen in de hoofdstad, zij aan zij, leidde tijger Mero hen naar een andere plek. 
 
 _Hij was zwaar verliefd en volgde Mero blindelings, beste lezer. Marili lachte en gaf hem zoenen. Maar hij kon niet lezen of Marili echt hetzelfde voor hem voelde; een terugkerend probleem dat hij nooit genoeg aandacht zou geven._
 

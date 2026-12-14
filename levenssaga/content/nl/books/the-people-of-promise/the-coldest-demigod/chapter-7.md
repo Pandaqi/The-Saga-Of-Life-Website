@@ -3,7 +3,7 @@ title: "Het Eerste Hemelvoorwerp"
 weight: 7
 ---
 
-Ardex kon zijn ouders wel vermoorden. Maar, tja, om dat te doen moest hij eerst de weg terugvinden naar het Hemelpaleis. Want waar hij nu was ...
+Ardex was niet vergeten wat zijn ouders hem hadden aangedaan. Hij kon ze wel vermoorden. Maar, tja, om dat te doen moest hij eerst de weg terugvinden naar het Hemelpaleis. Want waar hij nu was ...
 
 Altijd hetzelfde. Hij zei _nee_ tegen de stapel missies, dus werd hij maar _gedwongen_ om ze te doen. Vader had hem nodig op een andere planeet, dus werd hij maar ernaartoe gesmeten zonder weerwoord.
 

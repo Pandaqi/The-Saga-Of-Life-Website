@@ -3,7 +3,7 @@ title: "Oud gedaan"
 weight: 7
 ---
 
-"Ik zal eens laten zien wie er geen nut heeft."
+Zeze werd naar de gevangenis gebracht. "Ik zal eens laten zien wie er geen nut heeft."
 
 Zeze praatte zachtjes tegen haarzelf, zodat de bewakers die haar
 vergezelden het niet hoorden. Ze wist maar al te goed wat Kone deed met wolven die tegen hem ingingen, zeker als die wolven vijf koppen kleiner waren. 

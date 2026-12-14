@@ -3,7 +3,7 @@ title: "Familiebedrijf"
 weight: 2
 ---
 
-Een groep uilen gooide Willi's gedaante in de war en vloog door de mist die daaruit ontstond. De voorste droeg een grote naamkaart met _Orlando Obra_ en ving sierlijk de geheime boodschap.
+Willi was met een geheim bericht op weg naar de uilen. Een groep uilen gooide zijn gedaante in de war en vloog door de mist die daaruit ontstond. De voorste droeg een grote naamkaart met _Orlando Obra_ en ving sierlijk de geheime boodschap.
 
 Een fret zwaaide naar Orlando vanaf de grond. Hij zag het meteen en daalde af. Terwijl Willi dichterbij sloop, kon hij maar stukjes opvangen van de boodschap die de fret wilde versturen.
 

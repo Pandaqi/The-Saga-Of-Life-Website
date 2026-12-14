@@ -3,7 +3,7 @@ title: "Verdachte Vrienden"
 weight: 7
 ---
 
-De raket raakte stuurloos. Het draaide als een kermisattractie, waardoor Arren moest overgeven. Hij hoopte dat het slechts enkele seconden was, maar het hield aan, minutenlang. Het draaien leek zelfs te _versnellen_. Arren kon zich nauwelijks overeind trekken en staande houden. 
+Nu AR-BOT was uitgeschakeld, raakte de raket stuurloos. Het draaide als een kermisattractie, waardoor Arren moest overgeven. Hij hoopte dat het slechts enkele seconden was, maar het hield aan, minutenlang. Het draaien leek zelfs te _versnellen_. Arren kon zich nauwelijks overeind trekken en staande houden. 
 
 Kom op, pap. Sturen dat ding.
 

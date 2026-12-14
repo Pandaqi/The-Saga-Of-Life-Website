@@ -2,7 +2,7 @@
 title: First Islandseeker
 weight: 3
 ---
-Dannis and Pin could not win the island. They were glad to escape with their fur still on their back. Once the beavers realized the Godesweets had only sent _two_ animals, they didn't just defend the island, they actively tried to kill Dannis.
+Dannis and Pin could not win the island they had found. Ten beavers against one antelope and one penguin was a hopeless fight, so they were glad to escape with their fur still on their back. Once the beavers realized the Godesweets had only sent _two_ animals, they didn't just defend the island, they actively tried to kill Dannis.
 
 Fortunately an antelope, despite what the name suggested, was quite good at loping. Panting heavily, he stormed back into the Godesweets camp, where Pin immediately jumped off his back to find the Ape Lord.
 

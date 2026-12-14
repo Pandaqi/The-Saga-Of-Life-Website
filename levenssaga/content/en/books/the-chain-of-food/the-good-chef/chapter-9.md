@@ -2,7 +2,7 @@
 title: The Wrong Choice
 weight: 9
 ---
-Chef's hands moved as if possessed by someone else. The rough bumps of the Barachts alternated with the smooth, slippery stalks of the Fishfool. Regularly, she brought her fingers to her nose to smell what she was doing.
+In the dark wagon, Chef's hands moved as if possessed by someone else. The rough bumps of the Barachts alternated with the smooth, slippery stalks of the Fishfool. Regularly, she brought her fingers to her nose to smell what she was doing.
 
 _No,_ she thought, _this smells wrong._ She threw what she had so far into a jar that she found behind her, and started again.
 

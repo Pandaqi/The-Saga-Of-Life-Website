@@ -3,7 +3,7 @@ title: "Wijsheid, Grijsheid"
 weight: 9
 ---
 
-"Dus, als ik dit goed begrijp, staan wij op de rand van oorlog---en
+De Wijze Uil Ultara keek de vier uilen een voor een aan. "Dus, als ik dit goed begrijp, staan wij op de rand van oorlog---en
 jullie zijn de enige vier die het weten?"
 
 Alle uilen knikten en namen een slok van hun hete thee. Aria keek verdrietig. "Haten de bomen ons echt zo enorm?"

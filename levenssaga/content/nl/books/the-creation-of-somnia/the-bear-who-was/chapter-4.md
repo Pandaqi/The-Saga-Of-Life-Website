@@ -3,7 +3,7 @@ title: "De hoge eisen"
 weight: 4
 ---
 
-Het duurde vijf minuten voordat de goden doorhadden dat ze niet alleen waren. Leion had zijn uiterste best gedaan om het advies van Tikidas op te volgen. Hij had zich ondergesmeerd met modder en bladeren daartegenaan geplakt. Hij rende niet op volle snelheid, maar op een slakkentempo dat geen geluid maakte.
+Leion had de goden vijf minuten gevolgd voordat ze doorhadden dat ze niet alleen waren. Hij had zijn uiterste best gedaan om het advies van Tikidas op te volgen. Hij had zich ondergesmeerd met modder en bladeren daartegenaan geplakt. Hij rende niet op volle snelheid, maar op een slakkentempo dat geen geluid maakte.
 
 _Vijf minuten was al beter dan niets, toch?_ dacht hij. Cosmo keek chagrijnig, maar Eeris verlaagde haar nek opnieuw. "Of loop je nog steeds zelf?"
 

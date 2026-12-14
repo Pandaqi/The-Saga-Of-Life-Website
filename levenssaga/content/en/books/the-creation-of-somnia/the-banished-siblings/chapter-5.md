@@ -3,7 +3,7 @@ title: "The Barren Gardens"
 weight: 5
 ---
 
-The explosion didn't come from the planet itself. Fortunately, there was no second meteorite either, because Darus no longer held the strength to create mountain ranges. The gods stepped over a garden of black leaves, charred by the lava, straight into a storm.
+The explosion of lava had come from Ardex, not from the planet itself. Fortunately, no second meteorite followed either, because Darus no longer held the strength to create mountain ranges. The gods stepped over a garden of black leaves, charred by the lava, straight into a storm.
 
 Leaves slapped their eyes and ears. Branches cracked under their paws. Bella used her tail to fend off the debris, until the leaves grew larger and eventually a whole _tree_ came for the animals.
 

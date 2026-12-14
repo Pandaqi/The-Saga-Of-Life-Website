@@ -3,7 +3,7 @@ title: "The First Heavenmatter"
 weight: 7
 ---
 
-Ardex could _kill_ his parents. But, well, to do so he'd first have to find a way back to the palace. 
+Ardex had not forgotten what his parents did to him. He could _kill_ them. But to do so he'd first have to find a way back to the palace. 
 
 Always the same. He said _no_ to their missions, so they just _forced_ him to do them. Father needed him on another planet---and, what do you know, he was just thrown at it with force.
 

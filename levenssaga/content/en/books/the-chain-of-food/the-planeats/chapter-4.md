@@ -2,7 +2,7 @@
 title: Reverse Evolution
 weight: 4
 ---
-The material collected was instantly converted into food and fuel. It wasn't much, though. Father still kept the electricity shut off. They'd need to hold out like this for a week, then they would likely be able to land on a human-controlled planet.
+The material they had collected on the planet was instantly converted into food and fuel. It wasn't much, though. Father still kept the electricity shut off. They'd need to hold out like this for a week, then they would likely be able to land on a human-controlled planet.
 
 It made Arren nervous. Weren't they _leading_ their pursuer straight to human civilization now? Weren't they bringing their biggest enemy _precisely_ to the worst location?
 

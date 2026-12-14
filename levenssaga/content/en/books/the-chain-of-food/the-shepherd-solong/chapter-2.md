@@ -2,7 +2,7 @@
 title: Foenix Gate
 weight: 2
 ---
-The proposed law was ludicrous, but Himnib did not fear for himself. He was a Companion and allowed to travel anywhere. The same was true for the three other Bear Shepherds wearing a Companion Necklace. If all else failed, he hoped one of them would arrive in time.
+The proposed law would bind shepherds to Law #2, like every other traveler. It was ludicrous, but Himnib did not fear for himself. He was a Companion and allowed to travel anywhere. The same was true for the three other Bear Shepherds wearing a Companion Necklace. If all else failed, he hoped one of them would arrive in time.
 
 It was a slim hope. For more than ten years, Himnib was the _only_ one who appeared at votes. The other shepherds stayed away, or maybe they had even ...
 

@@ -3,7 +3,7 @@ title: "World Turned Upside-Down"
 weight: 4
 ---
 
-After finding one tree, Simmo eagerly looked for more. Yet he was astonished when his group stumbled across something resembling a forest. Apart from the fact that he hadn't seen this many plants in one place yet, nature on this planet looked nothing like that of his home planet.
+Simmo's group had found exactly one tree on this barren planet. Now he eagerly looked for more. Yet he was astonished when his group stumbled across something resembling a forest. Apart from the fact that he hadn't seen this many plants in one place yet, nature on this planet looked nothing like that of his home planet.
 
 All the plants had different colors. Daisies had pink leaves and a red center. Dandelions were almost black and so big that you had to grab their fluffy heads with both hands. Plants grew much more crooked, crisscrossing each other, as if they wanted to form a wall around this one forest on an otherwise barren planet.
 

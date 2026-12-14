@@ -3,7 +3,7 @@ title: "De vallende sterren"
 weight: 8
 ---
 
-Mami sloeg haar voorpoten rond Donte's dikke nek, voor zover dat ging, en glimlachte breed. "Donte! Lieve Donte!"
+Het kleine dier dat op Donte's hoofd was geland, bleek Mami te zijn. Ze sloeg haar voorpoten rond zijn dikke nek, voor zover dat ging, en glimlachte breed. "Donte! Lieve Donte!"
 
 "Gosti? Sorry, je hebt nooit naam verteld."
 

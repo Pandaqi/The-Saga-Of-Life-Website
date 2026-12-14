@@ -3,7 +3,7 @@ title: De diefstal
 weight: 5
 ---
 
-Casjara had zich voorbeeldig gedragen totdat de avond viel. En ze moest lachen toen ze merkte dat de kapitein erin trapte.
+Casjara had zich sinds het treffen bij de poort van de dieren voorbeeldig gedragen. Ze moest zelfs lachen toen ze merkte dat de kapitein haar toneelstuk geloofde.
 
 Haar arm deed meer pijn dan ze ooit had gevoeld. Maar ze weigerde langer te wachten en had expres een paar uur gebokst met haar pijnlijke arm. "Om hem wakker te houden," had ze gezegd.
 

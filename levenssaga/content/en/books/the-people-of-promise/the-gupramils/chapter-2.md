@@ -2,7 +2,7 @@
 title: Alixader the Giant
 weight: 2
 ---
-Gupra made an entire show of it. Ashorra found it dumb. Dumb, dumb, dumb.
+Gupra made an entire show of receiving Alixader the Giant. Ashorra found it dumb. Dumb, dumb, dumb.
 
 Alixader the Giant had burned down half of Preza and pushed back the fearsome Pricecats. The only one to be able to stand up against those cats, helped by godly magic. If Ashorra heard that _this creature_ came to Schola, well, he'd raise his walls and prepare his army!
 

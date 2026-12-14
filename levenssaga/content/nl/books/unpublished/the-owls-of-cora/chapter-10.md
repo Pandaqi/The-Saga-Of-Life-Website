@@ -3,7 +3,7 @@ title: "Epiloog"
 weight: 10
 ---
 
-Toen hij wakker werd in de vroege ochtend, zag hij een uitgestorven
+Toen Barto wakker werd in de vroege ochtend, zag hij een uitgestorven
 woud. De aanval op de Nachtrivier was helemaal aan de andere kant van het continent, maar de klap was zo groot dat zelfs hier een laagje water stond met druppeltjes Zwartspoor.
 
 Zijn beschermelingen waren vertrokken. De bomen die ooit

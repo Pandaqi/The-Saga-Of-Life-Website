@@ -3,7 +3,7 @@ title: Burned Nest
 weight: 4
 ---
 
-First step: avoid Fleshfeasters. Second step: don't die. Third step: run quickly, even if your legs don't want to. All other steps: avoid Fleshfeasters.
+Magim's first step: avoid Fleshfeasters. Second step: don't die. Third step: run quickly, even if your legs don't want to. All other steps: avoid Fleshfeasters.
 
 His leg hurt and sank deep into the swampy ground. The biggest problem, of course, is that he had never run before in his entire life. Maybe as a little child, but that was long ago. He'd seen others do it---and now he tried to imitate those movements.
 

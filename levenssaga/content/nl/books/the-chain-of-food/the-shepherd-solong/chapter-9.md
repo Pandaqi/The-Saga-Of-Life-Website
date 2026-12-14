@@ -3,7 +3,7 @@ title: "De uitslag"
 weight: 9
 ---
 
-Terwijl Behdo de poort passeerde, hield hij zijn ogen gericht op de prachtige mozaïek onder hem. Alsof, zolang hij niet keek, al die honderden Kompanen er niet waren. Dan hoefde hij alleen de stem uit te brengen tegenover de Wijze Uil en dan weg te rennen.
+Terwijl Behdo de poort van de Raad van Kame passeerde, hield hij zijn ogen gericht op de prachtige mozaïek onder hem. Alsof, zolang hij niet keek, al die honderden Kompanen er niet waren. Dan hoefde hij alleen de stem uit te brengen tegenover de Wijze Uil en dan weg te rennen.
 
 Maar ja, waar _zat_ die Wijze Uil? Het was nog stommer als hij dadelijk tegen een steen of een boom bleek te praten.
 

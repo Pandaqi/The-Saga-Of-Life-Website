@@ -3,7 +3,7 @@ title: "Een laatste kans"
 weight: 9
 ---
 
-"Iemand heeft ze gewaarschuwd," fluisterde Kone
+De roedel sloop door de gangen van het paleis. "Iemand heeft de leeuwen gewaarschuwd," fluisterde Kone
 richting de wolf direct naast hem. Hij stak zijn poot uit om de hele roedel te remmen.
 
 "Waarom denkt u dat?"

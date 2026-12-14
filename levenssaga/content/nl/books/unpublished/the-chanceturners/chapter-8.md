@@ -3,7 +3,7 @@ title: "De kansen keren"
 weight: 8
 ---
 
-"Wat? Je hebt nauwelijks met ons gesproken sinds we
+In de buidel op Kones rug ging het gesprek verder. "Wat? Je hebt nauwelijks met ons gesproken sinds we
 samen in die cel werden gegooid," vroeg Oudehink. "Wees blij dat we geen wraak nemen voor je verraad."
 
 "Eh---hallo? Het nieuws? Van de ontvoeringen in

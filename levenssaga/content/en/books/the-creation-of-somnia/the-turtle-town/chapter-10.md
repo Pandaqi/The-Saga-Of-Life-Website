@@ -3,7 +3,7 @@ title: "Epilogue"
 weight: 10
 ---
 
-Slupper entered the room, and the conversation stopped immediately. _I should have sent Socipi himself, it's his idea AND specialty to break rules,_ he thought. A large lion and grey owl looked up in shock.
+Slupper entered the hall of the Council of Kame. The conversation stopped immediately. _I should have sent Socipi himself, it's his idea AND specialty to break rules,_ he thought. A large lion and grey owl looked up in shock.
 
 "I trust you will make the right decision," the Lion said.
 

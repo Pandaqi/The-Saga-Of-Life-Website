@@ -2,7 +2,7 @@
 title: Hero's Fight
 weight: 8
 ---
-Arren's exclamation was the straw that broke the camel's back. Father excused himself, told everyone to stay calm, and _pulled_ Arren out of the room, mumbling something about _insubordination_ and _knowing his place_. 
+His accusation---_she is the leader of the Delja_---was the straw that broke the camel's back. Father excused himself, told everyone to stay calm, and _pulled_ Arren out of the room, mumbling something about _insubordination_ and _knowing his place_. 
 
 The doors, or whatever was left of them, were closed. They were alone in the corridor.
 

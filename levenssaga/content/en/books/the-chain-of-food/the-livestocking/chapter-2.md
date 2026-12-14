@@ -2,7 +2,7 @@
 title: Nightcandle Farm
 weight: 2
 ---
-Elize clung onto Beatrix' skirt and hung from it with her full body weight. "Don't close! Don't close! Please?"
+The inspection was over, and the farm had failed. Elize clung onto Beatrix' skirt and hung from it with her full body weight. "Don't close! Don't close! Please?"
 
 Her mouth became a line, as her long red nails tapped the clipboard. "You lied to me. You've been tested on twenty criteria and passed not a single one of them! I have no choice."
 

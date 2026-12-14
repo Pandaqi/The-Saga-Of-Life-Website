@@ -2,7 +2,7 @@
 title: Wild Robot
 weight: 6
 ---
-Arren injured his fists banging against the door of the control room. AR-BOT refused to open them. His father could turn the wheel all he wanted, it would not steer the ship. AR-BOT had full control and turned the rocket away from the monster.
+Arren injured his fists banging against the door of the control room. AR-BOT had locked him out and refused to open it. His father could turn the wheel all he wanted, it would not steer the ship. AR-BOT had full control and turned the rocket away from the monster.
 
 They flew past the other rocket when the monster took his first bite.
 

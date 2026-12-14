@@ -3,7 +3,7 @@ title: "Jaren van ware lessen"
 weight: 5
 ---
 
-Slupper zat op een Pilaar van Gibra, half uit het water, en keek toe hoe Solomon terugzwom vanaf het land. Hij zag het al jaren; hij mocht nog steeds niet mee. 
+Er waren jaren voorbijgegaan. Slupper zat op een Pilaar van Gibra, half uit het water, en keek toe hoe Solomon terugzwom vanaf het land. Hij zag het al jaren; hij mocht nog steeds niet mee. 
 
 Dus hij wachtte op de Pilaar, alleen en ongestoord. _Was Socipi maar hier,_ dacht hij. _We zouden samen naar de top van dit Gibrapaleis klimmen._
 

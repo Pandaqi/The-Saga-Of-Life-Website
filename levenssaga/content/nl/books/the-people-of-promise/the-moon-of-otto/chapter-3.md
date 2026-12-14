@@ -2,7 +2,7 @@
 title: Gevallen Rijk
 weight: 3
 ---
-Enra kon lange tijd stiekem door Chonibs deur kijken elke avond, maar uiteindelijk betrapte ze hem. De zware vechttraining had Enra moe gemaakt en per ongeluk tegen een vaas laten schoppen. Dat maakte veel herrie en een rommeltje.
+Enra kon lange tijd elke avond stiekem door de deur van de maanschilderes Chonib kijken, maar uiteindelijk betrapte ze hem. De zware vechttraining had Enra moe gemaakt en per ongeluk tegen een vaas laten schoppen. Dat maakte veel herrie en een rommeltje.
 
 Chonib lachte hem uit terwijl ze meehielp met de scherven opruimen.
 

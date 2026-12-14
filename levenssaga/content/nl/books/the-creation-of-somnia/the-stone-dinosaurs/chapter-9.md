@@ -3,7 +3,7 @@ title: "De vuurvlucht"
 weight: 9
 ---
 
-Het licht kwam eerst, toen het geluid. Een felle witte cirkel groeide boven de horizon uit, en even later hoorden ze oorverdovende knallen in de verte.
+De asteroïde sloeg in. Eerst kwam het licht, toen het geluid. Een felle witte cirkel groeide boven de horizon uit, en even later hoorden ze oorverdovende knallen in de verte.
 
 "Niet kijken! Rennen!" Eeris was de enige godin die niet stond vastgenageld aan de grond. De rest keek met dezelfde angst en verbazing als de dieren om hen heen. Verslagen door de natuur die ze beweerden de baas te zijn.
 

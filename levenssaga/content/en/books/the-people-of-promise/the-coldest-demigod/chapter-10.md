@@ -3,7 +3,7 @@ title: "Epilogue"
 weight: 10
 ---
 
-Oeros was the first to visit. Ardex felt like an eternity had passed. Oeros' first spoken line, however, proved that couldn't be true: "Gaia is currently delivering your little sister. Our second child."
+Oeros was the first to visit him in his magical jail. Ardex felt like an eternity had passed. Oeros' first spoken line, however, proved that couldn't be true: "Gaia is currently delivering your little sister. Our second child."
 
 "Great." Ardex still felt strange, both in appearance and in mind. "When can I leave?"
 
