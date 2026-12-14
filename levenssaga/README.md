@@ -213,20 +213,45 @@ scripts/make-covers-web.sh      # http://127.0.0.1:8765/
 ## Publish a bundle (automatic to the review page)
 
 The assistant drives the store flow: it fills the fields, uploads the interior
-and cover at the right step, chooses the edition, language, categories and
-price, clicks Save and Continue, and stops on the page with the final Publish
-button. It never clicks Publish.
+and cover at the right step, chooses the language, categories and price, and
+stops on the page with the final Publish button. It never clicks Publish.
+
+KDP runs through `scripts/publish/kdp.py` for all three editions:
 
 ```bash
 scripts/publish-json.sh rivers-conquerers
 scripts/publish/launch-chrome.sh kdp
-python scripts/publish/assist.py rivers-conquerers --lang en --platform kdp --dry-run
-python scripts/publish/assist.py rivers-conquerers --lang en --platform kdp --list-tabs
-python scripts/publish/assist.py rivers-conquerers --lang en --platform kdp --edition ebook
-python scripts/publish/assist.py rivers-conquerers --lang en --platform kdp --edition paperback
-python scripts/publish/assist.py rivers-conquerers --lang nl --platform kdp --edition hardcover
+python scripts/publish/kdp.py rivers-conquerers --lang en --edition ebook
+python scripts/publish/kdp.py rivers-conquerers --lang en --edition paperback
+python scripts/publish/kdp.py rivers-conquerers --lang en --edition hardcover
+python scripts/publish/kdp.py rivers-conquerers --lang nl --edition ebook
 scripts/publish/after-publish.sh rivers-conquerers --url "https://..."
 ```
+
+An eBook run fills the Details page, the Content page (EPUB, cover, publisher,
+AI answer, DRM off) and the Pricing page. On Pricing it picks the 70% royalty
+plan first, because KDP does not take a price before a plan is chosen, then
+enters the price, turns KDP Select off and saves the step.
+
+### One entry per book, one entry per language
+
+KDP puts every format of a book under one bookshelf entry. Keep it that way:
+one book with a Kindle eBook, a paperback and a hardcover inside it.
+
+- The eBook is made once, with `--edition ebook`.
+- The paperback and hardcover are added inside that entry. `kdp.py` finds the
+  book on the bookshelf and clicks `+ Create paperback` or `+ Create hardcover`
+  there. It never uses "Create a new title" for a format.
+- A run first looks for the format inside the entry, and continues an existing
+  draft instead of making a second one.
+- A new eBook is only started with `--create`. Without it the script stops
+  when the title is not on the bookshelf, so a slow or paged bookshelf cannot
+  turn into a duplicate title.
+- A draft with an ISBN cannot be deleted, only archived. Every extra draft is
+  a book that KDP counts and that you keep forever. Do not make test drafts.
+
+The state file `../deliverables/.kdp-state.json` keeps one entry per book per
+language, with the id of each format inside it.
 
 D2D does ebooks and paperbacks; it has no hardcover. The ebook flow creates the
 ebook and uploads the EPUB and the JPEG cover. The paperback flow opens that
@@ -240,28 +265,68 @@ python scripts/publish/assist.py rivers-conquerers --lang en --platform d2d --ed
 python scripts/publish/assist.py rivers-conquerers --lang en --platform d2d --edition paperback
 ```
 
-Amazon supports ebook, paperback and hardcover. KDP hardcover is made from the
-paperback title on the bookshelf.
+### Print editions (paperback and hardcover)
+
+A print run opens the format inside the book's entry, or adds it there, then
+fills the Details page, sets the ISBN and publisher, the trim size, bleed,
+paper and cover finish, uploads the interior and the wraparound, answers the AI
+question, approves the previewer, sets the price for all territories, turns on
+Expanded Distribution where the page offers it, and stops on Publish Your
+Paperback Book or Publish Your Hardcover Book.
+
+- **Series:** every format joins the series. The eBook gets it when it is
+  made; the paperback and hardcover get it on their own Details page. Use
+  `--no-series` only when a format must stay out of the series.
+- **ISBN and publisher:** with an ISBN of your own in `publish.json`, the
+  script fills it and sets Publisher to the `publisher` value ("Rode Panda").
+  A free KDP ISBN keeps the imprint "Independently published"; KDP does not
+  let you change it.
+- **Previewer:** KDP takes minutes to prepare files. The script waits and
+  approves the preview itself.
+- **Reading age:** none for print. KDP's print form needs both a minimum and a
+  maximum, or neither, and the saga sets a minimum only.
+- **Categories:** the print tree is not the Kindle tree. It splits Short
+  Stories into Anthologies and Short Stories, and has no Single Authors. The
+  paths are per language in `PRINT_CATEGORY_PATHS` in `kdp.py`. English is
+  filled; Dutch is still empty and the script leaves categories empty with a
+  note until you fill it.
+
+KDP limits how many new titles one account can make in a week. When the form
+reports the limit, stop and run the same command again after it resets. The
+first run after the limit resets has a short checklist:
+`scripts/publish/KDP-FIRST-RUN.md`.
 
 ### One book per day
 
-Build and fill the next book, all its editions, up to the final Publish button:
+Build and fill the next book, edition by edition, up to the final Publish
+button:
 
 ```bash
 scripts/publish/launch-chrome.sh d2d
-bash scripts/publish-all.sh
+python scripts/publish/assist.py <slug> --lang <lang> --platform d2d --edition ebook
+python scripts/publish/assist.py <slug> --lang <lang> --platform d2d --edition paperback
+python scripts/publish/kdp.py <slug> --lang <lang> --edition ebook
+python scripts/publish/kdp.py <slug> --lang <lang> --edition paperback
+python scripts/publish/kdp.py <slug> --lang <lang> --edition hardcover
 ```
 
-One book means one bundle in one language: D2D ebook + paperback and KDP ebook
-+ paperback + hardcover. That is 2 D2D books and 3 KDP books, under the daily
-limit of both stores. The run stops before every final Publish button; you
-click that yourself.
+One book means one bundle in one language: D2D ebook + paperback, and one KDP
+entry with ebook + paperback + hardcover. That is 2 D2D books and 1 KDP book,
+under the limits of both stores. The run stops before every final Publish
+button; you click that yourself.
 
-The command saves each finished edition in
-`../deliverables/.publish-state.json`. The next day it starts at the next book
-and skips everything already at the review page. If a store is signed out, or
-one edition fails, the run stops at once. Log in or fix the page, then run the
-same command again: finished editions are skipped.
+`bash scripts/publish-all.sh` runs that list for the next book: first the D2D
+editions, then the KDP ebook, paperback and hardcover through `kdp.py`.
+`assist.py` alone is Draft2Digital only. `assist.py --platform kdp` stops with
+an error, and `--platform all` skips KDP, so the old path cannot make a KDP
+title.
+
+The D2D state is in `../deliverables/.publish-state.json`; KDP keeps its own
+entry per book in `../deliverables/.kdp-state.json`. The next day start at the
+next book; D2D editions already at the review page are skipped, and the KDP
+step opens each format again. If a store is signed out, or one edition fails,
+the run stops at once. Log in or fix the page, then run again: finished
+editions are skipped.
 
 ```bash
 bash scripts/publish-all.sh --status     # list every book, built or not
@@ -273,19 +338,18 @@ python scripts/publish/assist.py --next --dry-run
 python scripts/publish/assist.py --next-target
 ```
 
-`--status` lists every book in queue order, the editions already at the review
-page and the next edition. A book without a publish.json shows as `not built`,
-and the queue is only done when every book is built. It does not open the
-browser. `--next-target` prints the next `slug lang` and does nothing else; it
-prints DONE only when every book is built and at the review page. `--next` does
-that one book. `--all` starts
-each book from the store's bookshelf.
+`--status` lists every book in queue order, the D2D editions already at the
+review page and the next edition. A book without a publish.json shows as
+`not built`, and the queue is only done when every book is built. It does not
+open the browser. `--next-target` prints the next `slug lang` and does nothing
+else; it prints DONE only when every book's D2D editions are at the review
+page. `--next` does that one book. Both are D2D only.
 
 Use a single edition when you need to retry one step:
 
 ```bash
 python scripts/publish/assist.py rivers-conquerers --lang en --platform d2d --edition ebook
-python scripts/publish/assist.py rivers-conquerers --lang en --platform kdp --edition paperback
+python scripts/publish/kdp.py rivers-conquerers --lang en --edition paperback
 ```
 
 `--book-id` opens one known Draft2Digital book directly, instead of looking it
@@ -306,16 +370,17 @@ subjects.
 2. `launch-chrome.sh` opens a separate Chrome profile (`.publish-profile/`,
    ignored by git) with remote debugging. Log in and open the KDP bookshelf or
    the D2D dashboard.
-3. `assist.py` creates the chosen ebook or print edition, fills the fields,
-   picks the language, categories and tags, uploads the interior and the cover
-   or wraparound, sets the price and print options, and clicks Save and
-   Continue.
-   It saves a full-page screenshot for every step in
-   `../deliverables/<bundle>/upload-log/<timestamp>/`. It stops as soon as a
-   Publish, Release or Submit button appears, and never clicks it. The one
-   Submit it does press is the one inside Draft2Digital's "Edit Book Metadata"
-   dialog, which only stores the metadata. Selectors are
-   in `scripts/publish/selectors.json`; edit that file when a store changes its
+3. `kdp.py` drives KDP: it opens the book's one bookshelf entry, adds the
+   paperback or hardcover inside it when they are missing, fills the fields,
+   picks the language, categories and price, uploads the EPUB, interior, cover
+   and wraparound, and stops before Publish. `assist.py` does the same for
+   Draft2Digital, including BISAC tags and Save and Continue. `assist.py`
+   saves a full-page screenshot for every step in
+   `../deliverables/<bundle>/upload-log/<timestamp>/`. Both scripts stop as
+   soon as a Publish, Release or Submit button appears, and never click it.
+   The one Submit `assist.py` presses is the one inside Draft2Digital's "Edit
+   Book Metadata" dialog, which only stores the metadata. D2D selectors are in
+   `scripts/publish/selectors.json`; edit that file when the store changes its
    page. `--file` is only a manual override for one file.
 4. `after-publish.sh` writes `purchaseURL` into the bundle page, makes a small
    web cover and rebuilds the site. Add `--no-build` to skip the rebuild.
