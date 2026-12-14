@@ -264,6 +264,7 @@ one edition fails, the run stops at once. Log in or fix the page, then run the
 same command again: finished editions are skipped.
 
 ```bash
+bash scripts/publish-all.sh --status     # list every book, built or not
 bash scripts/publish-all.sh --dry-run    # show the next book's plan
 bash scripts/publish-all.sh --build      # rebuild every bundle only
 bash scripts/publish-all.sh --upload     # upload every bundle only (rare)
@@ -272,10 +273,13 @@ python scripts/publish/assist.py --next --dry-run
 python scripts/publish/assist.py --next-target
 ```
 
-`--next-target` prints the next `slug lang` and does nothing else. `--next`
-does that one book. `--all` starts each book from the store's bookshelf, and
-`--limit N` stops after N books. `publish-all.sh` keeps Himaherders
-English-only for now, as before.
+`--status` lists every book in queue order, the editions already at the review
+page and the next edition. A book without a publish.json shows as `not built`,
+and the queue is only done when every book is built. It does not open the
+browser. `--next-target` prints the next `slug lang` and does nothing else; it
+prints DONE only when every book is built and at the review page. `--next` does
+that one book. `--all` starts
+each book from the store's bookshelf.
 
 Use a single edition when you need to retry one step:
 
@@ -283,6 +287,14 @@ Use a single edition when you need to retry one step:
 python scripts/publish/assist.py rivers-conquerers --lang en --platform d2d --edition ebook
 python scripts/publish/assist.py rivers-conquerers --lang en --platform kdp --edition paperback
 ```
+
+`--book-id` opens one known Draft2Digital book directly, instead of looking it
+up on the bookshelf. `--force` does an edition again even if it is already at
+the review page. An existing book is always opened from the bookshelf by its
+title, never made a second time; only a title that is not there starts a new
+draft. On Draft2Digital the assistant also fills the shared metadata: series,
+volume number, search terms (each one needs Enter) and up to five BISAC
+subjects.
 
 1. `publish-json.sh` writes `../deliverables/<bundle>/publish.json`: title,
    marketing description, keywords, categories, ISBN fields, print options,
@@ -300,7 +312,9 @@ python scripts/publish/assist.py rivers-conquerers --lang en --platform kdp --ed
    Continue.
    It saves a full-page screenshot for every step in
    `../deliverables/<bundle>/upload-log/<timestamp>/`. It stops as soon as a
-   Publish, Release or Submit button appears, and never clicks it. Selectors are
+   Publish, Release or Submit button appears, and never clicks it. The one
+   Submit it does press is the one inside Draft2Digital's "Edit Book Metadata"
+   dialog, which only stores the metadata. Selectors are
    in `scripts/publish/selectors.json`; edit that file when a store changes its
    page. `--file` is only a manual override for one file.
 4. `after-publish.sh` writes `purchaseURL` into the bundle page, makes a small

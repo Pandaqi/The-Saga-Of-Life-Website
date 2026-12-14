@@ -278,6 +278,7 @@ and paperback, then KDP ebook, paperback and hardcover.
 Quick checks:
 
 ```bash
+bash scripts/publish-all.sh --status
 bash scripts/publish-all.sh --dry-run
 python scripts/publish/assist.py --next-target
 python scripts/publish/assist.py --next --dry-run

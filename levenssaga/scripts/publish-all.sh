@@ -3,6 +3,7 @@
 #
 #   bash scripts/publish-all.sh              # the next book, all its editions
 #   bash scripts/publish-all.sh --dry-run    # show the next book's plan
+#   bash scripts/publish-all.sh --status     # list every book, built or not
 #   bash scripts/publish-all.sh --build      # rebuild every bundle only
 #   bash scripts/publish-all.sh --upload     # upload every bundle only
 #   bash scripts/publish-all.sh --all        # build and upload every bundle
@@ -25,35 +26,22 @@ if [[ "$MODE" == "--dry-run" ]]; then
   MODE="next"
 fi
 
-build_one() {
-  local slug="$1" lang="$2"
+build_covers() {
+  local slug="$1"; shift
   echo ""
-  echo "=== Build: $slug ($lang) ==="
-  bash levenssaga/scripts/export-bundle.sh "$slug" --lang "$lang" --format both
-  bash levenssaga/scripts/make-cover.sh "$slug" --lang "$lang" --edition front
-  bash levenssaga/scripts/make-cover.sh "$slug" --lang "$lang" --edition paperback
-  bash levenssaga/scripts/make-cover.sh "$slug" --lang "$lang" --edition hardcover
-  bash levenssaga/scripts/make-cover.sh "$slug" --lang "$lang" --edition paperback --platform d2d
+  echo "=== Build: $slug $* ==="
+  bash levenssaga/scripts/export-bundle.sh "$slug" "$@" --format both
+  bash levenssaga/scripts/make-cover.sh "$slug" "$@" --edition front
+  bash levenssaga/scripts/make-cover.sh "$slug" "$@" --edition paperback
+  bash levenssaga/scripts/make-cover.sh "$slug" "$@" --edition hardcover
+  bash levenssaga/scripts/make-cover.sh "$slug" "$@" --edition paperback --platform d2d
   # Refresh every language that has files, so an earlier language stays listed.
   python levenssaga/scripts/publish/make-publish.py "$slug"
 }
 
 build_all() {
   for index in levenssaga/content/en/bundle/*/*/_index.md; do
-    slug="$(basename "$(dirname "$index")")"
-    echo ""
-    echo "=== Build: $slug ==="
-    # Himaherders has no Dutch interior yet, so keep its Dutch files out.
-    lang_args=()
-    if [[ "$slug" == "himaherders-recipeturners" ]]; then
-      lang_args=(--lang en)
-    fi
-    bash levenssaga/scripts/export-bundle.sh "$slug" "${lang_args[@]}" --format both
-    bash levenssaga/scripts/make-cover.sh "$slug" "${lang_args[@]}" --edition front
-    bash levenssaga/scripts/make-cover.sh "$slug" "${lang_args[@]}" --edition paperback
-    bash levenssaga/scripts/make-cover.sh "$slug" "${lang_args[@]}" --edition hardcover
-    bash levenssaga/scripts/make-cover.sh "$slug" "${lang_args[@]}" --edition paperback --platform d2d
-    python levenssaga/scripts/publish/make-publish.py "$slug"
+    build_covers "$(basename "$(dirname "$index")")"
   done
 }
 
@@ -61,13 +49,13 @@ next_one() {
   local target slug lang
   target="$(python levenssaga/scripts/publish/assist.py --next-target --platform all --edition all)"
   if [[ "$target" == "DONE" ]]; then
-    echo "Every book is at the review page."
+    echo "Every book is built and at the review page."
     return 0
   fi
   read -r slug lang <<< "$target"
   echo "Next book: $slug ($lang)"
   if [[ -z "$DRY" ]]; then
-    build_one "$slug" "$lang"
+    build_covers "$slug" --lang "$lang"
   fi
   python levenssaga/scripts/publish/assist.py "$slug" --lang "$lang" --platform all --edition all $DRY
 }
@@ -79,7 +67,8 @@ upload_all() {
 case "$MODE" in
   next) next_one ;;
   all) build_all; upload_all ;;
+  --status|status) python levenssaga/scripts/publish/assist.py --status ;;
   --build|build) build_all ;;
   --upload|upload) upload_all ;;
-  *) echo "Use: $0 [next|--dry-run|--build|--upload|--all]" >&2; exit 1 ;;
+  *) echo "Use: $0 [next|--dry-run|--status|--build|--upload|--all]" >&2; exit 1 ;;
 esac

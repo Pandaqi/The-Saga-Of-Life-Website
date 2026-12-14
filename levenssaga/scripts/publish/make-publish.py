@@ -28,26 +28,56 @@ from covers import data as cover_data, pricing  # noqa: E402
 
 EXPORTS = BASE.parent / "deliverables"
 SERIES = {"en": "The Saga of Life", "nl": "De Levenssaga"}
-CATEGORIES = ["Fantasy", "Short stories", "Mythology"]
+# Draft2Digital takes up to five BISAC subjects. Five wide subjects reach more
+# readers than three narrow ones. assist.py maps these names to BISAC codes.
+CATEGORIES = ["Fantasy", "Short stories", "Mythology", "Sagas", "Action & adventure"]
 EXTRA_KEYWORDS = ["short stories", "fantasy", "mythology", "saga"]
 MARKETING = {
     "en": (
-        "Two standalone short stories from The Saga of Life.\n\n"
-        "{blurb}\n\n"
-        "This is bundle {number} in publication order, part of the {cycle} cycle. "
+        "{hook}\n\n"
+        "This is bundle {number} in publication order for The Saga of Life. "
+        "It is part of {cycle} cycle. "
+        "Like every bundle, it contains two standalone short stories from subsequent time periods. "
+        "And like every bundle, it mixes exciting stories with real historical facts and educational science lessons.\n\n"
         "The Saga of Life is a collection of short stories about the origins of life and human history. "
-        "Each story stands alone, but read more to discover the connections.\n\n"
-        "Tiamo Pastoor writes and illustrates The Saga of Life."
+        "Each story stands alone, but read more to discover the connections. "
+        "You can get a taste by reading the free stories on the public website. "
+        "Every story can be enjoyed on its own and tried in any order. "
+        "But read all of it ... and discover a world full of life!\n\n"
+        "Tiamo Pastoor writes and illustrates The Saga of Life. "
+        "He is a Dutch/English author with over 100 books to his name. "
+        "He mostly writes educational stories for The Wayward Melody now, to prove you can learn a lot "
+        "by reading a tense, exciting, fantastical story ;)"
     ),
     "nl": (
-        "Twee losstaande korte verhalen uit De Levenssaga.\n\n"
-        "{blurb}\n\n"
-        "Dit is bundel {number} in publicatievolgorde, onderdeel van de cyclus {cycle}. "
+        "{hook}\n\n"
+        "Dit is bundel {number} in publicatievolgorde van De Levenssaga. "
+        "Het is onderdeel van de cyclus {cycle}. "
+        "Zoals elke bundel bevat het twee losstaande korte verhalen uit opeenvolgende tijdperken. "
+        "En zoals elke bundel mengt het spannende verhalen met echte historische feiten en leerzame wetenschap.\n\n"
         "De Levenssaga is een verzameling korte verhalen over het ontstaan van het leven en de menselijke geschiedenis. "
-        "Elk verhaal staat op zichzelf, maar lees er meerdere om de verbanden te ontdekken.\n\n"
-        "Tiamo Pastoor schrijft en illustreert De Levenssaga."
+        "Elk verhaal staat op zichzelf, maar lees er meerdere om de verbanden te ontdekken. "
+        "Je kunt al proeven door de gratis verhalen op de website te lezen. "
+        "Elk verhaal is los te lezen en in elke volgorde te proberen. "
+        "Maar lees alles ... en ontdek een wereld vol leven!\n\n"
+        "Tiamo Pastoor schrijft en illustreert De Levenssaga. "
+        "Hij is een Nederlandse/Engelse auteur met meer dan 100 boeken op zijn naam. "
+        "Tegenwoordig schrijft hij vooral leerzame verhalen voor The Wayward Melody, "
+        "om te bewijzen dat je veel kunt leren door een spannend, meeslepend fantasyverhaal te lezen ;)"
     ),
 }
+# The bundle blurb opens with "The first bundle of the Saga of Life." The
+# description says that in its own paragraph, so the story hook must come first.
+BUNDLE_LEAD = re.compile(
+    r"^(?:The\s+\w+\s+bundle\s+of\s+the\s+Saga\s+of\s+Life|"
+    r"De\s+\w+\s+bundel\s+van\s+de\s+Levenssaga)\.\s+",
+    re.I,
+)
+
+
+def hook_text(text: str) -> str:
+    """The blurb without the sentence that names this bundle."""
+    return BUNDLE_LEAD.sub("", text).strip()
 
 FILE_KEYS = {
     "interior_pdf": "pdf",
@@ -161,7 +191,7 @@ def build(slug: str, languages: list[str] | None = None) -> tuple[Path, dict]:
             "subtitle": "",
             "author": " ".join(config["author"]["lines"]),
             "description": MARKETING.get(lang, MARKETING["en"]).format(
-                blurb=plain_text(bundle["blurb"]),
+                hook=hook_text(plain_text(bundle["blurb"])),
                 number=bundle["number"],
                 cycle=bundle["cycle"]["title"],
             ),

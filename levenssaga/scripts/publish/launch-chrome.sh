@@ -25,6 +25,13 @@ if [[ ! -e "$CHROME" ]]; then
   exit 1
 fi
 
+# Never start a second Chrome: the open window already holds the debug port
+# and the logged-in session. A second copy would only open more windows.
+if curl -s --max-time 2 "http://127.0.0.1:9222/json/version" >/dev/null 2>&1; then
+  echo "Chrome already has remote debugging on port 9222. Use the open window."
+  exit 0
+fi
+
 mkdir -p "$PROFILE"
 "$CHROME" \
   --remote-debugging-port=9222 \

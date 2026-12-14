@@ -2,9 +2,11 @@
 """Drive a store's book setup from the first page to the final review.
 
 The assistant fills the fields, uploads the interior and the cover at the
-right step, chooses the edition, language, categories and price, and clicks
-Save and Continue. It stops on any page with a Publish, Release or Submit
-button. It never clicks that button.
+right step, chooses the edition, language, series, categories and price, and
+clicks Save and Continue. It stops on any page with a Publish, Release or
+Submit button and never clicks that button. The only exception is the Submit
+inside Draft2Digital's "Edit Book Metadata" dialog, which stores the shared
+metadata and publishes nothing.
 
     scripts/publish/launch-chrome.sh kdp
     scripts/publish-json.sh rivers-conquerers
@@ -24,10 +26,11 @@ The default daily flow is one book in one language, all its editions:
     python scripts/publish/assist.py --next
 
 The finished editions are saved in deliverables/.publish-state.json, so a
-later run skips everything that already reached the review page. The run stops
-at once when a store is signed out. Use --next-target to print the next
-`slug lang` without opening the browser. --all fills every book and is only for
-special cases.
+later run skips everything that already reached the review page. --status lists
+every book, its editions and the next one, without opening the browser. A book
+without a publish.json shows as `not built`. The run stops at once when a store
+is signed out. Use --next-target to print the next
+`slug lang`. --all fills every book and is only for special cases.
 
 The selectors live in scripts/publish/selectors.json, because the stores
 change their pages. Edit that file, not this script.
@@ -51,6 +54,15 @@ DEFAULT_SELECTORS = Path(__file__).resolve().with_name("selectors.json")
 STATE_FILE = EXPORTS / ".publish-state.json"
 D2D_BOOKS = "https://draft2digital.com/book"
 KDP_BOOKS = "https://kdp.amazon.com/en_US/bookshelf"
+D2D_BISAC = {
+    "fantasy": ("FIC009000", "FICTION / Fantasy / General"),
+    "short stories": ("FIC029000", "FICTION / Short Stories (single author)"),
+    "mythology": ("FIC010000", "FICTION / Fairy Tales, Folk Tales, Legends & Mythology"),
+    "fairy tales": ("FIC010000", "FICTION / Fairy Tales, Folk Tales, Legends & Mythology"),
+    "sagas": ("FIC008000", "FICTION / Sagas"),
+    "action & adventure": ("FIC002000", "FICTION / Action & Adventure"),
+}
+D2D_METADATA_LINK = "Edit shared metadata and cover"
 PLATFORM_EDITIONS = {
     "d2d": ("ebook", "paperback"),
     "kdp": ("ebook", "paperback", "hardcover"),
@@ -117,41 +129,27 @@ def fail(message: str) -> None:
     raise SystemExit(1)
 
 
-def load_state() -> dict:
-    if not STATE_FILE.is_file():
-        return {"done": {}}
+def load_state() -> set[str]:
+    """The editions that already reached the review page."""
     try:
-        state = json.loads(STATE_FILE.read_text(encoding="utf-8"))
+        data = json.loads(STATE_FILE.read_text(encoding="utf-8"))
     except (OSError, ValueError):
-        return {"done": {}}
-    state.setdefault("done", {})
-    return state
+        return set()
+    return {str(item) for item in data} if isinstance(data, list) else set()
 
 
-def save_state(state: dict) -> None:
-    state["updated"] = datetime.now().isoformat(timespec="seconds")
+def save_state(done: set[str]) -> None:
     STATE_FILE.parent.mkdir(parents=True, exist_ok=True)
-    STATE_FILE.write_text(json.dumps(state, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    STATE_FILE.write_text(json.dumps(sorted(done), indent=2) + "\n", encoding="utf-8")
 
 
-def state_key(platform: str, edition: str, slug: str, lang: str) -> str:
-    return f"{platform}:{edition}:{slug}:{lang}"
+def job_key(job: tuple[str, str, str, str]) -> str:
+    return ":".join(job)
 
 
-def is_done(state: dict, platform: str, edition: str, slug: str, lang: str) -> bool:
-    record = state["done"].get(state_key(platform, edition, slug, lang)) or {}
-    return record.get("status") == "review"
-
-
-def mark_done(
-    state: dict, platform: str, edition: str, slug: str, lang: str, log_dir: Path
-) -> None:
-    state["done"][state_key(platform, edition, slug, lang)] = {
-        "status": "review",
-        "at": datetime.now().isoformat(timespec="seconds"),
-        "log": str(log_dir),
-    }
-    save_state(state)
+def mark_done(done: set[str], job: tuple[str, str, str, str]) -> None:
+    done.add(job_key(job))
+    save_state(done)
 
 
 def page_text(page) -> str:
@@ -199,19 +197,12 @@ def field_values(entry: dict) -> dict[str, str]:
     }
 
 
-def file_values(bundle_dir: Path, entry: dict) -> tuple[dict[str, Path], list[str]]:
+def file_values(bundle_dir: Path, entry: dict) -> dict[str, Path]:
     files: dict[str, Path] = {}
-    missing: list[str] = []
     for name, relative in (entry.get("files") or {}).items():
-        if not relative:
-            missing.append(name)
-            continue
-        path = bundle_dir / relative
-        if path.is_file():
-            files[name] = path
-        else:
-            missing.append(f"{name} ({relative})")
-    return files, missing
+        if relative and (bundle_dir / relative).is_file():
+            files[name] = bundle_dir / relative
+    return files
 
 
 def fill_field(page, selectors: list[str], value: str) -> str | None:
@@ -256,6 +247,45 @@ def click_first(page, selectors: list[str]) -> str | None:
                 return selector
             except Exception:  # noqa: BLE001
                 continue
+    return None
+
+
+def choose_combo(page, selectors: list[str], label: str) -> str | None:
+    """Pick an item from a custom combobox (a div with role=combobox).
+
+    Draft2Digital and KDP use these instead of a native select on some pages.
+    """
+    if not label:
+        return None
+    wanted = label.casefold()
+    for selector in selectors:
+        try:
+            root = page.locator(selector).first
+            if root.count() == 0 or not root.is_visible():
+                continue
+            root.scroll_into_view_if_needed()
+            root.click()
+            page.wait_for_timeout(600)
+            listbox_id = root.get_attribute("aria-controls") or ""
+            scope = page.locator(f"#{listbox_id}") if listbox_id else page
+            options = scope.locator("[role=option]")
+            fallback = None
+            for index in range(options.count()):
+                option = options.nth(index)
+                text = " ".join((option.inner_text() or "").split())
+                if not text:
+                    continue
+                if text.casefold() == wanted:
+                    option.click()
+                    return text
+                if fallback is None and wanted in text.casefold():
+                    fallback = option
+            if fallback is not None:
+                fallback.click()
+                return " ".join((fallback.inner_text() or "").split())
+            page.keyboard.press("Escape")
+        except Exception:  # noqa: BLE001
+            continue
     return None
 
 
@@ -391,14 +421,56 @@ def _go_to_books(page, platform: str) -> None:
 
 
 def ensure_login(page, platform: str) -> None:
-    """Open the bookshelf and stop the run at the first sign of a login page."""
+    """Stop the run at the first sign of a login page.
+
+    A page that is already inside the store keeps its open form: going back
+    to the bookshelf would make D2D create a second draft.
+    """
     page.bring_to_front()
+    if _login_page(page):
+        raise NotLoggedIn(
+            f"{'Draft2Digital' if platform == 'd2d' else 'Amazon KDP'} is not logged in."
+        )
+    if platform == "d2d" and "/book/" in page.url:
+        return
     _go_to_books(page, platform)
 
 
+def _same_text(text: str, title: str) -> bool:
+    """True when this page text holds the book title.
+
+    The store prints curly quotes, the publish.json holds straight ones, so a
+    plain comparison misses Dutch titles such as "Droomdino's".
+    """
+    def clean(value: str) -> str:
+        for curly, straight in (("\u2019", "'"), ("\u2018", "'"), ("\u201c", '"'), ("\u201d", '"')):
+            value = value.replace(curly, straight)
+        return " ".join(value.casefold().split())
+
+    return not title or clean(title) in clean(text)
+
+
 def _click_book(page, title: str) -> bool:
+    """Open one book from the bookshelf by its title."""
     if not title:
         return False
+    # The bookshelf is filled by script, so the list can be empty at first.
+    deadline = time.time() + 15
+    while time.time() < deadline:
+        try:
+            links = page.locator("a.viewbook-link")
+            count = links.count()
+            for index in range(min(count, 60)):
+                link = links.nth(index)
+                if link.is_visible() and _same_text(link.inner_text() or "", title):
+                    link.click()
+                    page.wait_for_timeout(2000)
+                    return True
+            if count:
+                break
+        except Exception:  # noqa: BLE001
+            pass
+        page.wait_for_timeout(700)
     try:
         links = page.get_by_role("link", name=re.compile(re.escape(title), re.I))
         for index in range(min(links.count(), 6)):
@@ -420,81 +492,138 @@ def choose_edition(
     platform: str,
     title: str = "",
     fresh: bool = False,
+    book_id: str = "",
 ) -> object:
     """Open the right store page for the edition.
 
     ``fresh`` goes back to the bookshelf first. Batch mode uses it so every
-    book starts from the same place.
+    book starts from the same place. ``book_id`` opens one known Draft2Digital
+    book directly, without searching the bookshelf.
     """
     if platform == "d2d":
         if _login_page(page):
             raise NotLoggedIn("Draft2Digital signed out during the run.")
+        if book_id:
+            target = (
+                f"https://draft2digital.com/book/{book_id}"
+                if edition == "paperback"
+                else f"https://draft2digital.com/book/e/{book_id}"
+            )
+            page.goto(target, wait_until="domcontentloaded", timeout=30000)
+            page.wait_for_timeout(1500)
+            if _login_page(page):
+                raise NotLoggedIn("Draft2Digital signed out during the run.")
         if fresh:
             _go_to_books(page, "d2d")
 
         if edition == "paperback":
             text = page_text(page)
-            on_print = (
-                "start your print book" in text
-                or "print book details" in text
-                or "print book description" in text
+            # Any open print page is a good place to resume: details, cover,
+            # price or approval. The book dashboard is not, even though it
+            # names the print book in its tab list.
+            on_dashboard = bool(
+                re.match(r"^https://draft2digital\.com/book/\d+/?$", page.url.split("#")[0])
             )
-            in_book = "/book/" in page.url and not page.url.rstrip("/").endswith("/book")
-            if not on_print and (not in_book or (title and title.lower() not in text)):
-                _go_to_books(page, "d2d")
-                if not _click_book(page, title):
-                    fail(
-                        f"Could not find the D2D book '{title}'. Open it once by hand, then run again."
+            on_print = "/book/p/" in page.url or (
+                not on_dashboard
+                and (
+                    "start your print book" in text
+                    or "print book details" in text
+                    or "print book description" in text
+                )
+            )
+            if not on_print:
+                in_book = "/book/" in page.url and not page.url.rstrip("/").endswith("/book")
+                if not in_book or not _same_text(text, title):
+                    _go_to_books(page, "d2d")
+                    if not _click_book(page, title):
+                        fail(
+                            f"Could not find the D2D book '{title}'. Open it once by hand, then run again."
+                        )
+                # The ebook pages have no print tab: open the book dashboard.
+                match = re.search(r"/book/(?:e/|m/)?(\d+)", page.url)
+                if match and not re.search(rf"/book/{match.group(1)}/?$", page.url):
+                    page.goto(
+                        f"https://draft2digital.com/book/{match.group(1)}",
+                        wait_until="domcontentloaded",
+                        timeout=30000,
                     )
-            text = page_text(page)
-            if "start your print book" in text:
-                if not (
-                    click_first(page, selectors.get("start_print") or [])
-                    or click_text(page, "Start Your Print Book")
-                ):
-                    fail(
-                        "Could not start the D2D print book. Open the ebook and its Print Book tab by hand, then run again."
-                    )
-                page.wait_for_timeout(1800)
-            elif "print book details" not in text and "print book description" not in text:
+                    page.wait_for_timeout(1500)
+                # Open the print tab of the book dashboard. The dashboard
+                # names the print book in its tab list, so its text alone does
+                # not prove the print form is open.
                 if not (
                     click_first(page, selectors.get("print_tab") or [])
                     or click_text(page, "Print Book")
                 ):
                     fail(
-                        "Could not open the D2D Print Book tab. Open the ebook by hand, then run again."
-                    )
-                page.wait_for_timeout(1200)
-                if not (
-                    click_first(page, selectors.get("start_print") or [])
-                    or click_text(page, "Start Your Print Book")
-                ):
-                    fail(
-                        "Could not start the D2D print book. Click 'Start Your Print Book' by hand, then run again."
+                        "Could not open the D2D Print Book tab. Open the book by hand, then run again."
                     )
                 page.wait_for_timeout(1800)
-            return context.pages[-1] if context.pages else page
+                text = page_text(page)
+                if "start your print book" in text:
+                    if not (
+                        click_first(page, selectors.get("start_print") or [])
+                        or click_text(page, "Start Your Print Book")
+                    ):
+                        fail(
+                            "Could not start the D2D print book. Open the ebook and its Print Book tab by hand, then run again."
+                        )
+                    page.wait_for_timeout(1800)
+                elif "print details" in text or "print book details" in text:
+                    # The print book already exists: go to its Approve step.
+                    click_first(page, selectors.get("approve_step") or []) or click_text(
+                        page, "APPROVE"
+                    )
+                    page.wait_for_timeout(1800)
+            return page
 
-        # D2D ebook: use the open form, an existing book, or a new ebook.
+        # D2D ebook: use the open form, the open details page, an existing
+        # book, or a new ebook. Resuming on the details page avoids a second
+        # draft.
         if _has_book_form(page):
             return page
-        if fresh or "/book/" not in page.url:
-            _go_to_books(page, "d2d")
+        if "/book/e/" in page.url and _same_text(page_text(page), title):
+            return page
+        # On the book dashboard, open the existing ebook instead of making one.
+        dashboard = re.match(
+            r"^https://draft2digital\.com/book/(\d+)(?:#[\w-]+)?/?$", page.url
+        )
+        if dashboard and _same_text(page_text(page), title):
+            page.goto(
+                f"https://draft2digital.com/book/e/{dashboard.group(1)}",
+                wait_until="domcontentloaded",
+                timeout=30000,
+            )
+            page.wait_for_timeout(1500)
+            return page
+        # This point is only reached when the open page is not this book's
+        # form, so start from the bookshelf and pick the existing book there.
+        _go_to_books(page, "d2d")
         if _click_book(page, title):
-            return context.pages[-1] if context.pages else page
+            # The bookshelf opens the book dashboard; the details page is the
+            # first step of the ebook. Only a missing book gets a new draft.
+            page.wait_for_timeout(1200)
+            opened = re.match(r"^https://draft2digital\.com/book/(\d+)/?$", page.url)
+            if opened:
+                page.goto(
+                    f"https://draft2digital.com/book/e/{opened.group(1)}",
+                    wait_until="domcontentloaded",
+                    timeout=30000,
+                )
+                page.wait_for_timeout(1500)
+            return page
         click_first(page, selectors.get("create") or []) or click_text(
             page, "Create New Book"
         ) or click_text(page, "Create")
         page.wait_for_timeout(1500)
-        opened_ebook = click_first(page, selectors.get("ebook") or []) or click_text(
-            page, "Ebook"
-        )
+        click_first(page, selectors.get("ebook") or []) or click_text(page, "Ebook")
         page.wait_for_timeout(1800)
-        if not opened_ebook and not _has_book_form(page):
+        if not _has_book_form(page):
             fail(
-                "Could not create a D2D ebook. Open the new ebook form by hand, then run again."
+                "Could not open a D2D ebook form. Open the new ebook form by hand, then run again."
             )
-        return context.pages[-1] if context.pages else page
+        return page
 
     # KDP: the create menu starts every edition.
     if _has_book_form(page) and not fresh:
@@ -507,7 +636,256 @@ def choose_edition(
     label = EDITION_LABEL["kdp"][edition]
     click_first(page, selectors.get(edition) or []) or click_text(page, label)
     page.wait_for_timeout(1800)
-    return context.pages[-1] if context.pages else page
+    return page
+
+
+def _bisac_leaf(page, code: str):
+    """The checkbox of one BISAC subject, in the create form or the editor."""
+    for selector in (f"#bisac-checkbox-{code}", f'button[data-code="{code}"]'):
+        try:
+            leaf = page.locator(selector)
+            if leaf.count():
+                return leaf.first
+        except Exception:  # noqa: BLE001
+            continue
+    return None
+
+
+def select_d2d_bisac(page, categories: list[str]) -> int:
+    """Pick BISAC subjects in the D2D subject list.
+
+    The picker is a checkbox tree: open FICTION, open the group, then click
+    the leaf. The store needs at least one subject. Draft2Digital accepts up
+    to five. Unknown plain categories are ignored.
+    """
+    picked = 0
+    for category in categories[:5]:
+        code, literal = D2D_BISAC.get(str(category).strip().casefold(), ("", ""))
+        if not code:
+            continue
+        try:
+            # The tree is closed at first: open FICTION, then the group, so
+            # the leaf checkbox exists and is visible.
+            parts = literal.split(" / ")
+            for depth in range(1, len(parts)):
+                group = page.locator(f'button[data-literal="{" / ".join(parts[:depth])}"]')
+                if group.count() and group.first.get_attribute("aria-expanded") != "true":
+                    group.first.click()
+                    page.wait_for_timeout(600)
+            leaf = _bisac_leaf(page, code)
+            if leaf is None:
+                continue
+            leaf.scroll_into_view_if_needed()
+            if leaf.get_attribute("aria-checked") != "true":
+                leaf.click()
+                page.wait_for_timeout(600)
+            picked += 1
+        except Exception:  # noqa: BLE001
+            continue
+    return picked
+
+
+def save_d2d_metadata(page) -> bool:
+    """Press SUBMIT inside the 'Edit Book Metadata' dialog.
+
+    That SUBMIT only stores the shared metadata. The dialog says the changes
+    reach the stores only at Publish. It is not the final publish button, and
+    this function clicks nothing unless the metadata form itself is open.
+    """
+    try:
+        dialog = page.locator("[role=dialog]").filter(has_text="Edit Book Metadata")
+        if dialog.count() == 0:
+            return False
+        scope = dialog.last
+        field = scope.locator("#volumeNumber").first
+        if field.count() == 0 or not field.is_visible():
+            return False
+        submit = scope.get_by_role("button", name=re.compile(r"^SUBMIT$", re.I))
+        if submit.count() == 0 or not submit.first.is_visible() or not submit.first.is_enabled():
+            return False
+        submit.first.click()
+        page.wait_for_timeout(2500)
+        return True
+    except Exception:  # noqa: BLE001
+        return False
+
+
+def add_search_terms(page, selectors: list[str], value: str) -> int:
+    """Type each search term and press Enter.
+
+    Draft2Digital only moves a typed term into the Prioritized Search Terms
+    list when Enter is pressed. A term left in the box is lost.
+    """
+    terms = [part.strip() for part in re.split(r"[,;]", value or "") if part.strip()]
+    if not terms:
+        return 0
+    box = None
+    for selector in selectors:
+        try:
+            candidate = page.locator(selector).first
+            if candidate.count() and candidate.is_visible():
+                box = candidate
+                break
+        except Exception:  # noqa: BLE001
+            continue
+    if box is None:
+        return 0
+    try:
+        existing = {
+            (item.get_attribute("aria-label") or "Remove ")[len("Remove "):].casefold()
+            for item in page.locator("button[aria-label^='Remove ']").all()
+        }
+    except Exception:  # noqa: BLE001
+        existing = set()
+    added = 0
+    for term in terms:
+        if term.casefold() in existing:
+            continue
+        try:
+            box.fill(term)
+            box.press("Enter")
+            page.wait_for_timeout(400)
+            added += 1
+        except Exception:  # noqa: BLE001
+            continue
+    return added
+
+
+def handle_d2d_create(page, values: dict[str, str], selectors: dict) -> None:
+    """Fill the extra fields on Draft2Digital's Create New Ebook page.
+
+    That page uses radio tiles and custom comboboxes, so fill_field cannot
+    reach the cover choice, the audience or the language. The store will not
+    start the ebook without a language.
+    """
+    try:
+        start = page.locator("button#start-ebook-button")
+        if start.count() == 0 or not start.first.is_visible():
+            return
+    except Exception:  # noqa: BLE001
+        return
+    click_first(page, selectors.get("cover_art_own") or [])
+    click_first(page, selectors.get("audience_general") or [])
+    if values.get("language"):
+        choose_combo(page, selectors.get("language_combo") or [], values["language"])
+    if values.get("series_title"):
+        choose_combo(page, selectors.get("series_combo") or [], values["series_title"])
+    volume = re.sub(r"^0+(?=\d)", "", values.get("series_number") or "")
+    if volume:
+        fill_field(page, selectors.get("volume_number") or [], volume)
+    added = add_search_terms(page, selectors.get("search_terms") or [], values.get("search_terms") or "")
+    picked = select_d2d_bisac(page, values.get("categories") or [])
+    print(
+        f"  D2D create form: cover, audience, language, series "
+        f"{values.get('series_title') or '(none)'} #{volume or '-'}, "
+        f"{added} search terms, {picked} BISAC"
+    )
+
+
+def handle_d2d_shared_metadata(page, values: dict[str, str], selectors: dict) -> None:
+    """Fill the shared metadata of a book that already exists.
+
+    Series, volume number, search terms and BISAC subjects live in the shared
+    metadata. On an existing book they are read-only until the 'Edit shared
+    metadata and cover' panel is open and EDIT SHARED METADATA is clicked.
+    The page's own Save and Continue then stores them.
+    """
+    if not values.get("series_title"):
+        return
+    try:
+        start = page.locator("#start-ebook-button")
+        if start.count() and start.first.is_visible():
+            return  # the create page; handle_d2d_create fills this already
+        volume_field = page.locator("#volumeNumber")
+        if not (volume_field.count() and volume_field.first.is_visible()):
+            trigger = page.get_by_text(D2D_METADATA_LINK, exact=False)
+            if trigger.count() == 0 or not trigger.first.is_visible():
+                return
+            trigger.first.click()
+            page.wait_for_timeout(1200)
+            confirm = page.get_by_role("button", name=re.compile("EDIT SHARED METADATA", re.I))
+            if confirm.count() == 0 or not confirm.first.is_visible():
+                return
+            confirm.first.click()
+            page.wait_for_timeout(1500)
+            if not (volume_field.count() and volume_field.first.is_visible()):
+                return
+        choose_combo(page, selectors.get("series_combo") or [], values["series_title"])
+        volume = re.sub(r"^0+(?=\d)", "", values.get("series_number") or "")
+        if volume:
+            fill_field(page, selectors.get("volume_number") or [], volume)
+        added = add_search_terms(page, selectors.get("search_terms") or [], values.get("search_terms") or "")
+        picked = select_d2d_bisac(page, values.get("categories") or [])
+        saved = save_d2d_metadata(page)
+        print(
+            f"  shared metadata: series {values['series_title']} #{volume or '-'}, "
+            f"+{added} search terms, {picked} BISAC"
+            + (" (saved)" if saved else " (not saved; check the page)")
+        )
+    except Exception:  # noqa: BLE001
+        return
+
+
+def handle_d2d_final(
+    page, edition: str, values: dict[str, str], selectors: dict
+) -> None:
+    """Fill the last D2D page so the user only has to press the final button."""
+    if edition == "ebook" and values.get("price_ebook"):
+        where = fill_field(page, selectors.get("final_price_ebook") or [], values["price_ebook"])
+        if where:
+            print(f"  final page: ebook price {values['price_ebook']}")
+        return
+    if edition != "paperback":
+        return
+    for key in ("proof_approval", "distribution_toggle"):
+        for selector in selectors.get(key) or []:
+            try:
+                tile = page.locator(selector).first
+                if tile.count() == 0 or not tile.is_visible():
+                    continue
+                if tile.get_attribute("aria-checked") != "true":
+                    tile.click()
+                    page.wait_for_timeout(400)
+                break
+            except Exception:  # noqa: BLE001
+                continue
+    print("  final page: proof approval and distribution")
+
+
+def tick_boxes(page, selectors: list[str]) -> int:
+    """Tick each checkbox or role=checkbox tile that is on this page."""
+    ticked = 0
+    for selector in selectors:
+        try:
+            box = page.locator(selector).first
+            if box.count() == 0 or not box.is_visible():
+                continue
+            if box.get_attribute("aria-checked") == "true":
+                continue
+            if (box.get_attribute("type") or "").lower() == "checkbox" and box.is_checked():
+                continue
+            box.click()
+            page.wait_for_timeout(300)
+            ticked += 1
+        except Exception:  # noqa: BLE001
+            continue
+    return ticked
+
+
+def handle_d2d_preview(page, selectors: dict) -> None:
+    """Tick 'I have reviewed this manuscript' on the D2D preview step."""
+    for selector in selectors.get("preview_approve") or []:
+        try:
+            box = page.locator(selector).first
+            if box.count() == 0 or not box.is_visible():
+                continue
+            if box.get_attribute("aria-checked") == "true":
+                return
+            box.click()
+            page.wait_for_timeout(500)
+            return
+        except Exception:  # noqa: BLE001
+            continue
 
 
 def handle_rights(page, selectors: dict) -> None:
@@ -671,7 +1049,11 @@ def run_flow(
 ) -> str:
     """Fill and advance until the store shows its final Publish button."""
     for step in range(1, max_pages + 1):
-        page = context.pages[-1] if context.pages else page
+        # Keep the tab that choose_edition opened. Only follow a new tab when
+        # the store opened one itself (the print book does that), never one
+        # the user left open.
+        if page.is_closed() and context.pages:
+            page = context.pages[-1]
         try:
             page.wait_for_load_state("domcontentloaded", timeout=15000)
         except Exception:  # noqa: BLE001
@@ -683,17 +1065,25 @@ def run_flow(
             )
         forbidden = visible_forbidden(page)
         if forbidden:
+            if platform == "d2d":
+                handle_d2d_final(page, edition, values, selectors)
             path = screenshot(page, log_dir, platform, lang, f"step-{step:02d}-final")
             print(f"STOP: this page has a final action: {forbidden!r}")
             print(f"Screenshot: {path}")
             return "final"
 
         print(f"Step {step}: {page.title()} — {page.url}")
+        if platform == "d2d":
+            handle_d2d_create(page, values, selectors)
+            handle_d2d_shared_metadata(page, values, selectors)
         handle_rights(page, selectors)
         handle_series(page, values, selectors)
-        if edition != "ebook":
+        if edition != "ebook" or platform == "d2d":
             handle_isbn(page, selectors)
+        if edition != "ebook":
             handle_print_options(page, values, selectors)
+        if platform == "d2d":
+            tick_boxes(page, selectors.get("print_approvals") or [])
         handle_categories(page, values.get("categories") or [], selectors)
 
         filled: dict[str, str] = {}
@@ -711,6 +1101,8 @@ def run_flow(
         if uploaded:
             print("  uploaded: " + ", ".join(uploaded))
 
+        if platform == "d2d":
+            handle_d2d_preview(page, selectors)
         path = screenshot(page, log_dir, platform, lang, f"step-{step:02d}")
         print(f"  screenshot: {path}")
         action = click_continue(page, selectors.get("continue") or [])
@@ -731,96 +1123,102 @@ def run_flow(
     return "limit"
 
 
-def publish_books() -> list[dict]:
-    """Every bundle and language with a publish.json, in publication order."""
+def content_books() -> list[dict]:
+    """The whole queue: every bundle and language that has stories.
+
+    The list comes from content/, not from deliverables/, so a book without a
+    publish.json is in the queue too. Bundles without stories (the upcoming
+    ones) are not books yet and stay out.
+    """
     books: list[dict] = []
+    for bundle in cover_data.bundles_overview():
+        for lang, index in cover_data.bundle_slugs(bundle["slug"]).items():
+            if cover_data.bundle_stories(lang, index.parent.name):
+                books.append({
+                    "slug": bundle["slug"],
+                    "lang": lang,
+                    "number": bundle["number"],
+                })
+    books.sort(key=lambda book: (book["number"], book["lang"] != "en"))
+    return books
+
+
+def built_books() -> set[tuple[str, str]]:
+    """The books that have a publish.json."""
+    built: set[tuple[str, str]] = set()
     for path in EXPORTS.glob("*/publish.json"):
         try:
             publish = json.loads(path.read_text(encoding="utf-8"))
         except (OSError, ValueError):
             continue
         slug = publish.get("bundle") or path.parent.name
-        number = publish.get("number") or 0
-        for code, entry in (publish.get("languages") or {}).items():
-            books.append({
-                "slug": slug,
-                "lang": code,
-                "number": number,
-                "order": 0 if code == "en" else 1,
-                "files": entry.get("files") or {},
-            })
-    books.sort(key=lambda book: (book["number"], book["order"], book["slug"]))
-    return books
+        for lang in publish.get("languages") or {}:
+            built.add((slug, lang))
+    return built
 
 
-def selected_platforms(platform: str) -> tuple[str, ...]:
-    return tuple(PLATFORM_EDITIONS) if platform == "all" else (platform,)
-
-
-def selected_editions(platform: str, edition: str) -> tuple[str, ...]:
-    if edition == "all":
-        return PLATFORM_EDITIONS[platform]
-    return (edition,) if edition in PLATFORM_EDITIONS[platform] else ()
-
-
-def book_jobs(
-    book: dict, platform: str, edition: str, require_files: bool = True
-) -> list[tuple[str, str, str, str]]:
-    jobs: list[tuple[str, str, str, str]] = []
-    for one_platform in selected_platforms(platform):
-        for one_edition in selected_editions(one_platform, edition):
-            needed = edition_files(one_platform, one_edition)
-            if require_files and not all(book["files"].get(key) for key in needed):
-                continue
-            jobs.append((book["slug"], book["lang"], one_platform, one_edition))
+def jobs_for(book: dict, platform: str, edition: str) -> list[tuple[str, str, str, str]]:
+    """The store editions of one book, in upload order."""
+    platforms = PLATFORM_EDITIONS if platform == "all" else (platform,)
+    jobs = []
+    for store in platforms:
+        editions = PLATFORM_EDITIONS[store] if edition == "all" else (edition,)
+        for one in editions:
+            if one in PLATFORM_EDITIONS[store]:
+                jobs.append((book["slug"], book["lang"], store, one))
     return jobs
 
 
-def job_done(state: dict, job: tuple[str, str, str, str]) -> bool:
-    slug, lang, platform, edition = job
-    return is_done(state, platform, edition, slug, lang)
-
-
-def next_book(platform: str, edition: str, lang: str = "all") -> dict | None:
-    """The first book with an edition that is not yet at the review page."""
-    state = load_state()
-    for book in publish_books():
-        if lang != "all" and book["lang"] != lang:
+def next_book(platform: str, edition: str, lang: str, done: set[str]) -> dict | None:
+    """The first book that still needs a build or an upload."""
+    built = built_books()
+    for book in content_books():
+        if lang not in ("all", book["lang"]):
             continue
-        jobs = book_jobs(book, platform, edition, require_files=False)
-        if any(not job_done(state, job) for job in jobs):
+        if (book["slug"], book["lang"]) not in built:
+            return book
+        if any(job_key(job) not in done for job in jobs_for(book, platform, edition)):
             return book
     return None
 
 
-def planned_jobs(args) -> list[tuple[str, str, str, str]]:
-    """The exact edition jobs for this command, in store and book order."""
-    if args.next or args.next_target:
-        book = next_book(args.platform, args.edition, args.lang)
-        return book_jobs(book, args.platform, args.edition, require_files=False) if book else []
+def print_status(done: set[str]) -> None:
+    """List every book and its editions in queue order, without the browser."""
+    books = content_books()
+    if not books:
+        print("No bundles with stories found.")
+        return
+    built = built_books()
+    waiting: list[str] = []
+    for book in books:
+        label = f"{book['number']:03d} {book['slug']} ({book['lang']})"
+        if (book["slug"], book["lang"]) not in built:
+            print(f"{label}: not built")
+            waiting.append(f"{label} — build first")
+            continue
+        jobs = jobs_for(book, "all", "all")
+        finished = [job for job in jobs if job_key(job) in done]
+        names = ", ".join(f"{job[2]} {job[3]}" for job in finished)
+        detail = f" — {names}" if names else ""
+        print(f"{label}: {len(finished)}/{len(jobs)} at review{detail}")
+        if len(finished) < len(jobs):
+            todo = next(job for job in jobs if job_key(job) not in done)
+            waiting.append(f"{label} — {todo[2]} {todo[3]}")
+    print()
+    print(f"Next: {waiting[0]}" if waiting else "Next: none, every book is at the review page.")
 
-    state = load_state()
-    if args.all:
-        jobs: list[tuple[str, str, str, str]] = []
-        books = 0
-        for book in publish_books():
-            if args.lang != "all" and book["lang"] != args.lang:
-                continue
-            found = book_jobs(book, args.platform, args.edition, require_files=True)
-            if not found or all(job_done(state, job) for job in found):
-                continue
-            jobs.extend(found)
-            books += 1
-            if args.limit and books >= args.limit:
-                break
-        return jobs
 
-    _path, publish = load_publish(args.bundle)
-    slug = publish.get("bundle") or args.bundle
-    for book in publish_books():
-        if book["slug"] == slug and book["lang"] == args.lang:
-            return book_jobs(book, args.platform, args.edition, require_files=False)
-    fail(f"publish.json has no '{args.lang}' entry for '{slug}'")
+def selected_books(args) -> list[dict]:
+    """The books named by this command, in store and book order."""
+    books = content_books()
+    if args.bundle:
+        _path, publish = load_publish(args.bundle)
+        slug = publish.get("bundle") or args.bundle
+        books = [book for book in books if book["slug"] == slug]
+    chosen = [book for book in books if args.lang in ("all", book["lang"])]
+    if args.bundle and not chosen:
+        fail(f"'{args.bundle}' has no '{args.lang}' edition to publish")
+    return chosen
 
 
 def process_one(
@@ -831,6 +1229,7 @@ def process_one(
     platform: str,
     edition: str,
     args,
+    done: set[str],
     selectors: dict,
 ) -> str:
     publish_path, publish = load_publish(slug)
@@ -839,6 +1238,7 @@ def process_one(
         fail(f"publish.json has no '{lang}' entry for '{slug}'")
     values = field_values(entry)
     values["categories"] = entry.get("categories") or []
+    values["search_terms"] = ", ".join(entry.get("keywords") or [])
     if edition == "ebook":
         for key in ("price_paperback", "price_hardcover", "isbn_paperback", "isbn_hardcover"):
             values.pop(key, None)
@@ -852,28 +1252,20 @@ def process_one(
         if not values[key]:
             fail(f"publish.json is missing '{key}' for {slug} ({lang})")
     bundle_dir = publish_path.parent
-    available_files, missing_files = file_values(bundle_dir, entry)
+    available_files = file_values(bundle_dir, entry)
     platform_selectors = selectors.get(platform) or {}
 
-    if args.file:
-        absent = sorted(set(args.file) - set(available_files))
-        if absent:
-            fail(f"requested file is not made: {', '.join(absent)}")
-        upload_files = {key: available_files[key] for key in args.file}
-    else:
-        upload_files = {
-            key: available_files[key]
-            for key in edition_files(platform, edition)
-            if key in available_files
-        }
+    wanted = args.file or edition_files(platform, edition)
+    absent = sorted(set(wanted) - set(available_files))
+    if absent:
+        fail(f"files are not made for {slug} ({lang}): {', '.join(absent)}")
+    upload_files = {key: available_files[key] for key in wanted}
 
     print(f"Bundle: {publish.get('title')} ({lang}) · {(publish.get('number') or 0):03d}")
     print(f"Platform: {platform} · edition: {edition}")
     print(f"Fields: {', '.join(k for k, v in values.items() if v and k != 'categories')}")
     print(f"Categories: {', '.join(values['categories']) or '(none)'}")
     print(f"Files: {', '.join(upload_files) or '(none)'}")
-    if missing_files:
-        print(f"Not made yet: {', '.join(missing_files)}")
     if args.dry_run:
         print("Dry run: no browser connection, no changes.")
         return "dry"
@@ -887,6 +1279,7 @@ def process_one(
         platform,
         values["title"],
         fresh=False,
+        book_id=args.book_id or "",
     )
     page.bring_to_front()
     print(f"Form: {page.title()} — {page.url}")
@@ -903,9 +1296,7 @@ def process_one(
     print(f"\nResult: {result}")
     print(f"Log: {log_dir}")
     if result == "final":
-        mark_done(
-            load_state(), platform, edition, publish.get("bundle", slug), lang, log_dir
-        )
+        mark_done(done, (publish.get("bundle", slug), lang, platform, edition))
         print("The assistant stopped before the final Publish button. Review the page and publish yourself.")
     else:
         print("The assistant stopped early. Check the screenshots and the store page.")
@@ -928,12 +1319,16 @@ def main() -> None:
                         help="print the slug and language of the next book, then exit")
     parser.add_argument("--all", action="store_true",
                         help="run every bundle and language in deliverables/*/publish.json")
-    parser.add_argument("--limit", type=int, default=0,
-                        help="with --all, stop after this many books (0 = all)")
+    parser.add_argument("--status", action="store_true",
+                        help="list every book, its editions and the next one, then exit")
     parser.add_argument("--tab", type=int, default=None, help="tab number; default: first tab")
     parser.add_argument("--cdp", default="http://127.0.0.1:9222", help="Chrome debugging address")
     parser.add_argument("--selectors", default=str(DEFAULT_SELECTORS))
     parser.add_argument("--label", default="", help="name of this run in the screenshots")
+    parser.add_argument("--book-id", default="",
+                        help="open this Draft2Digital book directly instead of searching the bookshelf")
+    parser.add_argument("--force", action="store_true",
+                        help="do the editions again, even if they are already at the review page")
     parser.add_argument("--file", action="append", choices=UPLOAD_FILES,
                         help="upload only this file (repeatable). Omit it to upload the edition's files automatically.")
     parser.add_argument("--max-pages", type=int, default=12, help="safety limit for the page loop")
@@ -949,8 +1344,6 @@ def main() -> None:
         parser.error("use --next or --all, not both")
     if args.next_target and (args.bundle or args.all):
         parser.error("--next-target asks for the next book; give no bundle")
-    if not (args.all or args.next or args.next_target or args.bundle):
-        parser.error("give a bundle, --next or --all")
     if (args.all or args.next) and args.file:
         parser.error("--file works with one bundle only")
     if args.file and (args.edition == "all" or args.platform == "all"):
@@ -968,25 +1361,37 @@ def main() -> None:
     if args.platform == "d2d" and args.edition == "hardcover":
         fail("Draft2Digital has no hardcover. Use --edition ebook, paperback or all.")
 
-    selectors = json.loads(Path(args.selectors).read_text(encoding="utf-8"))
-    jobs = planned_jobs(args)
+    done = load_state()
+    if args.status:
+        print_status(done)
+        return
+    if not (args.all or args.next or args.next_target or args.bundle):
+        parser.error("give a bundle, --next, --all or --status")
+
+    if args.next or args.next_target:
+        first = next_book(args.platform, args.edition, args.lang, done)
+        jobs = jobs_for(first, args.platform, args.edition) if first else []
+    else:
+        jobs = [
+            job
+            for book in selected_books(args)
+            for job in jobs_for(book, args.platform, args.edition)
+        ]
+
     if args.next_target:
-        if not jobs:
-            print("DONE")
-            return
-        slug, lang, _platform, _edition = jobs[0]
-        print(f"{slug} {lang}")
+        print(f"{jobs[0][0]} {jobs[0][1]}" if jobs else "DONE")
         return
 
-    state = load_state()
-    jobs = [job for job in jobs if not job_done(state, job)]
+    if not args.force:
+        jobs = [job for job in jobs if job_key(job) not in done]
     if not jobs:
         print("All requested editions are already at the review page.")
         return
+    selectors = json.loads(Path(args.selectors).read_text(encoding="utf-8"))
     if args.dry_run:
         for slug, lang, platform, edition in jobs:
             print(f"\n=== {slug} ({lang}) · {platform} · {edition} ===")
-            process_one(None, None, slug, lang, platform, edition, args, selectors)
+            process_one(None, None, slug, lang, platform, edition, args, done, selectors)
         return
 
     try:
@@ -1018,7 +1423,7 @@ def main() -> None:
             print(f"\n=== {index}/{len(jobs)}: {slug} ({lang}) · {platform} · {edition} ===")
             try:
                 result = process_one(
-                    context, page, slug, lang, platform, edition, args, selectors
+                    context, page, slug, lang, platform, edition, args, done, selectors
                 )
             except NotLoggedIn as error:
                 print(f"\nSTOP: {error}")
@@ -1033,7 +1438,8 @@ def main() -> None:
                 print("Fix the page, then run the same command again. Finished editions are skipped.")
                 break
             finished += 1
-            page = context.pages[-1] if context.pages else page
+            if page.is_closed() and context.pages:
+                page = context.pages[-1]
         print(f"\nDone. {finished}/{len(jobs)} edition(s) reached the review page.")
 
 
