@@ -9,6 +9,7 @@
     "assets": "marketing/covers/assets",
     "story_icons_print": "marketing/covers/story-icons-print-resolution",
     "story_icons_site": "levenssaga/static/media/story-icons",
+    "wayward_logo": "levenssaga/static/media/marketing/wayward-melody-logo-black-white-simple.png",
     "output": "deliverables"
   },
   "fonts": {
@@ -72,14 +73,20 @@
     "text_left": 0.1700,
     "text_right": 0.8300,
     "sections": [
-      { "top": 0.1040, "bottom": 0.2640 },
-      { "top": 0.3280, "bottom": 0.4880 },
-      { "top": 0.5340, "bottom": 0.6960 }
+      { "top": 0.0940, "bottom": 0.2540 },
+      { "top": 0.3180, "bottom": 0.4780 },
+      { "top": 0.5240, "bottom": 0.6860 }
     ],
     "heading_size": 0.0550,
     "body_size": 0.0320,
-    "body_line_height": 1.20,
+    "body_line_height": 1.28,
     "heading_gap": 0.0120,
+    "inline_icon_size": 0.0370,
+    "inline_icon_gap": 0.0055,
+    "wayward_icon_size": 0.0430,
+    "period_icon_size": 0.0370,
+    "period_icon_gap": 0.0120,
+    "period_gap": 0.0080,
     "text_color": "#F5EBD6",
     "overlay": {
       "file": "layer-2-overlay.webp",
@@ -91,12 +98,12 @@
       "nl": { "about": "Over die tijd …", "saga": "Saga", "stories": "Verhalen" }
     },
     "saga_text": {
-      "en": "**The Saga of Life** is a collection of **short stories** about the origins of life and human history. Each story is standalone and magical, but read multiple to discover more …",
-      "nl": "**De Levenssaga** is een verzameling **korte verhalen** over het ontstaan van het leven en de menselijke geschiedenis. Elk verhaal staat op zichzelf en is magisch, maar lees er meerdere om meer te ontdekken …"
+      "en": "**The Saga of Life** is a collection of **magical short stories** about the origins of life and human history. It's a Ballad within the shared universe of **The Wayward Melody**. Each story is standalone, but read multiple to discover more …",
+      "nl": "**De Levenssaga** is een verzameling **magische korte verhalen** over het ontstaan van het leven en de menselijke geschiedenis. Het is een Ballade binnen het gedeelde universum van **The Wayward Melody**. Elk verhaal staat op zichzelf, maar lees er meerdere om meer te ontdekken …"
     },
     "stories_text": {
-      "en": "This is **bundle {number}** in publication order. It contains “**{story1}**” and “**{story2}**”. Both stories belong to **cycle {cycle_number}** ({cycle_title}).",
-      "nl": "Dit is **bundel {number}** in publicatievolgorde. Hij bevat “**{story1}**” en “**{story2}**”. Beide verhalen horen bij **cyclus {cycle_number}** ({cycle_title})."
+      "en": "This is **bundle {number}** in publication order. It contains [[story1]]“**{story1}**” and [[story2]]“**{story2}**”. Both stories belong to **cycle {cycle_number}** ([[cycle]]**{cycle_title}**).",
+      "nl": "Dit is **bundel {number}** in publicatievolgorde. Hij bevat [[story1]]“**{story1}**” en [[story2]]“**{story2}**”. Beide verhalen horen bij **cyclus {cycle_number}** ([[cycle]]**{cycle_title}**)."
     }
   },
   "spine": {

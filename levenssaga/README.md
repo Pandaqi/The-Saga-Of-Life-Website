@@ -134,8 +134,9 @@ found through the shared `uniqueID`. `manifest.json` records the files, the
 page size and the page count of every language; the cover scripts and the
 upload assistant read it.
 
-The script uses the bundle blurb, story blurbs, chapter Markdown, story icons
-and the site fonts. The PDF is the **interior only**: page 1 holds the simple
+Add `--lossless` to also write `cover.png` and `cover.pdf` when the cover is
+generated. The script uses the bundle blurb, story blurbs, chapter Markdown,
+story icons and the site fonts. The PDF is the **interior only**: page 1 holds the simple
 black-and-white Saga logo, page 2 is the copyright page, page 3 is the title
 page. The logo is drawn at its native 300 DPI size and centred. The generated
 front cover is not a page inside the PDF. The EPUB uses that cover as its
@@ -160,6 +161,7 @@ scripts/make-cover.sh rivers-conquerers --lang nl --opacity 0.8
 scripts/make-cover.sh rivers-conquerers --edition paperback --pages 149
 scripts/make-cover.sh rivers-conquerers --edition all --platform kdp --paper cream
 scripts/make-cover.sh rivers-conquerers --edition all --platform all
+scripts/make-cover.sh rivers-conquerers --lossless   # old PNG + lossless PDF output
 ```
 
 `--platform all` builds the KDP paperback, the KDP hardcover and the D2D
@@ -173,9 +175,12 @@ Output, in `../deliverables/<bundle>/<lang>/`:
   the back, spine and front as one page at 300 DPI.
 * `hardcover-wraparound.pdf` (KDP): the same, for the hardcover board.
 
-The wraps and the cover are written as PDF only. A PNG of the same art was
-large and slow to write, and no store needed it. The EPUB carries its own
-smaller cover: 1600 pixels wide, which every reader screen shows in full.
+By default the wraps are written as PDF only (with a JPEG inside) and the
+cover as `cover.jpg`. A PNG of the same art was large and slow to write, and no
+store needed it. Add `--lossless` to write the old `cover.png` and `cover.pdf`
+and `*-wraparound.png` files and embed lossless PNGs in the cover PDFs. The
+EPUB always carries its own smaller JPEG cover: 1600 pixels wide, which every
+reader screen shows in full.
 
 `--edition` is `front`, `paperback`, `hardcover` or `all`. `--platform` is `kdp`
 or `d2d`; `--paper` is `white`, `cream` or `groundwood`; without it, the cover
@@ -193,6 +198,9 @@ titles, logo, texture overlay) is built in Chrome and mixed in Pillow. All
 positions, sizes, colours and the overlay opacity live in
 `scripts/covers/config.json`; `marketing/covers/assets` holds the art. The back
 and spine text come from `templates/back.html` and `templates/spine.html`.
+The back cover shows the time period icons above the first heading, the story
+and cycle icons inline in the story sentence, and The Wayward Melody mark
+inline in the saga text.
 
 The two front title words sit at ±0.1W and are never shrunk. The offset leaves
 room for the longest English and Dutch titles. Every front build measures the
@@ -397,7 +405,9 @@ subjects.
    marketing description, keywords, categories, ISBN fields, print options,
    prices, royalties and the paths to the interior, EPUB, JPEG cover and both
    wraparound PDFs. The description has the bundle blurb, a short explanation
-   of the series and the author name. The keywords follow the book's language:
+   of the series and the author name. It uses simple HTML (`<b>`, `<i>`) for
+   bold keywords and italics, which KDP and Draft2Digital accept. The keywords
+   follow the book's language:
    broad genre and audience terms first, then the series, cycle and story
    titles. Edit the ISBNs, categories, prices, print options, publisher and
    reading age by hand; a refresh keeps them. The paperback price is 14.99. A

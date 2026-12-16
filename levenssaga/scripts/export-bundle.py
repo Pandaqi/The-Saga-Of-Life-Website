@@ -431,14 +431,24 @@ def webp_to_png(chrome: str, work: Path, source: Path, target: Path, size: int =
     screenshot(chrome, work, page, target, 256, 256, transparent=True)
 
 
-def ensure_cover(lang: str, bundle_index: Path, lang_dir: Path, chrome: str) -> Path:
+def ensure_cover(
+    lang: str,
+    bundle_index: Path,
+    lang_dir: Path,
+    chrome: str,
+    lossless: bool = False,
+) -> Path:
     """Use the cover the cover pipeline made, or make it now.
 
     The EPUB uses the smaller JPEG cover. The PDF is the print interior and
-    does not contain it: the printed cover is the wraparound file.
+    does not contain it: the printed cover is the wraparound file. With
+    lossless, the old cover.png and cover.pdf are written as well.
     """
     jpg = lang_dir / "cover.jpg"
-    if not jpg.is_file():
+    png = lang_dir / "cover.png"
+    pdf = lang_dir / "cover.pdf"
+    needs_cover = not jpg.is_file() or (lossless and (not png.is_file() or not pdf.is_file()))
+    if needs_cover:
         from covers import data as cover_data, front as cover_front
 
         config = cover_data.load_config()
@@ -446,7 +456,7 @@ def ensure_cover(lang: str, bundle_index: Path, lang_dir: Path, chrome: str) -> 
         work = Path(tempfile.mkdtemp(prefix=f"cover-{bundle['slug']}-{lang}-"))
         try:
             image = cover_front.make_front(bundle, config, work, chrome)
-            cover_front.write_front(image, config, lang_dir)
+            cover_front.write_front(image, config, lang_dir, lossless=lossless)
         finally:
             shutil.rmtree(work, ignore_errors=True)
         if not jpg.is_file():
@@ -521,17 +531,37 @@ def prepare_body(body: str) -> str:
     return SCENE_RULE_LINE.sub("![](scene-divider.png){.scene-divider}", body)
 
 
-def md_to_html(text: str, work: Path, name: str) -> str:
+PIECE_COMMENT = "<!--SAGA-PIECE:{}-->"
+
+
+def md_batch_to_html(pieces: list[tuple[str, str]], work: Path, name: str) -> dict[str, str]:
+    """Convert many Markdown pieces with one pandoc call.
+
+    Each piece gets a unique HTML comment before it. Pandoc passes the
+    comments through unchanged, so the output can be split back into one HTML
+    block per piece. A blank line around every piece keeps them separate
+    blocks, exactly as if each one went to pandoc on its own.
+    """
+    if not pieces:
+        return {}
+    lines: list[str] = []
+    for index, (_key, text) in enumerate(pieces):
+        lines.extend([PIECE_COMMENT.format(index), "", text.strip(), ""])
     source = work / f"{name}.md"
-    source.write_text(text, encoding="utf-8")
+    source.write_text("\n".join(lines), encoding="utf-8")
     result = subprocess.run(
         ["pandoc", source.name, "-f", "markdown-implicit_figures", "-t", "html5", "--wrap=none"],
         cwd=work, capture_output=True, text=True,
     )
     if result.returncode != 0:
         print(result.stderr[-2000:], file=sys.stderr)
-        fail("pandoc could not convert the chapter text")
-    return result.stdout.strip()
+        fail("pandoc could not convert the book text")
+    parts = re.split(r"<!--SAGA-PIECE:(\d+)-->", result.stdout)
+    found = {int(parts[i]): parts[i + 1].strip() for i in range(1, len(parts) - 1, 2)}
+    missing = [key for index, (key, _text) in enumerate(pieces) if index not in found]
+    if missing:
+        fail(f"pandoc could not convert: {', '.join(missing)}")
+    return {key: found[index] for index, (key, _text) in enumerate(pieces)}
 
 
 def css_string(value: str) -> str:
@@ -1231,22 +1261,39 @@ def build_pdf(
     shutil.copy2(LOGO, work / "logo.webp")
     geometry = page_geometry(size)
 
-    blurb_html = md_to_html(blurb.strip(), work, "bundle-blurb") if blurb.strip() else ""
-    toc = []
+    # Convert the bundle blurb, the story blurbs and every chapter with one
+    # pandoc call. The 60+ small calls took noticeable time and produced the
+    # same HTML as this combined document.
+    pieces: list[tuple[str, str]] = []
+    if blurb.strip():
+        pieces.append(("bundle-blurb", blurb.strip()))
+    story_plans = []
     for story in stories:
         story_id = story["meta"].get("uniqueID") or story["dir"].name
+        chapters = chapter_parts(story)
+        story_blurb = story["meta"].get("blurb", "")
+        if story_blurb:
+            pieces.append((f"blurb-{story_id}", story_blurb))
+        for chapter in chapters:
+            pieces.append(
+                (f"chapter-{story_id}-{chapter['number']}", prepare_body(chapter["body"]))
+            )
+        story_plans.append((story, story_id, chapters, story_blurb))
+    converted = md_batch_to_html(pieces, work, "book")
+    blurb_html = converted.get("bundle-blurb", "")
+
+    toc = []
+    for story, story_id, chapters, story_blurb in story_plans:
         icon = work / "icons" / f"{story_id}.png"
         icon_rel = icon.relative_to(work).as_posix()
-        chapters = chapter_parts(story)
-        chapter_html = {}
-        for chapter in chapters:
-            html_text = md_to_html(prepare_body(chapter["body"]), work, f"ch-{story_id}-{chapter['number']}")
-            chapter_html[chapter["number"]] = html_text
-        story_blurb = story["meta"].get("blurb", "")
+        chapter_html = {
+            chapter["number"]: converted[f"chapter-{story_id}-{chapter['number']}"]
+            for chapter in chapters
+        }
         toc.append({
             "title": story["meta"].get("title", "Untitled story"),
             "icon": icon_rel if icon.exists() else "",
-            "blurb": md_to_html(story_blurb, work, f"blurb-{story_id}") if story_blurb else "",
+            "blurb": converted.get(f"blurb-{story_id}", "") if story_blurb else "",
             "chapters": chapters,
             "html": chapter_html,
             "meta": story.get("export", {}),
@@ -1844,13 +1891,20 @@ def export_language(
         for font in (FONT_REGULAR, FONT_BOLD, FONT_ITALIC, FONT_BOLD_ITALIC, FONT_DISPLAY):
             shutil.copy2(font, work / "fonts" / font.name)
 
-        cover_source = ensure_cover(lang, bundle_index, lang_dir, chrome)
+        cover_source = ensure_cover(
+            lang, bundle_index, lang_dir, chrome, getattr(args, "lossless", False)
+        )
         cover = work / "cover.jpg"
         epub_cover(cover_source, cover)
 
         cover_jpg = lang_dir / "cover.jpg"
         if cover_jpg.is_file():
             entry["files"]["cover_jpg"] = f"{lang}/{cover_jpg.name}"
+        if getattr(args, "lossless", False):
+            for kind, name in (("cover_png", "cover.png"), ("cover_pdf", "cover.pdf")):
+                path = lang_dir / name
+                if path.is_file():
+                    entry["files"][kind] = f"{lang}/{name}"
 
         print(f"Bundle: {bundle_meta['title']} ({lang})")
         print("Stories: " + ", ".join(s["meta"].get("title", "?") for s in stories))
@@ -1887,6 +1941,8 @@ def main() -> None:
     parser.add_argument("--out", default=str(ROOT.parent / "deliverables"),
                         help="output directory (default: deliverables/ at the repository root)")
     parser.add_argument("--keep-work", action="store_true", help="keep the temporary working directory")
+    parser.add_argument("--lossless", action="store_true",
+                        help="also write the old lossless cover.png and cover.pdf when the cover is generated")
     args = parser.parse_args()
 
     if not shutil.which("pandoc"):

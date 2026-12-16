@@ -108,10 +108,19 @@ def write(
     name: str,
     config: dict,
     size: tuple[int, int] | None = None,
+    lossless: bool = False,
 ) -> list[Path]:
-    """Write the wrap as one PDF. The stores take the PDF; no PNG is made."""
+    """Write the wrap as one PDF. The stores take the PDF; no PNG is made.
+
+    With lossless=True the PDF embeds the old lossless PNG and the matching
+    .png file is written as well.
+    """
     dpi = config["book"]["dpi"]
     if size and image.size != size:
         image = image.resize(size, Image.LANCZOS)
-    pdf = render.save_pdf(image, target_dir / f"{name}.pdf", dpi)
-    return [pdf]
+    pdf = render.save_pdf(image, target_dir / f"{name}.pdf", dpi, lossless=lossless)
+    outputs = [pdf]
+    if lossless:
+        png = render.save_png(image, target_dir / f"{name}.png", dpi)
+        outputs.append(png)
+    return outputs

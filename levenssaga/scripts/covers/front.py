@@ -264,13 +264,24 @@ def make_front(
     return canvas.convert("RGB")
 
 
-def write_front(image: Image.Image, config: dict, target_dir: Path) -> list[Path]:
-    """Write the one cover file: a lean JPEG at print resolution.
+def write_front(
+    image: Image.Image,
+    config: dict,
+    target_dir: Path,
+    lossless: bool = False,
+) -> list[Path]:
+    """Write the cover: a lean JPEG at print resolution.
 
-    The stores and the EPUB use this file. There is no PNG and no cover PDF;
-    the printed cover is the wraparound PDF.
+    The stores and the EPUB use this file. By default there is no PNG and no
+    cover PDF; the printed cover is the wraparound PDF. With lossless=True the
+    old cover.png and lossless cover.pdf are written as well.
     """
     dpi = config["book"]["dpi"]
     jpg = target_dir / "cover.jpg"
     image.save(jpg, "JPEG", quality=92, optimize=True, progressive=True, dpi=(dpi, dpi))
-    return [jpg]
+    outputs = [jpg]
+    if lossless:
+        png = render.save_png(image, target_dir / "cover.png", dpi)
+        pdf = render.save_pdf(image, target_dir / "cover.pdf", dpi, lossless=True)
+        outputs.extend([png, pdf])
+    return outputs

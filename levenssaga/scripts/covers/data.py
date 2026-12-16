@@ -109,6 +109,20 @@ def _weight(lang: str, kind: str, title: str) -> int:
     return as_int(meta.get("weight"))
 
 
+def taxonomy_icon(lang: str, kind: str, name: str) -> Path | None:
+    """The icon of a cycle or time period, found through its shared uniqueID."""
+    if not name:
+        return None
+    slug = slugify(name)
+    page = ROOT / "content" / lang / kind / slug / "_index.md"
+    icon_id = slug
+    if page.is_file():
+        meta, _body = read_page(page)
+        icon_id = meta.get("uniqueID") or slug
+    source = ROOT / "static/media" / f"{kind}-icons" / f"{icon_id}.webp"
+    return source if source.is_file() else None
+
+
 def bundle_order(lang: str) -> dict[str, int]:
     """The bundle numbers, from the one shared rule."""
     return bundle_number.bundle_numbers(lang)
@@ -154,6 +168,7 @@ def load_bundle(lang: str, index: Path) -> dict:
     stories = bundle_stories(lang, slug)
     for story in stories:
         story["period"] = _weight(lang, "timeperiod", story["timeperiod"])
+        story["period_icon"] = taxonomy_icon(lang, "timeperiod", story["timeperiod"])
         story["icon_low_res"] = bool(story["icon"] and story["icon"].parent.name != "story-icons-print-resolution")
     cycle_title = meta.get("cycle", "")
     return {
@@ -164,7 +179,11 @@ def load_bundle(lang: str, index: Path) -> dict:
         "number": record.get("number", 0) or as_int(meta.get("weight")),
         "pair": record.get("pair", 0),
         "weight": as_int(meta.get("weight")),
-        "cycle": {"title": cycle_title, "number": _weight(lang, "cycle", cycle_title)},
+        "cycle": {
+            "title": cycle_title,
+            "number": _weight(lang, "cycle", cycle_title),
+            "icon": taxonomy_icon(lang, "cycle", cycle_title),
+        },
         "blurb": " ".join(body.split()),
         "stories": stories,
     }
@@ -190,7 +209,13 @@ def page_count(bundle_dir: Path, lang: str) -> int:
         return 0
 
 
-def update_manifest(bundle_dir: Path, bundle: dict, lang: str, files: dict[str, Path]) -> Path:
+def update_manifest(
+    bundle_dir: Path,
+    bundle: dict,
+    lang: str,
+    files: dict[str, Path],
+    keep_lossless: bool = False,
+) -> Path:
     """Add the cover (or wraparound) files to the bundle manifest.
 
     The exporter writes the same manifest. This keeps one record of every file
@@ -219,10 +244,14 @@ def update_manifest(bundle_dir: Path, bundle: dict, lang: str, files: dict[str, 
         for story in bundle["stories"]
     ]
     entry.setdefault("files", {})
-    # The pipeline writes no PNG anymore, so an old PNG entry must not stay.
-    entry["files"] = {
-        kind: value for kind, value in entry["files"].items() if not kind.endswith("_png")
-    }
+    # The default pipeline writes no lossless files, so old PNG and cover PDF
+    # entries must not stay. --lossless keeps them in the manifest.
+    if not keep_lossless:
+        entry["files"] = {
+            kind: value
+            for kind, value in entry["files"].items()
+            if not kind.endswith("_png") and kind != "cover_pdf"
+        }
     for kind, file in files.items():
         entry["files"][kind] = f"{lang}/{file.name}"
     manifest["updated"] = datetime.now().isoformat(timespec="seconds")

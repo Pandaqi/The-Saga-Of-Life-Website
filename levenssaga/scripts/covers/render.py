@@ -122,12 +122,19 @@ def canvas_size(config: dict) -> tuple[int, int]:
     return width, height
 
 
-def save_pdf(image: Image.Image, target: Path, dpi: int) -> Path:
+def save_png(image: Image.Image, target: Path, dpi: int) -> Path:
+    target.parent.mkdir(parents=True, exist_ok=True)
+    image.convert("RGB").save(target, "PNG", dpi=(dpi, dpi), optimize=True)
+    return target
+
+
+def save_pdf(image: Image.Image, target: Path, dpi: int, lossless: bool = False) -> Path:
     """Write a PDF at the exact physical size of the image.
 
-    The page holds one high-quality JPEG at 4:4:4 colour. The stores accept
-    that, and it is many times faster to encode and much smaller than the PNG
-    that the PDF held before. No PNG file is written at all.
+    By default the page holds one high-quality JPEG at 4:4:4 colour. The
+    stores accept that, and it is many times faster to encode and much smaller
+    than the PNG that the PDF held before. With lossless=True the page holds
+    the old lossless PNG instead.
     """
     try:
         import pymupdf
@@ -138,7 +145,10 @@ def save_pdf(image: Image.Image, target: Path, dpi: int) -> Path:
     width, height = image.size
     rect = pymupdf.Rect(0, 0, width * 72 / dpi, height * 72 / dpi)
     buffer = io.BytesIO()
-    image.convert("RGB").save(buffer, "JPEG", quality=95, subsampling=0, optimize=True)
+    if lossless:
+        image.convert("RGB").save(buffer, "PNG")
+    else:
+        image.convert("RGB").save(buffer, "JPEG", quality=95, subsampling=0, optimize=True)
     document = pymupdf.open()
     page = document.new_page(width=rect.width, height=rect.height)
     page.insert_image(rect, stream=buffer.getvalue(), keep_proportion=False)

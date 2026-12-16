@@ -136,6 +136,7 @@ def generate(
     output_root: Path | None = None,
     config: dict | None = None,
     keep_work: bool = False,
+    lossless: bool = False,
 ) -> list[Path]:
     """Build the requested files for one bundle. The web tool calls this too."""
     config = config or data.load_config()
@@ -162,8 +163,11 @@ def generate(
         work = Path(tempfile.mkdtemp(prefix=f"cover-{bundle['slug']}-{lang}-"))
         try:
             image = front.make_front(bundle, config, work, chrome, opacity, variant)
-            files = front.write_front(image, config, target)
+            files = front.write_front(image, config, target, lossless=lossless)
             mapping = {"cover_jpg": files[0]}
+            if lossless:
+                mapping["cover_png"] = files[1]
+                mapping["cover_pdf"] = files[2]
             results.extend(files)
 
             wrap_editions = [edition for edition in editions if edition != "front"]
@@ -227,8 +231,12 @@ def generate(
                             round(details["width_in"] * config["book"]["dpi"]),
                             round(details["height_in"] * config["book"]["dpi"]),
                         )
-                    wrap_files = wrap.write(image_wrap, target, name, config, target_size)
+                    wrap_files = wrap.write(
+                        image_wrap, target, name, config, target_size, lossless=lossless
+                    )
                     mapping[f"{wrap_key}_pdf"] = wrap_files[0]
+                    if lossless:
+                        mapping[f"{wrap_key}_png"] = wrap_files[1]
                     results.extend(wrap_files)
                     print(
                         f"{edition} ({plat}, {details['paper']} paper): "
@@ -236,7 +244,7 @@ def generate(
                         f"cover {details['width_in']:.3f} x {details['height_in']:.3f} in"
                     )
 
-            data.update_manifest(target.parent, bundle, lang, mapping)
+            data.update_manifest(target.parent, bundle, lang, mapping, keep_lossless=lossless)
             for path in [item for item in results if item.parent == target]:
                 try:
                     shown = path.relative_to(data.REPO)
@@ -275,6 +283,8 @@ def main() -> None:
                         help="texture overlay opacity from 0 to 1 (default: config)")
     parser.add_argument("--out", help="output folder (default: deliverables at the repository root)")
     parser.add_argument("--keep-work", action="store_true", help="keep the temporary working folder")
+    parser.add_argument("--lossless", action="store_true",
+                        help="also write the old lossless PNG files and embed lossless images in the cover PDFs")
     parser.add_argument("--list", action="store_true", help="list all bundles, numbers and page counts")
     parser.add_argument("--check-titles", action="store_true",
                         help="measure every front title and flag any that is too wide")
@@ -310,6 +320,7 @@ def main() -> None:
         output_root,
         config,
         args.keep_work,
+        lossless=args.lossless,
     )
 
 
