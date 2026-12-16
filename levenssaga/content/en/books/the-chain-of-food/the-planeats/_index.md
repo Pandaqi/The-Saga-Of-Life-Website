@@ -16,7 +16,7 @@ happens: ["Colony Snakereus", "Evolution AR-BOT", "Poisonining of Planets"]
 godlink: ["Hespryhound"]
 genre: ["Active", "Scary", "Sad", "Family", "Survival", "Technology", "Science", "Biology", "Battle"]
 
-blurb: "Spaceships use their final fuel to reach new planets for human habitation. Just before their arrival, though, all those planets have suddenly vanished."
+blurb: "Spaceships use their final fuel to reach new planets for humans to live on. Just before their arrival, though, all those planets have suddenly vanished."
 
 readability:
   - words: 14981

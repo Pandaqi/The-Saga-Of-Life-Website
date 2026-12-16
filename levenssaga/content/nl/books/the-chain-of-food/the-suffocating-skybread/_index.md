@@ -17,7 +17,7 @@ happens: ["Ontdekking Kunstmest", "Gebruik Mosterdgas", "Knobbelprijs voor Bitz"
 godlink: ["Didrik"]
 genre: ["Actief", "Breinbreker", "Verdrietig", "Vriendschap", "Educatief", "Belangrijk", "Geschiedenis", "Wetenschap", "Gevecht"]
 
-blurb: "Wereldwijd duiken steenharde eilanden op waar eerst niks was, alsof ze uit de lucht zijn gevallen. Twee legers zoeken allebei naar het geheim, denkende dat ze de oorlog ermee winnen, maar vinden iets dat ze liever nooit hadden ontdekt."
+blurb: "Wereldwijd duiken steenharde eilanden op waar eerst niks was, alsof ze uit de lucht zijn gevallen. Twee legers zoeken naar het geheim, denkende dat ze de oorlog ermee winnen, maar vinden iets dat ze liever nooit hadden ontdekt."
 
 timeline:
   - yearstart: 1916

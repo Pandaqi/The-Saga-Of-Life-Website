@@ -25,7 +25,7 @@ readability:
     lines: 1397
     score: 6
 
-blurb: "Meogg is the first to ever see the legendary Sand King, responsible for Sleep. He explains that others are sailing towards the same island as them, but with less noble intentions. Only one thing remains: pull out all the stops to win this race together."
+blurb: "Meogg is the first creature ever to see the legendary Sand King, responsible for Sleep. He explains that others are sailing towards the same island as them, but with less noble intentions. Only one thing will save them: win this race at all costs."
 
 ---
 

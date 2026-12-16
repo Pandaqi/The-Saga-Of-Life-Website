@@ -17,7 +17,7 @@ godlink: ["Solong", "Bar-Bar"]
 genre: ["Actief", "Maatschappij", "Macht", "Groeien", "Geschiedenis", "Spionage", "Educatief"]
 teaches: ["Romeinen", "Barbaren", "Hunnen", "Rechtsspraak"]
 
-blurb: "De koning van Amori is gek geworden. Zijn bevelen breken het rijk op. Natuurlijk wil geen enkele nette Amori diens poten vuil maken, dus schakelen ze de onvoorspelbare Barbaren in voor een duistere missie."
+blurb: "De koning van Amori is gek geworden. Zijn bevelen breken het rijk op. Geen enkele trotse Amori wil zijn poten vuil maken om het probleem op te lossen, dus schakelen ze de onvoorspelbare Barbaren in voor een duistere missie."
 
 timeline:
   - yearstart: 50

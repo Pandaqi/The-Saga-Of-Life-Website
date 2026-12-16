@@ -17,7 +17,7 @@ godlink: ["Ardex"]
 genre: ["Dialogue", "Sad", "Society", "Survival", "Biology", "Battle"]
 teaches: ["Hunters and Gatherers", "Genetic Diversification"]
 
-blurb: "A clever tribe of hunters and gatherers meets another tribe hoarding all available food in the area. Unsure if they can trust each other, their cultural differences soon lead to unpredictable consequences."
+blurb: "A clever tribe of hunters and gatherers meets another tribe hoarding all the available food in the area. Neither is sure if they can trust the other, and their cultural differences soon lead to unpredictable consequences."
 
 timeline:
   - yearstart: -70000

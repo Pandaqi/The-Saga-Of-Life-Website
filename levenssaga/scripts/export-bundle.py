@@ -437,9 +437,8 @@ def ensure_cover(lang: str, bundle_index: Path, lang_dir: Path, chrome: str) -> 
     The EPUB uses the smaller JPEG cover. The PDF is the print interior and
     does not contain it: the printed cover is the wraparound file.
     """
-    cover = lang_dir / "cover.png"
     jpg = lang_dir / "cover.jpg"
-    if not cover.is_file():
+    if not jpg.is_file():
         from covers import data as cover_data, front as cover_front
 
         config = cover_data.load_config()
@@ -450,17 +449,31 @@ def ensure_cover(lang: str, bundle_index: Path, lang_dir: Path, chrome: str) -> 
             cover_front.write_front(image, config, lang_dir)
         finally:
             shutil.rmtree(work, ignore_errors=True)
-        if not cover.is_file():
+        if not jpg.is_file():
             fail(f"could not generate a cover for {bundle['slug']} ({lang})")
-
-    if not jpg.is_file():
-        from PIL import Image
-
-        with Image.open(cover) as image:
-            image.convert("RGB").save(
-                jpg, "JPEG", quality=92, optimize=True, progressive=True, dpi=(300, 300)
-            )
     return jpg
+
+
+EPUB_COVER_WIDTH = 1600
+
+
+def epub_cover(source: Path, target: Path) -> Path:
+    """A cover that is sharp on every reader screen and small in the EPUB.
+
+    1600 pixels wide is the largest that the main ebook stores show. Anything
+    more only makes the file bigger. Quality 88 with the standard colour
+    sampling keeps the art clean at screen size, and is about a third smaller
+    than the print cover.
+    """
+    from PIL import Image
+
+    with Image.open(source) as image:
+        art = image.convert("RGB")
+        if art.width > EPUB_COVER_WIDTH:
+            height = round(art.height * EPUB_COVER_WIDTH / art.width)
+            art = art.resize((EPUB_COVER_WIDTH, height), Image.LANCZOS)
+        art.save(target, "JPEG", quality=88, subsampling=2, optimize=True, progressive=True)
+    return target
 
 
 def set_pdf_metadata(
@@ -1833,13 +1846,8 @@ def export_language(
 
         cover_source = ensure_cover(lang, bundle_index, lang_dir, chrome)
         cover = work / "cover.jpg"
-        shutil.copy2(cover_source, cover)
-        cover_png = lang_dir / "cover.png"
-        if cover_png.is_file():
-            entry["files"]["cover_png"] = f"{lang}/{cover_png.name}"
-        cover_pdf = lang_dir / "cover.pdf"
-        if cover_pdf.is_file():
-            entry["files"]["cover_pdf"] = f"{lang}/{cover_pdf.name}"
+        epub_cover(cover_source, cover)
+
         cover_jpg = lang_dir / "cover.jpg"
         if cover_jpg.is_file():
             entry["files"]["cover_jpg"] = f"{lang}/{cover_jpg.name}"

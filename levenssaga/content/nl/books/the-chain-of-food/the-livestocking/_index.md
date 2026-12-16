@@ -18,7 +18,7 @@ godlink: ["Hespryhond"]
 genre: ["Actief", "Verdrietig", "Eng", "Overleven", "Technologie", "Groeien", "Tussendoortje"]
 teaches: ["Boerderijleven"]
 
-blurb: "Bij een inspectie van haar boerderij, geeft Kuku per ongeluk weg dat ze slecht worden behandeld. De boer krijgt twee weken om de boerderij op orde te krijgen, terwijl hij zint op wraak."
+blurb: "Bij een inspectie van de boerderij geeft Kuku per ongeluk weg dat de dieren slecht worden behandeld. De boer krijgt twee weken om de boerderij op orde te krijgen, terwijl hij zint op wraak."
 
 timeline:
   - yearstart: 2050

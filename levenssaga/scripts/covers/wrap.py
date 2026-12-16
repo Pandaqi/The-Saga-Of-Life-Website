@@ -102,8 +102,16 @@ def hardcover(
     return canvas
 
 
-def write(image: Image.Image, target_dir: Path, name: str, config: dict) -> list[Path]:
+def write(
+    image: Image.Image,
+    target_dir: Path,
+    name: str,
+    config: dict,
+    size: tuple[int, int] | None = None,
+) -> list[Path]:
+    """Write the wrap as one PDF. The stores take the PDF; no PNG is made."""
     dpi = config["book"]["dpi"]
-    png = render.save_png(image, target_dir / f"{name}.png", dpi)
+    if size and image.size != size:
+        image = image.resize(size, Image.LANCZOS)
     pdf = render.save_pdf(image, target_dir / f"{name}.pdf", dpi)
-    return [png, pdf]
+    return [pdf]

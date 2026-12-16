@@ -265,10 +265,12 @@ def make_front(
 
 
 def write_front(image: Image.Image, config: dict, target_dir: Path) -> list[Path]:
+    """Write the one cover file: a lean JPEG at print resolution.
+
+    The stores and the EPUB use this file. There is no PNG and no cover PDF;
+    the printed cover is the wraparound PDF.
+    """
     dpi = config["book"]["dpi"]
-    png = render.save_png(image, target_dir / "cover.png", dpi)
-    pdf = render.save_pdf(image, target_dir / "cover.pdf", dpi)
-    # The ebook stores ask for JPEG; the PNG stays for the website and print.
     jpg = target_dir / "cover.jpg"
     image.save(jpg, "JPEG", quality=92, optimize=True, progressive=True, dpi=(dpi, dpi))
-    return [png, pdf, jpg]
+    return [jpg]

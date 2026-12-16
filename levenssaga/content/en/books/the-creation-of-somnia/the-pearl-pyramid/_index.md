@@ -26,7 +26,7 @@ readability:
     lines: 1746
     score: 6
 
-blurb: "A predator and prey have to explore a pyramid filled with traps---together---always on the run from cruel shadowshifters. They're looking for the second part of an important legend about pyramids and gods, but find something entirely different."
+blurb: "A predator and its prey have to explore a pyramid filled with traps---together---always on the run from cruel shadowshifters. They're looking for the second part of an important legend about pyramids and gods, but find something entirely different."
 
 ---
 

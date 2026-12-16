@@ -17,7 +17,7 @@ godlink: ["Ismaraldah"]
 genre: ["Actief", "Verdrietig", "Vriendschap", "Maatschappij", "Groeien", "Belangrijk", "Magie", "Goden", "Tussendoortje", "Gevecht"]
 teaches: []
 
-blurb: "Op Luiland, het prachtige gebied van de Luiaards, hangt een Vloek. Een vreemdeling vindt hun gebied, verbaasd dat mensen dit nooit eerder hebben ontdekt. Maar als luiaards vragen dat ze een medicijn vindt, blijken niet alle mensen te vertrouwen."
+blurb: "Op Luiland, het prachtige gebied van de Luiaards, hangt een Vloek. Een vreemdeling vindt hun gebied en is verbaasd dat mensen dit nooit eerder hebben ontdekt. Maar als de luiaards haar vragen een medicijn te vinden, blijkt al snel dat niet alle mensen te vertrouwen zijn."
 
 timeline:
   - yearstart: 2490

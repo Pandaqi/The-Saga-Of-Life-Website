@@ -18,7 +18,7 @@ godlink: ["Ardex"]
 genre: ["Gesprekken", "Verdrietig", "Macht", "Liefde", "Groeien", "Geschiedenis", "Gevecht"]
 teaches: ["Gupta Rijk", "Tamil"]
 
-blurb: "Gupra is bijna erin geslaagd heel Schola te veroveren en vrede te brengen. Totdat hij stuit op het laatste obstakel: de koningen van Tamli, waarover legendes beweren dat ze nooit zullen worden verslagen, wat je ook probeert."
+blurb: "Gupra is bijna erin geslaagd heel Schola te veroveren en vrede te brengen. Tot hij op zijn laatste obstakel stuit: de koningen van Tamli, van wie legendes zeggen dat ze nooit verslagen kunnen worden, wat je ook probeert."
 
 timeline:
   - yearstart: -100

@@ -7,6 +7,7 @@ keeps blend modes, transparency and DPI under our own control.
 
 from __future__ import annotations
 
+import io
 import os
 import shutil
 import subprocess
@@ -50,7 +51,9 @@ def render_html(html_text: str, work: Path, name: str, width: int, height: int, 
         f"--user-data-dir={work / 'chrome-profile'}",
         f"--window-size={width},{height}",
         f"--screenshot={png}",
-        "--virtual-time-budget=6000",
+        # The page is local and its fonts are local, so a short budget is
+        # enough. It only stops Chrome from waiting for anything else.
+        "--virtual-time-budget=1500",
         page.resolve().as_uri(),
     ]
     result = subprocess.run(command, capture_output=True, text=True)
@@ -119,14 +122,13 @@ def canvas_size(config: dict) -> tuple[int, int]:
     return width, height
 
 
-def save_png(image: Image.Image, target: Path, dpi: int) -> Path:
-    target.parent.mkdir(parents=True, exist_ok=True)
-    image.convert("RGB").save(target, "PNG", dpi=(dpi, dpi), optimize=True)
-    return target
-
-
 def save_pdf(image: Image.Image, target: Path, dpi: int) -> Path:
-    """Write a lossless PDF at the exact physical size of the image."""
+    """Write a PDF at the exact physical size of the image.
+
+    The page holds one high-quality JPEG at 4:4:4 colour. The stores accept
+    that, and it is many times faster to encode and much smaller than the PNG
+    that the PDF held before. No PNG file is written at all.
+    """
     try:
         import pymupdf
     except ImportError:
@@ -135,14 +137,13 @@ def save_pdf(image: Image.Image, target: Path, dpi: int) -> Path:
     target.parent.mkdir(parents=True, exist_ok=True)
     width, height = image.size
     rect = pymupdf.Rect(0, 0, width * 72 / dpi, height * 72 / dpi)
+    buffer = io.BytesIO()
+    image.convert("RGB").save(buffer, "JPEG", quality=95, subsampling=0, optimize=True)
     document = pymupdf.open()
     page = document.new_page(width=rect.width, height=rect.height)
-    temp = target.parent / f"{target.stem}-pdf-image.png"
-    image.convert("RGB").save(temp, "PNG")
-    page.insert_image(rect, filename=str(temp), keep_proportion=False)
+    page.insert_image(rect, stream=buffer.getvalue(), keep_proportion=False)
     document.save(str(target), deflate=True, garbage=4)
     document.close()
-    temp.unlink(missing_ok=True)
     return target
 
 

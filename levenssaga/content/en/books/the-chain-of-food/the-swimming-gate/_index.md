@@ -17,7 +17,7 @@ teaches: ['Characteristics of Life']
 godlink: ['Ardex', 'Bella', 'Cosmo', 'Darus', 'Eeris', 'Feria', 'Gulvi', 'Hanah']
 genre: ["Starter", 'Important', 'Survival', 'Creation', 'Educational', 'Family', 'Gods', 'Dialogue', "Biology"]
 
-blurb: "The godchildren have to figure out why their animals do nothing and go extinct. But a mysterious power works against them and tempts Ardex with a devious promise: a way to get back home."
+blurb: "The godchildren must find out why their animals do nothing and go extinct. But a mysterious power works against them and tempts Ardex with a devious promise: a way to get back home."
 
 timeline:
   - yearstart: -3000000

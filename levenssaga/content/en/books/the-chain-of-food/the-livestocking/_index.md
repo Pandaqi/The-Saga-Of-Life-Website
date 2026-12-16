@@ -17,7 +17,7 @@ godlink: ["Hespryhound"]
 genre: ["Active", "Sad", "Scary", "Survival", "Technology", "Growth", "Snackstory"]
 teaches: ["Farming Life"]
 
-blurb: "During an inspection of her farm, Kuku accidentally reveals how terribly they're treated. The farmer has only two weeks to save his precious farm, as he is out for revenge."
+blurb: "During an inspection of the farm, Kuku accidentally reveals how terribly the animals are treated. The farmer has only two weeks to save his precious farm, as he is out for revenge."
 
 timeline:
   - yearstart: 2050

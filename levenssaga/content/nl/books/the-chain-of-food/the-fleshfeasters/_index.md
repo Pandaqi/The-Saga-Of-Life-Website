@@ -20,7 +20,7 @@ teaches: ["Evolutie", "Ontstaan Vleeseten", "Voedselketen"]
 godlink: ["Feria"]
 genre: ["Actief", "Eng", "Maatschappij", "Educatief", "Overleven", "Goden", "Reizen", "Biologie"]
 
-blurb: "Als het oerwoud waarin Magim leeft plotseling is verdwenen, steekt hij de Nachtrivier over om een nieuw thuis te vinden. Precies de plek waarover geruchten bestaan dat er vreselijke monsters zouden leven."
+blurb: "Als het oerwoud waarin Magim leeft plotseling verdwijnt, steekt hij de Nachtrivier over om een nieuw thuis te vinden. Maar dat is precies de plek waarover geruchten gaan dat er vreselijke monsters leven, die iets ondenkbaars doen: andere dieren opeten."
 
 timeline:
   - yearstart: -250000

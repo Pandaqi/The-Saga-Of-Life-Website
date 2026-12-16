@@ -25,7 +25,7 @@ Socipi and Slupper bumped shells again, releasing twenty bubbles. "He's in dange
 
 She sighed and swam on. Hill after hill shot by, growing in size. The turtles quickly lost count and hoped the cheerful fish knew the way.
 
-It grew darker. The hills appeared increasingly rough, spiky, and black, making it hard to dodge them. Slupper had the faint sense that the seafloor sloped upwards.
+The sea around them grew darker. The hills appeared increasingly rough, spiky, and black, making it hard to dodge them. Slupper had the faint sense that the seafloor sloped upwards.
 
 "So ... I'm Vivienne. And you are?"
 
@@ -33,7 +33,7 @@ It grew darker. The hills appeared increasingly rough, spiky, and black, making 
 
 "My, that's a long name. Unique too. I can tell you're a bit stressed."
 
-"You think?" Slupper talked louder and louder.
+Slupper talked louder and louder. "You think?"
 
 "Sometimes I think, yes. We could always meet up later if you want to chat about it. Ah, we're here."
 
@@ -49,7 +49,7 @@ He wanted to go on, but Vivienne tumbled into his path. His fin gently pushed he
 
 As she left, she pressed a leaf into his fin. _How to find her I'm sure,_ he thought. He paid it no mind and turned the corner, behind Socipi.
 
-A wide opening appeared, as if a great beast had taken a bite from the mountain. Without hesitation they stormed inside. Gray rocks shot past as they approached a growing pinprick of light at the end.
+A wide opening appeared, as if a great beast had taken a bite out of the mountain. Without hesitation they stormed inside. Gray rocks shot past as they approached a growing pinprick of light at the end.
 
 Slupper suddenly slowed and flattened his friend against the cave wall. 
 
@@ -57,9 +57,9 @@ Slupper suddenly slowed and flattened his friend against the cave wall.
 
 "_Now_ you're scared or something? If he's in danger we'd better help fast!"
 
-Socipi raced towards a second opening, far deeper into the cave. Slupper cautiously followed, inspecting each rock. Both turtles froze when a low hum sent ripples down the tunnel.
+Socipi raced towards a second opening, far deeper into the cave. Slupper cautiously followed, inspecting every rock. Both turtles froze when a low hum sent ripples down the tunnel.
 
-"We could say it's for research and that's why we can't be disturbed."
+A voice. "We could say it's for research and that's why we can't be disturbed."
 
 The tail of a colossal turtle appeared in the opening. Slupper and Socipi flattened themselves against the ground.
 

@@ -14,6 +14,7 @@ which the export writes to the bundle manifest. `--pages` overrides it.
 from __future__ import annotations
 
 import argparse
+import json
 import shutil
 import sys
 import tempfile
@@ -95,12 +96,40 @@ def _variant(bundle: dict, config: dict, override: str | None) -> str:
     return front.variant_for(periods, config["front"]["backgrounds"])
 
 
+# The publish.json keys to read for each edition, best first. The hardcover
+# falls back to the one paper that older files hold for every edition.
+PAPER_KEYS = {
+    ("d2d", "paperback"): ("paper",),
+    ("kdp", "paperback"): ("paper_kdp", "paper"),
+    ("kdp", "hardcover"): ("paper_hardcover", "paper"),
+}
+
+
+def saved_paper(bundle_dir: Path, lang: str, platform: str = "kdp", edition: str = "paperback") -> str:
+    """The paper saved in publish.json for this platform, or the platform default.
+
+    publish.json holds one paper per platform: `paper` for Draft2Digital,
+    `paper_kdp` for the Amazon paperback and `paper_hardcover` for the Amazon
+    hardcover. A missing value falls back to the default of spec.py.
+    """
+    try:
+        loaded = json.loads((bundle_dir / "publish.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return spec.default_paper(platform, edition)
+    block = ((loaded.get("languages") or {}).get(lang) or {}).get("print") or {}
+    for key in PAPER_KEYS.get((platform, edition), ("paper_kdp",)):
+        value = block.get(key) or ""
+        if value:
+            return spec.paper_key(value, platform, edition)
+    return spec.default_paper(platform, edition)
+
+
 def generate(
     slug: str,
     languages: list[str] | None = None,
     editions: list[str] | None = None,
     platform: str = "kdp",
-    paper: str = "white",
+    paper: str | None = None,
     pages: int | None = None,
     opacity: float | None = None,
     variant: str | None = None,
@@ -121,6 +150,9 @@ def generate(
 
     output_root = output_root or data.repo_path(config["paths"]["output"])
     chrome = render.chrome_path()
+    # One run can build both print platforms. The front and back art then
+    # render once instead of once per platform.
+    platforms = ("kdp", "d2d") if platform == "all" else (platform,)
     results: list[Path] = []
 
     for lang in langs:
@@ -131,7 +163,7 @@ def generate(
         try:
             image = front.make_front(bundle, config, work, chrome, opacity, variant)
             files = front.write_front(image, config, target)
-            mapping = {"cover_png": files[0], "cover_pdf": files[1], "cover_jpg": files[2]}
+            mapping = {"cover_jpg": files[0]}
             results.extend(files)
 
             wrap_editions = [edition for edition in editions if edition != "front"]
@@ -144,27 +176,38 @@ def generate(
                         "or pass --pages."
                     )
                 back_image = back.make_back(bundle, config, work, chrome, variant, opacity)
-                for edition in wrap_editions:
-                    if platform == "d2d" and edition == "hardcover":
-                        print("NOTE: Draft2Digital has no hardcover; skipping it.", file=sys.stderr)
-                        continue
+                pairs: list[tuple[str, str]] = []
+                for candidate in platforms:
+                    for edition in wrap_editions:
+                        if candidate == "d2d" and edition != "paperback":
+                            print("NOTE: Draft2Digital has no hardcover; skipping it.", file=sys.stderr)
+                            continue
+                        pairs.append((candidate, edition))
+                # A spine is drawn once per spine width: the KDP paperback, the
+                # D2D paperback and the hardcover each need their own.
+                spines: dict[int, Image.Image] = {}
+                for plat, edition in pairs:
+                    paper_for_lang = paper or saved_paper(target.parent, lang, plat, edition)
                     details = spec.details(
-                        platform,
+                        plat,
                         edition,
                         page_total,
                         config["book"]["trim_width_in"],
                         config["book"]["trim_height_in"],
-                        paper,
+                        paper_for_lang,
                     )
                     for warning in details["warnings"]:
                         print(f"WARNING: {edition}: {warning}", file=sys.stderr)
                     spine_px = round(details["spine_in"] * config["book"]["dpi"])
-                    spine_image = spine.make_spine(
-                        bundle, config, spine_px, work, chrome, image, back_image, opacity
-                    )
+                    spine_image = spines.get(spine_px)
+                    if spine_image is None:
+                        spine_image = spine.make_spine(
+                            bundle, config, spine_px, work, chrome, image, back_image, opacity
+                        )
+                        spines[spine_px] = spine_image
                     if edition == "paperback":
                         image_wrap = wrap.paperback(image, back_image, spine_image, config)
-                        if platform == "d2d":
+                        if plat == "d2d":
                             name = "paperback-wraparound-d2d"
                             wrap_key = "d2d_paperback_wraparound"
                         else:
@@ -176,21 +219,30 @@ def generate(
                         )
                         name = "hardcover-wraparound"
                         wrap_key = "hardcover_wraparound"
-                    wrap_files = wrap.write(image_wrap, target, name, config)
-                    mapping[f"{wrap_key}_png"] = wrap_files[0]
-                    mapping[f"{wrap_key}_pdf"] = wrap_files[1]
+                    # D2D checks the exact pixel size of its own template. KDP
+                    # has a different wrap size; only D2D gets this resize.
+                    target_size = None
+                    if plat == "d2d":
+                        target_size = (
+                            round(details["width_in"] * config["book"]["dpi"]),
+                            round(details["height_in"] * config["book"]["dpi"]),
+                        )
+                    wrap_files = wrap.write(image_wrap, target, name, config, target_size)
+                    mapping[f"{wrap_key}_pdf"] = wrap_files[0]
                     results.extend(wrap_files)
                     print(
-                        f"{edition}: {page_total} pages, spine {details['spine_in']:.3f} in, "
+                        f"{edition} ({plat}, {details['paper']} paper): "
+                        f"{page_total} pages, spine {details['spine_in']:.3f} in, "
                         f"cover {details['width_in']:.3f} x {details['height_in']:.3f} in"
                     )
 
             data.update_manifest(target.parent, bundle, lang, mapping)
-            for path in files:
-                print(f"{path.relative_to(data.REPO)}  ({render.human_size(path)})")
-            for path in results:
-                if path.parent == target and path not in files:
-                    print(f"{path.relative_to(data.REPO)}  ({render.human_size(path)})")
+            for path in [item for item in results if item.parent == target]:
+                try:
+                    shown = path.relative_to(data.REPO)
+                except ValueError:  # --out points outside the repository
+                    shown = path
+                print(f"{shown}  ({render.human_size(path)})")
         finally:
             if keep_work:
                 print(f"Work kept: {work}")
@@ -210,10 +262,12 @@ def main() -> None:
                         help="one language, or all that have this bundle (default)")
     parser.add_argument("--edition", choices=("front", "paperback", "hardcover", "all"), default="front",
                         help="front cover (default), a wraparound, or all")
-    parser.add_argument("--platform", choices=("kdp", "d2d"), default="kdp",
-                        help="print platform for the wraparound (default: kdp)")
-    parser.add_argument("--paper", choices=("white", "cream"), default="white",
-                        help="interior paper; it changes the spine width (default: white)")
+    parser.add_argument("--platform", choices=("kdp", "d2d", "all"), default="kdp",
+                        help="print platform for the wraparound, or all of them in one run "
+                             "(default: kdp)")
+    parser.add_argument("--paper", choices=("white", "cream", "groundwood"), default=None,
+                        help="interior paper; default: the paper saved in publish.json for this "
+                             "platform, else groundwood on KDP and cream on Draft2Digital")
     parser.add_argument("--pages", type=int, default=None,
                         help="interior page count; default comes from the bundle manifest")
     parser.add_argument("--variant", help="background variant: 12, 34, 56, 78 or 910")

@@ -11,4 +11,4 @@ uniqueID: "dreamdinos-animalgods"
 purchaseURL: ""
 ---
 
-The first bundle of the Saga of Life. About that time when demigods landed on Somnia and tried to make life happen, and when dinosaurs tried to prevent a meteor from wiping them out.
+The first bundle of the Saga of Life. About that time when demigods landed on Somnia and tried to make life happen. And that time when dinosaurs tried to prevent a meteor from wiping them out.

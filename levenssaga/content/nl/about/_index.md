@@ -49,7 +49,7 @@ Dus je hoeft geen account te maken, de verhalen stoppen niet ineens na twee hoof
 
 **Waarom?** Omdat we in een digitaal tijdperk leven. Steeds meer mensen, zeker ook kinderen, lezen vooral digitaal. Met dit experiment zoek ik een manier om zoveel mogelijk mensen weer aan het lezen te krijgen, met korte toegankelijke verhalen en een gratis website geheel ingericht op _lekker lezen_.
 
-**Hoe kan ik helpen?** Mijn hoop is dat mensen die mij _willen_ en _kunnen_ steunen de betaalde versies blijven kopen. Of [ander werk van mij](https://rodepanda.com) een kans geven. Of [doneren](https://tiamopastoor.com/info/support/).
+**Hoe kan ik helpen?** Mijn hoop is dat mensen die mij _willen_ en _kunnen_ steunen de betaalde versies blijven kopen. Of [ander werk van mij](https://portfolio.tiamopastoor.com) een kans geven. Of [doneren](https://tiamopastoor.com/info/support/).
 
 Het helpt om deze website online te houden en te laten groeien. Het geeft mij een dak boven mijn hoofd en extra motivatie. (Daarnaast is het natuurlijk compleet normaal om als kunstenaar te worden betaald voor je werk, hoewel ik weet dat veel mensen dat een heel bijzonder concept vinden.)
 
@@ -115,6 +115,6 @@ Hieronder staan links naar alle artikelen over de Levenssaga.
 * [Schrijftip: leer van folklore](https://tiamopastoor.com/blog/2023/2023-01-06-schrijftip-leer-van-folklore/)
 * [De toekomst van print media](https://tiamopastoor.com/blog/2023/2023-01-28-de-toekomst-van-print-media-digitaal-website/) => over hoe deze website is opgezet zodat ik het met één druk op de knop kan omzetten naar een fysiek boek, en vooral _waarom_
 
-Daarnaast kan je altijd mijn [portfolio](https://rodepanda.com) bezoeken voor een overzicht van al mijn werk en mijn laatste projecten.
+Daarnaast kan je altijd mijn [portfolio](https://portfolio.tiamopastoor.com) bezoeken voor een overzicht van al mijn werk en mijn laatste projecten.
 
 En tja, dan wens ik je nog heel veel plezier met het lezen van de Levenssaga :)

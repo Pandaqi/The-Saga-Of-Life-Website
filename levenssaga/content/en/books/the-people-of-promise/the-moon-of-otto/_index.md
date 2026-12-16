@@ -17,7 +17,7 @@ godlink: ["Chonib", "Enra"]
 genre: ["Dialogue", "Sad", "Love", "Creativity", "History", "Society"]
 teaches: ["Ottoman Empire", "Byzantine Empire", "Renaissance", "Charles the Second", "Columbus"]
 
-blurb: "A mysterious Moonreader helps Otto's empire grow into the biggest one. But when Otto is endangered, his childish sons, an enemy slave, and the moon herself must act to keep the Empire together---or pull it apart."
+blurb: "A mysterious Moonreader helps Otto's empire grow into the largest in the world. But when Otto is endangered, his childish sons, an enslaved soldier, and the moon herself must act to keep the Empire together---or tear it apart."
 
 timeline:
   - yearstart: 1299

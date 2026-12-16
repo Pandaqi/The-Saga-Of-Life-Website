@@ -117,13 +117,13 @@ above this site, in `../deliverables/`, so they stay out of the site repository.
     publish.json
     en/rivers-conquerers-en.pdf
     en/rivers-conquerers-en.epub
-    en/cover.png  cover.jpg  cover.pdf
+    en/cover.jpg
     en/paperback-wraparound.pdf
     en/paperback-wraparound-d2d.pdf
     en/hardcover-wraparound.pdf
     nl/rivieren-koningsdieren-nl.pdf
     nl/rivieren-koningsdieren-nl.epub
-    nl/cover.png  cover.jpg  cover.pdf
+    nl/cover.jpg
     nl/paperback-wraparound.pdf
     nl/paperback-wraparound-d2d.pdf
     nl/hardcover-wraparound.pdf
@@ -159,21 +159,34 @@ scripts/make-cover.sh rivers-conquerers
 scripts/make-cover.sh rivers-conquerers --lang nl --opacity 0.8
 scripts/make-cover.sh rivers-conquerers --edition paperback --pages 149
 scripts/make-cover.sh rivers-conquerers --edition all --platform kdp --paper cream
+scripts/make-cover.sh rivers-conquerers --edition all --platform all
 ```
+
+`--platform all` builds the KDP paperback, the KDP hardcover and the D2D
+paperback in one run. The front and back art render once, so the run takes a
+quarter of the time of four separate runs.
 
 Output, in `../deliverables/<bundle>/<lang>/`:
 
-* `cover.png`, `cover.jpg` and `cover.pdf`: 5.75 x 8.75 inch at 300 DPI. The
-  JPEG is for the ebook cover field; the PNG is for the site and print.
-* `paperback-wraparound.png/.pdf` (KDP) and `paperback-wraparound-d2d.png/.pdf`
-  (D2D): the back, spine and front as one page at 300 DPI.
-* `hardcover-wraparound.png/.pdf` (KDP): the same, for the hardcover board.
+* `cover.jpg`: 5.75 x 8.75 inch at 300 DPI, for the ebook cover field.
+* `paperback-wraparound.pdf` (KDP) and `paperback-wraparound-d2d.pdf` (D2D):
+  the back, spine and front as one page at 300 DPI.
+* `hardcover-wraparound.pdf` (KDP): the same, for the hardcover board.
+
+The wraps and the cover are written as PDF only. A PNG of the same art was
+large and slow to write, and no store needed it. The EPUB carries its own
+smaller cover: 1600 pixels wide, which every reader screen shows in full.
 
 `--edition` is `front`, `paperback`, `hardcover` or `all`. `--platform` is `kdp`
-or `d2d`; `--paper` is `white` or `cream`. Without `--pages`, the page count in
+or `d2d`; `--paper` is `white`, `cream` or `groundwood`; without it, the cover
+uses the paper saved in `publish.json` for that platform. The paper is a fixed
+choice: cream on Draft2Digital, groundwood on the KDP paperback, and the paper
+of the earlier run on the KDP hardcover, because KDP has no groundwood
+hardcover. Without `--pages`, the page count in
 `manifest.json` is used. D2D has no hardcover for this trim, so it is skipped.
 The D2D paperback gets its own `...-d2d` file, so it does not overwrite the KDP
-wrap.
+wrap. KDP and D2D use different spine widths and wrap sizes. Keep the two files
+and rules separate.
 
 The composition (title, author, bundle number, both story icons, both story
 titles, logo, texture overlay) is built in Chrome and mixed in Pillow. All
@@ -202,7 +215,10 @@ the Fires of Force 16-18 and Upcoming 19-20. The one implementation is
 
 Spine widths and printing costs are in `scripts/covers/spec.py` and
 `pricing.py`. Use the KDP cover calculator and a printed proof to check the
-hardcover; the D2D spine is an estimate until its template is checked.
+hardcover. The D2D paperback uses D2D's own spine formula, not KDP's:
+`pages / 450 + 0.02 in` at 300 DPI, on 5.5 x 8.5 with 0.125 in bleed. Checked
+against live templates: 115 pages -> 3458 x 2625 px, 120 -> 3461 x 2625,
+132 -> 3469 x 2625, 138 -> 3473 x 2625.
 
 The local web tool shows the current settings and writes the same files:
 
@@ -265,6 +281,21 @@ python scripts/publish/assist.py rivers-conquerers --lang en --platform d2d --ed
 python scripts/publish/assist.py rivers-conquerers --lang en --platform d2d --edition paperback
 ```
 
+D2D rules for every new bundle:
+
+- Never open or change a published book, except its shared metadata by hand.
+  Never buy change tokens. A page that shows "0 change tokens" is published;
+  `assist.py` stops there. Do not make extra drafts: one listing per book per
+  language, and stop before Publish/Submit.
+- Rebuild the D2D wraparound for the bundle before uploading it:
+  `bash scripts/make-cover.sh <slug> --lang <lang> --edition paperback --platform d2d`.
+  Never leave D2D's default wraparound in place. After the upload the cover
+  page must say "Currently using your uploaded print wrap around cover." and
+  show no size warning. `assist.py` checks the PDF size against `spec.py`
+  before upload and waits for that confirmation before Save and Continue.
+- D2D paper is Cream. KDP paperback paper is Groundwood; KDP hardcover keeps
+  White.
+
 ### Print editions (paperback and hardcover)
 
 A print run opens the format inside the book's entry, or adds it there, then
@@ -313,7 +344,9 @@ python scripts/publish/kdp.py <slug> --lang <lang> --edition hardcover
 One book means one bundle in one language: D2D ebook + paperback, and one KDP
 entry with ebook + paperback + hardcover. That is 2 D2D books and 1 KDP book,
 under the limits of both stores. The run stops before every final Publish
-button; you click that yourself.
+button; you click that yourself. `publish-all.sh` rebuilds the covers and D2D
+wraparound before uploading; for a manual paperback upload, build the D2D wrap
+first with the `make-cover.sh` command above.
 
 `bash scripts/publish-all.sh` runs that list for the next book: first the D2D
 editions, then the KDP ebook, paperback and hardcover through `kdp.py`.
@@ -364,12 +397,19 @@ subjects.
    marketing description, keywords, categories, ISBN fields, print options,
    prices, royalties and the paths to the interior, EPUB, JPEG cover and both
    wraparound PDFs. The description has the bundle blurb, a short explanation
-   of the series and the author name. Edit the ISBNs, categories and final
-   prices by hand. The paperback price is 14.99. A language with no exported
+   of the series and the author name. The keywords follow the book's language:
+   broad genre and audience terms first, then the series, cycle and story
+   titles. Edit the ISBNs, categories, prices, print options, publisher and
+   reading age by hand; a refresh keeps them. The paperback price is 14.99. A
+   language with no exported
    pages, interior or cover is left out of publish.json.
 2. `launch-chrome.sh` opens a separate Chrome profile (`.publish-profile/`,
    ignored by git) with remote debugging. Log in and open the KDP bookshelf or
-   the D2D dashboard.
+   the D2D dashboard. Chrome drops session cookies when it closes, and a store can use one for the login. `assist.py` and `kdp.py` copy those cookies
+   back into the profile with a 30-day expiry after they connect, so the next
+   window opens signed in. To keep a fresh login before a run, use
+   `python scripts/publish/keep_login.py --save`. Tick "Keep me signed in" on
+   Amazon when it is offered.
 3. `kdp.py` drives KDP: it opens the book's one bookshelf entry, adds the
    paperback or hardcover inside it when they are missing, fills the fields,
    picks the language, categories and price, uploads the EPUB, interior, cover

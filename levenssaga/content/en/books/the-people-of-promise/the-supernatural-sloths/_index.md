@@ -17,7 +17,7 @@ godlink: ["Ismaraldah"]
 genre: ["Active", "Sad", "Friendship", "Society", "Growth", "Important", "Magic", "Gods", "Snackstory", "Battle"]
 teaches: []
 
-blurb: "Slumberland, the beautiful territory of the sloths, is cursed. A stranger finds their home, surprised humans never discovered it before. But when the sloths ask her to find an antidote, they quickly learn not all humans can be trusted."
+blurb: "Slumberland, the beautiful territory of the sloths, is cursed. A stranger finds their home and is surprised humans never discovered it before. But when the sloths ask her to find an antidote, they quickly learn not all humans can be trusted."
 
 timeline:
   - yearstart: 2490

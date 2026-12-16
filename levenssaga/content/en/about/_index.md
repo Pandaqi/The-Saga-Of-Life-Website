@@ -48,7 +48,7 @@ So you don't have to make an account, the stories don't suddenly stop after two 
 
 **Why?** Because we live in a digital age. More and more people, certainly children as well, mostly read digitally. With this experiment I try to get as many people as possible to read (more), with short accessible stories and a free website designed entirely for _comfortable reading_.
 
-**How can I help?** You can obviously support the project by purchasing the official books. You can also look at [other work of mine](https://rodepanda.com) or simply [donate](https://patreon.com/tiamopastoor).
+**How can I help?** You can obviously support the project by purchasing the official books. You can also look at [other work of mine](https://portfolio.tiamopastoor.com) or simply [donate](https://patreon.com/tiamopastoor).
 
 ## Copyright
 
@@ -94,6 +94,6 @@ The Saga of Life will keep growing and developing. That's why there's no world m
 
 ## Miscellaneous
 
-You can always visit my [portfolio](https://rodepanda.com) for an overview of all my work and my latest projects. Or you can [become a patreon](https://patreon.com/tiamopastoor) to always get the latest updates and announcements.
+You can always visit my [portfolio](https://portfolio.tiamopastoor.com) for an overview of all my work and my latest projects. Or you can [become a patreon](https://patreon.com/tiamopastoor) to always get the latest updates and announcements.
 
 Well, I guess it's time to sign off and wish you joy and excitement while reading The Saga of Life :)

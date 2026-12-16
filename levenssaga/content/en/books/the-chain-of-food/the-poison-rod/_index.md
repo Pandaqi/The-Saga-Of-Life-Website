@@ -17,7 +17,7 @@ teaches: ["Evolution", "Poison", "Intergenerational Trauma", "Fossil Dating"]
 godlink: ["Bella", "Darus", "Ardex", "Eeris"]
 genre: ["Active", "Family", "Discovery", "Educational", "Creation", "Myth", "Battle", "Biology"]
 
-blurb: "The Connido discover they used to have the Poisonous Bite, but not anymore. They must discover why it disappeared and how it can return. Preferably before the terrifying Crocodile Legend comes true."
+blurb: "The Connido discover they used to have the Venomous Bite, but not anymore. They must find out why it disappeared and how to get it back. Preferably before the terrifying Crocodile Legend comes true."
 
 timeline:
   - yearstart: -500000

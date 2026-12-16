@@ -16,7 +16,7 @@ happens: ["Council of Pi", "Pirate Republic", "Paunet's Betrayal", "End of Nine 
 godlink: ["Pi Kid"]
 genre: ["Active", "Sad", "Family", "Adventure", "Travel", "Battle", "History"]
 
-blurb: "Captain Pi receives the important command to expel the enemy from the Dolphin Pass. But they secretly build the most undefeatable ship ever, while legends talk of a terrible curse in these waters."
+blurb: "Captain Pi receives an important command: expel the enemy from the Dolphin Pass. But they secretly build the most undefeatable ship ever, while legends talk of a terrible curse in these waters."
 
 timeline:
   - yearstart: 1675

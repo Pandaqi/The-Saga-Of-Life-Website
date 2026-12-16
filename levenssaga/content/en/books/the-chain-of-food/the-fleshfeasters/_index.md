@@ -17,7 +17,7 @@ teaches: ["Evolution", "Evolution of Carnivores", "Chain of Food"]
 godlink: ["Feria"]
 genre: ["Active", "Scary", "Society", "Educational", "Survival", "Gods", "Travel", "Biology"]
 
-blurb: "When Magim's jungle suddenly disappeared, he has to cross the Nightriver to find a new home. Exactly the place rumored to contain terrible monsters who do something unheard of: eat your flesh."
+blurb: "When Magim's jungle suddenly disappears, he has to cross the Nightriver to find a new home. Exactly the place rumored to contain terrible monsters who do something unheard of: eat your flesh."
 
 timeline:
   - yearstart: -250000

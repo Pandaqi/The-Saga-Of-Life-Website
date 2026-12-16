@@ -7,19 +7,25 @@ At turtle school, Slupper learned how to be boring, dumb, and unhappy. Or, rathe
 
 "And remember class, if you work hard at school, you'll end up lonely and abandoned when you're old!"
 
-She pressed a piece of seaweed and a little bell rang. Behind her hung a sponge creature. Her fins pushed the homework for next week into it. Once she finished writing---which took a while since, for was still a turtle---she took one last look at her class.
+She pressed a piece of seaweed and a little bell rang. 
+
+Behind her hung a wall of sponge creatures. She _pushed_ the homework for next week into them with her fins. Once she finished writing---which took a while, for she was still a turtle after all---she took one last look at her class.
 
 Forty turtles swam in four neat rows behind each other. Everyone used the shell of the student in front of them as a desk. This meant the turtles at the front were the smartest: the teacher thought they would remember everything and didn't need a desk.
 
-The classroom was made of polished white stone with square windows. Underwater these glassless windows weren't needed for fresh air, of course. They served as entrances and exits. 
+The classroom was made of polished white stone with square windows. These glassless windows weren't needed for fresh air, of course, which is pretty hard to find underwater. They served as entrances and exits. 
 
-The room also had a door. Another mystery, since you could never open it against the water pressure.
+The room also had a door. Another mystery. The water's pressure made it impossible to open it anyway, unless you were strong like a Companion. The turtles didn't even have a word for _door_, dear reader, just like you humans don't have a word for ... ah, never mind.
 
-All the students wrote diligently in their sponge notebooks, except for Slupper. He played with the colorful coral along the wall. _Sometimes I feel like a totally different animal than the other students,_ he thought.
+All the students wrote diligently in their sponge notebooks.
+
+But not Slupper. 
+
+He played with the colorful coral along the wall. _Sometimes I feel like a totally different animal than the other students,_ he thought.
 
 He was the same age as his classmates, but his oversized shell meant no one else could sit near him. He also had brown-speckled fins like the others, but his were thicker and didn't taper to points. Still, what really caused everyone to laugh at him, were two red stripes on his head.
 
-"Well done, everyone," said the teacher. "Tomorrow you'll learn how to yell _'leave me alone'_ in every language. You may go home---except you, Slupper."
+"Well done, everyone," said the teacher. "Tomorrow you'll learn how to yell _'leave me alone!'_ in every language. You may go home---except you, Slupper."
 
 She pressed a different piece of seaweed and a second bell sounded. The others swam through the windows in a orderly line; Slupper shuffled over to his teacher as if his feet weighed a thousand pounds.
 
@@ -41,15 +47,17 @@ She pressed a different piece of seaweed and a second bell sounded. The others s
 
 "Of course there's been someone, but---"
 
-Slupper's orange eyes lit up. The teacher's brown eyes narrowed and she turned away. Though they were the same height, her shell was much longer and he ducked quickly to avoid it. She scraped the sponge creatures off her chalkboard.
+Slupper's orange eyes lit up. 
 
-He crept around her stone desk. "Who? Does he live here?"
+The teacher's brown eyes narrowed. She turned away to scrape the sponge creatures off her board. 
+
+Though they were the same height, her shell was much longer and Slupper ducked quickly to avoid it. He crept around her stone desk. "Who? Does he live here?"
 
 "Yes, but he's an exception. He went to the meeting at _Vensala_, as the turtle representative. A sort of mascot."
 
-"As what? Turtles don't sail, do they?"
+"As _what_?"
 
-"No, that means we sent him there to represent us. There he became part of the _Companions_."
+"It means we sent him there to _represent_ us. There he became part of the _Companions_."
 
 "What are Companions?"
 
@@ -77,7 +85,7 @@ _A city full of mysteries already, dear reader, but it gets even stranger. The t
 
 He liked to play in the jungle. He probably knew the trees as well as the spots on his fins. As usual, a friend waved at him from a treetop. Slupper spiraled upwards and landed next to him.
 
-"Detention or something?"
+"Detention or something?" asked his friend.
 
 "Socipi, listen to this! I have a new adventure! Turns out there's a special, wise, magical turtle that lives around here somewhere."
 
@@ -115,7 +123,7 @@ He winked at Slupper and swam past him. Hundreds of bubbles rose as they drifted
 
 The broad canopy hid more and more light and they had to be mindful not to crash into dark brown trunks. They couldn't even see if it was night yet. _That's a good excuse to use if we're late,_ Slupper thought.
 
-Brightly colored flatfishes regularly swam by. It would stare with bulging eyes and then slip quickly between them. 
+Brightly colored flatfishes regularly swam by. They would stare with bulging eyes and then slip quickly between them. 
 
 Until one of the fish lingered.
 
@@ -125,7 +133,7 @@ For hours they combed through the jungle---until it suddenly ended. The trees ha
 
 "Oh, thanks for the ride! Toodeloo!"
 
-Slupper and Socipi crashed into each other from shock. An fish, striped orange and red, dove into the ravine underneath them. 
+Slupper and Socipi crashed into each other from shock. A fish, striped orange and red, dove into the ravine underneath them. 
 
 "Hey! Hold on a minute! A favor for a favor."
 
@@ -145,12 +153,12 @@ The fish spun around and slithered back, as if dodging invisible obstacles. Her 
 
 "You're funny! Oh wait, no, that was meant as an insult. Ah, why am I so bad at this."
 
-He frowned at the babbling fish, as his front flipper landed on her trembling head. "You know what, we'll find them ourselves."
+He frowned at the babbling fish as his front flipper landed on her trembling head. "You know what, we'll find them ourselves."
 
 "No! It's dangerous. Sometimes I hear the Pillars talk in my sleep. They say mean things, like ... like ... like _you must not find us_ and _this plan must remain secret_."
 
-"Those don't sound mean or anything," Socipi said. "What if their secret plan is something really nice?"
+"Could not mean anything," Socipi said. "What if their secret plan is something really _nice_?"
 
-"Just tell us where they are!"
+Slupper held onto the fluttering fish. "Just tell us where they are!"
 
-"Can't do it. I'll have to show you."
+"Can't do it! Can't tell you!" Her voice dropped. "I'll have to _show_ you."

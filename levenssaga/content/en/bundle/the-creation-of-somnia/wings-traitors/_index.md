@@ -11,4 +11,4 @@ uniqueID: "wings-traitors"
 purchaseURL: ""
 ---
 
-About that time when the creatures build a gigantic staircase that terrified the demigods, and when one of those gods was kidnapped ... with serious consequences.
+About that time when the creatures built a gigantic staircase that terrified the demigods. And that time when one of those gods was kidnapped by their own creatures, which the other gods did not look kindly upon.

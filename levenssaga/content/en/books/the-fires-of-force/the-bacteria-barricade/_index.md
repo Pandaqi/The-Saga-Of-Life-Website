@@ -17,7 +17,7 @@ godlink: ["Ardex", "Bella", "Cosmo", "Darus", "Eeris", "Feria", "Gulvi"]
 genre: ["Brainteaser", "Family", "Educational", "Discovery", "Important", "Creation", "Gods", "Science"]
 teaches: ["Mitochondria", "Kinetic Energy", "Potential Energy", "Conservation of Energy"]
 
-blurb: "As the demigods explore how to destroy their invisible cage, they must have angered someone. Large swaths of land suddenly wither and force Ardex to chase a dangerous path to more forceful attacks."
+blurb: "Ever since they landed, the demigods have been trapped in an invisible cage. As they explore how to break free, they must have angered someone. The land whithers and Ardex must master the force of energy itself to save his family."
 
 timeline:
   - yearstart: -3750000

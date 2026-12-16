@@ -219,6 +219,10 @@ def update_manifest(bundle_dir: Path, bundle: dict, lang: str, files: dict[str, 
         for story in bundle["stories"]
     ]
     entry.setdefault("files", {})
+    # The pipeline writes no PNG anymore, so an old PNG entry must not stay.
+    entry["files"] = {
+        kind: value for kind, value in entry["files"].items() if not kind.endswith("_png")
+    }
     for kind, file in files.items():
         entry["files"][kind] = f"{lang}/{file.name}"
     manifest["updated"] = datetime.now().isoformat(timespec="seconds")

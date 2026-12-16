@@ -11,4 +11,4 @@ uniqueID: "polishedpirates-fertilefires"
 purchaseURL: ""
 ---
 
-About that time when somebody aimed to eradicate all pirates, but encountered a surprising but formidable foe on the seas. And that time when somebody invented something that both saved and destroyed the world.
+About that time when somebody aimed to eradicate all pirates, but encountered a surprising and formidable foe on the seas. And that time when somebody invented something that both saved and destroyed the world.

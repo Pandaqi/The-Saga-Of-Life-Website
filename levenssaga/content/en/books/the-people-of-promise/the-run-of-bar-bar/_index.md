@@ -17,7 +17,7 @@ godlink: ["Solong", "Bar-Bar"]
 genre: ["Active", "Society", "Power", "Growth", "History", "Espionage", "Educational"]
 teaches: ["Romans", "Barbarians", "Huns", "Law"]
 
-blurb: "The Amor king has gone mad, his commands nonsensical and unfair. Of course, no proud Amori wants to dirty their paws to solve this issue, and so they turn to the unpredictable Barbarians for a dark mission."
+blurb: "The Amor king has gone mad. His commands are nonsensical and unfair. No proud Amori wants to dirty their paws to solve the problem, so they turn to the unpredictable Barbarians for a dark mission."
 
 timeline:
   - yearstart: 50

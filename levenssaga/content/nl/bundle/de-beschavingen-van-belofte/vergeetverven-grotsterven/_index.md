@@ -11,4 +11,4 @@ uniqueID: "memorysins-horrigins"
 purchaseURL: ""
 ---
 
-Over die tijd waarin mensen blij ontdekten dat een legendarisch rijk al die jaren voor hen verborgen was gebleven, totdat ze verdrietig realiseerden hoe dat kon. En die tijd waarin holbewoners uit hun grot stappen om een gevallen ster te onderzoeken, maar langzaam prangende vragen krijgen over waar zij zelf vandaan kwamen.
+Over die tijd waarin mensen blij ontdekten dat een legendarisch land al die jaren voor hen verborgen was gebleven, totdat ze verdrietig realiseerden hoe dat kon. En die tijd waarin holbewoners uit hun grot stapten om een gevallen ster te onderzoeken, maar langzaam prangende vragen kregen over waar zij zelf vandaan kwamen.

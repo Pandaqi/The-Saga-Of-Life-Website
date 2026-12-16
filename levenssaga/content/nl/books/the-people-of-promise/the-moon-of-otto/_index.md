@@ -17,7 +17,7 @@ godlink: ["Chonib", "Enra"]
 genre: ["Gesprekken", "Verdrietig", "Liefde", "Creativiteit", "Geschiedenis", "Maatschappij"]
 teaches: ["Ottomaanse Rijk", "Byzantijnse Rijk", "Renaissance", "Charles de Tweede", "Colombus"]
 
-blurb: "Dankzij een mysterieuze Maanlezer wordt Otto's rijk de grootste. Maar als Otto in gevaar komt, moeten zijn kinderachtige zoons, een slaaf van de vijand, en de maan zelve handelen om het rijk nog bij elkaar te houden---of juist niet."
+blurb: "Dankzij een mysterieuze Maanlezer wordt Otto's rijk het grootste ter wereld. Maar als Otto in gevaar komt, moeten zijn kinderachtige zoons, een tot slaaf gemaakte soldaat en de maan zelf handelen om het rijk bij elkaar te houden---of het juist uit elkaar te trekken."
 
 timeline:
   - yearstart: 1299

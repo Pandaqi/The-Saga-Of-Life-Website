@@ -16,7 +16,7 @@ happens: ["Discovery Fertilizer", "Usage Mustard Gas", "Knobbel Price for Bitz",
 godlink: ["Didrik"]
 genre: ["Active", "Brainteaser", "Sad", "Friendship", "Educational", "Important", "History", "Science", "Battle"]
 
-blurb: "Stone islands appear worldwide in places they never were before, as if they fell from the sky. Two armies both search for the secret, thinking it will win them the war, but discover something they regret."
+blurb: "Stone islands appear worldwide in places they never were before, as if they fell from the sky. Two armies search for the secret, thinking it will win them the war, but discover something they regret."
 
 timeline:
   - yearstart: 1916

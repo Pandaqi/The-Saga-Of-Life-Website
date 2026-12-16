@@ -18,7 +18,7 @@ godlink: ["Ardex"]
 genre: ["Gesprekken", "Verdrietig", "Maatschappij", "Overleven", "Biologie", "Gevecht"]
 teaches: ["Jagers en Verzamelaars", "Genetische Diversificatie"]
 
-blurb: "Een stam van jagers en verzamelaars stuit op een andere stam die al het voedsel in de omgeving opmaakt. Onzeker of ze elkaar kunnen vertrouwen, leiden de verschillende culturen tot onvoorspelbare gevolgen."
+blurb: "Een stam van jagers en verzamelaars stuit op een andere stam die al het voedsel in de omgeving opmaakt. Ze weten niet of ze elkaar kunnen vertrouwen, en hun cultuurverschillen leiden al snel tot onvoorspelbare gevolgen."
 
 timeline:
   - yearstart: -70000

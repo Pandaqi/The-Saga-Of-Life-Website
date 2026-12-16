@@ -18,7 +18,7 @@ happens: ['Opname van Zeze', 'Wolvenaanval op Tibbowe']
 godlink: ['Roge']
 genre: ["Actief", "Gevecht", "Maatschappij", "Magie", "Creativiteit", "Verdrietig", "Vriendschap", "Misdaad", "Spionage"]
 
-blurb: "Drie kanskeerders worden gedwongen om de Leeuwenkoning ontvoeren. Deze magische wezens kunnen de kans veranderen dat iets gebeurt, zoals zorgen dat een dobbelsteen altijd op hetzelfde getal landt. Het liefst zouden ze niet doen wat de wolven vragen, maar ze hebben misschien geen keus."
+blurb: "Drie kanskeerders worden gedwongen om de Leeuwenkoning te ontvoeren. Deze magische wezens kunnen de kans veranderen dat iets gebeurt, zoals zorgen dat een dobbelsteen altijd op hetzelfde getal landt. Het liefst zouden ze niet doen wat de wolven vragen, maar ze hebben misschien geen keus."
 
 ---
 

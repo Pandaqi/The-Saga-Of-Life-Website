@@ -18,7 +18,7 @@ godlink: ["Solong"]
 genre: ["Actief", "Verdrietig", "Familie", "Maatschappij", "Magie", "Reizen", "Educatief", "Tussendoortje"]
 teaches: ["Herdersleven"]
 
-blurb: "De Kompanen willen een wet invoeren die de Herders misschien wel laat uitsterven. Himnib racet naar de Raad om zijn tegenstem te geven, maar verdachte tegenslagen maken het lastig op tijd te komen."
+blurb: "De Kompanen willen een wet aannemen die de Herders kan laten uitsterven. Himnib racet naar de Raad om tegen te stemmen, maar verdachte tegenslagen houden hem op."
 
 timeline:
   - yearstart: 50

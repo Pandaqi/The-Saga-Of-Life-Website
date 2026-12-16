@@ -18,7 +18,7 @@ godlink: ["Cosmo"]
 genre: ["Gesprekken", "Vriendschap", "Ontdekking", "Educatief", "Belangrijk", "Gevecht", "Macht", "Biologie"]
 teaches: ["Agricultuur"]
 
-blurb: "Dieren hebben door de oorlog geen tijd meer om te jagen naar voedsel. De meest waardeloze vechters wordt bevolen een oplossing te vinden---maar de een na de ander verdwijnt tijdens het zoeken."
+blurb: "Dieren hebben door de oorlog geen tijd meer om voedsel te zoeken. De meest waardeloze vechters worden bevolen snel een oplossing te vinden---maar de een na de ander verdwijnt tijdens het zoeken."
 
 timeline:
   - yearstart: -7500

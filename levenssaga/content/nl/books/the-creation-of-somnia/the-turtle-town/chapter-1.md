@@ -6,7 +6,7 @@ weight: 1
 Van de schildpadschool leerde Slupper hoe hij saai, dom en ongelukkig werd. Nou, ja, zo zag hij het dan. De juf eindigde haar les: "En onthoud allemaal, als je hard je best doet op school, word je
 later eenzaam en alleen oud!"
 
-Ze drukte op zeewier en een belletje rinkelde. Achter haar hing een sponsdier. Met haar vin duwde ze het huiswerk voor volgende week erin. Eenmaal klaar met schrijven---wat lang duurde, ze bleef een schildpad---keek ze nog eens goed naar haar klas.
+Ze drukte op zeewier en een belletje rinkelde. Achter haar hing een sponsdier. Met haar vin duwde ze het huiswerk voor volgende week erin. Eenmaal klaar met schrijven---wat lang duurde, ze bleef immers een schildpad---keek ze nog eens goed naar haar klas.
 
 Veertig schildpadden zwommen achter elkaar in vier nette rijen. Iedereen gebruikte het schild van de leerling vóór hen als tafel. De voorste schildpadden waren dus de slimsten. Die waarvan de juf dacht ze alles wel onthielden en geen tafel nodig hadden.
 

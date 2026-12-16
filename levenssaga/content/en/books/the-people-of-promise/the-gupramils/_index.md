@@ -17,7 +17,7 @@ godlink: ["Ardex"]
 genre: ["Dialogue", "Sad", "Power", "Love", "Growth", "History", "Battle"]
 teaches: ["Gupta Empire", "Tamil"]
 
-blurb: "Gupra almost conquered the entire Schola territory. Until he stumbles upon his final obstacle: the Tamli kings, of whom legends claim they'll never be defeated, whatever you try."
+blurb: "Gupra almost conquered the entire Schola territory. Until he stumbles upon his final obstacle: the Tamli kings, of whom legends claim they will never be defeated, whatever you try."
 
 timeline:
   - yearstart: -100

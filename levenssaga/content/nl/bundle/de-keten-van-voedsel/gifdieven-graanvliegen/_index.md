@@ -11,4 +11,4 @@ uniqueID: "poisonthieves-grainfleas"
 purchaseURL: ""
 ---
 
-Over die tijd waarin dieren _giftig_ werden, maar het op mysterieuze wijze kwijtraakten en de Giftige Beet moesten terugvinden. En die tijd waarin de oorlog al het voedsel opmaakte en de meest waardeloze vechters een levelsbelangrijke uitvinding moesten doen.
+Over die tijd waarin dieren _giftig_ werden, maar het op mysterieuze wijze kwijtraakten en de Giftige Beet moesten terugvinden. En die tijd waarin de oorlog al het voedsel opmaakte en de meest waardeloze vechters een levensbelangrijke uitvinding moesten doen.

@@ -16,7 +16,7 @@ happens: ["Invention Gripglass", "Banishment Desert Foxes", "Fake Poisoning of S
 godlink: ["Minnekeria"]
 genre: ["Dialogue", "Discovery", "Travel", "Gods", "Crime", "Growth", "Biology"]
 
-blurb: "A fennec visits the Good Chef in a panic: a mighty creature has a deadly disease and she must make the medicine. But these odd ingredients can only be acquired by overcoming challenge after challenge."
+blurb: "A fennec visits the Good Chef in a panic: a mighty creature has a deadly disease and she must make the medicine. But these odd ingredients can only be found by overcoming challenge after challenge."
 
 timeline:
   - yearstart: 1050

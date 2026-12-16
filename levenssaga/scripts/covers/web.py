@@ -72,8 +72,9 @@ PAGE = """<!doctype html>
       <div>
         <label for="paper">Paper</label>
         <select id="paper" name="paper">
-          <option value="white">White (cheapest)</option>
-          <option value="cream">Cream</option>
+          <option value="cream">Cream (Draft2Digital)</option>
+          <option value="groundwood">Groundwood (climate-friendly, KDP paperback)</option>
+          <option value="white">White</option>
         </select>
       </div>
       <div>
@@ -213,7 +214,7 @@ class Handler(BaseHTTPRequestHandler):
         lang = (query.get("lang") or ["en"])[0]
         editions = [item for item in ((query.get("editions") or ["front"])[0]).split(",") if item]
         platform = (query.get("platform") or ["kdp"])[0]
-        paper = (query.get("paper") or ["white"])[0]
+        paper = (query.get("paper") or ["cream"])[0]
         try:
             pages_override = int((query.get("pages") or ["0"])[0] or 0)
         except ValueError:

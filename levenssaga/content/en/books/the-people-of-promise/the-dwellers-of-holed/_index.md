@@ -17,7 +17,7 @@ godlink: ["Enra"]
 genre: ["Brainteaser", "Family", "Sad", "Discovery", "Mystery", "Future", "Snackstory"]
 teaches: []
 
-blurb: "Light bulbs fall from the sky, animals pray to humans, and cave walls contain cryptic messages. As Tibre unravels the mysteries of Holed, he slowly loses hope that his Cavemen people will survive much longer."
+blurb: "Light bulbs fall from the sky, animals pray to humans, and cave walls contain cryptic messages. As Tibre unravels the mysteries of Holed, he slowly loses hope that his people will survive much longer."
 
 timeline:
   - yearstart: 20000
