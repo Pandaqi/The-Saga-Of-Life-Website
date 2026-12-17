@@ -5,8 +5,19 @@ export default {
 
   initialize()
   {
-    this.data = JSON.parse(localStorage.getItem(this.key) || "{}");    
+    this.data = JSON.parse(localStorage.getItem(this.key) || "{}");
+    const meta = this.getMetaAttributes();
+    this.migrateStoryData(meta.bookTitle || "", meta.book || "");
     this.makePublic();
+  },
+
+  migrateStoryData(legacyName, storyId)
+  {
+    if(!legacyName || !storyId || legacyName === storyId) { return; }
+    if(!(legacyName in this.data)) { return; }
+    if(!(storyId in this.data)) { this.data[storyId] = this.data[legacyName]; }
+    delete this.data[legacyName];
+    this.save();
   },
 
   makePublic()

@@ -2,7 +2,7 @@
 type: bundle
 bundle: true
 bundleSlug: "maanplukken-wonderdrukken"
-cycle: "De Beschavingen van Belofte"
+cycle: people-of-promise
 title: "Maanplukken & Wonderdrukken"
 weight: 9
 date: 2023-12-25

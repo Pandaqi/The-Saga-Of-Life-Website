@@ -6,8 +6,8 @@ uniqueID: the-illness-of-intellect
 
 book: true
 reviewed: true
-timeperiod: "The Founding of Floria"
-cycle: "The People of Promise"
+timeperiod: founding-of-floria
+cycle: people-of-promise
 bundle: "barbarians-witchhunts"
 character: ["Catia", "Felicia", "Chef", "Dormas", "Fonza", "The Wise Owl"]
 prequel: []

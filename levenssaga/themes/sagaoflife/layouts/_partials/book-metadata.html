@@ -15,8 +15,10 @@
         </li>
         <li class="m-xs">&nbsp;</li>
 
-        {{ $timeperiod_url := printf "/%s/timeperiod/%s" $lang (.Params.timeperiod | urlize) }}
-        {{ $cycle_url := printf "/%s/cycle/%s" $lang (.Params.cycle | urlize) }}
+        {{ $timeperiod_id := .Params.timeperiod | default "" }}
+        {{ $timeperiod_url := printf "/%s/timeperiod/%s" $lang $timeperiod_id }}
+        {{ $cycle_id := .Params.cycle | default "" }}
+        {{ $cycle_url := printf "/%s/cycle/%s" $lang $cycle_id }}
         {{ $bundle_page := (partial "func/get-bundle-page.html" (dict "context" . "input" .Params.bundle)) }}
         {{ $bundle_url := "" }}
         {{ with $bundle_page }}{{ $bundle_url = .RelPermalink }}{{ end }}
@@ -44,21 +46,33 @@
         </li>
         
         {{ $timeperiod_text := (i18n "timeperiod" (dict "Count" 1)) | humanize }}
-        {{ $timeperiod_url_nolang := printf "/timeperiod/%s" (.Params.timeperiod | urlize) }}
+        {{ $timeperiod_url_nolang := printf "/timeperiod/%s" $timeperiod_id }}
         {{ $timeperiod_page := .GetPage $timeperiod_url_nolang }}
-        {{ $timeperiod_icon := partial "func/get-shared-id.html" (dict "context" $timeperiod_page "type" "timeperiod") }}
+        {{ $timeperiod_title := $timeperiod_id }}
+        {{ $timeperiod_icon := $timeperiod_id }}
+        {{ with $timeperiod_page }}
+            {{ $timeperiod_url = .RelPermalink }}
+            {{ $timeperiod_title = .Title }}
+            {{ $timeperiod_icon = partial "func/get-shared-id.html" (dict "context" . "type" "timeperiod") }}
+        {{ end }}
         
         {{ $cycle_text := (i18n "cycle" (dict "Count" 1)) | humanize }}
-        {{ $cycle_url_nolang := printf "/cycle/%s" (.Params.cycle | urlize) }}
+        {{ $cycle_url_nolang := printf "/cycle/%s" $cycle_id }}
         {{ $cycle_page := .GetPage $cycle_url_nolang }}
-        {{ $cycle_icon := partial "func/get-shared-id.html" (dict "context" $cycle_page "type" "cycle") }}
+        {{ $cycle_title := $cycle_id }}
+        {{ $cycle_icon := $cycle_id }}
+        {{ with $cycle_page }}
+            {{ $cycle_url = .RelPermalink }}
+            {{ $cycle_title = .Title }}
+            {{ $cycle_icon = partial "func/get-shared-id.html" (dict "context" . "type" "cycle") }}
+        {{ end }}
         
         {{ $bundle_text := (i18n "bundle" (dict "Count" 1)) | humanize }}
         {{ $genre_text := (i18n "genre" (dict "Count" 2)) | humanize }}
 
         <li class="m-xs">&nbsp;</li>
-        <li class="m-xs"><strong>{{ $timeperiod_text }}: </strong>{{ partial "link-with-icon.html" (dict "url" $timeperiod_url "type" "timeperiod" "value" $timeperiod_icon "value_text" .Params.timeperiod) }}</li>
-        <li class="m-xs"><strong>{{ $cycle_text }}: </strong>{{ partial "link-with-icon.html" (dict "url" $cycle_url "type" "cycle" "value" $cycle_icon "value_text" .Params.cycle) }}</li>
+        <li class="m-xs"><strong>{{ $timeperiod_text }}: </strong>{{ partial "link-with-icon.html" (dict "url" $timeperiod_url "type" "timeperiod" "value" $timeperiod_icon "value_text" $timeperiod_title) }}</li>
+        <li class="m-xs"><strong>{{ $cycle_text }}: </strong>{{ partial "link-with-icon.html" (dict "url" $cycle_url "type" "cycle" "value" $cycle_icon "value_text" $cycle_title) }}</li>
         <li class="m-xs"><strong>{{ $bundle_text }}: </strong>{{ with $bundle_page }}<a href="{{ $bundle_url }}" class="btn inline-block w-auto m-2xs-rem">{{ .Title }}</a>{{ else }}&mdash;{{ end }}</li>
         <li class="m-xs"><strong>{{ $genre_text }}: </strong>
             {{ range .Params.genre }}
@@ -78,16 +92,17 @@
             {{ end }}
         </li>
 
-        {{ if and (isset .Params "prequels") (gt (len .Params.prequels) 0) }}
+        {{ $prequel_ids := .Params.prequel | default (slice) }}
+        {{ if gt (len $prequel_ids) 0 }}
         <li class="m-xs">&nbsp;</li>
         <li class="m-xs"><strong>{{ $prequel_text }}: </strong>
-            {{ $all_stories := partialCached "func/get-flat-story-list.html" . }}
-            {{ range .Params.prequels }}
-                {{ $my_name := . }}
-                {{ range $all_stories }}
-                    {{ if ne .Title $my_name }}{{ continue }}{{ end }}
+            {{ range $prequel_ids }}
+                {{ $prequel_id := . }}
+                {{ $prequel_page := partial "func/get-story-page.html" (dict "context" $page "id" $prequel_id) }}
+                {{ with $prequel_page }}
                     <a href="{{ .RelPermalink }}" class="btn inline-block w-auto m-2xs-rem">{{ .Title }}</a>
-                    {{ break }}
+                {{ else }}
+                    <span class="non-link-data inline-block p-m">{{ $prequel_id }}</span>
                 {{ end }}
             {{ end }}
         </li>

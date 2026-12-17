@@ -7,8 +7,8 @@ uniqueID: "the-dragon-powder"
 
 book: true
 reviewed: true
-timeperiod: "The Founding of Floria"
-cycle: "The Fires of Force"
+timeperiod: founding-of-floria
+cycle: fires-of-force
 bundle: "thunderkings-dragonwings"
 character: []
 prequel: []

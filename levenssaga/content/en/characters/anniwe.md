@@ -2,8 +2,8 @@
 title: "Anniwe"
 species: "Lion"
 role: "Queen and judge"
-firstAppearance: "The Pearl Pyramid"
-cycle: "The Creation of Somnia"
+firstAppearance: the-pearl-pyramid
+cycle: creation-of-somnia
 weight: 27
 ---
 

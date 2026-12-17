@@ -2,7 +2,7 @@
 type: bundle
 bundle: true
 bundleSlug: "firebreath-flametheft"
-cycle: "The Fires of Force"
+cycle: fires-of-force
 title: "Firebreath & Flametheft"
 weight: 12
 date: 2025-04-12

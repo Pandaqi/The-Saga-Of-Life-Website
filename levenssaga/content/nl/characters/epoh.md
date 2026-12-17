@@ -2,8 +2,8 @@
 title: "Epoh"
 species: "Paard"
 role: "Metgezel"
-firstAppearance: "De Agrilaren"
-cycle: "De Keten van Voedsel"
+firstAppearance: the-grainpeckers
+cycle: chain-of-food
 weight: 23
 ---
 

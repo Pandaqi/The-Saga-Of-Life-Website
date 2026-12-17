@@ -3,8 +3,8 @@ title: "Darus"
 species: "Labrador Wolf"
 role: "God of stardust, rock and particles"
 alsoKnownAs: ["God of Stardust"]
-firstAppearance: "The Banished Siblings"
-cycle: "The Creation of Somnia"
+firstAppearance: the-banished-siblings
+cycle: creation-of-somnia
 weight: 4
 ---
 

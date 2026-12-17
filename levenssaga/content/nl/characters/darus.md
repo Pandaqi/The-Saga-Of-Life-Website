@@ -2,8 +2,8 @@
 title: "Darus"
 species: "Labrador Wolf"
 role: "God van sterrenstof"
-firstAppearance: "De Verbannen Familie"
-cycle: "Het Ontstaan van Somnia"
+firstAppearance: the-banished-siblings
+cycle: creation-of-somnia
 weight: 4
 ---
 

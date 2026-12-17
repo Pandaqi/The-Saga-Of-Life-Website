@@ -2,7 +2,7 @@
 type: bundle
 bundle: true
 bundleSlug: "planteneters-vleesvreters"
-cycle: "De Keten van Voedsel"
+cycle: chain-of-food
 title: "Planteneters & Vleesvreters"
 weight: 6
 date: 2022-12-25

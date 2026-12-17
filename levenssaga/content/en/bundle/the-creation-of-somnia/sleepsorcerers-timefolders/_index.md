@@ -2,7 +2,7 @@
 type: bundle
 bundle: true
 bundleSlug: "sleepsorcerers-timefolders"
-cycle: "The Creation of Somnia"
+cycle: creation-of-somnia
 title: "Sleepsorcerers & Timefolders"
 weight: 4
 date: 2022-12-25

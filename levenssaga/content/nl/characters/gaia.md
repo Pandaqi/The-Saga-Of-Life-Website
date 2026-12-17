@@ -2,8 +2,8 @@
 title: "Gaia"
 role: "Opper Godin"
 alsoKnownAs: ["the Chiefgoddess", "de Opper Godin"]
-firstAppearance: "De Koudste Godenzoon"
-cycle: "De Beschavingen van Belofte"
+firstAppearance: the-coldest-demigod
+cycle: people-of-promise
 weight: 41
 ---
 

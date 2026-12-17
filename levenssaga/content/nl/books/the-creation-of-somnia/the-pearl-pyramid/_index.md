@@ -7,11 +7,11 @@ uniqueID: "the-pearl-pyramid"
 
 book: true
 reviewed: true
-timeperiod: 'De Vondst van Floria'
-cycle: 'Het Ontstaan van Somnia'
+timeperiod: founding-of-floria
+cycle: creation-of-somnia
 bundle: "schildpadden-schaduwsluipers"
 character: ['Jaco', 'Gidi', 'Halek', 'Anniwe', 'Isis']
-prequel: ['De Schildpadstad']
+prequel: ['the-turtle-town']
 teaches: ['Egyptische mythologie']
 refers: ['Volgers van Ra', 'Religie van de Verbannelingen', 'Wo Opperwolk', 'Donte', 'Ra', 'Woestijnglas', 'Parelpiramide', 'Grijpglas', 'Ondergang van de Duingazelles', 'Koninklijke Duingazelles', 'Recht van de Sterkste Tijger', 'Heldehaven', 'Bank van Heldehaven', 'Het Drijvende Ei']
 happens: ['Ongewenste Koning van Floria', 'Het Eerste Graszaadje', 'Uitsterven van de Schaduwsluipers', 'Vloek van Isis', 'Het Parelpad']

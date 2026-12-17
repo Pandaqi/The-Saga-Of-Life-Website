@@ -8,11 +8,11 @@ uniqueID: "the-chanceturners"
 
 book: true
 reviewed: false
-timeperiod: 'Het Eerste Conflict'
-cycle: 'Het Ontstaan van Somnia'
+timeperiod: first-conflict
+cycle: creation-of-somnia
 bundle: 'kanskeerders-uilenbezorgers'
 character: ['Tink', 'Wilplink', 'Oudehink', 'Kone', 'Roge', 'Zeze', 'Tibbowe']
-prequel: ['De Uilen van Cora']
+prequel: ['the-owls-of-cora']
 refers: ['Madaska', 'Alaotrameer', 'Traferia', 'Brandweer Toxotes', 'Baroke', 'Bloedlokken', 'Ziel van Darus', 'Zeverstad', 'Wijze Uil']
 happens: ['Opname van Zeze', 'Wolvenaanval op Tibbowe']
 godlink: ['Roge']

@@ -2,7 +2,7 @@
 type: bundle
 bundle: true
 bundleSlug: "thunderkings-dragonwings"
-cycle: "The Fires of Force"
+cycle: fires-of-force
 title: "Thunderkings & Dragonwings"
 weight: 13
 date: 2025-06-12

@@ -2,7 +2,7 @@
 type: bundle
 bundle: true
 bundleSlug: "powerhomes-toolstones"
-cycle: "The Fires of Force"
+cycle: fires-of-force
 title: "Powerhomes & Toolstones"
 weight: 11
 date: 2025-03-12

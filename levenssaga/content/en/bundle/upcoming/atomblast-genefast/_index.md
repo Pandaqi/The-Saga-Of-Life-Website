@@ -2,7 +2,7 @@
 type: bundle
 bundle: true
 bundleSlug: "atomblast-genefast"
-cycle: "Upcoming bundles"
+cycle: upcoming-bundles
 title: "Atomblast & Genefast"
 weight: 15
 date: 2025-10-12

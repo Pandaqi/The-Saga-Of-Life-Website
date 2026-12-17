@@ -7,8 +7,8 @@ uniqueID: "the-bear-who-was"
 
 book: true
 reviewed: true
-timeperiod: "Het Eerste Conflict"
-cycle: "Het Ontstaan van Somnia"
+timeperiod: first-conflict
+cycle: creation-of-somnia
 bundle: "vleugels-verraders"
 character: ['Ardex', 'Bella', 'Cosmo', 'Darus', 'Eeris', 'Feria', 'Gulvi', 'Hanah', 'Leion', 'Tikidas', 'Hibb', 'Kajar']
 prequel: []

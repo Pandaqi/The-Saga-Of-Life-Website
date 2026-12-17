@@ -1,6 +1,7 @@
 ---
-title: "De Krachten van Vuur"
+title: "De Vuren van Vergissing"
 weight: 4
 date: 2023-12-25
-url: "books/de-krachten-van-vuur"
+uniqueID: "fires-of-force"
+url: "books/de-vuren-van-vergissing"
 ---

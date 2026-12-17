@@ -2,8 +2,8 @@
 title: "Bella"
 species: "Wasbeer"
 role: "Godin van wijsheid, intelligentie en schoonheid"
-firstAppearance: "De Verbannen Familie"
-cycle: "Het Ontstaan van Somnia"
+firstAppearance: the-banished-siblings
+cycle: creation-of-somnia
 weight: 2
 ---
 

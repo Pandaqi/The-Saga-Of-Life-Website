@@ -6,8 +6,8 @@ uniqueID: "the-dwellers-of-holed"
 
 book: true
 reviewed: true
-timeperiod: 'De Ruimtereis'
-cycle: 'De Beschavingen van Belofte'
+timeperiod: envoyage
+cycle: people-of-promise
 bundle: "vergeetverven-grotsterven"
 character: ["Tibre Hol", "Jassia Hol", "Zandir Hol", "Piponre Hol", "Enra", "Borrick Hol"]
 prequel: []

@@ -6,11 +6,11 @@ uniqueID: "the-firethief"
 
 book: true
 reviewed: true
-timeperiod: "The First Conflict"
-cycle: "The Fires of Force"
+timeperiod: first-conflict
+cycle: fires-of-force
 bundle: "firebreath-flametheft"
 character: ["Ardex", "Feria", "Eeris", "Alix", "Permiox", "Boaris", "Mmhmmhmm", "Ruby", "Wilplink", "Olfaman", "Ollimo", "Dilova", "Quili", "Epoh", "Chamtaid", "Tattlerat"]
-prequel: ["The Flickerless Flame", "The Grainpeckers"]
+prequel: ["the-flickerless-flame", "the-grainpeckers"]
 refers: ["Toxotes", "Richersoul District", "Amori Republic", "Restaurant Dilova", "Loveline", "Garda", "Delja", "Tikidas", "Farmor District", "Bearchitect", "Trusks", "Dontaids", "Tamli Kings", "Dragonvine", "Heavenly Palace", "Pendulum Prison", "Heavenmatter", "Flamefeaster", "Alixader the Giant", "Gorrillas"]
 happens: ["The Gorilla Gods", "Death of Alix", "Capture of Ruby", "Curse of the Leaky Buckets"]
 godlink: ["Ardex", "Feria", "Eeris"]

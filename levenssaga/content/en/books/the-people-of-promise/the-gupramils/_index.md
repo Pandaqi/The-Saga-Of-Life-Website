@@ -6,11 +6,11 @@ uniqueID: "the-gupramils"
 
 book: true
 reviewed: true
-timeperiod: 'The First Conflict'
-cycle: 'The People of Promise'
+timeperiod: first-conflict
+cycle: people-of-promise
 bundle: "rivers-conquerers"
 character: ["Gupra", "Ashorra", "Marili", "Mero", "Ardex", "Alixader de Reus", "Areha", "Beeris", "Candya"]
-prequel: ["The Coldest Demigod"]
+prequel: ["the-coldest-demigod"]
 refers: ["Ismaraldah", "Didrik", "Tamli", "Gupramils", "First Conflict", "Throne of Tomorrow", "Bella's Illness", "Preza", "Pricecats", "Himamountains", "Firering", "Flamefeaster", "Deathmates", "Garda", "Origina", "Dolphin Pass", "Gulvi", "Buhasm", "Prebuha", "Hens"]
 happens: ["Golden Age of Schola", "Corruption of Flamefeaster", "Discovery Compana"]
 godlink: ["Ardex"]

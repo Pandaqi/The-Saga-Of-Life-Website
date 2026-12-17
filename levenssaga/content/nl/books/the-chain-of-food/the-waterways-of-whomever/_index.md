@@ -7,8 +7,8 @@ uniqueID: "the-waterways-of-whomever"
 
 book: true
 reviewed: true
-timeperiod: 'Het Zeevaarderschap'
-cycle: 'De Keten van Voedsel'
+timeperiod: seafarship
+cycle: chain-of-food
 bundle: "piraten-grasgranaten"
 character: ["Paunet", "Pi Kid", "Doorngoud", "Karlos Vaan", "Arap", "Widagai"]
 prequel: []

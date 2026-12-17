@@ -9,11 +9,11 @@ uniqueID: "the-poison-rod"
 
 book: true
 reviewed: true
-timeperiod: 'Het Wolkengezag'
-cycle: 'De Keten van Voedsel'
+timeperiod: cloudtority
+cycle: chain-of-food
 bundle: "gifdieven-graanvliegen"
 character: ["Bella", "Darus", "Ardex", "Eeris", "Donat", "Eonada", "Fonatos", "Gonadisa", "Honatanan", "Ionadanaris", "Jasmine Juist", "Thomas Juist"]
-prequel: ["De Vleesvreters"]
+prequel: ["the-fleshfeasters"]
 refers: ["Boek der Betekenis", "Gifgordel", "Troon van de Toekomst"]
 happens: ["Gifdiefstal van Connidoe", "Explosie Gifbom", "Ontstaan Gifgordel", "Eerste Gifslang"]
 teaches: ["Evolutie", "Vergif", "Familietrauma", "Fossieldatering"]

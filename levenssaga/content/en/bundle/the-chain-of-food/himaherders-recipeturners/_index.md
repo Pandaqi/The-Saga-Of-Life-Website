@@ -2,7 +2,7 @@
 type: bundle
 bundle: true
 bundleSlug: "himaherders-recipeturners"
-cycle: "The Chain of Food"
+cycle: chain-of-food
 title: "Himaherders & Recipeturners"
 weight: 8
 date: 2022-04-04

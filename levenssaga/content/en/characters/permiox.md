@@ -2,8 +2,8 @@
 title: "Permiox"
 species: "Fox"
 role: "Alchemist and magician"
-firstAppearance: "The Flickerless Flame"
-cycle: "The Fires of Force"
+firstAppearance: the-flickerless-flame
+cycle: fires-of-force
 weight: 20
 ---
 

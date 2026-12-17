@@ -3,8 +3,8 @@ title: "Tattlerat"
 species: "Rat"
 role: "Rumor merchant"
 alsoKnownAs: ["The Tattlerat"]
-firstAppearance: "The Firethief"
-cycle: "The Fires of Force"
+firstAppearance: the-firethief
+cycle: fires-of-force
 weight: 31
 ---
 

@@ -3,8 +3,8 @@ title: "Hespryhond"
 species: "Hespryhond"
 role: "Metgezel van Feria"
 alsoKnownAs: ["Hespryhound", "Hespry", "Hess"]
-firstAppearance: "De Vleesvreters"
-cycle: "De Keten van Voedsel"
+firstAppearance: the-fleshfeasters
+cycle: chain-of-food
 weight: 25
 ---
 

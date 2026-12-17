@@ -2,8 +2,8 @@
 title: "Gupra"
 species: "Olifant"
 role: "Keizer"
-firstAppearance: "De Gupramils"
-cycle: "De Beschavingen van Belofte"
+firstAppearance: the-gupramils
+cycle: people-of-promise
 weight: 35
 ---
 

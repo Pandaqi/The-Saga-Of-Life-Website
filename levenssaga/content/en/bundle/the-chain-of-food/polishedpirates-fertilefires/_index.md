@@ -2,7 +2,7 @@
 type: bundle
 bundle: true
 bundleSlug: "polishedpirates-fertilefires"
-cycle: "The Chain of Food"
+cycle: chain-of-food
 title: "Polished Pirates & Fertile Fires"
 weight: 9
 date: 2022-05-05

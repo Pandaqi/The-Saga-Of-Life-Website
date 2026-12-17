@@ -3,8 +3,8 @@ title: "Kajar"
 species: "Jaguar"
 role: "Prins van de Prijskatten"
 alsoKnownAs: ["Prins Kajar"]
-firstAppearance: "De Beer die Was"
-cycle: "Het Ontstaan van Somnia"
+firstAppearance: the-bear-who-was
+cycle: creation-of-somnia
 weight: 26
 ---
 

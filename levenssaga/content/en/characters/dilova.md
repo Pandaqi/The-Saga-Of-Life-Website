@@ -3,8 +3,8 @@ title: "Dilova"
 species: "Bird"
 role: "Restaurateur"
 alsoKnownAs: ["Dilova Onefoot"]
-firstAppearance: "The Great Bustairs"
-cycle: "The Creation of Somnia"
+firstAppearance: the-great-bustairs
+cycle: creation-of-somnia
 weight: 18
 ---
 

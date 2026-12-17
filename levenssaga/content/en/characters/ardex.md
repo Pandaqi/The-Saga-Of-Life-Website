@@ -3,8 +3,8 @@ title: "Ardex"
 species: "Sabre-toothed Tiger"
 role: "God of fire and destruction"
 alsoKnownAs: ["Demigod of Fire"]
-firstAppearance: "The Banished Siblings"
-cycle: "The Creation of Somnia"
+firstAppearance: the-banished-siblings
+cycle: creation-of-somnia
 weight: 1
 ---
 

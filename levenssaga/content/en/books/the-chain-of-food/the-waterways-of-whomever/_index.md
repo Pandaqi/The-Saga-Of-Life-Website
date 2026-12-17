@@ -6,8 +6,8 @@ uniqueID: "the-waterways-of-whomever"
 
 book: true
 reviewed: true
-timeperiod: 'The Seafarship'
-cycle: 'The Chain of Food'
+timeperiod: seafarship
+cycle: chain-of-food
 bundle: "polishedpirates-fertilefires"
 character: ["Paunet", "Pi Kid", "Thorngold", "Karlos Vaan", "Arap", "Widagai"]
 prequel: []

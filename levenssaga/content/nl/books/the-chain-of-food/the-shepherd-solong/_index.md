@@ -7,8 +7,8 @@ uniqueID: "the-shepherd-solong"
 
 book: true
 reviewed: true
-timeperiod: 'Het Kompaanschap'
-cycle: 'De Keten van Voedsel'
+timeperiod: companionship
+cycle: chain-of-food
 bundle: "himaherders-receptversnellers"
 character: ["Himnib", "Solong", "Behdo", "Behdiël", "Barina", "Lazpard", "Hirdi"]
 prequel: []

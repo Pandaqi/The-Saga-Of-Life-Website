@@ -2,7 +2,7 @@
 type: bundle
 bundle: true
 bundleSlug: "goldgrabbers-jealousjabbers"
-cycle: "Upcoming bundles"
+cycle: upcoming-bundles
 title: "Goldgrabbers & Jealousjabbers"
 weight: 14
 date: 2025-09-12

@@ -2,8 +2,8 @@
 title: "Epoh"
 species: "Horse"
 role: "Companion"
-firstAppearance: "The Grainpeckers"
-cycle: "The Chain of Food"
+firstAppearance: the-grainpeckers
+cycle: chain-of-food
 weight: 23
 ---
 

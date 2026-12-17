@@ -2,7 +2,7 @@
 type: bundle
 bundle: true
 bundleSlug: "gifdieven-graanvliegen"
-cycle: "De Keten van Voedsel"
+cycle: chain-of-food
 title: "Gifdieven & Graanvliegen"
 weight: 7
 date: 2022-03-03

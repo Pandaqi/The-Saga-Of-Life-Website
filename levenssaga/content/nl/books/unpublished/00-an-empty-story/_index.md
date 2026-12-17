@@ -8,8 +8,8 @@ uniqueID: "english-title-here"
 
 book: true
 reviewed: false
-timeperiod: "TIJDPERK HIER"
-cycle: "CYCLUS HIER"
+timeperiod: timeperiod-id-here
+cycle: cycle-id-here
 bundle: "BUNDEL-HIER"
 character: []
 prequel: []

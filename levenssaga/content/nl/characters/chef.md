@@ -2,8 +2,8 @@
 title: "Chef"
 species: "Chimpanzee"
 role: "Kok en verhalenverteller"
-firstAppearance: "De Goede Chef"
-cycle: "De Keten van Voedsel"
+firstAppearance: the-good-chef
+cycle: chain-of-food
 weight: 15
 ---
 

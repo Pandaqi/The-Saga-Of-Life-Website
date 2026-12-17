@@ -1,8 +1,14 @@
 {{- $chapter_num := partial "func/read-chapter-num.html" . -}}
 {{ if not $chapter_num }}{{ $chapter_num = 0 }}{{ end }}
 
-{{- $book := .CurrentSection.Title }}
 {{- $is_book := .Params.book }}
+{{- $book := "" }}
+{{- $book_title := "" }}
+{{- if or .Params.book (partial "func/test-if-chapter.html" .) }}
+  {{- $book = partial "func/get-shared-id.html" (dict "context" . "type" "story") }}
+  {{- if eq $book "NO-ID" }}{{ $book = "" }}{{ end }}
+  {{- $book_title = .CurrentSection.Title }}
+{{- end }}
 {{- $timeperiod_colors := .Site.Params.timeperiodColors }}
 {{- $lang := .Language.Lang -}}
 
@@ -24,6 +30,7 @@
     data-lang="{{ $lang }}"
     data-chapter="{{ $chapter_num }}" 
     data-book="{{ $book }}"
+    {{ if $book }}data-book-title="{{ $book_title }}"{{ end }}
     data-stories="{{ $story_string }}"
     data-translation-read="{{ $read_text }}"
     data-translation-unread="{{ $unread_text }}"

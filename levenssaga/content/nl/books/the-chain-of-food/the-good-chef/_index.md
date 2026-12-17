@@ -7,8 +7,8 @@ uniqueID: "the-good-chef"
 
 book: true
 reviewed: true
-timeperiod: 'De Vondst van Floria'
-cycle: 'De Keten van Voedsel'
+timeperiod: founding-of-floria
+cycle: chain-of-food
 bundle: "himaherders-receptversnellers"
 character: ["Chef", "Minnekeria", "Perzwa", "Sulliwe", "Olm"]
 prequel: []

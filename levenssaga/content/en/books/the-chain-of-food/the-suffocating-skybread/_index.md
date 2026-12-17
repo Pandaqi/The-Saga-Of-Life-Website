@@ -6,8 +6,8 @@ uniqueID: "the-suffocating-skybread"
 
 book: true
 reviewed: true
-timeperiod: 'The Second Conflict'
-cycle: 'The Chain of Food'
+timeperiod: second-conflict
+cycle: chain-of-food
 bundle: "polishedpirates-fertilefires"
 character: ["Dannis", "Pin", "Bitz", "Bilara", "Apenheer", "Didrik", "Widagai"]
 prequel: []

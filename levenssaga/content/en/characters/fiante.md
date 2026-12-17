@@ -2,8 +2,8 @@
 title: "Fiante"
 species: "Feathered dinosaur"
 role: "Builder and father"
-firstAppearance: "The Great Bustairs"
-cycle: "The Creation of Somnia"
+firstAppearance: the-great-bustairs
+cycle: creation-of-somnia
 weight: 19
 ---
 

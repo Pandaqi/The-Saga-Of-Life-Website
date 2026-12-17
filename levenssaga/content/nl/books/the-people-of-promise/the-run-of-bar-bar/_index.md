@@ -6,11 +6,11 @@ uniqueID: "the-run-of-bar-bar"
 
 book: true
 reviewed: true
-timeperiod: 'Het Kompaanschap'
-cycle: 'De Beschavingen van Belofte'
+timeperiod: companionship
+cycle: people-of-promise
 bundle: "barbaren-hekshaarden"
 character: ["Wolfar", "Wodrik", "Wozam", "Ginsea", "Bar-Bar", "Bipi", "Roddelrat", "Aria", "Himnib", "Solong"]
-prequel: ["De Vergeten Herder"]
+prequel: ["the-shepherd-solong"]
 refers: ["Amor", "Raad van Kame", "Reuzenwolven", "Vlamvreter", "Grapi", "Tibber", "Zandkoning"]
 happens: ["Dood Hersenloze Heerser", "Hennenverraad"]
 godlink: ["Solong", "Bar-Bar"]

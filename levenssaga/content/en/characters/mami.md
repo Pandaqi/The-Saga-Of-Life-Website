@@ -3,8 +3,8 @@ title: "Mami"
 species: "Gosti"
 role: "Explorer"
 alsoKnownAs: ["Mami the Gosti"]
-firstAppearance: "The Stone Dinosaurs"
-cycle: "The Creation of Somnia"
+firstAppearance: the-stone-dinosaurs
+cycle: creation-of-somnia
 weight: 24
 ---
 

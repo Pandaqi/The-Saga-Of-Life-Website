@@ -3,8 +3,8 @@ title: "Otto"
 species: "Ottomaanse adder"
 role: "Stichter van Ottojon"
 alsoKnownAs: ["Sultan Otto"]
-firstAppearance: "De Maan van Otto"
-cycle: "De Beschavingen van Belofte"
+firstAppearance: the-moon-of-otto
+cycle: people-of-promise
 weight: 38
 ---
 

@@ -2,8 +2,8 @@
 title: "Didrik"
 species: "Zonnedas"
 role: "Tijdreiziger en strijder"
-firstAppearance: "De Agrilaren"
-cycle: "De Keten van Voedsel"
+firstAppearance: the-time-traveler
+cycle: creation-of-somnia
 weight: 9
 ---
 

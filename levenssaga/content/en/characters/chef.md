@@ -2,8 +2,8 @@
 title: "Chef"
 species: "Chimpanzee"
 role: "Cook and storyteller"
-firstAppearance: "The Good Chef"
-cycle: "The Chain of Food"
+firstAppearance: the-good-chef
+cycle: chain-of-food
 weight: 15
 ---
 

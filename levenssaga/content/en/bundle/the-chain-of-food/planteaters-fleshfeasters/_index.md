@@ -2,7 +2,7 @@
 type: bundle
 bundle: true
 bundleSlug: "planteaters-fleshfeasters"
-cycle: "The Chain of Food"
+cycle: chain-of-food
 title: "Planteaters & Fleshfeasters"
 weight: 6
 date: 2022-12-25

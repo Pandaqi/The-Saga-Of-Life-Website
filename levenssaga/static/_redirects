@@ -39,6 +39,46 @@
 /nl/bundle/schildpadden-schaduwsluipers/ /nl/bundle/het-ontstaan-van-somnia/schildpadden-schaduwsluipers/ 301
 /nl/bundle/vleugels-verraders/ /nl/bundle/het-ontstaan-van-somnia/vleugels-verraders/ 301
 
+# Time-period pages now use stable IDs instead of public titles.
+/en/timeperiod/the-black-hole/ /en/timeperiod/black-hole/ 301
+/en/timeperiod/the-first-steps/ /en/timeperiod/first-steps/ 301
+/en/timeperiod/the-cloudtority/ /en/timeperiod/cloudtority/ 301
+/en/timeperiod/the-first-conflict/ /en/timeperiod/first-conflict/ 301
+/en/timeperiod/the-companionship/ /en/timeperiod/companionship/ 301
+/en/timeperiod/the-founding-of-floria/ /en/timeperiod/founding-of-floria/ 301
+/en/timeperiod/the-seafarship/ /en/timeperiod/seafarship/ 301
+/en/timeperiod/the-second-conflict/ /en/timeperiod/second-conflict/ 301
+/en/timeperiod/the-bruised-balance/ /en/timeperiod/bruised-balance/ 301
+/en/timeperiod/the-envoyage/ /en/timeperiod/envoyage/ 301
+/nl/timeperiod/het-zwarte-gat/ /nl/timeperiod/black-hole/ 301
+/nl/timeperiod/de-eerste-stappen/ /nl/timeperiod/first-steps/ 301
+/nl/timeperiod/het-wolkengezag/ /nl/timeperiod/cloudtority/ 301
+/nl/timeperiod/het-eerste-conflict/ /nl/timeperiod/first-conflict/ 301
+/nl/timeperiod/het-kompaanschap/ /nl/timeperiod/companionship/ 301
+/nl/timeperiod/de-vondst-van-floria/ /nl/timeperiod/founding-of-floria/ 301
+/nl/timeperiod/het-zeevaarderschap/ /nl/timeperiod/seafarship/ 301
+/nl/timeperiod/het-tweede-conflict/ /nl/timeperiod/second-conflict/ 301
+/nl/timeperiod/de-breekbare-balans/ /nl/timeperiod/bruised-balance/ 301
+/nl/timeperiod/de-ruimtereis/ /nl/timeperiod/envoyage/ 301
+
+# Cycle pages now use stable IDs instead of public titles.
+/en/cycle/the-creation-of-somnia/ /en/cycle/creation-of-somnia/ 301
+/en/cycle/the-chain-of-food/ /en/cycle/chain-of-food/ 301
+/en/cycle/the-people-of-promise/ /en/cycle/people-of-promise/ 301
+/en/cycle/the-fires-of-force/ /en/cycle/fires-of-force/ 301
+/nl/cycle/het-ontstaan-van-somnia/ /nl/cycle/creation-of-somnia/ 301
+/nl/cycle/de-keten-van-voedsel/ /nl/cycle/chain-of-food/ 301
+/nl/cycle/de-beschavingen-van-belofte/ /nl/cycle/people-of-promise/ 301
+/nl/cycle/de-vuren-van-vergissing/ /nl/cycle/fires-of-force/ 301
+
+# Dutch cycle 4 name changed.
+/nl/cycle/de-krachten-van-vuur/ /nl/cycle/fires-of-force/ 301
+/nl/books/de-krachten-van-vuur/ /nl/books/de-vuren-van-vergissing/ 301
+/nl/bundle/de-krachten-van-vuur/ /nl/bundle/de-vuren-van-vergissing/ 301
+/nl/bundle/de-krachten-van-vuur/* /nl/bundle/de-vuren-van-vergissing/:splat 301
+/nl/bundle/krachtwoningen-gereedschapsstenen/ /nl/bundle/de-vuren-van-vergissing/krachtpatsers-smijtstenen/ 301
+/nl/bundle/de-vuren-van-vergissing/krachtwoningen-gereedschapsstenen/ /nl/bundle/de-vuren-van-vergissing/krachtpatsers-smijtstenen/ 301
+
 # The character taxonomy moved away from the character section path.
 /en/character/ /en/people/ 301
 /nl/character/ /nl/people/ 301

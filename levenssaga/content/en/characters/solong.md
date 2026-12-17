@@ -3,8 +3,8 @@ title: "Solong"
 species: "Golden Bear"
 role: "Bear Shepherd"
 alsoKnownAs: ["Bear Shepherd"]
-firstAppearance: "The Shepherd Solong"
-cycle: "The Chain of Food"
+firstAppearance: the-shepherd-solong
+cycle: chain-of-food
 weight: 14
 ---
 

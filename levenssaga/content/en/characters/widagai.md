@@ -2,8 +2,8 @@
 title: "Widagai"
 species: "Parrot"
 role: "Messenger"
-firstAppearance: "The Waterways of Whomever"
-cycle: "The Chain of Food"
+firstAppearance: the-waterways-of-whomever
+cycle: chain-of-food
 weight: 30
 ---
 

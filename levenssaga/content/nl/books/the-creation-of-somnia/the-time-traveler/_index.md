@@ -7,8 +7,8 @@ uniqueID: "the-time-traveler"
 
 book: true
 reviewed: true
-timeperiod: 'Het Tweede Conflict'
-cycle: 'Het Ontstaan van Somnia'
+timeperiod: second-conflict
+cycle: creation-of-somnia
 bundle: "dromenspelers-tijdverdelers"
 character: ['Ismaraldah', 'Jacintah', 'Didrik', 'Castela', 'Chimp', 'Apenheer', 'Arap', 'Zeze', 'Viowe', 'Jaco Junior']
 prequel: []

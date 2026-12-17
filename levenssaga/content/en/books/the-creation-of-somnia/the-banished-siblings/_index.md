@@ -6,8 +6,8 @@ uniqueID: "the-banished-siblings"
 
 book: true
 reviewed: true
-timeperiod: 'The Black Hole'
-cycle: 'The Creation of Somnia'
+timeperiod: black-hole
+cycle: creation-of-somnia
 bundle: "dreamdinos-animalgods"
 character: ['Ardex', 'Bella', 'Cosmo', 'Darus', 'Eeris', 'Feria', 'Gulvi', 'Hanah', 'Sand King']
 teaches: ['Gravity', 'Earth Core', 'Earth Crust', 'Moon Creation', 'DNA', 'Enzymes', 'Atmosphere']

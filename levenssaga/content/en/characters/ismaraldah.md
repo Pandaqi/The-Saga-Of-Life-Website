@@ -3,8 +3,8 @@ title: "Ismaraldah"
 species: "Black Panda"
 role: "Goddess of Time"
 alsoKnownAs: ["Goddess of Time"]
-firstAppearance: "The Time Traveler"
-cycle: "The Creation of Somnia"
+firstAppearance: the-time-traveler
+cycle: creation-of-somnia
 weight: 12
 ---
 

@@ -2,8 +2,8 @@
 title: "Permiox"
 species: "Vos"
 role: "Alchemist en magiër"
-firstAppearance: "De Flakkervlam"
-cycle: "De Krachten van Vuur"
+firstAppearance: the-flickerless-flame
+cycle: fires-of-force
 weight: 20
 ---
 

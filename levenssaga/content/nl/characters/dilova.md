@@ -3,8 +3,8 @@ title: "Dilova"
 species: "Vogel"
 role: "Restauranthouder"
 alsoKnownAs: ["Dilova Onefoot"]
-firstAppearance: "De Grote Trap"
-cycle: "Het Ontstaan van Somnia"
+firstAppearance: the-great-bustairs
+cycle: creation-of-somnia
 weight: 18
 ---
 

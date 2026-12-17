@@ -6,11 +6,11 @@ uniqueID: "the-poison-rod"
 
 book: true
 reviewed: true
-timeperiod: 'The Cloudtority'
-cycle: 'The Chain of Food'
+timeperiod: cloudtority
+cycle: chain-of-food
 bundle: "poisonthieves-grainfleas"
 character: ["Bella", "Darus", "Ardex", "Eeris", "Donat", "Eonada", "Fonatos", "Gonadisa", "Honatanan", "Ionadanaris", "Jasmine Just", "Thomas Just"]
-prequel: ["The Fleshfeasters"]
+prequel: ["the-fleshfeasters"]
 refers: ["Book of Meaning", "Poison Belt", "Throne of Tomorrow"]
 happens: ["Poison Stolen from Connido", "Explosion Poisonbomb", "Creation Poison Belt", "First Poisonous Snake"]
 teaches: ["Evolution", "Poison", "Intergenerational Trauma", "Fossil Dating"]

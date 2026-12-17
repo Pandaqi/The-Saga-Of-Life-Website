@@ -7,7 +7,7 @@
 #   - title: "The first fire"
 #     start: -300
 #     end: -300
-#     timeperiod: "The First Conflict"
+#     timeperiod: first-conflict
 #     story: "the-firethief"
 #     description: "A short note for the tooltip."
 #     icon: "/media/story-icons/the-firethief.webp"

@@ -2,7 +2,7 @@
 type: bundle
 bundle: true
 bundleSlug: "himaherders-receptversnellers"
-cycle: "De Keten van Voedsel"
+cycle: chain-of-food
 title: "Himaherders & Receptversnellers"
 weight: 8
 date: 2022-04-04

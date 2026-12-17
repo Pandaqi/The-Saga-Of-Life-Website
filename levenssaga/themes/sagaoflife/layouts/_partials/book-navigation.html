@@ -9,7 +9,7 @@
   {{ $no_next_story := i18n "no-next-story" }}
 
   {{ range $index, $value := $pages }}
-    {{ if ne .Title $currentPage.Title }}
+    {{ if ne (partial "func/get-shared-id.html" (dict "context" . "type" "story")) (partial "func/get-shared-id.html" (dict "context" $currentPage "type" "story")) }}
       {{ continue }}
     {{ end }}
 

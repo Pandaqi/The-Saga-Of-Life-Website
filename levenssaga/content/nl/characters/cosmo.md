@@ -2,8 +2,8 @@
 title: "Cosmo"
 species: "Grote Trap"
 role: "God van lucht en ruimte"
-firstAppearance: "De Verbannen Familie"
-cycle: "Het Ontstaan van Somnia"
+firstAppearance: the-banished-siblings
+cycle: creation-of-somnia
 weight: 3
 ---
 

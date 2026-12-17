@@ -6,11 +6,11 @@ uniqueID: "the-livestocking"
 
 book: true
 reviewed: true
-timeperiod: 'The Bruised Balance'
-cycle: 'The Chain of Food'
+timeperiod: bruised-balance
+cycle: chain-of-food
 bundle: "horrorstables-spacefables"
 character: ["Kuku", "Elize", "Harry", "Begha-ti-Rec", "Hespryhond"]
-prequel: ["The Fleshfeasters"]
+prequel: ["the-fleshfeasters"]
 refers: ["Babblebrothers", "Second Conflict", "Bearchitects", "Heavenmatter", "Chef", "Prophecy of Guds", "Stone of Destinydust", "Windgustwing", "Soliduri"]
 happens: ["Wederopbouw Chef's Trots", "Diefstal Hemelvoorwerpen"]
 godlink: ["Hespryhound"]

@@ -7,11 +7,11 @@ uniqueID: "the-gupramils"
 
 book: true
 reviewed: true
-timeperiod: 'Het Eerste Conflict'
-cycle: 'De Beschavingen van Belofte'
+timeperiod: first-conflict
+cycle: people-of-promise
 bundle: "rivieren-koningsdieren"
 character: ["Gupra", "Ashorra", "Marili", "Mero", "Ardex", "Alixader de Reus", "Areha", "Beeris", "Candya"]
-prequel: ["De Koudste Godenzoon"]
+prequel: ["the-coldest-demigod"]
 refers: ["Ismaraldah", "Didrik", "Tamli", "Gupramils", "Eerste Conflict", "Troon van de Toekomst", "Bella's Ziekte", "Preza", "Prijskatten", "Himabergen", "Vuurring", "Vlamvreter", "Doodkameraden", "Garda", "Origina", "Dolfijnenpas", "Gulvi", "Buhasme", "Prebuha", "Hennen"]
 happens: ["Gouden Eeuw van Schola", "Vervloeking van Vlamvreter", "Ontdekking Compana"]
 godlink: ["Ardex"]

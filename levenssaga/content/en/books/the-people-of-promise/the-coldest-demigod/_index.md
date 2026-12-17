@@ -8,8 +8,8 @@ uniqueID: "the-coldest-demigod"
 
 book: true
 reviewed: true
-timeperiod: 'The Black Hole'
-cycle: 'The People of Promise'
+timeperiod: black-hole
+cycle: people-of-promise
 bundle: 'godseams-tribedreams'
 character: ['Ardex', 'Oeros', 'Gaia']
 prequel: []

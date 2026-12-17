@@ -6,8 +6,8 @@ uniqueID: "the-turtle-town"
 
 book: true
 reviewed: true
-timeperiod: 'The Companionship'
-cycle: 'The Creation of Somnia'
+timeperiod: companionship
+cycle: creation-of-somnia
 bundle: "turtles-shadowshifters"
 character: ['Slupper', 'Socipi', 'Solomon', 'Akez', 'Vivienne', 'Ancient Turtle', 'Anniwe']
 prequel: []

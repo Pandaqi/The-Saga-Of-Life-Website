@@ -3,8 +3,8 @@ title: "Bella"
 species: "Raccoon"
 role: "Goddess of wisdom, intelligence and beauty"
 alsoKnownAs: ["Goddess of Wisdom"]
-firstAppearance: "The Banished Siblings"
-cycle: "The Creation of Somnia"
+firstAppearance: the-banished-siblings
+cycle: creation-of-somnia
 weight: 2
 ---
 

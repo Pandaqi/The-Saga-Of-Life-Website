@@ -6,11 +6,11 @@ uniqueID: "the-run-of-bar-bar"
 
 book: true
 reviewed: true
-timeperiod: 'The Companionship'
-cycle: 'The People of Promise'
+timeperiod: companionship
+cycle: people-of-promise
 bundle: "barbarians-witchhunts"
 character: ["Wolfar", "Wodrik", "Wozam", "Ginsea", "Bar-Bar", "Tattlerat", "Aria", "Himnib", "Solong"]
-prequel: ["The Shepherd Solong"]
+prequel: ["the-shepherd-solong"]
 refers: ["Amor", "Council of Kame", "Giant Wolves", "Flamefeaster", "Grapi", "Tibber", "Sand King"]
 happens: ["Death Mindless Monarch", "Betrayal of the Hens"]
 godlink: ["Solong", "Bar-Bar"]

@@ -3,8 +3,8 @@ title: "Ape Lord"
 species: "Ape"
 role: "Ape Lord"
 alsoKnownAs: ["Apenheer"]
-firstAppearance: "The Time Traveler"
-cycle: "The Creation of Somnia"
+firstAppearance: the-time-traveler
+cycle: creation-of-somnia
 weight: 39
 ---
 

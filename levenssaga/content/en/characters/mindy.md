@@ -2,8 +2,8 @@
 title: "Mindy"
 species: "Human"
 role: "Researcher"
-firstAppearance: "The Alien Creatures"
-cycle: "The Creation of Somnia"
+firstAppearance: the-alien-creatures
+cycle: creation-of-somnia
 weight: 11
 ---
 

@@ -2,7 +2,7 @@
 type: bundle
 bundle: true
 bundleSlug: "horrorstables-spacefables"
-cycle: "The Chain of Food"
+cycle: chain-of-food
 title: "Horror Stables & Space Fables"
 weight: 10
 date: 2022-06-06

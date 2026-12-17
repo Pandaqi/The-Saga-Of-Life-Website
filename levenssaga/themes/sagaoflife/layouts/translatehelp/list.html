@@ -8,13 +8,17 @@
   {{ $max_chunk_size := 4750 }} 
 
   {{ $book_section := partial "func/get-books-page.html" . }}
-  {{ $cyclus := "The Fires of Force" }}
+  {{ $cycle_id := "fires-of-force" }}
   {{ $story := "The Betrayal of Thunderforce" }}
   {{ $lang := .Language.Lang }}
-  {{ $url := printf "/books/%s/%s" ($cyclus | urlize) ($story | urlize) }}
-  {{ $url }}
-  {{ $book_page := .Site.GetPage $url }}
-  {{ $book_page }}
+  {{ $book_page := false }}
+  {{ range $book_section.Pages }}
+    {{ if eq .Params.uniqueID $cycle_id }}
+      {{ $folder := path.Base (path.Dir .File.Path) }}
+      {{ $book_page = .Site.GetPage (printf "/books/%s/%s" $folder ($story | urlize)) }}
+    {{ end }}
+  {{ end }}
+  {{ with $book_page }}{{ .RelPermalink }}{{ end }}
 
   <h1>{{ $story }}</h1>
   <h2>Readability</h2>

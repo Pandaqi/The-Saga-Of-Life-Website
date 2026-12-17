@@ -2,8 +2,8 @@
 title: "Mindy"
 species: "Mens"
 role: "Onderzoekster"
-firstAppearance: "De Buitenaardse Wezens"
-cycle: "Het Ontstaan van Somnia"
+firstAppearance: the-alien-creatures
+cycle: creation-of-somnia
 weight: 11
 ---
 

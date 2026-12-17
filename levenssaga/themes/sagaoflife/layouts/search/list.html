@@ -9,9 +9,27 @@
     {{ $icons = merge $icons (dict .RelPermalink $icon) }}
   {{ end }}
 
+  {{ $cycle_titles := dict }}
+  {{ range $term, $_ := site.Taxonomies.cycle }}
+    {{ $term_page := site.GetPage (printf "/cycle/%s" $term) }}
+    {{ with $term_page }}
+      {{ $cycle_titles = merge $cycle_titles (dict $term .Title) }}
+    {{ end }}
+  {{ end }}
+
+  {{ $timeperiod_titles := dict }}
+  {{ range $term, $_ := site.Taxonomies.timeperiod }}
+    {{ $term_page := site.GetPage (printf "/timeperiod/%s" $term) }}
+    {{ with $term_page }}
+      {{ $timeperiod_titles = merge $timeperiod_titles (dict $term .Title) }}
+    {{ end }}
+  {{ end }}
+
   <div id="search-app" class="search-page"
     data-search-client="{{ with $client }}{{ .RelPermalink }}{{ end }}"
     data-icons="{{ $icons | jsonify }}"
+    data-cycle-titles="{{ $cycle_titles | jsonify }}"
+    data-timeperiod-titles="{{ $timeperiod_titles | jsonify }}"
     data-label-result-one="{{ i18n "search-result-one" }}"
     data-label-result-many="{{ i18n "search-result-many" }}"
     data-label-no-results="{{ i18n "search-no-results" }}"

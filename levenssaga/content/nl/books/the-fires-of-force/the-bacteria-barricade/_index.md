@@ -6,9 +6,9 @@ uniqueID: "the-bacteria-barricade"
 
 book: true
 reviewed: false
-timeperiod: 'Het Zwarte Gat'
-cycle: 'De Krachten van Vuur'
-bundle: "krachtwoningen-gereedschapsstenen"
+timeperiod: black-hole
+cycle: fires-of-force
+bundle: "krachtpatsers-smijtstenen"
 character: ["Ardex", "Bella", "Cosmo", "Darus", "Eeris", "Feria", "Gulvi"]
 prequel: []
 refers: ["Onmogelijke Muur van Darus", "Troon van de Toekomst", "Vaders Verbanning", "Markeringstenen", "Verwelkte Wilgen", "Stenen Tuinen", "Enyrgias", "Hemelmaterie", "Origina", "Onzichtbare Barrière"]

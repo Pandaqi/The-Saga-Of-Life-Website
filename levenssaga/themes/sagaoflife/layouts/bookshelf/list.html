@@ -51,7 +51,7 @@
       {{ $id := .Params.uniqueID }}
       {{ $color := partial "func/color-scheme.html" . }}
       {{ $icon_url := partial "func/get-icon-url.html" (dict "type" "story" "title" $id) }}
-      <span data-url="{{ .RelPermalink }}" data-story="{{ .Title }}" data-content="{{ .Params.blurb | markdownify }}" data-icon="{{ $icon_url }}" data-timeperiod="{{ $color }}"></span>
+      <span data-url="{{ .RelPermalink }}" data-story-id="{{ $id }}" data-title="{{ .Title }}" data-content="{{ .Params.blurb | markdownify }}" data-icon="{{ $icon_url }}" data-timeperiod="{{ $color }}"></span>
     {{ end }}
   </span>
 {{ end }}

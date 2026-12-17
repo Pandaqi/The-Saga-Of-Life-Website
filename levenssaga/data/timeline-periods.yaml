@@ -1,65 +1,35 @@
 # Canonical time period ranges, in years relative to the Soulsaw (0).
 # Negative values are before the Soulsaw; positive values are after it.
 # These ranges are separate: each period starts where the previous one ends.
+# Keys are the stable time-period IDs used by story frontmatter.
 periods:
-  the-black-hole:
+  black-hole:
     start: -14000000000
     end: -1500000
-  the-first-steps:
+  first-steps:
     start: -1500000
     end: -50000
-  the-cloudtority:
+  cloudtority:
     start: -50000
     end: -8000
-  the-first-conflict:
+  first-conflict:
     start: -8000
     end: 0
-  the-companionship:
+  companionship:
     start: 0
     end: 1000
-  the-founding-of-floria:
+  founding-of-floria:
     start: 1000
     end: 1400
-  the-seafarship:
+  seafarship:
     start: 1400
     end: 1900
-  the-second-conflict:
+  second-conflict:
     start: 1900
     end: 2000
-  the-bruised-balance:
+  bruised-balance:
     start: 2000
     end: 2500
-  the-envoyage:
-    start: 2500
-    end: 17211213
-  # Dutch aliases. The canonical range belongs to the period, not its name.
-  het-zwarte-gat:
-    start: -14000000000
-    end: -1500000
-  de-eerste-stappen:
-    start: -1500000
-    end: -50000
-  het-wolkengezag:
-    start: -50000
-    end: -8000
-  het-eerste-conflict:
-    start: -8000
-    end: 0
-  het-kompaanschap:
-    start: 0
-    end: 1000
-  de-vondst-van-floria:
-    start: 1000
-    end: 1400
-  het-zeevaarderschap:
-    start: 1400
-    end: 1900
-  het-tweede-conflict:
-    start: 1900
-    end: 2000
-  de-breekbare-balans:
-    start: 2000
-    end: 2500
-  de-ruimtereis:
+  envoyage:
     start: 2500
     end: 17211213

@@ -9,11 +9,11 @@ uniqueID: "the-fleshfeasters"
 
 book: true
 reviewed: true
-timeperiod: 'De Eerste Stappen'
-cycle: 'De Keten van Voedsel'
+timeperiod: first-steps
+cycle: chain-of-food
 bundle: "planteneters-vleesvreters"
 character: ["Feria", "Ardex", "Darus", "Eeris", "Magim", "Higgis", "Hespryhond"]
-prequel: ["De Zwemmende Poort"]
+prequel: ["the-swimming-gate"]
 refers: ["Eerste Vleeseters", "CARN Complot", "Vuurring", "Hemelvoorwerpen", "Zielscheurder", "Eeuwig Leven", "Nachtrivier", "Aparantrivier", "Onmogelijke Muur van Darus", "Somsgevuld", "Saurzee", "Mond van Din", "Origina"]
 happens: ["Toestaan Vleeseters", "Ontstaan Bijnabergen", "Vierde Reuzenuitsterving", "Losbreken Volarde"]
 teaches: ["Evolutie", "Ontstaan Vleeseten", "Voedselketen"]

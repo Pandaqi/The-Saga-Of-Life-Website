@@ -6,11 +6,11 @@ uniqueID: "the-saltstone-smashers"
 
 book: true
 reviewed: false
-timeperiod: 'De Eerste Stappen'
-cycle: 'De Krachten van Vuur'
-bundle: "krachtwoningen-gereedschapsstenen"
+timeperiod: first-steps
+cycle: fires-of-force
+bundle: "krachtpatsers-smijtstenen"
 character: ["Ardex", "Bella", "Cosmo", "Darus", "Eeris", "Feria", "Hanah", "Alix", "Mami", "Hespryhond"]
-prequel: ["De Bacteriebarricade", "De Stenen Dinosaurussen"]
+prequel: ["the-bacteria-barricade", "the-stone-dinosaurs"]
 refers: ["Zilvervisjes", "Origina", "Garda", "Markeringstenen", "Higgis", "Dolfijnenpas", "Troon van de Toekomst", "Reuzenvossen", "Ondergang Dinosaurussen", "Onmogelijke Muur van Darus", "De Levensboom", "Donte", "Metamorfose van Higgis", "Hemelmaterie", "Zielensplijter", "Nisah", "Schuldgevoel van de Gosti", "Zyme", "Megarioth", "Glyptodoth", "Enyrgias"]
 happens: ["Ontstaan Slingerkooi", "Verbergen Markeringstenen", "Zoutsteensmijterpandemie", "Eerste Verkenning van Garda", "Uitsterven Reuzenvossen"]
 godlink: ["Ardex", "Bella", "Cosmo", "Darus", "Eeris", "Feria", "Hanah"]

@@ -2,8 +2,8 @@
 title: "Begha-ti-Rec"
 role: "Leader of the Delja"
 alsoKnownAs: ["Beatrix"]
-firstAppearance: "The Livestocking"
-cycle: "The Chain of Food"
+firstAppearance: the-livestocking
+cycle: chain-of-food
 weight: 29
 ---
 

@@ -2,7 +2,7 @@
 type: bundle
 bundle: true
 bundleSlug: "godenzonen-stamdromen"
-cycle: "De Beschavingen van Belofte"
+cycle: people-of-promise
 title: "Godenzonen & Stamdromen"
 weight: 6
 date: 2023-12-25

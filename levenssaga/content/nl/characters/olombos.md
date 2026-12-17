@@ -3,8 +3,8 @@ title: "Olombos"
 species: "Zwijn"
 role: "Ontdekkingsreiziger"
 alsoKnownAs: ["Krystoph Olombos"]
-firstAppearance: "De Maan van Otto"
-cycle: "De Beschavingen van Belofte"
+firstAppearance: the-moon-of-otto
+cycle: people-of-promise
 weight: 33
 ---
 

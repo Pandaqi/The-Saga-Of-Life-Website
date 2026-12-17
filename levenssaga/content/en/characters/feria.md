@@ -3,8 +3,8 @@ title: "Feria"
 species: "Fox"
 role: "Goddess of animals"
 alsoKnownAs: ["Goddess of Animals"]
-firstAppearance: "The Banished Siblings"
-cycle: "The Creation of Somnia"
+firstAppearance: the-banished-siblings
+cycle: creation-of-somnia
 weight: 6
 ---
 

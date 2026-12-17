@@ -7,8 +7,8 @@ uniqueID: "the-munchers-and-featherers"
 
 book: true
 reviewed: true
-timeperiod: 'De Eerste Stappen'
-cycle: 'De Beschavingen van Belofte'
+timeperiod: first-steps
+cycle: people-of-promise
 bundle: "godenzonen-stamdromen"
 character: ["Kesho", "Misha", "Farshar", "Jambir", "Jagu", "Ardex"]
 prequel: []

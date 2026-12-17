@@ -2,7 +2,7 @@
 type: bundle
 bundle: true
 bundleSlug: "raketten-ruimtewezens"
-cycle: "Het Ontstaan van Somnia"
+cycle: creation-of-somnia
 title: "Raketten & Ruimtewezens"
 weight: 5
 date: 2022-12-25

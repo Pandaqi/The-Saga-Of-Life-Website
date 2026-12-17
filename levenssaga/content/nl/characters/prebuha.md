@@ -2,8 +2,8 @@
 title: "Prebuha"
 species: "Luiaard"
 role: "Stamleidster"
-firstAppearance: "De Handtekening van de Rivier"
-cycle: "De Beschavingen van Belofte"
+firstAppearance: the-sign-of-the-river
+cycle: people-of-promise
 weight: 21
 ---
 

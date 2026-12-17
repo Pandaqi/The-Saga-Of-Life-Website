@@ -50,12 +50,12 @@ The only exception is the front page, which shows the latest stories first.
 Each book has metadata:
 
 * `weight` = where this book sits _within its cycle_. (So the fifth book of a cycle has weight 5.)
-* `uniqueID` = the ID used to link the different translations of each story. Usually the name of the story, lowercase, spaces replaced by hyphens (`-`).
+* `uniqueID` = the ID used to link the different translations of each story and to refer to a story from other metadata, such as `prequel` and a character's `firstAppearance`. Usually the name of the story, lowercase, spaces replaced by hyphens (`-`).
 * `timeperiod` = one of the ten time periods of the saga.
 * `bundle` = the name of its bundle. A bundle always combines two stories, with a fun identifier for each and an ampersand (`&`) between them.
 * `characters` = a list of all (important) characters in the story.
 * `genre` = a list of genres or tags related to the story.
-* `prequel` = any stories you might want to read before reading this one
+* `prequel` = a list of `uniqueID`s of stories you might want to read before reading this one
 * `refers` = all major things the story _mentions_ or _refers to_. (Usually a very long list.)
 * `happens` = all major events that _happen_ in this story. (Usually a very short list.)
 * `godlink` = some character or item related to the original godchildren; each story must have one

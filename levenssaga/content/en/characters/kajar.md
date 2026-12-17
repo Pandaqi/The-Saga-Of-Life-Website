@@ -3,8 +3,8 @@ title: "Kajar"
 species: "Jaguar"
 role: "Prince of the Prizecats"
 alsoKnownAs: ["Prince Kajar"]
-firstAppearance: "The Bear who Was"
-cycle: "The Creation of Somnia"
+firstAppearance: the-bear-who-was
+cycle: creation-of-somnia
 weight: 26
 ---
 

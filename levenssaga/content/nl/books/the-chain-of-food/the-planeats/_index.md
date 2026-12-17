@@ -7,11 +7,11 @@ uniqueID: "the-planeats"
 
 book: true
 reviewed: true
-timeperiod: 'De Ruimtereis'
-cycle: 'De Keten van Voedsel'
+timeperiod: envoyage
+cycle: chain-of-food
 bundle: "rampstallen-ruimteknallen"
 character: ["Kirren", "Arren", "Jannih", "Begha-ti-Rec"]
-prequel: ["De Buitenaardse Wezens"]
+prequel: ["the-alien-creatures"]
 refers: ["Omnobereus", "Appareus", "Nimadwerg", "Dinnifee", "AR-BOT", "AR-BRIL", "Nibuwe Stelsel", "CAJAR", "HERO", "Dalas", "Hemelvoorwerpen", "Hemelse Bloemen van Eeris", "Vuurring", "Hespryhond", "Steen van Zekerstof", "Boek der Betekenis", "Radiostilte van Platsu", "Zwoele Zee", "Somnia", "Reuzenstelsel", "Feeënstelsel", "Trevran"]
 happens: ["Kolonie Slangenreus", "Evolutie AR-BOT", "Vergiftiging Planeters"]
 godlink: ["Hespryhond"]

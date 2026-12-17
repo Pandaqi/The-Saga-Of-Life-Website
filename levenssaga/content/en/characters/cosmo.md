@@ -3,8 +3,8 @@ title: "Cosmo"
 species: "Great Bustard"
 role: "God of air and space"
 alsoKnownAs: ["God of Air and Space"]
-firstAppearance: "The Banished Siblings"
-cycle: "The Creation of Somnia"
+firstAppearance: the-banished-siblings
+cycle: creation-of-somnia
 weight: 3
 ---
 

@@ -7,11 +7,11 @@ uniqueID: "the-alien-creatures"
 
 book: true
 reviewed: true
-timeperiod: "De Ruimtereis"
-cycle: "Het Ontstaan van Somnia"
+timeperiod: envoyage
+cycle: creation-of-somnia
 bundle: "raketten-ruimtewezens"
 character: ['Hera', 'Casjara', 'Simmo', 'Mindy', 'Vaia', 'Jacintah']
-prequel: ['De Zwarte Lucht']
+prequel: ['the-black-sky']
 refers: ['Amor', 'Vierkei', 'Trevran', 'Bombrokken', "Mindy's Onderzoek", "Nibuwe Stelsel", "Raketrace van Apranië", 'Babbelbroers', 'Platsu', 'Steen van Platsu', "Kurijn", "Wilplink", "Cosmo"]
 happens: ['Dood Mindy', 'Oprichting CAJARA', "Radiostilte van Platsu", "Oprichting HERO"]
 godlink: ["Jacintah"]

@@ -3,8 +3,8 @@ title: "Otto"
 species: "Ottoman viper"
 role: "Founder of Ottojon"
 alsoKnownAs: ["Sultan Otto"]
-firstAppearance: "The Moon of Otto"
-cycle: "The People of Promise"
+firstAppearance: the-moon-of-otto
+cycle: people-of-promise
 weight: 38
 ---
 

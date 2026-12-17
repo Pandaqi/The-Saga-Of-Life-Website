@@ -6,11 +6,11 @@ uniqueID: "the-great-bustairs"
 
 book: true
 reviewed: true
-timeperiod: "The Cloudtority"
-cycle: "The Creation of Somnia"
+timeperiod: cloudtority
+cycle: creation-of-somnia
 bundle: "wings-traitors"
 character: ['Bella', 'Cosmo', 'Eeris', 'Darus', 'Dilova', 'Fiante', 'Abrahon'] # might name them Primbird and Primturtle, or Ancient Bird and Ancient Turtle
-prequel: ['The Stone Dinosaurs']
+prequel: ['the-stone-dinosaurs']
 refers: ['Nightriver', 'Sunset River', 'Maybemountains', 'Wildplains of Wit', 'The Ghostbird', 'The Midterra Sea', 'Atheeni']
 happens: ['The Big Stairs', 'Stairsleep', 'Dracs', 'Clansteads']
 godlink: ['Bella', 'Eeris', 'Cosmo', 'Darus']

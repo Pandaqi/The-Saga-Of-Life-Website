@@ -3,8 +3,8 @@ title: "Sand King"
 species: "God"
 role: "God of Sleep"
 alsoKnownAs: ["Claes", "Vaec", "Zandkoning"]
-firstAppearance: "The Banished Siblings"
-cycle: "The Creation of Somnia"
+firstAppearance: the-banished-siblings
+cycle: creation-of-somnia
 weight: 16
 ---
 

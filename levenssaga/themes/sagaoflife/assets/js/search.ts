@@ -30,6 +30,8 @@ export default {
   filtersNode: null as HTMLDetailsElement | null,
   filterGroups: null as HTMLElement | null,
   icons: {} as Record<string, string>,
+  cycleTitles: {} as Record<string, string>,
+  timeperiodTitles: {} as Record<string, string>,
   labels: {} as Record<string, string>,
   active: {} as Record<string, Set<string>>,
   pageFacets: {} as Record<string, string[]>,
@@ -62,6 +64,18 @@ export default {
       this.icons = JSON.parse(this.app.dataset.icons || "{}")
     } catch (error) {
       this.icons = {}
+    }
+
+    try {
+      this.cycleTitles = JSON.parse(this.app.dataset.cycleTitles || "{}")
+    } catch (error) {
+      this.cycleTitles = {}
+    }
+
+    try {
+      this.timeperiodTitles = JSON.parse(this.app.dataset.timeperiodTitles || "{}")
+    } catch (error) {
+      this.timeperiodTitles = {}
     }
 
     const queryParam = new URLSearchParams(window.location.search).get("query") || ""
@@ -154,7 +168,7 @@ export default {
         const values = raw[facet] || {}
         const items: FilterValue[] = Object.entries(values)
           .map(([value, count]) => ({ value, count }))
-          .sort((a, b) => String(a.value).localeCompare(String(b.value)))
+          .sort((a, b) => this.displayFacetValue(a.value).localeCompare(this.displayFacetValue(b.value)))
         if (!items.length) { continue }
         hasAny = true
         this.filterGroups.appendChild(this.buildFilterGroup(facet, items))
@@ -190,7 +204,8 @@ export default {
       })
       label.appendChild(checkbox)
       const text = document.createElement("span")
-      text.textContent = item.count === null ? item.value : `${item.value} (${item.count})`
+      const labelText = this.displayFacetValue(item.value)
+      text.textContent = item.count === null ? labelText : `${labelText} (${item.count})`
       label.appendChild(text)
       group.appendChild(label)
     }
@@ -299,6 +314,10 @@ export default {
     }
   },
 
+  displayFacetValue(value: string) {
+    return this.cycleTitles[value] || this.timeperiodTitles[value] || value
+  },
+
   bookIcon(url: string) {
     let match = ""
     for (const bookURL of Object.keys(this.icons)) {
@@ -372,7 +391,7 @@ export default {
       for (const value of facetValues.slice(0, 6)) {
         const tag = document.createElement("span")
         tag.className = "search-result-tag"
-        tag.textContent = value
+        tag.textContent = this.displayFacetValue(value)
         tags.appendChild(tag)
       }
       inner.appendChild(tags)

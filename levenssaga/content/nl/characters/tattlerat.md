@@ -3,8 +3,8 @@ title: "Roddelrat"
 species: "Rat"
 role: "Roddelaar"
 alsoKnownAs: ["Tattlerat", "The Tattlerat"]
-firstAppearance: "De Vuurboef"
-cycle: "De Krachten van Vuur"
+firstAppearance: the-firethief
+cycle: fires-of-force
 weight: 31
 ---
 

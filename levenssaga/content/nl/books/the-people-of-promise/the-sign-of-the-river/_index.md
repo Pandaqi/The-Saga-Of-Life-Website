@@ -7,8 +7,8 @@ uniqueID: "the-sign-of-the-river"
 
 book: true
 reviewed: true
-timeperiod: 'Het Wolkengezag'
-cycle: 'De Beschavingen van Belofte'
+timeperiod: cloudtority
+cycle: people-of-promise
 bundle: "rivieren-koningsdieren"
 character: ["Prebuha", "Mamotas", "Megitas", "Kleischepper", "Welpon", "Larsh"]
 prequel: []

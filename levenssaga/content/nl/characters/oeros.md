@@ -2,8 +2,8 @@
 title: "Oeros"
 role: "Opper God"
 alsoKnownAs: ["the Chiefgod", "de Opper God"]
-firstAppearance: "De Koudste Godenzoon"
-cycle: "De Beschavingen van Belofte"
+firstAppearance: the-coldest-demigod
+cycle: people-of-promise
 weight: 40
 ---
 

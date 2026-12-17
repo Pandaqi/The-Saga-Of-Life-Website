@@ -2,8 +2,8 @@
 title: "Arap"
 species: "Aap"
 role: "Eerste stuurman"
-firstAppearance: "De Waterwegen van Wiedanook"
-cycle: "De Keten van Voedsel"
+firstAppearance: the-waterways-of-whomever
+cycle: chain-of-food
 weight: 28
 ---
 

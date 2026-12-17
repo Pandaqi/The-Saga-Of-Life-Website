@@ -6,8 +6,8 @@ uniqueID: "the-bacteria-barricade"
 
 book: true
 reviewed: true
-timeperiod: "The Black Hole"
-cycle: "The Fires of Force"
+timeperiod: black-hole
+cycle: fires-of-force
 bundle: "powerhomes-toolstones"
 character: ["Ardex", "Bella", "Cosmo", "Darus", "Eeris", "Feria", "Gulvi"]
 prequel: []

@@ -9,11 +9,11 @@ uniqueID: "the-swimming-gate"
 
 book: true
 reviewed: true
-timeperiod: 'Het Zwarte Gat'
-cycle: 'De Keten van Voedsel'
+timeperiod: black-hole
+cycle: chain-of-food
 bundle: "planteneters-vleesvreters"
 character: ['Ardex', 'Bella', 'Cosmo', 'Darus', 'Eeris', 'Feria', 'Gulvi', 'Hanah']
-prequel: ['De Verbannen Familie']
+prequel: ['the-banished-siblings']
 refers: ['Wraak van Vader', 'Hemelpaleis', "Hemelvoorwerpen", 'Hanahs Hemelportaal', 'Vuurring', 'Hemelse Bloemen van Eeris', 'Windvlaagvleugel', "Troon van de Toekomst", "Zyme", "Dalas", "Vlamvreter", "Hespryhond", "Boek der Betekenis", "Laterwater", "Zielscheurder", "Midterrazee", "Somsgevuld", "Dagrivier"]
 happens: ['Eerste Planteneters']
 teaches: ['Levenskenmerken']

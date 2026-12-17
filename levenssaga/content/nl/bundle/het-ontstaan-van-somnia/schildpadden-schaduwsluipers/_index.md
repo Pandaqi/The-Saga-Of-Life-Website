@@ -2,7 +2,7 @@
 type: bundle
 bundle: true
 bundleSlug: "schildpadden-schaduwsluipers"
-cycle: "Het Ontstaan van Somnia"
+cycle: creation-of-somnia
 title: "Schildpadden & Schaduwsluipers"
 weight: 3
 date: 2022-12-25

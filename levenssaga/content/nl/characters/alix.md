@@ -3,8 +3,8 @@ title: "Alix"
 species: "Vos"
 role: "Alchemist"
 alsoKnownAs: ["Alix the Alchemist", "Alix de Alchemist"]
-firstAppearance: "De Flakkervlam"
-cycle: "De Krachten van Vuur"
+firstAppearance: the-flickerless-flame
+cycle: fires-of-force
 weight: 17
 ---
 

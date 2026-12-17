@@ -6,8 +6,8 @@ uniqueID: "the-tea-colony"
 
 book: true
 reviewed: true
-timeperiod: 'Het Tweede Conflict'
-cycle: 'De Beschavingen van Belofte'
+timeperiod: second-conflict
+cycle: people-of-promise
 bundle: "maanplukken-wonderdrukken"
 character: ["Generaal Wasserbox", "Ajay", "Bardams", "Fracclin", "Fuja", "Beeris", "Jefizon", "Generaal Jumbodor", "Generaal Howl"]
 prequel: []

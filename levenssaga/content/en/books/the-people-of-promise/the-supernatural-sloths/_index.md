@@ -6,8 +6,8 @@ uniqueID: "the-supernatural-sloths"
 
 book: true
 reviewed: true
-timeperiod: "The Bruised Balance"
-cycle: "The People of Promise"
+timeperiod: bruised-balance
+cycle: people-of-promise
 bundle: "memorysins-horrigins"
 character: ["Sotho", "Lothan", "Ismaraldah", "Jacintah", "Didrik", "Mindy"]
 prequel: []

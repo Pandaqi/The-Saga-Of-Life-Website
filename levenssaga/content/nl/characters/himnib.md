@@ -2,8 +2,8 @@
 title: "Himnib"
 species: "Oude zwarte beer"
 role: "Berenherder en Kompaan"
-firstAppearance: "De Vergeten Herder"
-cycle: "De Keten van Voedsel"
+firstAppearance: the-shepherd-solong
+cycle: chain-of-food
 weight: 13
 ---
 

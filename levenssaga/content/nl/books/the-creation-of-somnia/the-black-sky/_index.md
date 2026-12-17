@@ -7,8 +7,8 @@ uniqueID: "the-black-sky"
 
 book: true
 reviewed: true
-timeperiod: "De Breekbare Balans"
-cycle: "Het Ontstaan van Somnia"
+timeperiod: bruised-balance
+cycle: creation-of-somnia
 bundle: "raketten-ruimtewezens"
 character: ['Pika', 'Prins', 'Akoa', 'Pinpin', 'Mindy', 'Aliber', 'Zandkoning', 'Goettot']
 prequel: []

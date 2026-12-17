@@ -6,8 +6,8 @@ uniqueID: "the-shepherd-solong"
 
 book: true
 reviewed: true
-timeperiod: 'The Companionship'
-cycle: 'The Chain of Food'
+timeperiod: companionship
+cycle: chain-of-food
 bundle: "himaherders-recipeturners"
 character: ["Himnib", "Solong", "Behdo", "Behdiël", "Barina", "Lazpard", "Hirdi"]
 prequel: []

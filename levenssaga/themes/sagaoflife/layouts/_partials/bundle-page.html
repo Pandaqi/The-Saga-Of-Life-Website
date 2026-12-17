@@ -1,6 +1,6 @@
 {{ $stories := where site.Pages "Params.bundle" .Params.bundleSlug }}
 {{ $stories = $stories.ByWeight }}
-{{ $cycle_page := site.GetPage (printf "/cycle/%s" (.Params.cycle | urlize)) }}
+{{ $cycle_page := site.GetPage (printf "/cycle/%s" .Params.cycle) }}
 
 <article class="max-w-content mx-auto">
   <header class="text-center mb-6xl">

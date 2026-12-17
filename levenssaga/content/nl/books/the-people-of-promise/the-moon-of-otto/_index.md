@@ -6,8 +6,8 @@ uniqueID: "the-moon-of-otto"
 
 book: true
 reviewed: true
-timeperiod: 'Het Zeevaarderschap'
-cycle: 'De Beschavingen van Belofte'
+timeperiod: seafarship
+cycle: people-of-promise
 bundle: "maanplukken-wonderdrukken"
 character: ["Chonib", "Enra", "Otto", "Himnib", "Olombos"]
 prequel: []

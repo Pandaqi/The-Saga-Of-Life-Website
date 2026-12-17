@@ -2,7 +2,7 @@
 type: bundle
 bundle: true
 bundleSlug: "vleugels-verraders"
-cycle: "Het Ontstaan van Somnia"
+cycle: creation-of-somnia
 title: "Vleugels & Verraders"
 weight: 2
 date: 2022-12-25

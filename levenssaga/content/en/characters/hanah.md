@@ -3,8 +3,8 @@ title: "Hanah"
 species: "Red Panda"
 role: "Goddess of the invisible forces"
 alsoKnownAs: ["Goddess of the Life Forces"]
-firstAppearance: "The Banished Siblings"
-cycle: "The Creation of Somnia"
+firstAppearance: the-banished-siblings
+cycle: creation-of-somnia
 weight: 8
 ---
 

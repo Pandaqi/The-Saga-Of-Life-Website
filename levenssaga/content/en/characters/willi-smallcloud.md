@@ -3,8 +3,8 @@ title: "Willi Smallcloud"
 species: "Cloudbeing"
 role: "Messenger"
 alsoKnownAs: ["Willi Kleinwolk"]
-firstAppearance: "The Stone Dinosaurs"
-cycle: "The Creation of Somnia"
+firstAppearance: the-stone-dinosaurs
+cycle: creation-of-somnia
 weight: 42
 ---
 

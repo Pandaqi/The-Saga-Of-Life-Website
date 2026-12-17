@@ -3,8 +3,8 @@ title: "Eeris"
 species: "Giraffe"
 role: "Goddess of nature"
 alsoKnownAs: ["Goddess of Nature"]
-firstAppearance: "The Banished Siblings"
-cycle: "The Creation of Somnia"
+firstAppearance: the-banished-siblings
+cycle: creation-of-somnia
 weight: 5
 ---
 

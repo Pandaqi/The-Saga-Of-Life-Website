@@ -8,11 +8,11 @@ uniqueID: "the-owls-of-cora"
 
 book: true
 reviewed: false
-timeperiod: 'Het Wolkengezag'
-cycle: 'Het Ontstaan van Somnia' 
+timeperiod: cloudtority
+cycle: creation-of-somnia
 bundle: 'kanskeerders-uilenbezorgers'
 character: ['Wo Opperwolk', 'Willi Kleinwolk', 'Tobias Cornell', 'Orlando Obra', 'Roy Racing Rogers', 'Mario Reo', 'Lucas Amando', 'Aria Amando', 'Piche Rogers', 'Ultara', 'Bibo', 'Barto', 'Gallo', 'Barto']
-prequel: ['De Pluizenaars']
+prequel: ['the-replushes']
 refers: ['Witte Wolken', 'Blauwe Wolken', 'Paarse Wolken', 'Groene Wolken', 'Grijze Wolken', 'Giganten', 'Walgelijke Wolken', 'Verzamelboom', 'Drinkboom', 'Welhier', 'Nachtrivier', 'Magart', 'Peris', 'Eeris', 'Apra']
 happens: ['Brug van Gallo', 'Blokkade van Barto', 'Verwoesting van het Oostenwoud']
 godlink: []

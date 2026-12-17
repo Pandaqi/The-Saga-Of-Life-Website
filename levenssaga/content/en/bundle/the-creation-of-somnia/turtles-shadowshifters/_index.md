@@ -2,7 +2,7 @@
 type: bundle
 bundle: true
 bundleSlug: "turtles-shadowshifters"
-cycle: "The Creation of Somnia"
+cycle: creation-of-somnia
 title: "Turtles & Shadowshifters"
 weight: 3
 date: 2022-12-25

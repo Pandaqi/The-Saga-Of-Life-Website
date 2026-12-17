@@ -6,8 +6,8 @@ uniqueID: "the-sign-of-the-river"
 
 book: true
 reviewed: true
-timeperiod: 'The Cloudtority'
-cycle: 'The People of Promise'
+timeperiod: cloudtority
+cycle: people-of-promise
 bundle: "rivers-conquerers"
 character: ["Prebuha", "Mamotas", "Megitas", "Clayskipper", "Welpon", "Larsh"]
 prequel: []

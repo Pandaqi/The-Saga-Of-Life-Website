@@ -6,11 +6,11 @@ uniqueID: "the-pearl-pyramid"
 
 book: true
 reviewed: true
-timeperiod: 'The Founding of Floria'
-cycle: 'The Creation of Somnia'
+timeperiod: founding-of-floria
+cycle: creation-of-somnia
 bundle: "turtles-shadowshifters"
 character: ['Jaco', 'Gidi', 'Halek', 'Anniwe', 'Isis']
-prequel: ['The Turtle Town']
+prequel: ['the-turtle-town']
 teaches: ['Egyptian Mythology']
 refers: ['Followers of Ra', 'Religion of the Banished', "Florisian Faith", 'Wo Chiefcloud', 'Donte', 'Ra', 'Desertglass', 'Pearl Pyramid', 'Gripglass', 'Demise of the Gazelles', 'Royal Gazelles', 'Survival of the Toughest Tiger', 'Heroeshaven', 'Bank of Heroeshaven', 'The Floating Egg']
 happens: ['Unwanted King of Floria', 'The First Grass Seed', 'Shadowshifter Extinction', 'Curse of Isis', 'The Pearlpath']

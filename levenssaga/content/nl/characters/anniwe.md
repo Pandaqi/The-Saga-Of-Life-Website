@@ -2,8 +2,8 @@
 title: "Anniwe"
 species: "Leeuw"
 role: "Koningin en rechter"
-firstAppearance: "De Parelpiramide"
-cycle: "Het Ontstaan van Somnia"
+firstAppearance: the-pearl-pyramid
+cycle: creation-of-somnia
 weight: 27
 ---
 

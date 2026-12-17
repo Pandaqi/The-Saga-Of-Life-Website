@@ -6,8 +6,8 @@ uniqueID: "the-supernatural-sloths"
 
 book: true
 reviewed: true
-timeperiod: 'De Breekbare Balans'
-cycle: 'De Beschavingen van Belofte'
+timeperiod: bruised-balance
+cycle: people-of-promise
 bundle: "vergeetverven-grotsterven"
 character: ["Sotho", "Lothan", "Ismaraldah", "Jacintah", "Didrik", "Mindy"]
 prequel: []

@@ -6,11 +6,11 @@ uniqueID: "the-alien-creatures"
 
 book: true
 reviewed: true
-timeperiod: "The Envoyage"
-cycle: "The Creation of Somnia"
+timeperiod: envoyage
+cycle: creation-of-somnia
 bundle: "rockets-aliens"
 character: ['Hera', 'Casjara', 'Simmo', 'Mindy', 'Vaia', 'Jacintah']
-prequel: ['The Black Sky']
+prequel: ['the-black-sky']
 refers: ['Amor', 'Fourstone', 'Trevran', 'Bombbricks', "Mindy's Research", "Nibuwe System", "Rocketrace of Aprania", 'Babbling Brothers', 'Platsu', 'Stone of Platsu', "Kurin", "Wilplin", "Cosmo"]
 happens: ['Death Mindy', 'Creation CAJARA', "Creation HERO", "Radio Silence of Platsu"]
 godlink: ["Jacintah"]

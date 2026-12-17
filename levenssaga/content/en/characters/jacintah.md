@@ -3,8 +3,8 @@ title: "Jacintah"
 species: "White Panda"
 role: "Goddess of Place"
 alsoKnownAs: ["Goddess of Place"]
-firstAppearance: "The Alien Creatures"
-cycle: "The Creation of Somnia"
+firstAppearance: the-alien-creatures
+cycle: creation-of-somnia
 weight: 10
 ---
 

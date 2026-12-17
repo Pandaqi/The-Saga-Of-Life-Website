@@ -6,8 +6,8 @@ uniqueID: "the-black-sky"
 
 book: true
 reviewed: true
-timeperiod: "The Bruised Balance"
-cycle: "The Creation of Somnia"
+timeperiod: bruised-balance
+cycle: creation-of-somnia
 bundle: "rockets-aliens"
 character: ['Pika', 'Prince', 'Akoa', 'Pinpin', 'Mindy', 'Aliber', 'Sand King', 'Goettot']
 prequel: []

@@ -2,8 +2,8 @@
 title: "Widagai"
 species: "Papegaai"
 role: "Boodschapper"
-firstAppearance: "De Waterwegen van Wiedanook"
-cycle: "De Keten van Voedsel"
+firstAppearance: the-waterways-of-whomever
+cycle: chain-of-food
 weight: 30
 ---
 

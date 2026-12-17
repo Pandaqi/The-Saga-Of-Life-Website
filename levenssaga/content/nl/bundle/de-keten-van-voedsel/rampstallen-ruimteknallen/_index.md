@@ -2,7 +2,7 @@
 type: bundle
 bundle: true
 bundleSlug: "rampstallen-ruimteknallen"
-cycle: "De Keten van Voedsel"
+cycle: chain-of-food
 title: "Rampstallen & Ruimteknallen"
 weight: 10
 date: 2022-06-06

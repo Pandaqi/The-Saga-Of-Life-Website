@@ -7,11 +7,11 @@ uniqueID: "the-great-bustairs"
 
 book: true
 reviewed: true
-timeperiod: "Het Wolkengezag"
-cycle: "Het Ontstaan van Somnia"
+timeperiod: cloudtority
+cycle: creation-of-somnia
 bundle: "vleugels-verraders"
 character: ['Bella', 'Cosmo', 'Eeris', 'Darus', 'Dilova', 'Fiante', 'Abrahon']
-prequel: ['De Stenen Dinosaurussen']
+prequel: ['the-stone-dinosaurs']
 refers: ['Nachtrivier', 'Zonsonderrivier', 'Bijnabergen', 'Bloemenvelden van Bijdehand', 'De Spookvogel', 'De Midterrazee', 'Atheeni']
 happens: ['De Grote Trap', 'Traprest', 'Dracs', 'Groepsgevesten']
 godlink: ['Bella', 'Eeris', 'Cosmo', 'Darus']

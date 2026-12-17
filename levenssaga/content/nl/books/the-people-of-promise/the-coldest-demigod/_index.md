@@ -9,8 +9,8 @@ uniqueID: "the-coldest-demigod"
 
 book: true
 reviewed: true
-timeperiod: 'Het Zwarte Gat'
-cycle: 'De Beschavingen van Belofte'
+timeperiod: black-hole
+cycle: people-of-promise
 bundle: "godenzonen-stamdromen"
 character: ['Ardex', 'Oeros', 'Gaia']
 prequel: []

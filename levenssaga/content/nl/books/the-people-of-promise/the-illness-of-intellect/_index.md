@@ -5,8 +5,8 @@ date: 2024-06-12
 uniqueID: the-illness-of-intellect
 book: true
 reviewed: true
-timeperiod: "De Vondst van Floria"
-cycle: "De Beschavingen van Belofte"
+timeperiod: founding-of-floria
+cycle: people-of-promise
 bundle: "barbaren-hekshaarden"
 character: ["Catia", "Felicia", "Chef", "Dormas", "Fonza", "De Wijze Uil"]
 prequel: []

@@ -2,7 +2,7 @@
 type: bundle
 bundle: true
 bundleSlug: "wings-traitors"
-cycle: "The Creation of Somnia"
+cycle: creation-of-somnia
 title: "Wings & Traitors"
 weight: 2
 date: 2022-12-25

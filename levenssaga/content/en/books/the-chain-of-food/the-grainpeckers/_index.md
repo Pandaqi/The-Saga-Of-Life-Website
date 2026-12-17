@@ -6,11 +6,11 @@ uniqueID: "the-grainpeckers"
 
 book: true
 reviewed: true
-timeperiod: 'The First Conflict'
-cycle: 'The Chain of Food'
+timeperiod: first-conflict
+cycle: chain-of-food
 bundle: "poisonthieves-grainfleas"
 character: ["Cosmo", "Quili", "Epoh", "Tibbowe", "Didrik", "Gossin", "Kajar", "Arlar"]
-prequel: ["The Bear who Was"]
+prequel: ["the-bear-who-was"]
 refers: ["Origina", "Garda", "Compana", "Traferia", "Heavenmatter", "Windgustwing", "Stone of Destinydust", "Loveline", "Turnbacktulips", "Violets of Fortune", "Loveroses", "Amor", "Paraat", "Clouds of Rampaging Rains", "Biggest Bearchitect"]
 happens: ["Discovery Agriculture", "Theft Stone of Destinydust", "Accelerated Plant Growth"]
 godlink: ["Cosmo"]

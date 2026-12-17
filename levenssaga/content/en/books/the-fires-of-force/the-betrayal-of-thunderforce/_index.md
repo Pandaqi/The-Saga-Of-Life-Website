@@ -6,8 +6,8 @@ uniqueID: "the-betrayal-of-thunderforce"
 
 book: true
 reviewed: true
-timeperiod: "The Companionship"
-cycle: "The Fires of Force"
+timeperiod: companionship
+cycle: fires-of-force
 bundle: "thunderkings-dragonwings"
 character: ["Tresmo", "Gulios Kaisar", "Emperor Augostos", "Emperor Klaudios", "Emperor Kaligull", "Gatagrip", "Sinnika", "Empero"]
 prequel: []

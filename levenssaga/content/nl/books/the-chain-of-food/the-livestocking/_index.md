@@ -7,11 +7,11 @@ uniqueID: "the-livestocking"
 
 book: true
 reviewed: true
-timeperiod: 'De Breekbare Balans'
-cycle: 'De Keten van Voedsel'
+timeperiod: bruised-balance
+cycle: chain-of-food
 bundle: "rampstallen-ruimteknallen"
 character: ["Kuku", "Elize", "Harry", "Begha-ti-Rec", "Hespryhond"]
-prequel: ["De Vleesvreters"]
+prequel: ["the-fleshfeasters"]
 refers: ["Babbelbroers", "Tweede Conflict", "Berenbouwers", "Hemelvoorwerpen", "Chef", "Voorspellingen van Guds", "Steen van Zekerstof", "Windvlaagvleugel", "Soliduri"]
 happens: ["Wederopbouw Chef's Trots", "Diefstal Hemelvoorwerpen"]
 godlink: ["Hespryhond"]

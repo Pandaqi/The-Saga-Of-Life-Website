@@ -2,7 +2,7 @@
 type: bundle
 bundle: true
 bundleSlug: "moonstall-wonderfall"
-cycle: "The People of Promise"
+cycle: people-of-promise
 title: "Moonstall & Wonderfall"
 weight: 9
 date: 2023-12-25

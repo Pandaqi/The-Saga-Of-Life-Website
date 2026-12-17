@@ -2,8 +2,8 @@
 title: "Ismaraldah"
 species: "Zwarte panda"
 role: "Godin van de Tijd"
-firstAppearance: "De Tijdreizigster"
-cycle: "Het Ontstaan van Somnia"
+firstAppearance: the-time-traveler
+cycle: creation-of-somnia
 weight: 12
 ---
 

@@ -7,8 +7,8 @@ uniqueID: "the-banished-siblings"
 
 book: true
 reviewed: true
-timeperiod: 'Het Zwarte Gat'
-cycle: 'Het Ontstaan van Somnia'
+timeperiod: black-hole
+cycle: creation-of-somnia
 bundle: "droomdinos-knuffelgoden"
 character: ['Ardex', 'Bella', 'Cosmo', 'Darus', 'Eeris', 'Feria', 'Gulvi', 'Hanah', 'Zandkoning']
 teaches: ['Zwaartekracht', 'Aardkern', 'Aardkorst', 'Maanvorming', 'DNA', 'Enzymen', 'Atmosfeer']

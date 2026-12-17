@@ -2,8 +2,8 @@
 title: "Arap"
 species: "Ape"
 role: "First mate"
-firstAppearance: "The Waterways of Whomever"
-cycle: "The Chain of Food"
+firstAppearance: the-waterways-of-whomever
+cycle: chain-of-food
 weight: 28
 ---
 

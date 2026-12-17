@@ -7,8 +7,8 @@ uniqueID: "the-turtle-town"
 
 book: true
 reviewed: true
-timeperiod: 'Het Kompaanschap'
-cycle: 'Het Ontstaan van Somnia'
+timeperiod: companionship
+cycle: creation-of-somnia
 bundle: "schildpadden-schaduwsluipers"
 character: ['Slupper', 'Socipi', 'Solomon', 'Akez', 'Vivienne', 'Oerschildpad', 'Anniwe']
 prequel: []

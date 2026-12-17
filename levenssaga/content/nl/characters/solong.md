@@ -2,8 +2,8 @@
 title: "Solong"
 species: "Beer"
 role: "Berenherder"
-firstAppearance: "De Vergeten Herder"
-cycle: "De Keten van Voedsel"
+firstAppearance: the-shepherd-solong
+cycle: chain-of-food
 weight: 14
 ---
 

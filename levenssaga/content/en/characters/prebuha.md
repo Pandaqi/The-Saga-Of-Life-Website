@@ -2,8 +2,8 @@
 title: "Prebuha"
 species: "Sloth"
 role: "Tribal leader"
-firstAppearance: "The Sign of the River"
-cycle: "The People of Promise"
+firstAppearance: the-sign-of-the-river
+cycle: people-of-promise
 weight: 21
 ---
 

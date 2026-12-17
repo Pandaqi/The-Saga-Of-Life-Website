@@ -3,8 +3,8 @@ title: "Apenheer"
 species: "Aap"
 role: "Heer van de Apen"
 alsoKnownAs: ["Ape Lord"]
-firstAppearance: "De Tijdreizigster"
-cycle: "Het Ontstaan van Somnia"
+firstAppearance: the-time-traveler
+cycle: creation-of-somnia
 weight: 39
 ---
 

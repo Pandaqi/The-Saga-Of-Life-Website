@@ -6,8 +6,8 @@ uniqueID: "the-tea-colony"
 
 book: true
 reviewed: true
-timeperiod: 'The Second Conflict'
-cycle: 'The People of Promise'
+timeperiod: second-conflict
+cycle: people-of-promise
 bundle: "moonstall-wonderfall"
 character: ["General Wasserbox", "Ajay", "Bardams", "Fracclin", "Fuja", "Beeris", "Jefizon", "General Jumbodor", "General Howl"]
 prequel: []

@@ -4,6 +4,7 @@
 
   <!-- type is chapter, story or taxonomy -->
   {{ $type := or .type "story" }}
+  {{ $story_id := "" }}{{ if or .context.Params.book (partial "func/test-if-chapter.html" .context) }}{{ $story_id = partial "func/get-shared-id.html" (dict "context" .context "type" "story") }}{{ end }}
   {{ $template := or .template false }}
   {{ $add_navigation := or .add_navigation false }}
 
@@ -20,10 +21,10 @@
   {{ end }}
 
   {{ if eq $type "story" }}
-    <span>&middot;</span><span class="dynamic-read-data story-name" story-name="{{ $book_title }}"></span>
+    <span>&middot;</span><span class="dynamic-read-data story-name" story-id="{{ $story_id }}"></span>
   {{ else if eq $type "chapter" }}
     {{ $chapter_num := partial "func/read-chapter-num.html" .context }}
-    <span>&middot;</span><span class="dynamic-read-data chapter-name" story-name="{{ $book_title }}" chapter-num="{{ $chapter_num }}"></span>
+    <span>&middot;</span><span class="dynamic-read-data chapter-name" story-id="{{ $story_id }}" chapter-num="{{ $chapter_num }}"></span>
   {{ end }}
 
   {{ if $add_navigation }}

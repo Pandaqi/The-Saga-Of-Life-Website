@@ -8,8 +8,8 @@ uniqueID: "the-musical-musketeers"
 
 book: true
 reviewed: false
-timeperiod: 'De Breekbare Balans'
-cycle: 'Het Ontstaan van Somnia'
+timeperiod: bruised-balance
+cycle: creation-of-somnia
 bundle: 'musketiers-planetiers'
 character: []
 prequel: []

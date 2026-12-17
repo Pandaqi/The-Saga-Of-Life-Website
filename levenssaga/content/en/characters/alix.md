@@ -3,8 +3,8 @@ title: "Alix"
 species: "Fox"
 role: "Alchemist"
 alsoKnownAs: ["Alix the Alchemist"]
-firstAppearance: "The Flickerless Flame"
-cycle: "The Fires of Force"
+firstAppearance: the-flickerless-flame
+cycle: fires-of-force
 weight: 17
 ---
 

@@ -2,7 +2,7 @@
 type: bundle
 bundle: true
 bundleSlug: "rockets-aliens"
-cycle: "The Creation of Somnia"
+cycle: creation-of-somnia
 title: "Rockets & Aliens"
 weight: 5
 date: 2022-12-25

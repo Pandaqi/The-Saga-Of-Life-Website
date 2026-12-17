@@ -6,11 +6,11 @@ uniqueID: "the-saltstone-smashers"
 
 book: true # @TODO: at some point, switch all this to type: book (like I did with Pandaqi) as it's a much better system?
 reviewed: true
-timeperiod: "The First Steps"
-cycle: "The Fires of Force"
+timeperiod: first-steps
+cycle: fires-of-force
 bundle: "powerhomes-toolstones"
 character: ["Ardex", "Bella", "Cosmo", "Darus", "Eeris", "Feria", "Hanah", "Alix", "Mami", "Hespryhound"]
-prequel: ["The Bacteria Barricade", "The Stone Dinosaurs"]
+prequel: ["the-bacteria-barricade", "the-stone-dinosaurs"]
 refers: ["Silverfish", "Origina", "Garda", "Marker Stones", "Higgis", "Dolphin Pass", "Throne of Tomorrow", "Giant Foxes", "Dinosaur Demise", "Impossible Wall of Darus", "The Tree of Life", "Donte", "Metamorphosis of Higgis", "Heavenmatter", "Soulsplitter", "Nisah", "Guilt of the Gosti", "Zyme", "Megarioth", "Glyptodoth", "Enyrgias"]
 happens: ["Creation Pendulum Prison", "Hiding of Marker Stones", "Saltsone Smasher Pandemic", "First Exploration of Garda", "Extinction Giant Foxes"]
 godlink: ["Ardex", "Bella", "Cosmo", "Darus", "Eeris", "Feria", "Hanah"]

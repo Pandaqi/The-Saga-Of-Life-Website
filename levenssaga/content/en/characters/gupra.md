@@ -2,8 +2,8 @@
 title: "Gupra"
 species: "Elephant"
 role: "Emperor"
-firstAppearance: "The Gupramils"
-cycle: "The People of Promise"
+firstAppearance: the-gupramils
+cycle: people-of-promise
 weight: 35
 ---
 

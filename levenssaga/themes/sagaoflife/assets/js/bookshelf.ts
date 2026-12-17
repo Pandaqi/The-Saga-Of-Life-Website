@@ -3,7 +3,8 @@ import Data from "./data"
 
 type ShelfItem = {
   url: string
-  story: string
+  id: string
+  title: string
   content: string
   icon: string
   timeperiodClass: string
@@ -69,11 +70,13 @@ export default {
     const children = Array.from(this.dataNode!.children) as HTMLSpanElement[]
     this.items = children.map((child) => ({
       url: child.dataset.url || "",
-      story: child.dataset.story || "",
+      id: child.dataset.storyId || "",
+      title: child.dataset.title || "",
       content: child.dataset.content || "",
       icon: child.dataset.icon || "",
       timeperiodClass: child.dataset.timeperiod || "",
-    })).filter((item) => item.url && item.story)
+    })).filter((item) => item.url && item.id && item.title)
+    for (const item of this.items) { Data.migrateStoryData(item.title, item.id) }
   },
 
   readURL() {
@@ -136,12 +139,12 @@ export default {
 
   matches(item: ShelfItem, query: string) {
     if (!query) { return true }
-    const haystack = this.normalize(item.story + " " + item.content)
+    const haystack = this.normalize(item.title + " " + item.content)
     return haystack.includes(query)
   },
 
   statusFor(item: ShelfItem): SectionName {
-    const num = Data.readStoryData(item.story, "num")
+    const num = Data.readStoryData(item.id, "num")
     if (num >= 10) { return "read" }
     if (num >= 0) { return "progress" }
     return "unread"
@@ -226,22 +229,21 @@ export default {
     const icons = Array.from(summaryNode.getElementsByClassName("story-icon")) as HTMLImageElement[]
     for (const icon of icons) { icon.src = item.icon }
 
-    const story = item.story
+    const story = item.title
     const storyNames = Array.from(summaryNode.getElementsByClassName("story-name")) as HTMLElement[]
     for (const storyName of storyNames) {
       storyName.innerHTML = story.toUpperCase()
-      storyName.setAttribute("story-name", story)
+      storyName.setAttribute("story-id", item.id)
     }
 
-    const chapter = item.story
     const chapterNames = Array.from(summaryNode.getElementsByClassName("chapter-name")) as HTMLElement[]
     for (const chapterName of chapterNames) {
-      chapterName.innerHTML = chapter.toUpperCase()
-      chapterName.setAttribute("story-name", story)
+      chapterName.innerHTML = story.toUpperCase()
+      chapterName.setAttribute("story-id", item.id)
     }
 
     const heading = summaryNode.getElementsByClassName("summary-title")[0]
-    if (heading) { heading.innerHTML = chapter }
+    if (heading) { heading.innerHTML = story }
 
     const contentNode = summaryNode.getElementsByClassName("summary-blurb")[0]
     if (contentNode) { contentNode.innerHTML = item.content }

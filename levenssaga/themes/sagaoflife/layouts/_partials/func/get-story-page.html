@@ -1,0 +1,12 @@
+{{ $id := .id | default "" }}
+{{ $page := false }}
+{{ if $id }}
+  {{ $stories := partialCached "func/get-flat-story-list.html" .context }}
+  {{ range $stories }}
+    {{ if eq (partial "func/get-shared-id.html" (dict "context" . "type" "story")) $id }}
+      {{ $page = . }}
+      {{ break }}
+    {{ end }}
+  {{ end }}
+{{ end }}
+{{ return $page }}

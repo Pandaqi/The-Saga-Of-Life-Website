@@ -2,8 +2,8 @@
 title: "Feria"
 species: "Vos"
 role: "Godin van de dieren"
-firstAppearance: "De Verbannen Familie"
-cycle: "Het Ontstaan van Somnia"
+firstAppearance: the-banished-siblings
+cycle: creation-of-somnia
 weight: 6
 ---
 

@@ -1,9 +1,13 @@
-
 {{ $timeperiod_colors := .Site.Params.timeperiodColors }}
-{{ $timeperiod_raw := (or .CurrentSection.Params.timeperiod .Params.timeperiod) }}
-{{ $timeperiod_url := printf "/timeperiod/%s" ($timeperiod_raw | urlize) }}
-{{ $timeperiod_page := .GetPage $timeperiod_url }}
-{{ $timeperiod_id := partial "func/get-shared-id.html" (dict "context" $timeperiod_page "type" "timeperiod") }}
-{{ $timeperiod := or $timeperiod_id "base" }}
+{{ $timeperiod_id := (or .CurrentSection.Params.timeperiod .Params.timeperiod) | default "" }}
+{{ $timeperiod := "base" }}
+{{ if $timeperiod_id }}
+  {{ $timeperiod_page := .GetPage (printf "/timeperiod/%s" $timeperiod_id) }}
+  {{ with $timeperiod_page }}
+    {{ $timeperiod = partial "func/get-shared-id.html" (dict "context" . "type" "timeperiod") }}
+  {{ else }}
+    {{ $timeperiod = $timeperiod_id }}
+  {{ end }}
+{{ end }}
 {{ $color := index $timeperiod_colors $timeperiod }}
 {{ return $color }}

@@ -2,7 +2,7 @@
 type: bundle
 bundle: true
 bundleSlug: "rivers-conquerers"
-cycle: "The People of Promise"
+cycle: people-of-promise
 title: "Rivers & Conquerors"
 weight: 7
 date: 2023-12-25

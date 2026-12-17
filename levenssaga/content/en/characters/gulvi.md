@@ -3,8 +3,8 @@ title: "Gulvi"
 species: "Dolphin"
 role: "God of water"
 alsoKnownAs: ["God of Water"]
-firstAppearance: "The Banished Siblings"
-cycle: "The Creation of Somnia"
+firstAppearance: the-banished-siblings
+cycle: creation-of-somnia
 weight: 7
 ---
 

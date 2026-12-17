@@ -2,8 +2,8 @@
 title: "Jacintah"
 species: "Witte panda"
 role: "Godin van Plaats"
-firstAppearance: "De Buitenaardse Wezens"
-cycle: "Het Ontstaan van Somnia"
+firstAppearance: the-alien-creatures
+cycle: creation-of-somnia
 weight: 10
 ---
 

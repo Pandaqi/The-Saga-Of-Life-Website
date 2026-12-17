@@ -3,8 +3,8 @@ title: "Didrik"
 species: "European Badger"
 role: "Comrade without a King"
 alsoKnownAs: ["The Sun Badger"]
-firstAppearance: "The Time Traveler"
-cycle: "The Creation of Somnia"
+firstAppearance: the-time-traveler
+cycle: creation-of-somnia
 weight: 9
 ---
 

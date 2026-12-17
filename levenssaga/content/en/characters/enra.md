@@ -3,8 +3,8 @@ title: "Enra"
 species: "Brown bear"
 role: "Demigod of the Sun"
 alsoKnownAs: ["Demigod of the Sun"]
-firstAppearance: "The Moon of Otto"
-cycle: "The People of Promise"
+firstAppearance: the-moon-of-otto
+cycle: people-of-promise
 weight: 37
 ---
 

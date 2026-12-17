@@ -2,7 +2,7 @@
 type: bundle
 bundle: true
 bundleSlug: "dreamdinos-animalgods"
-cycle: "The Creation of Somnia"
+cycle: creation-of-somnia
 title: "Dreamdinos & Animalgods"
 weight: 1
 date: 2022-12-25

@@ -2,7 +2,7 @@
 type: bundle
 bundle: true
 bundleSlug: "rivieren-koningsdieren"
-cycle: "De Beschavingen van Belofte"
+cycle: people-of-promise
 title: "Rivieren & Koningsdieren"
 weight: 7
 date: 2023-12-25

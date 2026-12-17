@@ -2,8 +2,8 @@
 title: "Eeris"
 species: "Giraffe"
 role: "Godin van de natuur"
-firstAppearance: "De Verbannen Familie"
-cycle: "Het Ontstaan van Somnia"
+firstAppearance: the-banished-siblings
+cycle: creation-of-somnia
 weight: 5
 ---
 

@@ -2,8 +2,8 @@
 title: "Oeros"
 role: "Chiefgod"
 alsoKnownAs: ["the Chiefgod"]
-firstAppearance: "The Coldest Demigod"
-cycle: "The People of Promise"
+firstAppearance: the-coldest-demigod
+cycle: people-of-promise
 weight: 40
 ---
 

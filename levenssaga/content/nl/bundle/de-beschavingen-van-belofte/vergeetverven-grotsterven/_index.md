@@ -2,7 +2,7 @@
 type: bundle
 bundle: true
 bundleSlug: "vergeetverven-grotsterven"
-cycle: "De Beschavingen van Belofte"
+cycle: people-of-promise
 title: "Vergeetverven & Grotsterven"
 weight: 10
 date: 2023-12-25

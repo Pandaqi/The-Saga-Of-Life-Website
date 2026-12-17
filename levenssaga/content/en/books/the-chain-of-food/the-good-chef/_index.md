@@ -6,8 +6,8 @@ uniqueID: "the-good-chef"
 
 book: true
 reviewed: true
-timeperiod: 'The Founding of Floria'
-cycle: 'The Chain of Food'
+timeperiod: founding-of-floria
+cycle: chain-of-food
 bundle: "himaherders-recipeturners"
 character: ["Chef", "Minnekeria", "Perzwa", "Sulliwe", "Olm"]
 prequel: []

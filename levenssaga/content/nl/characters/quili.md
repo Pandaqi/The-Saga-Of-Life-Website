@@ -2,8 +2,8 @@
 title: "Quili"
 species: "Paard"
 role: "Tuinier"
-firstAppearance: "De Agrilaren"
-cycle: "De Keten van Voedsel"
+firstAppearance: the-grainpeckers
+cycle: chain-of-food
 weight: 22
 ---
 

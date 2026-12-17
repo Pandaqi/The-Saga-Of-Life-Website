@@ -3,7 +3,8 @@
   {{ $counter := 1 }}
 
   {{ range $cycle_list.Pages }}
-    {{ $url := printf "/cycle/%s" (.Title | urlize) }}
+    {{ $cycle_id := .Params.uniqueID | default (.Title | urlize) }}
+    {{ $url := printf "/cycle/%s" $cycle_id }}
     {{ $page := .GetPage $url }}
     {{ with $page }}
     <li>

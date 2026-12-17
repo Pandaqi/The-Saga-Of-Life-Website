@@ -2,8 +2,8 @@
 title: "Begha-ti-Rec"
 role: "Leider van de Delja"
 alsoKnownAs: ["Beatrix"]
-firstAppearance: "De Koeikast"
-cycle: "De Keten van Voedsel"
+firstAppearance: the-livestocking
+cycle: chain-of-food
 weight: 29
 ---
 

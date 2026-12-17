@@ -2,7 +2,7 @@
 type: bundle
 bundle: true
 bundleSlug: "barbaren-hekshaarden"
-cycle: "De Beschavingen van Belofte"
+cycle: people-of-promise
 title: "Barbaren & Hekshaarden"
 weight: 8
 date: 2023-12-25

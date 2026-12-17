@@ -2,7 +2,7 @@
 type: bundle
 bundle: true
 bundleSlug: "droomdinos-knuffelgoden"
-cycle: "Het Ontstaan van Somnia"
+cycle: creation-of-somnia
 title: "Droomdino's & Knuffelgoden"
 weight: 1
 date: 2022-12-25

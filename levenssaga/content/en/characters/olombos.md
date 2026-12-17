@@ -3,8 +3,8 @@ title: "Olombos"
 species: "Boar"
 role: "Explorer"
 alsoKnownAs: ["Krystoph Olombos"]
-firstAppearance: "The Moon of Otto"
-cycle: "The People of Promise"
+firstAppearance: the-moon-of-otto
+cycle: people-of-promise
 weight: 33
 ---
 

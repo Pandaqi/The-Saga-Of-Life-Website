@@ -8,11 +8,11 @@ uniqueID: "the-replushes"
 
 book: true
 reviewed: false
-timeperiod: 'De Eerste Stappen'
-cycle: 'Het Ontstaan van Somnia'
+timeperiod: first-steps
+cycle: creation-of-somnia
 bundle: 'pluizenaars-knuffelgoden'
 character: ['Pevy', 'Isi', 'Lissy', 'De Pluisatweeling', 'De Pluisadrieling', 'Lasso', 'Lasso Junior', 'Eeris', 'Gulvi', 'Cosmo', 'Benjina', 'Lapin', 'Apenheer']
-prequel: ['De Verbannen Familie']
+prequel: ['the-banished-siblings']
 teaches: ['Fotosynthese', 'Klimaatverandering']
 refers: ['De Grote Namenoorlog', 'Vernietiging van Pluiso', 'Tweede IJstijd', 'Onmogelijke Muur van Darus', 'Zwoele Zee', 'Giganten', 'De Namenvos', 'Grijze Wolken', 'Paarse Wolken', 'Wolken met Uitzinnige Regen', 'Het Apenrijk', 'De Apengoden', 'Eerste Paardenbloem', 'Het Mysterieuze Ei']
 happens: ['Eerste Paardenbloem']

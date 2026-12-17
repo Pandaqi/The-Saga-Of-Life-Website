@@ -6,11 +6,11 @@ uniqueID: "the-planeats"
 
 book: true
 reviewed: true
-timeperiod: 'The Envoyage'
-cycle: 'The Chain of Food'
+timeperiod: envoyage
+cycle: chain-of-food
 bundle: "horrorstables-spacefables"
 character: ["Kirren", "Arren", "Jannih", "Begha-ti-Rec"]
-prequel: ["The Alien Creatures"]
+prequel: ["the-alien-creatures"]
 refers: ["Omnobereus", "Appareus", "Nimadwarf", "Dinnifee", "AR-BOT", "AR-GLASS", "Nibuwe System", "CAJAR", "HERO", "Dalas", "Heavenmatter", "Heavenly Flowers of Eeris", "Firering", "Hespryhound", "Stone of Destinydust", "Book of Meaning", "Radio Silence of Platsu", "Sultry Sea", "Somnia", "Giant System", "Fairy System", "Trevran"]
 happens: ["Colony Snakereus", "Evolution AR-BOT", "Poisonining of Planets"]
 godlink: ["Hespryhound"]

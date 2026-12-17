@@ -1,4 +1,5 @@
 {{ define "main" }}
+  {{ $page := . }}
   {{ $names := slice .Title }}
   {{ range .Params.alsoKnownAs }}{{ $names = $names | append . }}{{ end }}
   {{- /* Story pages are sections, so site.RegularPages never contains them.
@@ -34,10 +35,14 @@
           <li class="m-xs"><strong>{{ i18n "character-role" }}:</strong> {{ . }}</li>
         {{ end }}
         {{ with .Params.firstAppearance }}
-          <li class="m-xs"><strong>{{ i18n "character-first" }}:</strong> {{ . }}</li>
+          {{ $first_appearance_id := . }}
+          {{ $first_story := partial "func/get-story-page.html" (dict "context" $page "id" $first_appearance_id) }}
+          <li class="m-xs"><strong>{{ i18n "character-first" }}:</strong> {{ with $first_story }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ else }}{{ $first_appearance_id }}{{ end }}</li>
         {{ end }}
         {{ with .Params.cycle }}
-          <li class="m-xs"><strong>{{ (i18n "cycle" (dict "Count" 1)) | humanize }}:</strong> {{ . }}</li>
+          {{ $cycle_id := . }}
+          {{ $cycle_page := site.GetPage (printf "/cycle/%s" $cycle_id) }}
+          <li class="m-xs"><strong>{{ (i18n "cycle" (dict "Count" 1)) | humanize }}:</strong> {{ with $cycle_page }}<a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ else }}{{ $cycle_id }}{{ end }}</li>
         {{ end }}
       </ul>
     </aside>

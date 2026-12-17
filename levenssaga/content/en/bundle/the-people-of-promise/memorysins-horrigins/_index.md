@@ -2,7 +2,7 @@
 type: bundle
 bundle: true
 bundleSlug: "memorysins-horrigins"
-cycle: "The People of Promise"
+cycle: people-of-promise
 title: "Memorysins & Horrigins"
 weight: 10
 date: 2023-12-25

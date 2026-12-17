@@ -2,8 +2,8 @@
 title: "Donte"
 species: "Dinosaur"
 role: "Dinosaur outsider"
-firstAppearance: "The Stone Dinosaurs"
-cycle: "The Creation of Somnia"
+firstAppearance: the-stone-dinosaurs
+cycle: creation-of-somnia
 weight: 34
 ---
 

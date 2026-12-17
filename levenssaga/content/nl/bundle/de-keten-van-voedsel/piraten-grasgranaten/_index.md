@@ -2,7 +2,7 @@
 type: bundle
 bundle: true
 bundleSlug: "piraten-grasgranaten"
-cycle: "De Keten van Voedsel"
+cycle: chain-of-food
 title: "Piraten & Grasgranaten"
 weight: 9
 date: 2022-05-05

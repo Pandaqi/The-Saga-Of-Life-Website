@@ -6,8 +6,8 @@ uniqueID: "the-dwellers-of-holed"
 
 book: true
 reviewed: true
-timeperiod: "The Envoyage"
-cycle: "The People of Promise"
+timeperiod: envoyage
+cycle: people-of-promise
 bundle: "memorysins-horrigins"
 character: ["Tibre Holed", "Jassia Holed", "Zandir Holed", "Piponre Holed", "Enra", "Borrick Holed"]
 prequel: []

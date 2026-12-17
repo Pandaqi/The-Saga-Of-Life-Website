@@ -6,8 +6,8 @@ uniqueID: "the-time-traveler"
 
 book: true
 reviewed: true
-timeperiod: "The Second Conflict"
-cycle: "The Creation of Somnia"
+timeperiod: second-conflict
+cycle: creation-of-somnia
 bundle: "sleepsorcerers-timefolders"
 character: ['Ismaraldah', 'Jacintah', 'Didrik', 'Castela', 'Chimp', 'Ape Lord', 'Arap', 'Zeze', 'Viowe', 'Jaco Junior']
 prequel: []

@@ -2,8 +2,8 @@
 title: "Tresmo"
 species: "Tree"
 role: "Ancient witness"
-firstAppearance: "The Flickerless Flame"
-cycle: "The Fires of Force"
+firstAppearance: the-flickerless-flame
+cycle: fires-of-force
 weight: 32
 ---
 

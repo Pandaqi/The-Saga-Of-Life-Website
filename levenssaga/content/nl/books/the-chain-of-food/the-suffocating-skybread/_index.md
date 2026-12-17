@@ -7,8 +7,8 @@ uniqueID: "the-suffocating-skybread"
 
 book: true
 reviewed: true
-timeperiod: 'Het Tweede Conflict'
-cycle: 'De Keten van Voedsel'
+timeperiod: second-conflict
+cycle: chain-of-food
 bundle: "piraten-grasgranaten"
 character: ["Dannis", "Pin", "Bitz", "Bilara", "Apenheer", "Didrik", "Widagai"]
 prequel: []

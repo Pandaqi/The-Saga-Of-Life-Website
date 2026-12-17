@@ -6,11 +6,11 @@ uniqueID: "the-flickerless-flame"
 
 book: true
 reviewed: true
-timeperiod: "The Cloudtority"
-cycle: "The Fires of Force"
+timeperiod: cloudtority
+cycle: fires-of-force
 bundle: "firebreath-flametheft"
 character: ["Prebuha", "Mamatos", "Tresmo", "Chiefcloud", "Dilova", "Fiante", "Feria", "Alix", "Permiox"]
-prequel: ["The Great Bustairs", "The Sign of the River", "The Saltstone Smashers"]
+prequel: ["the-great-bustairs", "the-sign-of-the-river", "the-saltstone-smashers"]
 refers: ["Garda", "Loveline", "Forest of the Fallen", "Bearchitects", "Ancient Turtles", "Harap", "Pendulum Prison", "Asha Tribe", "Jagu Tribe", "Dracs", "Firebirds"]
 happens: ["Neverending Fires of Tresmo", "Birth of Gigants", "The Alchemist's Gambit"]
 godlink: ["Feria", "Permiox"]

@@ -2,7 +2,7 @@
 type: bundle
 bundle: true
 bundleSlug: "dromenspelers-tijdverdelers"
-cycle: "Het Ontstaan van Somnia"
+cycle: creation-of-somnia
 title: "Dromenspelers & Tijdverdelers"
 weight: 4
 date: 2022-12-25

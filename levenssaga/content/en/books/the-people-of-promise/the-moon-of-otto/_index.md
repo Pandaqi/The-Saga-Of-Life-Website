@@ -6,8 +6,8 @@ uniqueID: "the-moon-of-otto"
 
 book: true
 reviewed: true
-timeperiod: 'The Seafarship'
-cycle: 'The People of Promise'
+timeperiod: seafarship
+cycle: people-of-promise
 bundle: "moonstall-wonderfall"
 character: ["Chonib", "Enra", "Otto", "Himnib", "Olombos"]
 prequel: []

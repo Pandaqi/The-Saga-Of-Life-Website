@@ -6,11 +6,11 @@ uniqueID: "the-flickerless-flame"
 
 book: true
 reviewed: false
-timeperiod: 'Het Wolkengezag'
-cycle: 'De Krachten van Vuur'
+timeperiod: cloudtority
+cycle: fires-of-force
 bundle: "vuurvogels-vlammendieven"
 character: ["Prebuha", "Mamatos", "Tresmo", "Hoofdwolk", "Dilova", "Fiante", "Feria", "Alix", "Permiox"]
-prequel: ["De Grote Trap", "De Handtekening van de Rivier", "De Steenslagen"]
+prequel: ["the-great-bustairs", "the-sign-of-the-river", "the-saltstone-smashers"]
 refers: ["Garda", "Lovelijn", "Bos van de Gevallenen", "Berenarchitecten", "Oude Schildpadden", "Harap", "Slingerkooi", "Asha-stam", "Jagu-stam", "Dracs", "Vuurvogels"]
 happens: ["Eeuwige Branden van Tresmo", "Geboorte van Gigants", "De Gok van de Alchemist"]
 godlink: ["Feria", "Permiox"]

@@ -2,7 +2,7 @@
 type: bundle
 bundle: true
 bundleSlug: "barbarians-witchhunts"
-cycle: "The People of Promise"
+cycle: people-of-promise
 title: "Barbarians & Witchhunts"
 weight: 8
 date: 2023-12-25

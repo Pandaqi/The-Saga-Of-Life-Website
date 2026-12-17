@@ -6,8 +6,8 @@ uniqueID: "the-betrayal-of-thunderforce"
 
 book: true
 reviewed: false
-timeperiod: 'Het Kompaanschap'
-cycle: 'De Krachten van Vuur'
+timeperiod: companionship
+cycle: fires-of-force
 bundle: "donderkoningen-drakenvleugels"
 character: ["Tresmo", "Gulios Kaisar", "Keizer Augustos", "Keizer Klaudios", "Keizer Kaligull", "Gatagrip", "Sinnika", "Empero"]
 prequel: []

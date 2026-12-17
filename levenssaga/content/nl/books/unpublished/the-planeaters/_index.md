@@ -8,8 +8,8 @@ uniqueID: "the-planeaters"
 
 book: true
 reviewed: false
-timeperiod: 'De Ruimtereis'
-cycle: 'Het Ontstaan van Somnia'
+timeperiod: envoyage
+cycle: creation-of-somnia
 bundle: 'musketiers-planetiers'
 character: []
 prequel: []

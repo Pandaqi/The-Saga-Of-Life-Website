@@ -3,8 +3,8 @@ title: "Enra"
 species: "Bruine beer"
 role: "Demigod van de Zon"
 alsoKnownAs: ["Demigod of the Sun", "Demigod van de Zon"]
-firstAppearance: "De Maan van Otto"
-cycle: "De Beschavingen van Belofte"
+firstAppearance: the-moon-of-otto
+cycle: people-of-promise
 weight: 37
 ---
 

@@ -2,7 +2,7 @@
 type: bundle
 bundle: true
 bundleSlug: "godseams-tribedreams"
-cycle: "The People of Promise"
+cycle: people-of-promise
 title: "Godseams & Tribedreams"
 weight: 6
 date: 2023-12-25

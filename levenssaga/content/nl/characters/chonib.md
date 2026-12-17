@@ -3,8 +3,8 @@ title: "Chonib"
 species: "Bruine beer"
 role: "Demigod van de Maan"
 alsoKnownAs: ["Demigod of the Moon", "Demigod van de Maan"]
-firstAppearance: "De Maan van Otto"
-cycle: "De Beschavingen van Belofte"
+firstAppearance: the-moon-of-otto
+cycle: people-of-promise
 weight: 36
 ---
 

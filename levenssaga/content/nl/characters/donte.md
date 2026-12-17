@@ -2,8 +2,8 @@
 title: "Donte"
 species: "Dinosaurus"
 role: "Buitenstaander"
-firstAppearance: "De Stenen Dinosaurussen"
-cycle: "Het Ontstaan van Somnia"
+firstAppearance: the-stone-dinosaurs
+cycle: creation-of-somnia
 weight: 34
 ---
 

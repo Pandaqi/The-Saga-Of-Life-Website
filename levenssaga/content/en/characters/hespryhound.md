@@ -3,8 +3,8 @@ title: "Hespryhound"
 species: "Hespryhound"
 role: "Feria's companion"
 alsoKnownAs: ["Hespry", "Hess"]
-firstAppearance: "The Fleshfeasters"
-cycle: "The Chain of Food"
+firstAppearance: the-fleshfeasters
+cycle: chain-of-food
 weight: 25
 ---
 

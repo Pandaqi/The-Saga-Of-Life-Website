@@ -3,8 +3,8 @@ title: "Chonib"
 species: "Brown bear"
 role: "Demigod of the Moon"
 alsoKnownAs: ["Demigod of the Moon"]
-firstAppearance: "The Moon of Otto"
-cycle: "The People of Promise"
+firstAppearance: the-moon-of-otto
+cycle: people-of-promise
 weight: 36
 ---
 

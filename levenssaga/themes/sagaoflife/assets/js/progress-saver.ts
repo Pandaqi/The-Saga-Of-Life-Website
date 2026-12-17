@@ -73,7 +73,8 @@ export default {
     const dynamicDataElems = Array.from(document.getElementsByClassName('dynamic-read-data'));
     for(const elem of dynamicDataElems)
     {
-      const story = elem.getAttribute("story-name") || "";
+      const story = elem.getAttribute("story-id") || "";
+      if(!story) { continue; }
       const chapter = elem.getAttribute("chapter-num") || -1;
   
       const isStory = (chapter == -1);

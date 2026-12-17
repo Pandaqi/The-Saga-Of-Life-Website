@@ -6,11 +6,11 @@ uniqueID: "the-bear-who-was"
 
 book: true
 reviewed: true
-timeperiod: "The First Conflict"
-cycle: "The Creation of Somnia"
+timeperiod: first-conflict
+cycle: creation-of-somnia
 bundle: "wings-traitors"
 character: ['Ardex', 'Bella', 'Cosmo', 'Darus', 'Eeris', 'Feria', 'Gulvi', 'Hanah', 'Leion', 'Tikidas', 'Hibb', 'Kajar']
-prequel: ["The Banished Siblings"]
+prequel: ["the-banished-siblings"]
 refers: ['Howlnight', 'Midterra Sea', 'Throne of Tomorrow', 'Prototurtles', 'Destruction of Eastwood', 'Lifelogbook', 'Paraat', 'Darusstone', 'Elwoda', 'Equainforest', "Darus' Impossible Wall", 'Amor', 'High Hills', 'Green Path', 'Clansteads', 'Apra', 'Invention Fire', 'Gushersand', 'Equid', 'Taxis', 'Mare', 'Thon', 'Pricecats', "Barto's Blockade", 'Garda', 'Origina', "Blacktrail Explosion", "Nordic Iceplates", "Gathering Tree", "Disaster Caves", "Backdoor Trail"]
 happens: ['Fearvolcano', 'Abduction Bella', 'The Revealed Secret', 'Second Attack of Preza', 'Dwarfs', 'Delja']
 godlink: ['Bella']

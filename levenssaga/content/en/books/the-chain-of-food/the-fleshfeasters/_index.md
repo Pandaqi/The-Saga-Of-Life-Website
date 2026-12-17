@@ -6,11 +6,11 @@ uniqueID: "the-fleshfeasters"
 
 book: true
 reviewed: true
-timeperiod: 'The First Steps'
-cycle: 'The Chain of Food'
+timeperiod: first-steps
+cycle: chain-of-food
 bundle: "planteaters-fleshfeasters"
 character: ["Feria", "Ardex", "Darus", "Eeris", "Magim", "Higgis", "Hespryhound"]
-prequel: ["The Swimming Gate"]
+prequel: ["the-swimming-gate"]
 refers: ["First Carnivores", "CARN Conspiracy", "Firering", "Heavenmatter", "Soulsplitter", "Immortality", "Nightriver", "Aparant River", "Impossible Wall of Darus", "Mayfill", "Saursea", "Mouth of Din", "Origina"]
 happens: ["Allowance of Carnivores", "Creation of Maybemountains", "Fourth Giant Extinction", "Split of Volarde", "Metamorphosis of Higgis"]
 teaches: ["Evolution", "Evolution of Carnivores", "Chain of Food"]

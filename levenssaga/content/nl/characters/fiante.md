@@ -2,8 +2,8 @@
 title: "Fiante"
 species: "Gevederde dinosaurus"
 role: "Bouwer en vader"
-firstAppearance: "De Grote Trap"
-cycle: "Het Ontstaan van Somnia"
+firstAppearance: the-great-bustairs
+cycle: creation-of-somnia
 weight: 19
 ---
 

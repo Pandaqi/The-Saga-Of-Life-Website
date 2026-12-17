@@ -2,7 +2,7 @@
 type: bundle
 bundle: true
 bundleSlug: "poisonthieves-grainfleas"
-cycle: "The Chain of Food"
+cycle: chain-of-food
 title: "Poison Thieves & Grain Fleas"
 weight: 7
 date: 2022-03-03
