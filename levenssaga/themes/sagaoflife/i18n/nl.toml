@@ -289,10 +289,10 @@
   other = "Verander thema"
 
 [menu-bottom]
-  other = "Ga naar beneden"
+  other = "Naar de onderkant"
 
 [language-tooltip]
-  other = "Verander van taal"
+  other = "Verander van taal (English / Nederlands)"
 
 [language-alt]
   other = "Knop om de taal van de website te veranderen"
@@ -301,7 +301,10 @@
   other = "Taaltovenaar"
 
 [language-picker-desc]
-  other = "Klik een taal om de website daarin te veranderen."
+  other = "Klik een taal om de hele website in die taal te bekijken. Bestaat een pagina nog niet in die taal? Dan ga je naar de startpagina van die taal."
+
+[language-picker-home-note]
+  other = "startpagina"
 
 [bookshelf-tooltip]
   other = "Bezoek je boekenkast! (Ongelezen/Bezig/Uitgelezen)"
@@ -316,7 +319,7 @@
   other = "Knop om nieuw lettertype te kiezen"
 
 [goto-bottom-tooltip]
-  other = "Ga naar het einde van de pagina"
+  other = "Spring naar het einde van de pagina (navigatie, zoeken en footer)"
 
 [goto-bottom-alt]
   other = "Knop om omlaag te scrollen"
@@ -653,3 +656,289 @@
 
 [timeline-no-js]
     other = "Deze tijdlijn heeft JavaScript nodig. Je kan de verhalen nog steeds bekijken via de boekenpagina."
+
+# HEADER ACTIONS
+[menu-books]
+  other = "Boeken"
+
+[books-tooltip]
+  other = "Bekijk de boeken van De Levenssaga"
+
+[books-alt]
+  other = "Knop om de boeken van De Levenssaga te bekijken"
+
+[menu-wisdom]
+  other = "Huis van Wijsheid"
+
+[wisdom-tooltip]
+  other = "Bezoek het Huis van Wijsheid: artikelen en schrijfdagboeken"
+
+[wisdom-alt]
+  other = "Knop om het Huis van Wijsheid te bezoeken"
+
+[wisdom-path]
+  other = "huis-van-wijsheid"
+
+[menu-search]
+  other = "Zoeken"
+
+[search-tooltip]
+  other = "Doorzoek alle verhalen en pagina's"
+
+[search-alt]
+  other = "Knop om de website te doorzoeken"
+
+[menu-about]
+  other = "Over"
+
+[about-tooltip]
+  other = "Over De Levenssaga"
+
+[about-alt]
+  other = "Knop om de over-pagina te openen"
+
+[home]
+  other = "Start"
+
+[breadcrumb]
+  other = "Kruimelpad"
+
+# HOME PAGE HINTS AND BOOKS
+[home-page-hint-font]
+  other = "lettertypeknop"
+
+[home-page-hints]
+  other = """Tip: gebruik de <button type="button" class="inline-link changeLanguageBtn">{{ .LanguageListener }}</button> om een andere taal te kiezen. Probeer de <button type="button" class="inline-link changeFontBtn">{{ .FontButton }}</button> voor een ander lettertype en grotere tekst, of bekijk <a href="{{ .BookshelfURL }}">je boekenkast</a> om te zien wat je al gelezen hebt."""
+
+[home-books-heading]
+  other = "De boeken"
+
+[home-books-intro]
+  other = "De Levenssaga is er ook als echte boeken. Met een boek steun je de gratis website."
+
+[home-books-all]
+  other = "Alle boeken en bundels"
+
+# BUYING BOOKS
+[buy-book-heading]
+  other = "Koop het boek"
+
+[buy-book-note]
+  other = "Met een boek steun je de gratis website. Kies een winkel:"
+
+[buy-book-coming]
+  other = "Dit boek komt eraan. Kom snel terug!"
+
+[buy-book-cover-alt]
+  other = "Kaft van {{ .Title }}"
+
+[buy-format-ebook]
+  other = "E-book"
+
+[buy-format-paperback]
+  other = "Paperback"
+
+[buy-format-hardcover]
+  other = "Hardcover"
+
+[buy-format-all]
+  other = "Alle uitgaven"
+
+[bundle-page-link]
+  other = "Meer over deze bundel"
+
+[book-badge-available]
+  other = "Boek verkrijgbaar"
+
+[opens-new-tab]
+  other = "opent in een nieuw tabblad"
+
+[bundle-books-in-cycle]
+  other = "Boeken in deze cyclus"
+
+[bundle-books-in-cycle-intro]
+  other = "De verhalen van deze cyclus staan samen in deze bundels."
+
+[cycle-stories]
+  other = "Verhalen in deze cyclus"
+
+[cycle-characters]
+  other = "Karakters in deze cyclus"
+
+# NEW STORY GATING
+[story-new-heading]
+  other = "Dit verhaal staat in een nieuw boek"
+
+[story-locked-heading]
+  other = "Lees verder in het boek"
+
+[story-demo-explanation]
+  one = "Het hele verhaal staat in het boek “{{ .Title }}”. Lees hier hoofdstuk 1 gratis."
+  other = "Het hele verhaal staat in het boek “{{ .Title }}”. Lees hier de eerste {{ .Count }} hoofdstukken gratis."
+
+[story-locked-full-explanation]
+  other = "Het hele verhaal staat in het boek “{{ .Title }}”."
+
+[story-locked-explanation]
+  other = "Je hebt het einde van het gratis voorproefje bereikt. Lees het hele verhaal in “{{ .Title }}”."
+
+[story-free-return]
+  other = "Het hele verhaal wordt op deze website gratis vanaf {{ .Date }}."
+
+[story-back]
+  other = "Terug naar het verhaal"
+
+[story-read-demo]
+  other = "Lees het gratis voorproefje"
+
+[story-preview-heading]
+  other = "Gratis voorproefje"
+
+[demo-banner]
+  other = "Gratis voorproefje · hoofdstuk {{ .Chapter }}"
+
+[demo-banner-link]
+  other = "Koop het hele boek"
+
+[chapter-book-continue]
+  other = "Lees verder in het boek"
+
+[print-locked-note]
+  other = "Hier staat alleen het gratis voorproefje. Het hele verhaal staat in het boek."
+
+# READING SIZE
+[reading-size-heading]
+  other = "Leesgrootte"
+
+[reading-size-hint]
+  other = "Maak de tekst op elke pagina groter of kleiner."
+
+[reading-size-sm]
+  other = "Kleinere tekst"
+
+[reading-size-md]
+  other = "Normale tekst"
+
+[reading-size-lg]
+  other = "Grotere tekst"
+
+[reading-size-xl]
+  other = "Grootste tekst"
+
+# KEYBOARD SHORTCUTS
+[shortcuts-title]
+  other = "Sneltoetsen"
+
+[shortcuts-open]
+  other = "Sneltoetsen"
+
+[shortcuts-close]
+  other = "Sluiten"
+
+[shortcut-prev-next]
+  other = "Vorig / volgend hoofdstuk"
+
+[shortcut-text-size]
+  other = "Kleinere / grotere tekst"
+
+[shortcut-font]
+  other = "Kies een lettertype en leesgrootte"
+
+[shortcut-language]
+  other = "Verander van taal"
+
+[shortcut-theme]
+  other = "Verander thema"
+
+[shortcut-search]
+  other = "Ga naar het zoekvak"
+
+[shortcut-bookshelf]
+  other = "Open je boekenkast"
+
+[shortcut-shortcuts]
+  other = "Toon deze lijst"
+
+[shortcut-escape]
+  other = "Sluit een menu of de woordopzoeking"
+
+# WORD LOOKUP
+[lookup-heading]
+  other = "“{word}” opzoeken"
+
+[lookup-dictionary]
+  other = "Woordenboek"
+
+[lookup-wiktionary]
+  other = "WikiWoordenboek"
+
+[lookup-search]
+  other = "Doorzoek de saga"
+
+[lookup-loading]
+  other = "Opzoeken ..."
+
+[lookup-no-definition]
+  other = "Geen definitie gevonden."
+
+[lookup-close]
+  other = "Woordopzoeking sluiten"
+
+[lookup-character]
+  other = "Karakter: {name}"
+
+[lookup-story]
+  other = "Verhaal: {name}"
+
+[lookup-cycle]
+  other = "Cyclus: {name}"
+
+[lookup-timeperiod]
+  other = "Tijdperk: {name}"
+
+[lookup-bundle]
+  other = "Boek: {name}"
+
+[lookup-wisdom]
+  other = "Artikel: {name}"
+
+# HOUSE OF WISDOM
+[wisdom-all]
+  other = "Alle artikelen"
+
+[wisdom-empty]
+  other = "De eerste artikelen komen eraan."
+
+[wisdom-reading-time]
+  other = "{{ .Minutes }} min leestijd"
+
+[wisdom-toc-heading]
+  other = "Inhoud"
+
+[wisdom-more]
+  other = "Meer uit het Huis van Wijsheid"
+
+[wisdom-newer]
+  other = "Nieuwer artikel"
+
+[wisdom-older]
+  other = "Ouder artikel"
+
+[wisdom-latest]
+  other = "Nieuwste artikel"
+
+[wisdom-oldest]
+  other = "Oudste artikel"
+
+[wisdom-type-diaries]
+  other = "Dagboek"
+
+[wisdom-type-wisdom]
+  other = "Wijsheid"
+
+[wisdom-type-updates]
+  other = "Update"
+
+[wisdom-browse-types]
+  other = "Blader per soort"
+

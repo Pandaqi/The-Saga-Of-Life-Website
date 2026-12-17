@@ -24,7 +24,7 @@ timeline:
     yearend: -49900 # het nieuwe gereedschap verspreidt zich binnen een paar jaar na de reis
 
 readability:
-  - words: 14174
+  - words: 14176
     lines: 1429
     score: 6
 

@@ -22,8 +22,11 @@
 
   <h1>{{ $story }}</h1>
   <h2>Readability</h2>
-  <div class="readability-result" data-language="{{ $lang }}">
-    <em>Readability result here ...</em>
+  {{ $readability := dict "score" 0 "words" 0 "lines" 0 }}
+  {{ with $book_page }}{{ with .Params.readability }}{{ $readability = index . 0 }}{{ end }}{{ end }}
+  <div class="readability-result">
+    <p><strong>Score:</strong> {{ index $readability "score" }} &middot; <strong>Words:</strong> {{ index $readability "words" }} &middot; <strong>Sentences:</strong> {{ index $readability "lines" }}</p>
+    <p><em>These values come from the story front matter. Run <code>scripts/update-readability.sh</code> to refresh them.</em></p>
   </div>
 
   <h2>Full Story (for translation)</h2>
@@ -54,8 +57,6 @@
   {{ end }}
   </div>
 
-  {{ $js := resources.Get "js/readability.ts" | js.Build "js/readability.bundle.min.js" | minify }}
-  <script src="{{ $js.RelPermalink }}"></script>
 {{ end }}
 
 {{ define "footer" }}

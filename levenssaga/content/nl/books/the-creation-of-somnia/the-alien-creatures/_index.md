@@ -22,8 +22,8 @@ timeline:
     yearend: 2575 # Mindy doorkruist deze planeet al zestig jaar wanneer de belangrijkste gebeurtenissen plaatsvinden
 
 readability:
-  - words: 14363
-    lines: 1560
+  - words: 14402
+    lines: 1556
     score: 6
 
 blurb: "Een vluchtraket komt aan op een planeet waar mensen zouden kunnen leven. Ze juichen en feesten. Totdat ze ontdekken dat er misschien al iets anders leeft."

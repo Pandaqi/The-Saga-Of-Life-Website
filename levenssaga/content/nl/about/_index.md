@@ -98,6 +98,8 @@ Essentieel hierbij is **feedback**. Als je een verhaal minder vond, of juist gew
 
 ## Overig
 
+Nieuwe artikelen en schrijfdagboeken over de saga staan in het [Huis van Wijsheid](/nl/huis-van-wijsheid/).
+
 Op mijn [auteurswebsite](https://tiamopastoor.com) schrijf ik langere artikelen over het ontstaan van de saga. Hoe elk verhaal tot stand kwam, problemen waar ik tegenaan loop, hoe ik de website programmeerde, etcetera.
 
 Hieronder staan links naar alle artikelen over de Levenssaga.

@@ -24,8 +24,8 @@ timeline:
     yearend: -250000 # whole story covers a few months
 
 readability:
-  - words: 14994
-    lines: 1552
+  - words: 14154
+    lines: 1550
     score: 6
 
 ---

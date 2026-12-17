@@ -1,0 +1,32 @@
+{{- /* Published books on the home page: covers with direct buy buttons. */ -}}
+{{- $bundles := where (where site.Pages "Type" "bundle") "Params.bundle" true -}}
+{{- $rows := slice -}}
+{{- range $bundles -}}
+  {{- $book := partial "func/get-book.html" (dict "context" . "bundle" .Params.bundleSlug) -}}
+  {{- if and $book $book.has_links -}}
+    {{- $rows = $rows | append (dict "number" (partial "func/bundle-number.html" .) "page" . "book" $book) -}}
+  {{- end -}}
+{{- end -}}
+{{- $rows = sort $rows "number" -}}
+{{- if $rows -}}
+<section class="home-books max-w-page mx-auto mb-10xl" aria-labelledby="home-books-heading">
+  <h2 id="home-books-heading" class="text-center">{{ i18n "home-books-heading" }}</h2>
+  <p class="text-center max-w-content mx-auto">{{ i18n "home-books-intro" }}</p>
+  <div class="home-book-grid">
+    {{- range first 4 $rows -}}
+      {{- $book := .book -}}
+      {{- $page := .page -}}
+      <article class="home-book">
+        {{- if $book.has_cover -}}
+        <a class="home-book-cover-link" href="{{ $page.RelPermalink }}" tabindex="-1" aria-hidden="true">
+          <img class="home-book-cover" src="{{ $book.cover }}" alt="" width="300" height="450" loading="lazy" decoding="async">
+        </a>
+        {{- end -}}
+        <h3 class="home-book-title"><a href="{{ $page.RelPermalink }}" class="neutral-link">{{ $page.Title }}</a></h3>
+        {{ partial "buy-buttons.html" (dict "links" $book.links "context" $page "compact" true) }}
+      </article>
+    {{- end -}}
+  </div>
+  <p class="text-center mt-5xl"><a class="btn inline-block w-auto" href="{{ "/bundle/" | relLangURL }}">{{ i18n "home-books-all" }}</a></p>
+</section>
+{{- end -}}

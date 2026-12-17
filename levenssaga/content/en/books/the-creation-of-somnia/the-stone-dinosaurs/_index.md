@@ -22,8 +22,8 @@ timeline:
     yearend: -66000
 
 readability:
-  - words: 11132
-    lines: 1245
+  - words: 11135
+    lines: 1237
     score: 6
 
 blurb: "Dinosaurs control the world. Huge, strong, fast, unbeatable. So when Donte warns them of an asteroid that will hit Somnia soon and destroy even the mighty dinosaurs, nobody listens to him ... "

@@ -1,0 +1,12 @@
+{{- /* Type of a House of Wisdom article, taken from its subfolder.
+       Input: page. Returns "diaries", "wisdom" or "updates". */ -}}
+{{- $type := "wisdom" -}}
+{{- $path := strings.TrimPrefix "/" .Path -}}
+{{- $parts := split $path "/" -}}
+{{- if gt (len $parts) 1 -}}
+  {{- $segment := index $parts 1 -}}
+  {{- if in (slice "diaries" "wisdom" "updates") $segment -}}
+    {{- $type = $segment -}}
+  {{- end -}}
+{{- end -}}
+{{- return $type -}}

@@ -24,8 +24,8 @@ timeline:
     yearend: 1918
 
 readability:
-  - words: 14043
-    lines: 1451
+  - words: 14139
+    lines: 1448
     score: 6
 
 ---

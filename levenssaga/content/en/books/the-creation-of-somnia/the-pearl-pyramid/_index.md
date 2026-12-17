@@ -22,8 +22,8 @@ timeline:
     yearend: 1150
 
 readability:
-  - words: 14897
-    lines: 1746
+  - words: 14906
+    lines: 1740
     score: 6
 
 blurb: "A predator and its prey have to explore a pyramid filled with traps---together---always on the run from cruel shadowshifters. They're looking for the second part of an important legend about pyramids and gods, but find something entirely different."

@@ -1,0 +1,30 @@
+{{- $links := .links -}}
+{{- $compact := .compact | default false -}}
+{{- $lang := .context.Language.Lang -}}
+<div class="buy-buttons{{ if $compact }} buy-buttons--compact{{ end }}">
+  {{- range $links -}}
+    {{- $format := .format | default "ebook" -}}
+    {{- $format_key := printf "buy-format-%s" $format -}}
+    {{- $format_label := i18n $format_key -}}
+    {{- if not $format_label -}}{{- $format_label = $format | humanize -}}{{- end -}}
+    {{- $price := .price | default "" -}}
+    {{- $currency := .currency | default "" -}}
+    {{- $price_text := "" -}}
+    {{- if $price -}}
+      {{- $symbol := $currency -}}
+      {{- if eq $currency "USD" -}}{{- $symbol = "$" -}}
+      {{- else if eq $currency "EUR" -}}{{- $symbol = "€" -}}
+      {{- else if eq $currency "GBP" -}}{{- $symbol = "£" -}}
+      {{- else if $symbol -}}{{- $symbol = printf "%s " $symbol -}}{{- end -}}
+      {{- $number := $price -}}
+      {{- if and (eq $currency "EUR") (eq $lang "nl") -}}{{- $number = replace $number "." "," -}}{{- end -}}
+      {{- $price_text = printf "%s%s" $symbol $number -}}
+    {{- end -}}
+    <a class="buy-btn buy-btn--{{ $format }}" href="{{ .url }}" target="_blank" rel="noopener">
+      <span class="buy-btn-format">{{ $format_label }}</span>
+      <span class="buy-btn-store">{{ .label }}</span>
+      {{- with $price_text }}<span class="buy-btn-price">{{ . }}</span>{{ end -}}
+      <span class="sr-only"> ({{ i18n "opens-new-tab" }})</span>
+    </a>
+  {{- end -}}
+</div>

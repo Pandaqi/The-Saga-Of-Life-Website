@@ -49,7 +49,7 @@ export default class FontSelector
 
     const closeMenu = () => {
       fontMenu.style.display = 'none';
-      document.body.style.overflow = 'scroll';
+      document.body.style.overflow = '';
     };
 
     for(const btn of fontBtns)

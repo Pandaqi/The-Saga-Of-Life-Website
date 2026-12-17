@@ -19,8 +19,8 @@ genre: ["Active", "Scary", "Sad", "Family", "Survival", "Technology", "Science",
 blurb: "Spaceships use their final fuel to reach new planets for humans to live on. Just before their arrival, though, all those planets have suddenly vanished."
 
 readability:
-  - words: 14981
-    lines: 1596
+  - words: 14783
+    lines: 1664
     score: 6
 
 timeline:

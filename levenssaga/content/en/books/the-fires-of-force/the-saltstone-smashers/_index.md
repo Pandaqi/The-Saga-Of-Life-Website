@@ -24,8 +24,8 @@ timeline:
     yearend: -49900 # the new tools spread within a few years after the journey
 
 readability:
-  - words: 12669
-    lines: 1354
+  - words: 13540
+    lines: 1430
     score: 6
 
 ---

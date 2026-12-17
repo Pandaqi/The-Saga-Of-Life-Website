@@ -24,8 +24,8 @@ timeline:
     yearend: 1776
 
 readability:
-  - words: 14174
-    lines: 1415
+  - words: 15522
+    lines: 1532
     score: 6
 
 ---

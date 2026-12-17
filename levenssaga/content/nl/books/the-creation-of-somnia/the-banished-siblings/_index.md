@@ -22,8 +22,8 @@ timeline:
     yearend: -4500000
 
 readability:
-  - words: 13111
-    lines: 1541
+  - words: 13105
+    lines: 1534
     score: 5
 
 blurb: "Een familie godenkinderen wordt door hun woedende vader verbannen naar een brandende planeet. En veranderd van gedaante. Ze moeten snel antwoorden vinden op hun vragen, want lang overleven ze hier niet."

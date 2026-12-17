@@ -1,0 +1,80 @@
+{{- /* Word-selection lookup data: public titles and aliases in this language. */ -}}
+{{- $context := . -}}
+{{- $entries := dict -}}
+
+{{- range where site.RegularPages "Section" "characters" -}}
+  {{- $label := .Title -}}
+  {{- $url := .RelPermalink -}}
+  {{- $names := slice $label -}}
+  {{- with .Params.alsoKnownAs -}}
+    {{- range . }}{{ $names = $names | append . }}{{ end -}}
+  {{- end -}}
+  {{- range $names -}}
+    {{- $key := lower (strings.TrimSpace .) -}}
+    {{- if and $key (not (isset $entries $key)) -}}
+      {{- $entries = merge $entries (dict $key (slice $label $url "character")) -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+
+{{- range partialCached "func/get-flat-story-list.html" $context -}}
+  {{- $key := lower (strings.TrimSpace .Title) -}}
+  {{- if and $key (not (isset $entries $key)) -}}
+    {{- $entries = merge $entries (dict $key (slice .Title .RelPermalink "story")) -}}
+  {{- end -}}
+{{- end -}}
+
+{{- range where site.Pages "Type" "bundle" -}}
+  {{- if .Params.bundle -}}
+    {{- $key := lower (strings.TrimSpace .Title) -}}
+    {{- if and $key (not (isset $entries $key)) -}}
+      {{- $entries = merge $entries (dict $key (slice .Title .RelPermalink "bundle")) -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+
+{{- range $term, $_ := $context.Site.Taxonomies.cycle -}}
+  {{- $term_page := $context.Site.GetPage (printf "/cycle/%s" $term) -}}
+  {{- with $term_page -}}
+    {{- $key := lower (strings.TrimSpace .Title) -}}
+    {{- if and $key (not (isset $entries $key)) -}}
+      {{- $entries = merge $entries (dict $key (slice .Title .RelPermalink "cycle")) -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+
+{{- range $term, $_ := $context.Site.Taxonomies.timeperiod -}}
+  {{- $term_page := $context.Site.GetPage (printf "/timeperiod/%s" $term) -}}
+  {{- with $term_page -}}
+    {{- $key := lower (strings.TrimSpace .Title) -}}
+    {{- if and $key (not (isset $entries $key)) -}}
+      {{- $entries = merge $entries (dict $key (slice .Title .RelPermalink "timeperiod")) -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+
+{{- range where site.RegularPages "Type" "wisdom" -}}
+  {{- $key := lower (strings.TrimSpace .Title) -}}
+  {{- if and $key (not (isset $entries $key)) -}}
+    {{- $entries = merge $entries (dict $key (slice .Title .RelPermalink "wisdom")) -}}
+  {{- end -}}
+{{- end -}}
+
+{{- $labels := dict
+  "heading" (i18n "lookup-heading")
+  "dictionary" (i18n "lookup-dictionary")
+  "wiktionary" (i18n "lookup-wiktionary")
+  "search" (i18n "lookup-search")
+  "loading" (i18n "lookup-loading")
+  "none" (i18n "lookup-no-definition")
+  "close" (i18n "lookup-close")
+  "character" (i18n "lookup-character")
+  "story" (i18n "lookup-story")
+  "cycle" (i18n "lookup-cycle")
+  "timeperiod" (i18n "lookup-timeperiod")
+  "bundle" (i18n "lookup-bundle")
+  "wisdom" (i18n "lookup-wisdom")
+  "search_url" (printf "/%s/%s/" $context.Language.Lang (i18n "search"))
+  "lang" $context.Language.Lang
+-}}
+{{- return (dict "entries" $entries "labels" $labels) -}}

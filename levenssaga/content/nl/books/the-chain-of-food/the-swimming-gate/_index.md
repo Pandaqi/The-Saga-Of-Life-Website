@@ -27,8 +27,8 @@ timeline:
     yearend: -3000000 # de crisis duurt dagen
 
 readability:
-  - words: 15338
-    lines: 1545
+  - words: 15291
+    lines: 1537
     score: 6
 
 ---

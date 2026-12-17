@@ -21,8 +21,8 @@ timeline:
     yearend: 2575 # Mindy has roamed this planet for sixty years when the story's main events happen
 
 readability:
-  - words: 13845
-    lines: 1537
+  - words: 13855
+    lines: 1530
     score: 6
 
 blurb: "An escape rocket lands on a planet that could sustain human life. They celebrate and prepare their new home. Until they discover something else might already be crawling around."

@@ -96,4 +96,6 @@ The Saga of Life will keep growing and developing. That's why there's no world m
 
 You can always visit my [portfolio](https://portfolio.tiamopastoor.com) for an overview of all my work and my latest projects. Or you can [become a patreon](https://patreon.com/tiamopastoor) to always get the latest updates and announcements.
 
+Longer articles and writing diaries about the saga now live in the [House of Wisdom](/en/house-of-wisdom/).
+
 Well, I guess it's time to sign off and wish you joy and excitement while reading The Saga of Life :)

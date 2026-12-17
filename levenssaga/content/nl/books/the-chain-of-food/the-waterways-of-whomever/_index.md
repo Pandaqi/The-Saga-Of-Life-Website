@@ -24,8 +24,8 @@ timeline:
     yearend: 1676 # maanden van reis en onderzoek
 
 readability:
-  - words: 14985
-    lines: 1612
+  - words: 14975
+    lines: 1605
     score: 6
 
 ---

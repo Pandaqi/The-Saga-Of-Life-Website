@@ -12,89 +12,147 @@
   {{ end }}
 
   <h1 class="sr-only">{{ $title }}</h1>
-  <h2 class="text-center">{{ i18n "results" }}</h2>
-  
+
   {{ $lang := .Language.Lang }}
   {{ $page_type := .Data.Plural }}
   {{ $is_specific_option := ne $page_type (.Title | urlize) }}
 
   {{ $start_date := "" }}
-  {{ $cycle_is_done := ge (len .Paginator.Pages) 10 }}
   {{ if not .Date.IsZero }}
     {{ $start_date = time.Format "2 January, 2006" .Date }}
   {{ end }}
 
-  <p class="max-w-content mx-auto">
-    {{ if $is_specific_option }}
-      {{ if eq $page_type "character" }}
-        {{ (i18n "taxonomy-character" $title) | safeHTML }}
-      {{ else if eq $page_type "bundle" }}
-        {{ (i18n "taxonomy-bundle" $title) | safeHTML }}
-        
-        {{ $bundle_page := partial "func/get-bundle-page.html" (dict "context" . "input" .Title) }}
-        {{ $bundle_url := "" }}
-        {{ with $bundle_page }}{{ $bundle_url = .RelPermalink }}{{ end }}
-        {{ if (and $bundle_url $bundle_page) }}
-          {{ $bundle_url := or $bundle_page.Params.purchaseURL "" }}
-          {{ if $bundle_url }}
-            {{ (i18n "taxonomy-bundle-link" $bundle_url) | safeHTML }}
-          {{ else }}
-            {{ i18n "taxonomy-bundle-coming" }}
-          {{ end }}
-        {{ else }}
-          {{ i18n "taxonomy-bundle-coming" }}
-        {{ end }}
-      {{ else if eq $page_type "timeperiod" }}
-        {{ (i18n "taxonomy-timeperiod" $title) | safeHTML }}
-      {{ else if eq $page_type "cycle" }}
-        {{ (i18n "taxonomy-cycle" $title) | safeHTML }}
-        {{ $data := dict "start_date" $start_date "done" $cycle_is_done }}
-        {{ (i18n "taxonomy-cycle-status" $data) | safeHTML }}
-      {{ else if eq $page_type "genre" }}
-        {{ (i18n "taxonomy-genre" $title) | safeHTML }}
-      {{ else if eq $page_type "teaches" }}
-        {{ (i18n "taxonomy-teaches" $title) | safeHTML }}
-      {{ else if eq $page_type "refers" }}
-        {{ (i18n "taxonomy-refers" $title) | safeHTML }}
-        
-        {{ with .Site.GetPage (printf "/%s/happens/%s" $lang ($title | urlize)) }}
-          {{ (i18n "taxonomy-refers-to-happens" .RelPermalink) | safeHTML }}
-        {{ end }}
-        
-      {{ else if eq $page_type "happens" }}
-        {{ (i18n "taxonomy-happens" $title) | safeHTML }}
-        
-        {{ with .Site.GetPage (printf "/%s/refers/%s" $lang ($title | urlize)) }}
-          {{ (i18n "taxonomy-happens-to-refers" .RelPermalink) | safeHTML }}
-        {{ end }}
-
-      {{ end }}
-    {{ else }}
-      {{ (i18n "taxonomy-general" $title) | safeHTML }}
+  {{ if eq $page_type "cycle" }}
+    {{ $cycle_stories := where .Pages "Params.book" true }}
+    {{ $cycle_stories = $cycle_stories.ByWeight }}
+    {{ $cycle_characters := where .Pages "Section" "characters" }}
+    {{ $cycle_characters = $cycle_characters.ByWeight }}
+    {{ $cycle_bundles := where (where site.Pages "Type" "bundle") "Params.bundle" true }}
+    {{ $cycle_bundles = where $cycle_bundles "Params.cycle" .Data.Term }}
+    {{ $sorted := slice }}
+    {{ range $cycle_bundles }}
+      {{ $sorted = $sorted | append (dict "number" (partial "func/bundle-number.html" .) "page" .) }}
     {{ end }}
-  </p>
+    {{ $sorted = sort $sorted "number" }}
+    {{ $cycle_pages := slice }}
+    {{ range $sorted }}{{ $cycle_pages = $cycle_pages | append .page }}{{ end }}
+    {{ $cycle_is_done := ge (len $cycle_stories) 10 }}
 
-  <nav class="summary-grid">
+    <p class="max-w-content mx-auto">
+      {{ (i18n "taxonomy-cycle" $title) | safeHTML }}
+      {{ $data := dict "start_date" $start_date "done" $cycle_is_done }}
+      {{ (i18n "taxonomy-cycle-status" $data) | safeHTML }}
+    </p>
+
+    {{ if $cycle_pages }}
+      <section class="cycle-books mb-8xl">
+        <h2 class="text-center">{{ i18n "bundle-books-in-cycle" }}</h2>
+        <p class="text-center max-w-content mx-auto">{{ i18n "bundle-books-in-cycle-intro" }}</p>
+        {{ partial "bundle-grid.html" $cycle_pages }}
+      </section>
+    {{ end }}
+
+    {{ if $cycle_stories }}
+      <section class="cycle-stories mb-8xl">
+        <h2 class="text-center">{{ i18n "cycle-stories" }}</h2>
+        <nav class="summary-grid">
+          {{ range $cycle_stories }}
+            {{ partial "summary.html" . }}
+          {{ end }}
+        </nav>
+      </section>
+    {{ end }}
+
+    {{ if $cycle_characters }}
+      <section class="cycle-characters mb-8xl">
+        <h2 class="text-center">{{ i18n "cycle-characters" }}</h2>
+        <nav class="summary-grid">
+          {{ range $cycle_characters }}
+            {{ partial "summary.html" . }}
+          {{ end }}
+        </nav>
+      </section>
+    {{ end }}
+
     {{ $word_count := 0 }}
-    {{ $story_count := 0 }}
-    {{ range .Paginator.Pages.Reverse }}
-      {{ partial "summary.html" . }}
-      {{ $story_count = add $story_count 1 }}
-
+    {{ range $cycle_stories }}
       {{ range .Pages }}
         {{ if not (partial "func/test-if-chapter.html" .) }}{{ continue }}{{ end }}
         {{ $word_count = add $word_count (countwords .Content) }}
       {{ end }}
-
     {{ end }}
-  </nav>
-
-  {{ partial "taxonomy-navigation.html" . }}
-
-  {{ if $is_specific_option }}
     <aside class="taxonomy-metadata max-w-content mx-auto">
-      <p>{{ $story_count }} {{ i18n "story" (dict "Count" 2) }}, {{ $word_count | lang.FormatNumberCustom 0 }} {{ i18n "word" (dict "Count" 2) }}.</p>
+      <p>{{ len $cycle_stories }} {{ i18n "story" (dict "Count" 2) }}, {{ $word_count | lang.FormatNumberCustom 0 }} {{ i18n "word" (dict "Count" 2) }}.</p>
     </aside>
+  {{ else }}
+    <h2 class="text-center">{{ i18n "results" }}</h2>
+
+    <p class="max-w-content mx-auto">
+      {{ if $is_specific_option }}
+        {{ if eq $page_type "character" }}
+          {{ (i18n "taxonomy-character" $title) | safeHTML }}
+        {{ else if eq $page_type "bundle" }}
+          {{ (i18n "taxonomy-bundle" $title) | safeHTML }}
+
+          {{ $bundle_page := partial "func/get-bundle-page.html" (dict "context" . "input" .Title) }}
+          {{ $bundle_url := "" }}
+          {{ with $bundle_page }}{{ $bundle_url = .RelPermalink }}{{ end }}
+          {{ if (and $bundle_url $bundle_page) }}
+            {{ $bundle_url := or $bundle_page.Params.purchaseURL "" }}
+            {{ if $bundle_url }}
+              {{ (i18n "taxonomy-bundle-link" $bundle_url) | safeHTML }}
+            {{ else }}
+              {{ i18n "taxonomy-bundle-coming" }}
+            {{ end }}
+          {{ else }}
+            {{ i18n "taxonomy-bundle-coming" }}
+          {{ end }}
+        {{ else if eq $page_type "timeperiod" }}
+          {{ (i18n "taxonomy-timeperiod" $title) | safeHTML }}
+        {{ else if eq $page_type "genre" }}
+          {{ (i18n "taxonomy-genre" $title) | safeHTML }}
+        {{ else if eq $page_type "teaches" }}
+          {{ (i18n "taxonomy-teaches" $title) | safeHTML }}
+        {{ else if eq $page_type "refers" }}
+          {{ (i18n "taxonomy-refers" $title) | safeHTML }}
+
+          {{ with .Site.GetPage (printf "/%s/happens/%s" $lang ($title | urlize)) }}
+            {{ (i18n "taxonomy-refers-to-happens" .RelPermalink) | safeHTML }}
+          {{ end }}
+
+        {{ else if eq $page_type "happens" }}
+          {{ (i18n "taxonomy-happens" $title) | safeHTML }}
+
+          {{ with .Site.GetPage (printf "/%s/refers/%s" $lang ($title | urlize)) }}
+            {{ (i18n "taxonomy-happens-to-refers" .RelPermalink) | safeHTML }}
+          {{ end }}
+
+        {{ end }}
+      {{ else }}
+        {{ (i18n "taxonomy-general" $title) | safeHTML }}
+      {{ end }}
+    </p>
+
+    <nav class="summary-grid">
+      {{ $word_count := 0 }}
+      {{ $story_count := 0 }}
+      {{ range .Paginator.Pages.Reverse }}
+        {{ partial "summary.html" . }}
+        {{ $story_count = add $story_count 1 }}
+
+        {{ range .Pages }}
+          {{ if not (partial "func/test-if-chapter.html" .) }}{{ continue }}{{ end }}
+          {{ $word_count = add $word_count (countwords .Content) }}
+        {{ end }}
+      {{ end }}
+    </nav>
+
+    {{ partial "taxonomy-navigation.html" . }}
+
+    {{ if $is_specific_option }}
+      <aside class="taxonomy-metadata max-w-content mx-auto">
+        <p>{{ $story_count }} {{ i18n "story" (dict "Count" 2) }}, {{ $word_count | lang.FormatNumberCustom 0 }} {{ i18n "word" (dict "Count" 2) }}.</p>
+      </aside>
+    {{ end }}
   {{ end }}
 {{ end }}
-

@@ -22,9 +22,9 @@ timeline:
     yearend: 490
 
 readability:
-  - words: 14942
-    lines: 1740
-    score: 6
+  - words: 14956
+    lines: 1733
+    score: 5
 
 blurb: "Schildpadvrienden vragen zich af waar hun onderwaterstad vandaan komt en waarom het steeds verder wegdrijft. Met geheime hulp van een Kompaan proberen ze het mysterie te ontrafelen voordat het te laat is, maar niets is wat het lijkt."
 

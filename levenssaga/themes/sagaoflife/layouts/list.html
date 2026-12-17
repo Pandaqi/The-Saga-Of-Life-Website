@@ -12,7 +12,9 @@
       </h1>
     </div>
 
-    {{ $is_unlocked := not .Params.locked }}
+    {{ $lock := partial "func/get-story-lock.html" . }}
+    {{ $is_unlocked := not $lock.locked }}
+    {{ $auto_locked := and $lock.locked (not $lock.manual) }}
     <article>
       
       <section class="mb-4xl">
@@ -22,9 +24,30 @@
         </div>
       </section>
 
-      {{ if $is_unlocked }}
+      {{ if $auto_locked }}
+        {{ partial "story-lock-panel.html" (dict "page" . "story" . "lock" $lock "chapter" 0) }}
+        {{ if gt $lock.demo_chapters 0 }}
+          <section class="mb-8xl">
+            <h2 class="text-center">{{ i18n "story-preview-heading" }}</h2>
+            <nav class="summary-grid">
+              {{ range .Pages }}
+                {{ if not (partial "func/test-if-chapter.html" .) }}{{ continue }}{{ end }}
+                {{ $num := partial "func/read-chapter-num.html" . }}
+                {{ if and (gt $num 0) (le $num $lock.demo_chapters) }}
+                  {{ partial "summary.html" . }}
+                {{ end }}
+              {{ end }}
+            </nav>
+          </section>
+        {{ end }}
+      {{ else if $is_unlocked }}
         {{ partial "quick-read-buttons.html" . }}
         {{ partial "book-chapter-list.html" . }}
+        {{ if $lock.has_book }}
+          <div class="story-book-promo">
+            {{ partial "book-promo.html" (dict "context" . "bundle" .Params.bundle "book" $lock.book) }}
+          </div>
+        {{ end }}
       {{ else }}
         <div class="max-w-content mx-auto">
           <h2 class="text-center">{{ i18n "book-locked" }}</h2>
@@ -33,10 +56,15 @@
           {{ with $bundle_page }}{{ $bundle_url = .RelPermalink }}{{ end }}
           <p>{{ (i18n "book-locked-explanation" $bundle_url) | safeHTML }}</p>
         </div>
+        {{ if $lock.has_book }}
+          <div class="story-book-promo">
+            {{ partial "book-promo.html" (dict "context" . "bundle" .Params.bundle "book" $lock.book) }}
+          </div>
+        {{ end }}
       {{ end }}
     </article>
 
-    {{ if $is_unlocked }}
+    {{ if and $is_unlocked (not $auto_locked) }}
       {{ partial "book-metadata.html" . }}
     {{ end }}
 

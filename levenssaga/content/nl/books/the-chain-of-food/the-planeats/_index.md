@@ -20,8 +20,8 @@ genre: ["Actief", "Eng", "Verdrietig", "Familie", "Overleven", "Technologie", "W
 blurb: "Ruimteschepen gebruiken hun laatste brandstof om nieuwe planeten te bereiken waar mensen kunnen leven. Vlak voordat ze aankomen, zijn al die planeten plotseling nergens te bekennen."
 
 readability:
-  - words: 14981
-    lines: 1596
+  - words: 15007
+    lines: 1587
     score: 6
 
 timeline:

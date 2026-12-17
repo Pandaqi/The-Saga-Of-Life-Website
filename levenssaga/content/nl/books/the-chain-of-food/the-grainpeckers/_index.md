@@ -25,8 +25,8 @@ timeline:
     yearend: -7500 # de deadline voor eten is een week
 
 readability:
-  - words: 14989
-    lines: 1617
+  - words: 14971
+    lines: 1610
     score: 6
 
 ---

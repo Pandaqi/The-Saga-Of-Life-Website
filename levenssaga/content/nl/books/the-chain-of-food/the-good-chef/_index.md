@@ -24,8 +24,8 @@ timeline:
     yearend: 1050 # tien dagen tot de klokken luiden
 
 readability:
-  - words: 13623
-    lines: 1496
+  - words: 13775
+    lines: 1497
     score: 6
 
 ---

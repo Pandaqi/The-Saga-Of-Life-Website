@@ -24,9 +24,9 @@ timeline:
     yearend: 2051 # two-week deadline, then months of rebuilding
 
 readability:
-  - words: 14867
-    lines: 1753
-    score: 5
+  - words: 15116
+    lines: 1823
+    score: 6
 
 ---
 

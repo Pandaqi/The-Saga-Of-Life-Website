@@ -22,8 +22,8 @@ timeline:
     yearend: 1494
 
 readability:
-  - words: 13187
-    lines: 1322
+  - words: 13280
+    lines: 1321
     score: 5
 
 blurb: "Meogg ziet de legendarische Zandkoning, verantwoordelijk voor Slaap, als eerste wezen ooit. Anderen zijn op weg naar hetzelfde eiland als zij, maar met kwade bedoelingen. Dus er zit maar één ding op: samen alles uit de kast halen om de race te winnen."

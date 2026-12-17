@@ -1,0 +1,37 @@
+{{- /* Lock status for a story page. This is the single source of truth for
+       manual full locks (Params.locked) and automatic demo/grace locks. */ -}}
+{{- $story := . -}}
+{{- $bundle_slug := or $story.Params.bundle "" -}}
+{{- $book := partial "func/get-book.html" (dict "context" $story "bundle" $bundle_slug) -}}
+{{- $manual_locked := or $story.Params.locked false -}}
+{{- $locked := false -}}
+{{- $mode := "demo" -}}
+{{- $demo := 1 -}}
+{{- $free_release := "" -}}
+{{- if $manual_locked -}}
+  {{- $locked = true -}}
+  {{- $mode = "locked" -}}
+  {{- $demo = 0 -}}
+{{- else if $book -}}
+  {{- $mode = or $book.mode "demo" -}}
+  {{- $demo = int (or $book.demo_chapters 1) -}}
+  {{- if eq $mode "locked" -}}{{- $demo = 0 -}}{{- end -}}
+  {{- if and $book.has_cover $book.has_links -}}
+    {{- $free_release = $book.free_release -}}
+    {{- if $free_release -}}
+      {{- $release_time := time.AsTime $free_release -}}
+      {{- if (now).Before $release_time -}}{{- $locked = true -}}{{- end -}}
+    {{- else -}}
+      {{- $locked = true -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return (dict
+  "locked" $locked
+  "manual" $manual_locked
+  "mode" $mode
+  "demo_chapters" $demo
+  "free_release" $free_release
+  "book" $book
+  "has_book" (not (eq $book false))
+) -}}

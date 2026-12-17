@@ -1,0 +1,27 @@
+# Manual buy links for the Saga of Life books. This file sits in the site
+# root (outside data/) so Hugo does not try to parse it as a data file.
+#
+# One link per line, fields separated by `|`. Blank lines and lines starting
+# with `#` are ignored. Sync keeps these links and marks them as manual, so a
+# later automatic search never removes or overwrites them.
+#
+# Simple form (language, store and format are guessed from the URL):
+#   bundle | url
+#
+# Full form:
+#   bundle | lang | store | format | url | price | currency
+#
+# The bundle can be its key, number, title or a localized title. Known stores:
+# amazon, apple, kobo, barnesandnoble, googleplay, bol, bookspot, bruna,
+# books2read, other. Formats: ebook, paperback, hardcover, all.
+#
+# Kobo (checked December 2026; Kobo blocks automated refresh requests)
+dreamdinos-animalgods | en | kobo | ebook | https://www.kobo.com/us/en/ebook/dreamdinos-animalgods | 4.99 | USD
+wings-traitors | en | kobo | ebook | https://www.kobo.com/us/en/ebook/wings-traitors | 4.99 | USD
+turtles-shadowshifters | en | kobo | ebook | https://www.kobo.com/us/en/ebook/turtles-shadowshifters | 4.99 | USD
+sleepsorcerers-timefolders | en | kobo | ebook | https://www.kobo.com/us/en/ebook/sleepsorcerers-timefolders | 4.99 | USD
+rockets-aliens | en | kobo | ebook | https://www.kobo.com/us/en/ebook/rockets-aliens | 4.99 | USD
+dreamdinos-animalgods | nl | kobo | ebook | https://www.kobo.com/nl/nl/ebook/droomdino-s-knuffelgoden | 4.99 | EUR
+wings-traitors | nl | kobo | ebook | https://www.kobo.com/nl/nl/ebook/vleugels-verraders | 4.99 | EUR
+turtles-shadowshifters | nl | kobo | ebook | https://www.kobo.com/nl/nl/ebook/schildpadden-schaduwsluipers | 4.99 | EUR
+sleepsorcerers-timefolders | nl | kobo | ebook | https://www.kobo.com/nl/nl/ebook/dromenspelers-tijdverdelers | 4.99 | EUR

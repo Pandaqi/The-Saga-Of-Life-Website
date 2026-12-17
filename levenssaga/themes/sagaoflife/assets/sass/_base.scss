@@ -135,6 +135,13 @@ input[type="submit"]:hover,
   color: var(--btn-text-hover);
 }
 
+.character-link-plain,
+.character-link-plain:hover {
+  background-color: var(--btn-bg);
+  color: var(--btn-text);
+  cursor: default;
+}
+
 button:disabled,
 input[type="submit"]:disabled {
   cursor: not-allowed;

@@ -21,8 +21,8 @@ timeline:
     yearend: -8000
 
 readability:
-  - words: 11288
-    lines: 1261
+  - words: 11283
+    lines: 1252
     score: 6
 
 blurb: "When Bella, goddess of beauty and wisdom, is abducted, her family is left behind with endless questions. But mostly with anger and the resolve to do absolutely anything to get her back."

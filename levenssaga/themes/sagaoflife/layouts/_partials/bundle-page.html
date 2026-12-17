@@ -1,6 +1,7 @@
 {{ $stories := where site.Pages "Params.bundle" .Params.bundleSlug }}
 {{ $stories = $stories.ByWeight }}
 {{ $cycle_page := site.GetPage (printf "/cycle/%s" .Params.cycle) }}
+{{ $book := partial "func/get-book.html" (dict "context" . "bundle" .Params.bundleSlug) }}
 
 <article class="max-w-content mx-auto">
   <header class="text-center mb-6xl">
@@ -15,9 +16,13 @@
     </div>
   </header>
 
-  {{ with .Params.purchaseURL }}
+  {{ if $book }}
+    <div class="mb-8xl">
+      {{ partial "book-promo.html" (dict "context" . "bundle" .Params.bundleSlug "book" $book "variant" "showcase" "heading" (i18n "buy-book-heading")) }}
+    </div>
+  {{ else if .Params.purchaseURL }}
     <p class="text-center mb-6xl">
-      <a class="btn inline-block w-auto" href="{{ . }}">{{ i18n "bundle-buy" }}</a>
+      <a class="btn inline-block w-auto" href="{{ .Params.purchaseURL }}" target="_blank" rel="noopener">{{ i18n "bundle-buy" }}</a>
     </p>
   {{ else }}
     <p class="text-center mb-6xl">{{ i18n "taxonomy-bundle-coming" }}</p>
@@ -30,7 +35,9 @@
     {{ end }}
   </nav>
 
+  {{ $all_bundles_url := "/bundle/" | relLangURL }}
+  {{ with site.GetPage "/bundle" }}{{ $all_bundles_url = .RelPermalink }}{{ end }}
   <p class="text-center mt-5xl">
-    <a href="{{ .Parent.RelPermalink }}" class="btn inline-block w-auto">&laquo; {{ i18n "bundle-back" }}</a>
+    <a href="{{ $all_bundles_url }}" class="btn inline-block w-auto">&laquo; {{ i18n "bundle-back" }}</a>
   </p>
 </article>

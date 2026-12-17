@@ -10,20 +10,43 @@
     {{ $chapter_num := partial "func/read-chapter-num.html" . }}
     {{ $story_page := .CurrentSection }}
     {{ $is_chapter := partial "func/test-if-chapter.html" . }}
+    {{ $lock := partial "func/get-story-lock.html" $story_page }}
+    {{ $show_content := true }}
+    {{ if and $lock.locked $is_chapter }}
+      {{ if gt $chapter_num $lock.demo_chapters }}
+        {{ $show_content = false }}
+      {{ end }}
+    {{ end }}
 
-    <div class="reader max-w-content">
-      {{ .Content }}
-    </div>
+    {{ if $show_content }}
+      {{ if and $lock.book $lock.locked $is_chapter }}
+        <p class="reader-demo-banner">
+          {{ i18n "demo-banner" (dict "Chapter" $chapter_num) }} &middot;
+          <a href="{{ $lock.book.bundle_url }}">{{ i18n "demo-banner-link" }}</a>
+        </p>
+      {{ end }}
 
-    {{ partial "article-navigation.html" (dict "context" . "type" "hoofdstuk") }}
-
-    {{ if or (eq $chapter_num 1) (eq $chapter_num 10) }}
-      <div class="book-navigation-container underneath-reader max-w-content mx-auto">
-        <h2 class="text-center font-size-h3 my-xl">{{ i18n "chapter-nav" }}</h2>
-        <p>{{ i18n "chapter-nav-instruction" }}</p>
-        {{ partial "book-navigation.html" $story_page }}
+      <div class="reader max-w-content">
+        {{ .Content }}
       </div>
-    
+
+      {{ partial "article-navigation.html" (dict "context" . "type" "hoofdstuk") }}
+
+      {{ if and $lock.has_book $is_chapter }}
+        <div class="chapter-book-promo">
+          {{ partial "book-promo.html" (dict "context" . "bundle" $story_page.Params.bundle "book" $lock.book "heading" (cond $lock.locked (i18n "chapter-book-continue") (i18n "buy-book-heading"))) }}
+        </div>
+      {{ end }}
+
+      {{ if or (eq $chapter_num 1) (eq $chapter_num 10) }}
+        <div class="book-navigation-container underneath-reader max-w-content mx-auto">
+          <h2 class="text-center font-size-h3 my-xl">{{ i18n "chapter-nav" }}</h2>
+          <p>{{ i18n "chapter-nav-instruction" }}</p>
+          {{ partial "book-navigation.html" $story_page }}
+        </div>
+      {{ end }}
+    {{ else }}
+      {{ partial "story-lock-panel.html" (dict "page" . "story" $story_page "lock" $lock "chapter" $chapter_num) }}
     {{ end }}
 
   </article>

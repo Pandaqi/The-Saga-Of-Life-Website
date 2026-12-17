@@ -1,6 +1,6 @@
 {{ define "main" }}
   {{ $client := site.SearchClient }}
-  {{ if and $client (not hugo.IsDevelopment) }}{{ $client = $client | minify | fingerprint }}{{ end }}
+  {{ $locked_chapters := partial "func/get-locked-chapter-urls.html" . }}
 
   {{ $icons := dict }}
   {{ range partialCached "func/get-flat-story-list.html" . }}
@@ -27,6 +27,7 @@
 
   <div id="search-app" class="search-page"
     data-search-client="{{ with $client }}{{ .RelPermalink }}{{ end }}"
+    data-locked-chapters="{{ $locked_chapters | jsonify }}"
     data-icons="{{ $icons | jsonify }}"
     data-cycle-titles="{{ $cycle_titles | jsonify }}"
     data-timeperiod-titles="{{ $timeperiod_titles | jsonify }}"

@@ -23,8 +23,8 @@ timeline:
     yearend: 2510 # de ontsnapping, de reis van tien jaar en de jaren op Whistlehaven voordat Mindy vertrekt
 
 readability:
-  - words: 13536
-    lines: 1363
+  - words: 13571
+    lines: 1369
     score: 6
 
 blurb: "Het klimaat is omgeslagen. Door de verdwenen zonnestralen kunnen dieren en planten bijna niet meer leven. Dus als mensen raketten de ruimte insturen, zien zij maar één optie: stiekem meegaan voordat de laatste raket is vertrokken."

@@ -5,6 +5,17 @@
     </svg>
   </button>
   <div class="font-menu-container">
+    <div class="font-category-block reading-size-block bg-font-category-modern">
+      <h2>{{ i18n "reading-size-heading" }}</h2>
+      <p class="reading-size-hint">{{ i18n "reading-size-hint" }}</p>
+      <div class="reading-size-controls" role="group" aria-label="{{ i18n "reading-size-heading" }}">
+        <button type="button" class="reading-size-btn" data-text-size="sm" aria-pressed="false" title="{{ i18n "reading-size-sm" }}"><span aria-hidden="true" class="reading-size-a reading-size-a--sm">A</span><span class="sr-only">{{ i18n "reading-size-sm" }}</span></button>
+        <button type="button" class="reading-size-btn" data-text-size="md" aria-pressed="true" title="{{ i18n "reading-size-md" }}"><span aria-hidden="true" class="reading-size-a reading-size-a--md">A</span><span class="sr-only">{{ i18n "reading-size-md" }}</span></button>
+        <button type="button" class="reading-size-btn" data-text-size="lg" aria-pressed="false" title="{{ i18n "reading-size-lg" }}"><span aria-hidden="true" class="reading-size-a reading-size-a--lg">A</span><span class="sr-only">{{ i18n "reading-size-lg" }}</span></button>
+        <button type="button" class="reading-size-btn" data-text-size="xl" aria-pressed="false" title="{{ i18n "reading-size-xl" }}"><span aria-hidden="true" class="reading-size-a reading-size-a--xl">A</span><span class="sr-only">{{ i18n "reading-size-xl" }}</span></button>
+      </div>
+    </div>
+
     <div class="font-category-block bg-font-category-book">
       <h2>{{ i18n "font-select-instruction" }}</h2>
       <div class="font-container max-w-content mx-auto">

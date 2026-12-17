@@ -27,11 +27,17 @@
 
 {{ define "main" }}
 {{ $story := .Parent.CurrentSection }}
+{{ $lock := partial "func/get-story-lock.html" $story }}
 <article class="reader-container">
     <div class="reader">
+        {{ if $lock.locked }}
+            <p class="print-lock-note" style="text-align:center;font-style:italic;">{{ i18n "print-locked-note" }}</p>
+        {{ end }}
         {{ range $story.Pages }}
             {{ $is_chapter := partial "func/test-if-chapter.html" . }}
             {{ if not $is_chapter }}{{ continue }}{{ end }}
+            {{ $chapter_num := partial "func/read-chapter-num.html" . }}
+            {{ if and $lock.locked (gt $chapter_num $lock.demo_chapters) }}{{ continue }}{{ end }}
             <h2>{{ partial "func/get-chapter-heading.html" . }}</h2>
             <div class="content">
                 {{ .Content }}

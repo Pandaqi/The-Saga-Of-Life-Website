@@ -5,7 +5,11 @@ import MobileMenu from "./mobile-menu"
 import Navigation from "./navigation"
 import ProgressSaver from "./progress-saver"
 import Bookshelf from "./bookshelf"
+import ReadingProgress from "./reading-progress"
+import ReadingSettings from "./reading-settings"
 import Search from "./search"
+import SelectionLookup from "./selection-lookup"
+import Shortcuts from "./shortcuts"
 import ThemeSelector from "./theme-selector"
 
 window.addEventListener("load", () => {
@@ -18,5 +22,9 @@ window.addEventListener("load", () => {
     const themeSelector = new ThemeSelector();
     const navButtons = new Navigation();
     const mobileMenu = new MobileMenu();
+    const readingSettings = new ReadingSettings();
+    new ReadingProgress();
+    SelectionLookup.initialize();
+    new Shortcuts(readingSettings);
     Search.initialize();
 })

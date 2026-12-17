@@ -21,8 +21,8 @@ timeline:
     yearend: -48000
 
 readability:
-  - words: 11644
-    lines: 1240
+  - words: 11652
+    lines: 1230
     score: 6
 
 blurb: "All creatures collaborate to build a gigantic staircase towards the heavens. The most impressive and tallest structure they ever made. The gods don't understand why, but they do know they aren't allowed to reach too high ... "

@@ -21,8 +21,8 @@ timeline:
     yearend: -4500000
 
 readability:
-  - words: 13141
-    lines: 1559
+  - words: 13113
+    lines: 1552
     score: 6
 
 blurb: "A family of demigods is banished by their fearsome Father to a burning planet. And transformed into animals. They must find answers and fast, for they won't survive long in this hellscape."

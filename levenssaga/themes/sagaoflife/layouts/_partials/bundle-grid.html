@@ -2,10 +2,36 @@
   {{ range . }}
     {{ $stories := where site.Pages "Params.bundle" .Params.bundleSlug }}
     {{ if gt (len $stories) 0 }}
-      <section class="summary">
-        <a href="{{ .RelPermalink }}" class="neutral-link block w-full h-full p-4xl">
-          <h2 class="summary-title">{{ .Title }}</h2>
-          <p class="summary-blurb">{{ .Content }}</p>
+      {{ $book := partial "func/get-book.html" (dict "context" . "bundle" .Params.bundleSlug) }}
+      <section class="summary summary--bundle">
+        <a href="{{ .RelPermalink }}" class="neutral-link block w-full h-full p-4xl bundle-card">
+          {{ if and $book $book.has_cover }}
+            <div class="bundle-card-cover">
+              <img src="{{ $book.cover }}" alt="{{ i18n "buy-book-cover-alt" (dict "Title" .Title) }}" width="300" height="450" loading="lazy" decoding="async">
+            </div>
+          {{ end }}
+          <div class="bundle-card-body">
+            <p class="section-metadata">
+              {{ (i18n "bundle" (dict "Count" 1)) | humanize }} {{ printf "%03d" (partial "func/bundle-number.html" .) }}
+              {{ with $book }}{{ if .has_links }} &middot; <span class="bundle-card-badge">{{ i18n "book-badge-available" }}</span>{{ end }}{{ end }}
+            </p>
+            <h2 class="summary-title">{{ .Title }}</h2>
+            <p class="summary-blurb">{{ .Content | plainify }}</p>
+            {{ with $book }}
+              {{ if .has_links }}
+                <div class="bundle-card-offers">
+                  {{ range first 3 .links }}
+                    {{ $offer := . }}
+                    {{ $format_label := i18n (printf "buy-format-%s" $offer.format) }}
+                    {{ if not $format_label }}{{ $format_label = $offer.format | humanize }}{{ end }}
+                    <span class="bundle-card-offer">{{ $format_label }} &middot; {{ $offer.label }}{{ with $offer.price }} &middot; {{ $offer.currency }} {{ . }}{{ end }}</span>
+                  {{ end }}
+                </div>
+              {{ else }}
+                <p class="bundle-card-coming">{{ i18n "buy-book-coming" }}</p>
+              {{ end }}
+            {{ end }}
+          </div>
         </a>
       </section>
     {{ end }}

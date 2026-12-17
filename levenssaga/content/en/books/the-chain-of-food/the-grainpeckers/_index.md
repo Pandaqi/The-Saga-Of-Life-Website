@@ -24,8 +24,8 @@ timeline:
     yearend: -7500 # the food deadline is one week
 
 readability:
-  - words: 14989
-    lines: 1617
+  - words: 14544
+    lines: 1628
     score: 6
 
 ---

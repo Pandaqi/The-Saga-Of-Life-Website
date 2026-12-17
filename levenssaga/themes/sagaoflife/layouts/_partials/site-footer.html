@@ -29,6 +29,7 @@
 
     {{ $about_text := i18n "about" }}
     {{ $bookshelf_text := i18n "bookshelf" (dict "Count" 1) }}
+    {{ $wisdom_page := .Site.GetPage (printf "/%s" (i18n "wisdom-path")) }}
 
     <nav class="w-full max-w-footer-nav max-medium:max-w-full">
       <h2 class="drop-cap-lg font-size-h3 my-xl">{{ i18n "misc" | humanize }}</h2>
@@ -40,8 +41,9 @@
         <li>&nbsp;</li>
         <li><button class="changeFontBtn py-lm">{{ i18n "footer-change-font" }}</button></li>
         <li><button class="changeThemeBtn py-lm" data-theme-toggle aria-haspopup="true" aria-expanded="false" aria-controls="theme-menu">{{ i18n "footer-change-theme" }}</button></li>
-        {{ if .IsTranslated }}<li><button class="changeLanguageBtn py-lm">{{ i18n "footer-change-language" }}</button></li>{{ end }}
+        <li><button class="changeLanguageBtn py-lm">{{ i18n "footer-change-language" }}</button></li>
         <li><a href="{{ $base_url }}/{{ $bookshelf_text }}/" class="btn">{{ i18n "footer-bookshelf" }}</a></li>
+        {{ with $wisdom_page }}<li><a href="{{ .RelPermalink }}" class="btn">{{ i18n "menu-wisdom" }}</a></li>{{ end }}
 
         <li>&nbsp;</li>
 
@@ -50,6 +52,7 @@
         <li><a href="{{ $base_url }}/{{ $about_text }}/" class="btn">{{ i18n "footer-about" }}</a></li>
         <li><a href="https://portfolio.tiamopastoor.com" class="btn">{{ i18n "footer-other-work" }}</a></li>
         <li><a href="{{ .Site.Params.supportPageURL }}" class="btn">{{ i18n "footer-support" }}</a></li>
+        <li><button id="shortcutsOpenBtn" type="button" class="py-lm">{{ i18n "shortcuts-open" }}</button></li>
 
         <li><a name="zoekbalk" class="invisible-link"></a>{{ partialCached "search-form.html" . }}</li>
       </ul>

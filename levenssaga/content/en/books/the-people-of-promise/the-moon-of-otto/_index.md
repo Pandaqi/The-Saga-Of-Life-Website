@@ -24,8 +24,8 @@ timeline:
     yearend: 1922
 
 readability:
-  - words: 14617
-    lines: 1456
+  - words: 15434
+    lines: 1517
     score: 6
 
 ---

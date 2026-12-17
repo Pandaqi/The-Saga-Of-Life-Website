@@ -22,8 +22,8 @@ timeline:
     yearend: -48000
 
 readability:
-  - words: 12074
-    lines: 1220
+  - words: 12050
+    lines: 1210
     score: 6
 
 blurb: "Alle wezens werken samen aan een gigantische trap naar de hemel. Het knapste en hoogste dat ze ooit hebben gemaakt. De goden begrijpen niet waarom, maar weten wel dat ze niet té hoog mogen komen ..."

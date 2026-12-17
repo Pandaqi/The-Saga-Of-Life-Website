@@ -48,9 +48,13 @@ summaryLength = 20
 [pagination]
   pagerSize = 10
 
+[markup.goldmark.renderer]
+  unsafe = true
+
 [search]
   enable = true
   facets = ['cycle', 'timeperiod', 'bundle', 'genre']
+
   [search.fields]
     title = 5
     description = 2

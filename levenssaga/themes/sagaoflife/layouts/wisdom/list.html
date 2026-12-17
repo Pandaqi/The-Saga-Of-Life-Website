@@ -1,0 +1,65 @@
+{{ define "main" }}
+  {{ $root := .Site.GetPage (printf "/%s" (i18n "wisdom-path")) }}
+  {{ $is_root := and $root (eq .RelPermalink $root.RelPermalink) }}
+  {{ $articles := where .RegularPagesRecursive.ByDate.Reverse "Type" "wisdom" }}
+  <div class="wisdom-page mx-auto max-w-page">
+    <nav class="breadcrumbs" aria-label="{{ i18n "breadcrumb" }}">
+      <a href="{{ .Site.Home.RelPermalink }}">{{ i18n "site-name" }}</a>
+      <span aria-hidden="true">»</span>
+      {{ if and $root (not $is_root) }}
+        <a href="{{ $root.RelPermalink }}">{{ $root.Title }}</a>
+        <span aria-hidden="true">»</span>
+      {{ end }}
+      <span aria-current="page">{{ .Title }}</span>
+    </nav>
+
+    <header class="text-center mb-6xl">
+      {{ if not $is_root }}
+        <p class="wisdom-section-badge">{{ partial "wisdom-badge.html" . }}</p>
+      {{ end }}
+      <h1>{{ .Title }}</h1>
+      {{ with .Content }}
+        <div class="reader max-w-content mx-auto text-left">{{ . }}</div>
+      {{ end }}
+    </header>
+
+    {{ if and $is_root $root }}
+      <nav class="wisdom-types" aria-label="{{ i18n "wisdom-browse-types" }}">
+        {{ range slice "diaries" "wisdom" "updates" }}
+          {{ $type_page := $.Site.GetPage (printf "/%s/%s" (i18n "wisdom-path") .) }}
+          {{ with $type_page }}
+            {{ $count := len (where .RegularPagesRecursive "Type" "wisdom") }}
+            <a class="wisdom-type-link" href="{{ .RelPermalink }}">
+              {{ partial "wisdom-badge.html" . }}
+              <span class="wisdom-type-count">{{ $count }}</span>
+            </a>
+          {{ end }}
+        {{ end }}
+      </nav>
+      <h2 class="text-center">{{ i18n "wisdom-all" }}</h2>
+    {{ end }}
+
+    {{ if $articles }}
+      <nav class="wisdom-grid">
+        {{ range $articles }}
+          <section class="summary wisdom-card">
+            <a href="{{ .RelPermalink }}" class="neutral-link block w-full h-full p-4xl wisdom-card-link">
+              <p class="section-metadata wisdom-card-meta">
+                {{ partial "wisdom-badge.html" . }}
+                <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format ":date_long" }}</time>
+                <span>&middot;</span>
+                <span>{{ i18n "wisdom-reading-time" (dict "Minutes" .ReadingTime) }}</span>
+              </p>
+              <h2 class="summary-title">{{ .Title }}</h2>
+              <p class="wisdom-card-excerpt">
+                {{ with .Description }}{{ . }}{{ else }}{{ .Summary | plainify | truncate 200 }}{{ end }}
+              </p>
+            </a>
+          </section>
+        {{ end }}
+      </nav>
+    {{ else }}
+      <p class="text-center">{{ i18n "wisdom-empty" }}</p>
+    {{ end }}
+  </div>
+{{ end }}

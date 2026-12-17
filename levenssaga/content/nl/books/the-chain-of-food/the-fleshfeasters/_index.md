@@ -27,8 +27,8 @@ timeline:
     yearend: -250000 # het hele verhaal beslaat een paar maanden
 
 readability:
-  - words: 14994
-    lines: 1552
+  - words: 14704
+    lines: 1527
     score: 6
 
 ---

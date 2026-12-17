@@ -25,8 +25,8 @@ timeline:
     yearend: 50 # de reis eindigt voor Marta de 17e
 
 readability:
-  - words: 14152
-    lines: 1509
+  - words: 14529
+    lines: 1533
     score: 6
 
 ---

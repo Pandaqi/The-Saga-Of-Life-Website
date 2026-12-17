@@ -22,8 +22,8 @@ timeline:
     yearend: 1900
 
 readability:
-  - words: 14992
-    lines: 1905
+  - words: 15408
+    lines: 1929
     score: 5
 
 blurb: "Twee zusjes, met de kracht om door _tijd_ en _ruimte_ te reizen, komen terecht in een hevig gevecht. Ze proberen met hun gaven te voorkomen dat het gevecht ooit plaatsvindt, maar spelen met tijd heeft gevolgen ..."

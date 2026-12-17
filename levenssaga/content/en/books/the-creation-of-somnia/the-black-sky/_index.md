@@ -23,8 +23,8 @@ timeline:
 
 # Possibly skipped a few paragraphs here and there in the translation, not sure
 readability:
-  - words: 12981
-    lines: 1386
+  - words: 12966
+    lines: 1376
     score: 6
 
 blurb: "The climate has turned. The loss of sunlight makes it hard for plants and animals to survive. So when humans start sending spaceships into the galaxy, only one option remains: secretly come along before the Last Rocket has left."

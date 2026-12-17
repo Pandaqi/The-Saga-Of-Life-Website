@@ -13,6 +13,7 @@ $breakpoint-small: 480px;
 $breakpoint-medium: 620px;
 $breakpoint-large: 800px;
 $breakpoint-main: 920px;
+$breakpoint-wide: 1040px;
 
 $base-font-size: 21px;
 $base-font-size-responsive: 15px;
@@ -96,7 +97,7 @@ $spaces: (
   "11xl": 5em,
   "12xl": 6em,
   "13xl": 8em,
-  "header-buttons": 10em,
+  "header-buttons": 28em,
   "summary-bottom": 75px,
   "neg-xs": -0.25em,
   "neg-m": -0.5em,
@@ -157,7 +158,9 @@ $z-layers: (
   "welcome-mask": 850,
   "welcome": 900,
   "header-mask": 950,
+  "reading-progress": 1050,
   "header": 1000,
+  "lookup": 1100,
   "timeline-menu": 20,
 );
 
@@ -189,6 +192,16 @@ $widths: (
   "timeline-search": 420px,
   "timeline-panel": 1200px,
   "scrollbar": 12px,
+  "wisdom-card": 400px,
+  "wisdom-sidebar": 220px,
+  "book-home-card": 11em,
+  "book-home-cover": 9em,
+  "book-promo-cover": 10em,
+  "bundle-card-cover": 9em,
+  "bundle-card-cover-mobile": 7em,
+  "book-cover-sm": 3em,
+  "lookup": 24em,
+  "reading-size-btn": 3em,
 );
 
 $heights: (
@@ -208,6 +221,7 @@ $heights: (
   "timeline-ribbon": 38px,
   "timeline-axis": 38px,
   "timeline-search-result": 64px,
+  "reading-size-btn": 3em,
 );
 
 $icon-sizes: (
@@ -292,6 +306,7 @@ $color-contrast-scrollbar-track: $color-contrast-page-bg;
 $color-contrast-scrollbar-thumb: $color-contrast-chrome;
 $color-contrast-scrollbar-thumb-hover: $color-contrast-link;
 
+$aspect-book-cover: unquote("2 / 3");
 $filter-icon-dark-hover: unquote("invert(1) brightness(1.35)");
 $transition-theme: background-color 0.25s, color 0.25s, border-color 0.25s;
 
@@ -322,6 +337,8 @@ $filter-none: unquote("none");
   --font-family-body: "Georgia", Georgia, serif;
   --font-family-dropcap: "Camelot Caps", Georgia, serif;
   --font-size-root: #{$base-font-size};
+  --text-scale: 1;
+  --aspect-book-cover: #{$aspect-book-cover};
 
   @each $name, $value in $font-sizes {
     --font-size-#{$name}: #{$value};
@@ -515,6 +532,7 @@ $filter-none: unquote("none");
 
   body.#{$name},
   .summary.#{$name},
+  .wisdom-badge.#{$name},
   .timeline-scheme-#{$name} {
     --scheme-text: #{map.get($info, "col")};
     --scheme-bg: #{map.get($info, "bg")};
@@ -526,6 +544,17 @@ $filter-none: unquote("none");
     --scheme-footer-copyright: #{$base-color};
     --scheme-footer-link: #{$base-color};
     --scheme-footer-link-hover: #{$hover-color};
+    @if $is-inverted {
+      --scheme-section-text: #{map.get($info, "col")};
+      --scheme-section-link: #{map.get($info, "col")};
+      --scheme-section-link-hover: #{$color-white};
+      --scheme-header-text: #{map.get($info, "col")};
+      --scheme-header-link: #{map.get($info, "col")};
+      --scheme-header-link-hover: #{$color-white};
+      --scheme-footer-copyright: #{map.get($info, "col")};
+      --scheme-footer-link: #{map.get($info, "col")};
+      --scheme-footer-link-hover: #{$color-white};
+    }
     --scheme-dropcap: #{color.scale(map.get($info, "col"), $lightness: 20%)};
     --scheme-chrome-bg: #{color.scale(map.get($info, "bg"), $lightness: -20%)};
     --scheme-print-link: #{if($is-inverted, $color-white, $color-black)};
@@ -655,6 +684,7 @@ $filter-none: unquote("none");
 
   [data-theme="dark"] body.#{$name},
   [data-theme="dark"] .summary.#{$name},
+  [data-theme="dark"] .wisdom-badge.#{$name},
   [data-theme="dark"] .timeline-scheme-#{$name} {
     --scheme-text: #{$dark-text};
     --scheme-bg: #{$dark-bg};
@@ -788,6 +818,7 @@ $filter-none: unquote("none");
 
   [data-theme="contrast"] body.#{$name},
   [data-theme="contrast"] .summary.#{$name},
+  [data-theme="contrast"] .wisdom-badge.#{$name},
   [data-theme="contrast"] .timeline-scheme-#{$name} {
     --scheme-text: #{$color-contrast-text};
     --scheme-bg: #{$color-contrast-page-bg};
@@ -833,6 +864,7 @@ $filter-none: unquote("none");
   .font-#{$name} {
     font-family: $family;
     font-size: calc(#{map.get($info, "size")} * #{$base-font-size-responsive} + #{$responsive-viewport-factor});
+    font-size: calc(var(--text-scale, 1) * (#{map.get($info, "size")} * #{$base-font-size-responsive} + #{$responsive-viewport-factor}));
     @if map.has-key($info, "line-height") {
       line-height: $base-line-height * map.get($info, "line-height");
     }

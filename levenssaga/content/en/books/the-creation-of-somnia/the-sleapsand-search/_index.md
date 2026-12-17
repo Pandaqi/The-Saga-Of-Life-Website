@@ -21,8 +21,8 @@ timeline:
     yearend: 1494
 
 readability:
-  - words: 13432
-    lines: 1397
+  - words: 13430
+    lines: 1388
     score: 6
 
 blurb: "Meogg is the first creature ever to see the legendary Sand King, responsible for Sleep. He explains that others are sailing towards the same island as them, but with less noble intentions. Only one thing will save them: win this race at all costs."

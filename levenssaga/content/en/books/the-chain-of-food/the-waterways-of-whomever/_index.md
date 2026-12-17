@@ -23,8 +23,8 @@ timeline:
     yearend: 1676 # months of voyage and investigation
 
 readability:
-  - words: 14985
-    lines: 1612
+  - words: 16021
+    lines: 1659
     score: 6
 
 ---

@@ -11,8 +11,14 @@
           <img src="{{ $url }}" width="320" height="157" alt="Textual Logo for The Saga of Life" decoding="async" loading="eager" />
         </div>
         <div>
+          {{ $bookshelf_page := .Site.GetPage "/bookshelf" }}
+          {{ $bookshelf_url := "" }}
+          {{ with $bookshelf_page }}{{ $bookshelf_url = .RelPermalink }}{{ else }}{{ $bookshelf_url = "/bookshelf/" | relLangURL }}{{ end }}
           <p class="m-0">
             {{ i18n "home-page-intro" | safeHTML }}
+          </p>
+          <p class="home-page-hints">
+            {{ i18n "home-page-hints" (dict "LanguageListener" (i18n "language-picker-heading") "FontButton" (i18n "home-page-hint-font") "BookshelfURL" $bookshelf_url) | safeHTML }}
           </p>
         </div>
       </div>
@@ -34,6 +40,8 @@
   <div class="timeline-home-cta max-w-page mx-auto text-center mb-6xl">
     <a class="btn inline-block w-auto" href="{{ "/timeline/" | relLangURL }}">{{ i18n "timeline-open" }}</a>
   </div>
+
+  {{ partial "home-books.html" . }}
 
   <nav class="metadata-links">
     <a name="verhalen-zoeken" class="invisible-link"></a>

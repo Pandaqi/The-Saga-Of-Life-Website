@@ -88,7 +88,11 @@
         <li class="m-xs"><strong>{{ $character_text }}: </strong>
             {{ range .Params.character }}
                 {{ $character_url := partial "func/get-character-url.html" (dict "context" $page "name" .) }}
+                {{ if $character_url }}
                 <a href="{{ $character_url }}" class="btn inline-block w-auto m-2xs-rem">{{ . }}</a>
+                {{ else }}
+                <span class="btn inline-block w-auto m-2xs-rem character-link-plain">{{ . }}</span>
+                {{ end }}
             {{ end }}
         </li>
 
@@ -119,7 +123,11 @@
         <li class="m-xs"><strong>{{ $godlink_text }}: </strong>
         {{ range .Params.godlink }}
             {{ $character_url := partial "func/get-character-url.html" (dict "context" $page "name" .) }}
+            {{ if $character_url }}
             <a href="{{ $character_url }}" class="btn inline-block w-auto m-2xs-rem">{{ . }}</a>
+            {{ else }}
+            <span class="btn inline-block w-auto m-2xs-rem character-link-plain">{{ . }}</span>
+            {{ end }}
         {{ end }}
         </li>
         <li class="m-xs"><span class="metadata-comment">{{ i18n "book-godlink-explanation" | safeHTML }}</span></li>

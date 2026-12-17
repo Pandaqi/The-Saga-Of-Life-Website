@@ -22,8 +22,8 @@ timeline:
     yearend: -8000
 
 readability:
-  - words: 11791
-    lines: 1238
+  - words: 11869
+    lines: 1241
     score: 6
 
 blurb: "Als Bella, godin van schoonheid en wijsheid, wordt ontvoerd, blijft haar familie achter vol vragen. Maar vooral vol woede en in staat alles te doen om haar terug te vinden."

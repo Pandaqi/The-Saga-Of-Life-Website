@@ -25,8 +25,8 @@ timeline:
     yearend: 2051 # twee weken deadline, daarna maanden van opbouw
 
 readability:
-  - words: 14867
-    lines: 1753
+  - words: 14847
+    lines: 1744
     score: 5
 
 ---

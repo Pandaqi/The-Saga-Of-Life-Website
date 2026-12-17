@@ -1,0 +1,52 @@
+{{- /* Locked or demo story panel. Input: dict "page" PAGE "story" STORY_PAGE
+       "lock" LOCK "chapter" INT (0 on the story page) */ -}}
+{{- $page := .page -}}
+{{- $story := .story -}}
+{{- $lock := .lock -}}
+{{- $book := $lock.book -}}
+{{- $chapter := .chapter | default 0 -}}
+{{- if $book -}}
+  {{- $date_text := "" -}}
+  {{- if $book.free_release -}}
+    {{- $date_text = time.AsTime $book.free_release | time.Format ":date_long" -}}
+  {{- end -}}
+  {{- $heading := i18n "story-new-heading" -}}
+  {{- $intro := "" -}}
+  {{- if gt $chapter 0 -}}
+    {{- $heading = i18n "story-locked-heading" -}}
+    {{- $intro = i18n "story-locked-explanation" (dict "Title" $book.title) -}}
+  {{- else if gt $lock.demo_chapters 0 -}}
+    {{- $intro = i18n "story-demo-explanation" (dict "Count" $lock.demo_chapters "Title" $book.title) -}}
+  {{- else -}}
+    {{- $intro = i18n "story-locked-full-explanation" (dict "Title" $book.title) -}}
+  {{- end -}}
+  <section class="story-lock-card">
+    {{ partial "book-promo.html" (dict "context" $page "book" $book "variant" "locked" "heading" $heading "intro" $intro "show_free" true) }}
+    {{- if gt $lock.demo_chapters 0 -}}
+      {{- $chapter_one := false -}}
+      {{- range $story.Pages -}}
+        {{- if eq (partial "func/read-chapter-num.html" .) 1 -}}{{- $chapter_one = . -}}{{- end -}}
+      {{- end -}}
+      <p class="text-center story-lock-actions">
+        {{- if gt $chapter 0 -}}
+          <a class="btn inline-block w-auto" href="{{ $story.RelPermalink }}">{{ i18n "story-back" }}</a>
+        {{- end -}}
+        {{- with $chapter_one -}}
+          <a class="btn inline-block w-auto" href="{{ .RelPermalink }}">{{ i18n "story-read-demo" }}</a>
+        {{- end -}}
+      </p>
+    {{- else if gt $chapter 0 -}}
+      <p class="text-center story-lock-actions">
+        <a class="btn inline-block w-auto" href="{{ $story.RelPermalink }}">{{ i18n "story-back" }}</a>
+      </p>
+    {{- end -}}
+  </section>
+{{- else -}}
+  <section class="max-w-content mx-auto">
+    <h2 class="text-center">{{ i18n "book-locked" }}</h2>
+    {{- $bundle_page := partial "func/get-bundle-page.html" (dict "context" $story "input" $story.Params.bundle) -}}
+    {{- $bundle_url := "" -}}
+    {{- with $bundle_page }}{{ $bundle_url = .RelPermalink }}{{ end -}}
+    <p>{{ (i18n "book-locked-explanation" $bundle_url) | safeHTML }}</p>
+  </section>
+{{- end -}}

@@ -1,17 +1,36 @@
-<div id="language-picker" class="language-picker">
+<div id="language-picker" class="language-picker" role="dialog" aria-modal="true" aria-labelledby="language-picker-heading">
+    <button id="languagePickerClose" type="button" class="menu-close-btn" aria-label="{{ i18n "menu-close" }}" title="{{ i18n "menu-close" }}">
+        <svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+            <path d="M7 7l18 18M25 7L7 25" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"></path>
+        </svg>
+    </button>
     <div class="language-picker-flexbox">
         <div class="language-picker-container">
-            <h2>{{ i18n "language-picker-heading" }}</h2>
+            <h2 id="language-picker-heading">{{ i18n "language-picker-heading" }}</h2>
             <p>{{ i18n "language-picker-desc" }}</p>
-            <nav class="language-picker-navigation">
+            <nav class="language-picker-navigation" aria-label="{{ i18n "menu-language" }}">
                 {{ $pageLang := .Page.Lang }}
+                {{ $translations := dict }}
                 {{ range .Page.AllTranslations }}
-                    {{ $lang_name := .Language.Label }}
+                    {{ $translations = merge $translations (dict .Lang .) }}
+                {{ end }}
+                {{ $homePages := .Site.Home.AllTranslations }}
+                {{ if not $homePages }}{{ $homePages = slice .Site.Home }}{{ end }}
+                {{ range $homePages }}
+                    {{ $lang := .Lang }}
+                    {{ $lang_name := or .Language.Label .Language.LanguageName $lang }}
+                    {{ $target := index $translations $lang }}
+                    {{ $is_current := eq $lang $pageLang }}
+                    {{ $is_fallback := not $target }}
                     {{ $url := .RelPermalink }}
-                    {{ $cur_lang := eq $pageLang .Lang }}
-                    {{ $link_text := $lang_name }}
-                    {{ if $cur_lang }}{{ $link_text = (printf "&Rarr; %s &Larr;" $lang_name) | safeHTML }}{{ end }}
-                    <a href="{{ $url }}" class="language-button{{ if $cur_lang }} opacity-80{{ end }}"{{ if $cur_lang }} aria-current="true"{{ end }}>{{ $link_text }}</a>
+                    {{ with $target }}{{ $url = .RelPermalink }}{{ end }}
+                    <a href="{{ $url }}" class="language-button{{ if $is_current }} opacity-80{{ end }}{{ if $is_fallback }} language-button--fallback{{ end }}" hreflang="{{ $lang }}"{{ if $is_current }} aria-current="true"{{ end }}>
+                        {{- if $is_current -}}
+                            &Rarr; {{ $lang_name }} &Larr;
+                        {{- else -}}
+                            {{ $lang_name }}{{ if $is_fallback }} <span class="language-button-note">({{ i18n "language-picker-home-note" }})</span>{{ end }}
+                        {{- end -}}
+                    </a>
                 {{ end }}
             </nav>
         </div>

@@ -1,0 +1,54 @@
+{{- /* Look up synced book data for a bundle in the current language.
+       Input: dict "context" PAGE "bundle" (localized bundle slug or data key).
+       Returns false when there is no cover and no buy link yet. */ -}}
+{{- $context := .context -}}
+{{- $input := .bundle | default "" -}}
+{{- if ne (printf "%T" $input) "string" -}}{{- $input = "" -}}{{- end -}}
+{{- $result := false -}}
+{{- if $input -}}
+  {{- $bundle_page := partial "func/get-bundle-page.html" (dict "context" $context "input" $input) -}}
+  {{- $key := "" -}}
+  {{- with $bundle_page -}}
+    {{- $key = or .Params.uniqueID .Params.translationKey "" -}}
+  {{- end -}}
+  {{- if not $key -}}{{- $key = $input -}}{{- end -}}
+  {{- $data := index hugo.Data "books" -}}
+  {{- if $data -}}
+    {{- $bundles := index $data "bundles" | default dict -}}
+    {{- $bundle := index $bundles $key -}}
+    {{- if not $bundle -}}
+      {{- $bundle = index $bundles $input -}}
+    {{- end -}}
+    {{- with $bundle -}}
+      {{- $lang := $context.Language.Lang -}}
+      {{- $languages := index . "languages" | default dict -}}
+      {{- $lang_entry := index $languages $lang -}}
+      {{- if not $lang_entry -}}{{- $lang_entry = dict -}}{{- end -}}
+      {{- $links := index $lang_entry "links" | default slice -}}
+      {{- $cover := index $lang_entry "cover" | default "" -}}
+      {{- $settings := index $data "settings" | default dict -}}
+      {{- if or $cover (gt (len $links) 0) -}}
+        {{- $mode := or (index $lang_entry "mode") (index . "mode") (index $settings "mode") "demo" -}}
+        {{- $demo := or (index $lang_entry "demo_chapters") (index . "demo_chapters") (index $settings "demo_chapters") 1 -}}
+        {{- $title := or (index $lang_entry "title") (index . "title") $input -}}
+        {{- $bundle_url := "" -}}
+        {{- with $bundle_page -}}{{- $bundle_url = .RelPermalink -}}{{- end -}}
+        {{- $result = dict
+          "key" $key
+          "title" $title
+          "number" (index . "number" | default 0)
+          "cover" $cover
+          "has_cover" (ne $cover "")
+          "links" $links
+          "has_links" (gt (len $links) 0)
+          "bundle_url" $bundle_url
+          "published" (index $lang_entry "published" | default "")
+          "free_release" (index $lang_entry "free_release" | default "")
+          "mode" $mode
+          "demo_chapters" (int $demo)
+        -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return $result -}}

@@ -24,8 +24,8 @@ timeline:
     yearend: -3000000 # the crisis is measured in days
 
 readability:
-  - words: 14948
-    lines: 1445
+  - words: 14620
+    lines: 1565
     score: 6
 
 ---

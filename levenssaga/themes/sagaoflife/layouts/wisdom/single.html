@@ -1,0 +1,101 @@
+{{ define "main" }}
+  {{ $current := . }}
+  {{ $root := .Site.GetPage (printf "/%s" (i18n "wisdom-path")) }}
+  {{ $section := .CurrentSection }}
+  {{ $articles := slice }}
+  {{ with $root }}
+    {{ $articles = where .RegularPagesRecursive.ByDate.Reverse "Type" "wisdom" }}
+  {{ end }}
+  {{ $currentIndex := -1 }}
+  {{ range $i, $article := $articles }}
+    {{ if eq $article.RelPermalink $current.RelPermalink }}{{ $currentIndex = $i }}{{ end }}
+  {{ end }}
+  {{ $newer := false }}
+  {{ $older := false }}
+  {{ if gt $currentIndex 0 }}{{ $newer = index $articles (sub $currentIndex 1) }}{{ end }}
+  {{ if and (ge $currentIndex 0) (lt $currentIndex (sub (len $articles) 1)) }}{{ $older = index $articles (add $currentIndex 1) }}{{ end }}
+
+  <div class="wisdom-layout mx-auto max-w-page">
+    <article class="reader-container wisdom-article">
+      <nav class="breadcrumbs" aria-label="{{ i18n "breadcrumb" }}">
+        <a href="{{ .Site.Home.RelPermalink }}">{{ i18n "site-name" }}</a>
+        <span aria-hidden="true">»</span>
+        {{ with $root }}
+          <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+          <span aria-hidden="true">»</span>
+        {{ end }}
+        {{ if and $section (or (not $root) (ne $section.RelPermalink $root.RelPermalink)) }}
+          <a href="{{ $section.RelPermalink }}">{{ $section.Title }}</a>
+          <span aria-hidden="true">»</span>
+        {{ end }}
+        <span aria-current="page">{{ .Title }}</span>
+      </nav>
+
+      <header>
+        <p class="section-metadata article-metadata">
+          {{ partial "wisdom-badge.html" . }}
+          <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format ":date_long" }}</time>
+          <span>&middot;</span>
+          <span>{{ i18n "wisdom-reading-time" (dict "Minutes" .ReadingTime) }}</span>
+        </p>
+        <h1>{{ .Title }}</h1>
+        {{ with .Description }}<p class="article-description">{{ . }}</p>{{ end }}
+        {{ with .Fragments.Headings }}
+          <details class="article-toc article-toc--mobile">
+            <summary>{{ i18n "wisdom-toc-heading" }}</summary>
+            {{ partial "article-toc.html" (dict "headings" .) }}
+          </details>
+        {{ end }}
+      </header>
+
+      <div class="reader max-w-content">
+        {{ .Content }}
+      </div>
+
+      <footer class="article-footer">
+        {{ if or $newer $older }}
+          <nav class="article-navigation article-navigation--blog" aria-label="{{ i18n "wisdom-more" }}">
+            {{ if $newer }}
+              <a class="btn prev p-xl my-xl font-size-base" href="{{ $newer.RelPermalink }}">&laquo; {{ i18n "wisdom-newer" }}<span class="article-nav-title">{{ $newer.Title }}</span></a>
+            {{ else }}
+              <div class="prev-disabled">{{ i18n "wisdom-latest" }}</div>
+            {{ end }}
+            {{ if $older }}
+              <a class="btn next p-xl my-xl font-size-base" href="{{ $older.RelPermalink }}">{{ i18n "wisdom-older" }}<span class="article-nav-title">{{ $older.Title }}</span> &raquo;</a>
+            {{ else }}
+              <div class="next-disabled">{{ i18n "wisdom-oldest" }}</div>
+            {{ end }}
+          </nav>
+        {{ end }}
+        <p class="article-footer-links">
+          {{ with $root }}
+            <a class="btn inline-block w-auto" href="{{ .RelPermalink }}">{{ i18n "wisdom-all" }}</a>
+          {{ end }}
+          {{ range first 1 $articles }}<a class="btn inline-block w-auto" href="{{ .RelPermalink }}">{{ i18n "wisdom-latest" }}</a>{{ end }}
+          <a class="btn inline-block w-auto" href="{{ .Site.Home.RelPermalink }}">{{ i18n "home" }}</a>
+        </p>
+      </footer>
+    </article>
+
+    <aside class="wisdom-sidebar">
+      {{ with .Fragments.Headings }}
+        <nav class="article-toc article-toc--sidebar" aria-label="{{ i18n "wisdom-toc-heading" }}">
+          <h2 class="article-toc-heading">{{ i18n "wisdom-toc-heading" }}</h2>
+          {{ partial "article-toc.html" (dict "headings" .) }}
+        </nav>
+      {{ end }}
+      {{ if gt (len $articles) 1 }}
+        <nav class="article-toc wisdom-more" aria-label="{{ i18n "wisdom-more" }}">
+          <h2 class="article-toc-heading">{{ i18n "wisdom-more" }}</h2>
+          <ul class="toc-list">
+            {{ range $articles }}
+              <li class="toc-item{{ if eq .RelPermalink $current.RelPermalink }} toc-current{{ end }}">
+                <a href="{{ .RelPermalink }}"{{ if eq .RelPermalink $current.RelPermalink }} aria-current="page"{{ end }}>{{ .Title }}</a>
+              </li>
+            {{ end }}
+          </ul>
+        </nav>
+      {{ end }}
+    </aside>
+  </div>
+{{ end }}

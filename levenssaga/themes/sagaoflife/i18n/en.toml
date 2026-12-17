@@ -290,10 +290,10 @@
   other = "Change theme"
 
 [menu-bottom]
-  other = "Go to the bottom"
+  other = "Skip to the bottom"
 
 [language-tooltip]
-  other = "Change language"
+  other = "Change language (English / Nederlands)"
 
 [language-alt]
   other = "Button to change the language of the website"
@@ -302,7 +302,10 @@
   other = "Language Listener"
 
 [language-picker-desc]
-  other = "Click a button to change the whole website into that language."
+  other = "Click a language to switch the whole website to that language. If a page is not available in that language yet, you go to its home page."
+
+[language-picker-home-note]
+  other = "home page"
 
 [bookshelf-tooltip]
   other = "Visit your bookshelf! (Unread/Reading/Read)"
@@ -317,7 +320,7 @@
   other = "Button to pick a new font"
 
 [goto-bottom-tooltip]
-  other = "Go to the bottom of the page"
+  other = "Jump to the bottom of the page (navigation, search and footer)"
 
 [goto-bottom-alt]
   other = "Button to scroll to the bottom of the page"
@@ -652,4 +655,290 @@
     other = "Building the timeline…"
 
 [timeline-no-js]
-    other = "This timeline needs JavaScript. You can still browse the stories from the books page."
+  other = "This timeline needs JavaScript. You can still browse the stories from the books page."
+
+# HEADER ACTIONS
+[menu-books]
+  other = "Books"
+
+[books-tooltip]
+  other = "See the books of the Saga of Life"
+
+[books-alt]
+  other = "Button to see the books of the Saga of Life"
+
+[menu-wisdom]
+  other = "House of Wisdom"
+
+[wisdom-tooltip]
+  other = "Visit the House of Wisdom: articles and writing diaries"
+
+[wisdom-alt]
+  other = "Button to visit the House of Wisdom"
+
+[wisdom-path]
+  other = "house-of-wisdom"
+
+[menu-search]
+  other = "Search"
+
+[search-tooltip]
+  other = "Search all stories and pages"
+
+[search-alt]
+  other = "Button to search the website"
+
+[menu-about]
+  other = "About"
+
+[about-tooltip]
+  other = "About the Saga of Life"
+
+[about-alt]
+  other = "Button to open the about page"
+
+[home]
+  other = "Home"
+
+[breadcrumb]
+  other = "Breadcrumb"
+
+# HOME PAGE HINTS AND BOOKS
+[home-page-hint-font]
+  other = "font button"
+
+[home-page-hints]
+  other = """Tip: use the <button type="button" class="inline-link changeLanguageBtn">{{ .LanguageListener }}</button> to pick another language. Try the <button type="button" class="inline-link changeFontBtn">{{ .FontButton }}</button> for another typeface and text size, or open <a href="{{ .BookshelfURL }}">your bookshelf</a> to see what you have read."""
+
+[home-books-heading]
+  other = "The books"
+
+[home-books-intro]
+  other = "The Saga of Life is also available as real books. Buying one funds the free website."
+
+[home-books-all]
+  other = "All books and bundles"
+
+# BUYING BOOKS
+[buy-book-heading]
+  other = "Get the book"
+
+[buy-book-note]
+  other = "Buying a book supports the free website. Pick a store:"
+
+[buy-book-coming]
+  other = "This book is on its way. Check back soon!"
+
+[buy-book-cover-alt]
+  other = "Cover of {{ .Title }}"
+
+[buy-format-ebook]
+  other = "Ebook"
+
+[buy-format-paperback]
+  other = "Paperback"
+
+[buy-format-hardcover]
+  other = "Hardcover"
+
+[buy-format-all]
+  other = "All formats"
+
+[bundle-page-link]
+  other = "More about this bundle"
+
+[book-badge-available]
+  other = "Book available"
+
+[opens-new-tab]
+  other = "opens in a new tab"
+
+[bundle-books-in-cycle]
+  other = "Books in this cycle"
+
+[bundle-books-in-cycle-intro]
+  other = "The stories of this cycle come together in these bundles."
+
+[cycle-stories]
+  other = "Stories in this cycle"
+
+[cycle-characters]
+  other = "Characters in this cycle"
+
+# NEW STORY GATING
+[story-new-heading]
+  other = "This story is in a new book"
+
+[story-locked-heading]
+  other = "Continue in the book"
+
+[story-demo-explanation]
+  one = "The full story is in the book “{{ .Title }}”. Read chapter 1 here for free."
+  other = "The full story is in the book “{{ .Title }}”. Read the first {{ .Count }} chapters here for free."
+
+[story-locked-full-explanation]
+  other = "The full story is available in the book “{{ .Title }}”."
+
+[story-locked-explanation]
+  other = "You have reached the end of the free preview. Read the whole story in “{{ .Title }}”."
+
+[story-free-return]
+  other = "The complete story becomes free on this website from {{ .Date }}."
+
+[story-back]
+  other = "Back to the story"
+
+[story-read-demo]
+  other = "Read the free preview"
+
+[story-preview-heading]
+  other = "Free preview"
+
+[demo-banner]
+  other = "Free preview · chapter {{ .Chapter }}"
+
+[demo-banner-link]
+  other = "Get the full book"
+
+[chapter-book-continue]
+  other = "Continue in the book"
+
+[print-locked-note]
+  other = "Only the free preview is shown here. The full story is in the book."
+
+# READING SIZE
+[reading-size-heading]
+  other = "Reading size"
+
+[reading-size-hint]
+  other = "Make the text bigger or smaller on every page."
+
+[reading-size-sm]
+  other = "Smaller text"
+
+[reading-size-md]
+  other = "Normal text"
+
+[reading-size-lg]
+  other = "Larger text"
+
+[reading-size-xl]
+  other = "Largest text"
+
+# KEYBOARD SHORTCUTS
+[shortcuts-title]
+  other = "Keyboard shortcuts"
+
+[shortcuts-open]
+  other = "Keyboard shortcuts"
+
+[shortcuts-close]
+  other = "Close"
+
+[shortcut-prev-next]
+  other = "Previous / next chapter"
+
+[shortcut-text-size]
+  other = "Smaller / larger text"
+
+[shortcut-font]
+  other = "Choose a font and reading size"
+
+[shortcut-language]
+  other = "Change language"
+
+[shortcut-theme]
+  other = "Change theme"
+
+[shortcut-search]
+  other = "Go to the search box"
+
+[shortcut-bookshelf]
+  other = "Open your bookshelf"
+
+[shortcut-shortcuts]
+  other = "Show this list"
+
+[shortcut-escape]
+  other = "Close a menu or the word lookup"
+
+# WORD LOOKUP
+[lookup-heading]
+  other = "Look up “{word}”"
+
+[lookup-dictionary]
+  other = "Dictionary"
+
+[lookup-wiktionary]
+  other = "Wiktionary"
+
+[lookup-search]
+  other = "Search the saga"
+
+[lookup-loading]
+  other = "Looking up ..."
+
+[lookup-no-definition]
+  other = "No definition found."
+
+[lookup-close]
+  other = "Close word lookup"
+
+[lookup-character]
+  other = "Character: {name}"
+
+[lookup-story]
+  other = "Story: {name}"
+
+[lookup-cycle]
+  other = "Cycle: {name}"
+
+[lookup-timeperiod]
+  other = "Time period: {name}"
+
+[lookup-bundle]
+  other = "Book: {name}"
+
+[lookup-wisdom]
+  other = "Article: {name}"
+
+# HOUSE OF WISDOM
+[wisdom-all]
+  other = "All articles"
+
+[wisdom-empty]
+  other = "The first articles are on their way."
+
+[wisdom-reading-time]
+  other = "{{ .Minutes }} min read"
+
+[wisdom-toc-heading]
+  other = "Contents"
+
+[wisdom-more]
+  other = "More from the House of Wisdom"
+
+[wisdom-newer]
+  other = "Newer article"
+
+[wisdom-older]
+  other = "Older article"
+
+[wisdom-latest]
+  other = "Latest article"
+
+[wisdom-oldest]
+  other = "Oldest article"
+
+[wisdom-type-diaries]
+  other = "Diary"
+
+[wisdom-type-wisdom]
+  other = "Wisdom"
+
+[wisdom-type-updates]
+  other = "Update"
+
+[wisdom-browse-types]
+  other = "Browse by type"
+

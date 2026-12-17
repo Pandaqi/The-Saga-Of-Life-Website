@@ -25,9 +25,9 @@ timeline:
     yearend: 1250 # this is about the time period in which gun powder seemed to have been invented
 
 readability:
-  - words: 123
-    lines: 456
-    score: 7
+  - words: 8
+    lines: 19
+    score: 6
 
 ---
 

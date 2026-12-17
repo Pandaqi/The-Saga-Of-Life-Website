@@ -23,8 +23,8 @@ timeline:
     yearend: -66000
 
 readability:
-  - words: 11220
-    lines: 1213
+  - words: 11216
+    lines: 1207
     score: 6
 
 blurb: "Dinosaurussen beheersen de wereld. Groot, sterk, snel, onoverwinnelijk. Dus als Donte waarschuwt voor een asteroïde die zal inslaan en zelfs de dinosaurussen zal vernietigen, luistert niemand naar hem ... "

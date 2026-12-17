@@ -24,11 +24,27 @@
   {{ $content = i18n "summary-searchable-category" }}
 {{ end }}
 
-<section class="summary {{ $color }}"
+{{ $bundle_slug := "" }}
+{{ if eq (printf "%T" .Params.bundle) "string" }}{{ $bundle_slug = .Params.bundle }}{{ end }}
+{{ if not $bundle_slug }}{{ $bundle_slug = or .Params.bundleSlug "" }}{{ end }}
+{{ if and (not $bundle_slug) (partial "func/test-if-chapter.html" .) }}
+  {{ if eq (printf "%T" .CurrentSection.Params.bundle) "string" }}{{ $bundle_slug = .CurrentSection.Params.bundle }}{{ end }}
+{{ end }}
+{{ $book := false }}
+{{ if $bundle_slug }}
+  {{ $book = partial "func/get-book.html" (dict "context" . "bundle" $bundle_slug) }}
+{{ end }}
+{{ $with_cover := and $book $book.has_cover }}
+
+<section class="summary {{ $color }}{{ if $with_cover }} summary--with-cover{{ end }}"
         {{ if eq $type "template" }} style="display:none;" id="hidden-summary-template" {{ end }}
         >
 
   <a href="{{ .RelPermalink }}" class="neutral-link block w-full h-full p-4xl">
+
+    {{ if $with_cover }}
+      <img class="summary-book-cover" src="{{ $book.cover }}" alt="" width="90" height="135" loading="lazy" decoding="async">
+    {{ end }}
 
     {{ partial "section-metadata.html" (dict "context" . "usage" "print" "type" $type) }}
 

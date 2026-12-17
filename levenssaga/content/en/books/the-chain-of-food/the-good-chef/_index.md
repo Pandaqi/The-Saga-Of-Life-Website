@@ -23,8 +23,8 @@ timeline:
     yearend: 1050 # ten days until the bells ring
 
 readability:
-  - words: 13623
-    lines: 1496
+  - words: 14489
+    lines: 1500
     score: 6
 
 ---

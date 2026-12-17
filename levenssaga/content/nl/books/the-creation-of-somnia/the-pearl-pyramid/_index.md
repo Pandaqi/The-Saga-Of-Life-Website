@@ -23,8 +23,8 @@ timeline:
     yearend: 1150
 
 readability:
-  - words: 14880
-    lines: 1728
+  - words: 14873
+    lines: 1715
     score: 5
 
 blurb: "Een roofdier en zijn prooi moeten samen door een piramide vol valstrikken, altijd op de vlucht voor wrede schaduwsluipers. Ze zoeken het tweede deel van een belangrijke legende over de piramides en de goden, maar vinden iets heel anders."

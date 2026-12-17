@@ -1,0 +1,43 @@
+{{- /* A cover plus buy buttons for a bundle.
+       Input: dict "context" PAGE "bundle" SLUG (optional) "book" BOOK (optional)
+       "variant" "default|locked|showcase" "heading" TEXT "intro" HTML
+       "show_free" BOOL "compact" BOOL */ -}}
+{{- $context := .context -}}
+{{- $book := .book -}}
+{{- if not $book -}}
+  {{- $book = partial "func/get-book.html" (dict "context" $context "bundle" .bundle) -}}
+{{- end -}}
+{{- if $book -}}
+{{- $variant := .variant | default "default" -}}
+{{- $heading := .heading | default (i18n "buy-book-heading") -}}
+{{- $intro := .intro | default "" -}}
+{{- $show_free := .show_free | default false -}}
+{{- $compact := .compact | default false -}}
+<section class="book-promo book-promo--{{ $variant }}" aria-label="{{ i18n "buy-book-heading" }}">
+  {{- if $book.has_cover -}}
+  <a class="book-promo-cover" href="{{ $book.bundle_url }}">
+    <img src="{{ $book.cover }}" alt="{{ i18n "buy-book-cover-alt" (dict "Title" $book.title) }}" width="300" height="450" loading="lazy" decoding="async">
+  </a>
+  {{- end -}}
+  <div class="book-promo-body">
+    <p class="section-metadata">
+      {{ (i18n "bundle" (dict "Count" 1)) | humanize }} {{ printf "%03d" (int $book.number) }}
+    </p>
+    <h2 class="book-promo-title">{{ $heading }}</h2>
+    <p class="book-promo-book">{{- if $book.bundle_url -}}<a href="{{ $book.bundle_url }}">{{ $book.title }}</a>{{- else -}}{{ $book.title }}{{- end -}}</p>
+    {{- with $intro }}<p class="book-promo-intro">{{ . | safeHTML }}</p>{{ end -}}
+    {{- if $book.has_links -}}
+      {{- if not $compact }}<p class="book-promo-note">{{ i18n "buy-book-note" }}</p>{{ end -}}
+      {{ partial "buy-buttons.html" (dict "links" $book.links "context" $context "compact" $compact) }}
+      {{- if and $show_free $book.free_release -}}
+        <p class="book-promo-free">{{ i18n "story-free-return" (dict "Date" (time.AsTime $book.free_release | time.Format ":date_long")) }}</p>
+      {{- end -}}
+    {{- else -}}
+      <p class="book-promo-coming">{{ i18n "buy-book-coming" }}</p>
+    {{- end -}}
+    {{- if and $book.bundle_url (not $compact) -}}
+      <p class="book-promo-more"><a href="{{ $book.bundle_url }}">{{ i18n "bundle-page-link" }} &rarr;</a></p>
+    {{- end -}}
+  </div>
+</section>
+{{- end -}}

@@ -27,8 +27,8 @@ timeline:
     yearend: -40000 # notice how one zero is missing, this story spans a long period
 
 readability:
-  - words: 14161
-    lines: 1395
+  - words: 14123
+    lines: 1388
     score: 6
 
 ---

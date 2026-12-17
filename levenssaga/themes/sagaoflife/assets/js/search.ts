@@ -35,6 +35,7 @@ export default {
   labels: {} as Record<string, string>,
   active: {} as Record<string, Set<string>>,
   pageFacets: {} as Record<string, string[]>,
+  lockedChapters: [] as string[],
   timer: 0,
   requestId: 0,
 
@@ -76,6 +77,13 @@ export default {
       this.timeperiodTitles = JSON.parse(this.app.dataset.timeperiodTitles || "{}")
     } catch (error) {
       this.timeperiodTitles = {}
+    }
+
+    try {
+      const locked = JSON.parse(this.app.dataset.lockedChapters || "[]")
+      this.lockedChapters = Array.isArray(locked) ? locked.filter((url) => typeof url === "string") : []
+    } catch (error) {
+      this.lockedChapters = []
     }
 
     const queryParam = new URLSearchParams(window.location.search).get("query") || ""
@@ -261,13 +269,27 @@ export default {
         filters,
       })
       if (requestId !== this.requestId) { return }
-      this.renderResults(query, total, results || [])
+      const allHits = results || []
+      const visibleHits = allHits.filter((hit) => !this.isLockedChapter(hit.url || hit.pageUrl || ""))
+      const hidden = allHits.length - visibleHits.length
+      this.renderResults(query, hidden > 0 ? visibleHits.length : total, visibleHits)
     } catch (error) {
       if (requestId !== this.requestId) { return }
       console.error("Search failed", error)
       this.status.textContent = this.labels.error
       this.results.textContent = ""
     }
+  },
+
+  isLockedChapter(url: string) {
+    if (!this.lockedChapters.length) { return false }
+    let path = url
+    try {
+      path = new URL(url, window.location.href).pathname
+    } catch (error) {
+      // Keep the raw value when the URL cannot be parsed.
+    }
+    return this.lockedChapters.some((locked) => path === locked || path.startsWith(locked))
   },
 
   renderResults(query: string, total: number, hits: Hit[]) {

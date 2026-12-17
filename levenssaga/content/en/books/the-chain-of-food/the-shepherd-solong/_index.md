@@ -24,8 +24,8 @@ timeline:
     yearend: 50 # the journey ends before Marta the 17th
 
 readability:
-  - words: 14152
-    lines: 1509
+  - words: 14932
+    lines: 1527
     score: 6
 
 ---

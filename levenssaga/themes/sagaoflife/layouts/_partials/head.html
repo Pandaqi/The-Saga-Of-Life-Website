@@ -25,6 +25,7 @@
   {{- end -}}
 {{- end -}}
 
+{{- $is_chapter := partial "func/test-if-chapter.html" . -}}
 {{- $description := "" -}}
 {{- with .Description -}}{{- $description = . -}}{{- end -}}
 {{- if not $description -}}{{- with .Params.blurb -}}{{- $description = . -}}{{- end -}}{{- end -}}
@@ -36,10 +37,18 @@
 {{- if not $description -}}
   {{- $description = .Site.Params.description -}}
 {{- end -}}
+{{- if $is_chapter -}}
+  {{- $story := .CurrentSection -}}
+  {{- $lock := partial "func/get-story-lock.html" $story -}}
+  {{- if and $lock.locked (gt (int (partial "func/read-chapter-num.html" .)) $lock.demo_chapters) -}}
+    {{- $book_title := $story.Title -}}
+    {{- if $lock.book -}}{{- $book_title = $lock.book.title -}}{{- end -}}
+    {{- $description = i18n "story-locked-explanation" (dict "Title" $book_title) -}}
+  {{- end -}}
+{{- end -}}
 {{- $description = $description | plainify | replaceRE `\s+` " " | chomp | truncate 160 -}}
 
 {{- $og_image := .Site.Params.ogImage | default "/pwa-icons/favicon-512.png" | absURL -}}
-{{- $is_chapter := partial "func/test-if-chapter.html" . -}}
 {{- $is_book := or .Params.book false -}}
 {{- $noindex := or .Params.noindex (eq .Kind "404") (in (slice "search" "translatehelp" "bookshelf") .Section) (eq .Type "print") -}}
 
@@ -52,6 +61,13 @@
       var theme = params.get("theme") || localStorage.getItem("levenssagaTheme");
       if (theme === "dark" || theme === "contrast") {
         document.documentElement.dataset.theme = theme;
+      }
+    } catch (error) { /* storage can be blocked */ }
+    try {
+      var sizes = { sm: "0.9", md: "1", lg: "1.15", xl: "1.3" };
+      var size = localStorage.getItem("levenssagaTextSize") || "md";
+      if (sizes[size] && size !== "md") {
+        document.documentElement.style.setProperty("--text-scale", sizes[size]);
       }
     } catch (error) { /* storage can be blocked */ }
   })();

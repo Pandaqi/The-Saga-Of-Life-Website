@@ -21,8 +21,8 @@ timeline:
     yearend: 1900
 
 readability:
-  - words: 15242
-    lines: 1964
+  - words: 15252
+    lines: 1955
     score: 6
 
 blurb: "Two sisters, with the power to travel through _time_ and _space_, land amidst a dangerous battle. With their powers, they aim to stop the fight before it even happened, but playing with time has consequences ... "
