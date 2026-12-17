@@ -1,5 +1,8 @@
 {{- /* Nested table of contents from .Fragments.Headings (levels 2 and 3). */ -}}
 {{- $headings := .headings -}}
+{{- if and (eq (len $headings) 1) (eq (index $headings 0).Level 0) -}}
+  {{- $headings = (index $headings 0).Headings -}}
+{{- end -}}
 <ul class="toc-list">
   {{- range $headings }}
     {{- if le .Level 3 }}

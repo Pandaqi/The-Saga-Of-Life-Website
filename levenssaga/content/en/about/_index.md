@@ -98,4 +98,18 @@ You can always visit my [portfolio](https://portfolio.tiamopastoor.com) for an o
 
 Longer articles and writing diaries about the saga now live in the [House of Wisdom](/en/house-of-wisdom/).
 
+Below are links to the articles about The Saga of Life.
+
+* [Announcement of the Saga of Life](/en/house-of-wisdom/wisdom/announcement-of-the-saga-of-life/)
+* [The history of the Saga of Life](/en/house-of-wisdom/wisdom/the-long-road-to-here/) => how this project grew from an idea and a short story when I was a small child
+* [The genre problem (for youth)](/en/house-of-wisdom/wisdom/the-genre-problem-for-youth/) => about developing a better genre list to sort stories
+* [The Saga of Life vs real history](/en/house-of-wisdom/wisdom/saga-of-life-vs-real-history/) => how faithful is it, and where do I make deliberate changes?
+* [How I developed the Saga of Life website](/en/house-of-wisdom/wisdom/how-i-developed-the-saga-of-life-website/)
+* [How do you design a world map for an invented world?](/en/house-of-wisdom/wisdom/how-do-you-design-a-world-that-doesnt-exist/)
+* [The secret timeline that makes the Saga of Life work](/en/house-of-wisdom/wisdom/how-i-made-the-general-timeline/)
+* [How do you make a visual identity for modern fairy tales?](/en/house-of-wisdom/wisdom/a-visual-identity-for-modern-fairy-tales/) => about how I developed the layout, icons and such for this project
+* [About the Saga of Life and dark stories](/en/house-of-wisdom/wisdom/about-the-saga-of-life-and-dark-stories/) => about the balance between writing the dark sides of our history and stories that are still optimistic and suitable for children
+* [Writing tip: learn from folklore](/en/house-of-wisdom/wisdom/writing-tip-learn-from-folklore/)
+* [The future of print media](/en/house-of-wisdom/wisdom/the-future-of-print-media/) => about how this website is set up so I can turn it into a physical book with one push of a button, and especially _why_
+
 Well, I guess it's time to sign off and wish you joy and excitement while reading The Saga of Life :)

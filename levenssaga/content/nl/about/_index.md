@@ -100,22 +100,19 @@ Essentieel hierbij is **feedback**. Als je een verhaal minder vond, of juist gew
 
 Nieuwe artikelen en schrijfdagboeken over de saga staan in het [Huis van Wijsheid](/nl/huis-van-wijsheid/).
 
-Op mijn [auteurswebsite](https://tiamopastoor.com) schrijf ik langere artikelen over het ontstaan van de saga. Hoe elk verhaal tot stand kwam, problemen waar ik tegenaan loop, hoe ik de website programmeerde, etcetera.
+Hieronder staan links naar de artikelen over de Levenssaga.
 
-Hieronder staan links naar alle artikelen over de Levenssaga.
-
-* [Overzichtspagina](https://tiamopastoor.com/books/the-saga-of-life/) => algemene uitleg en dagboeken over het schrijfproces en ontwikkeling
-* [Aankondiging van de levenssaga](https://tiamopastoor.com/blog/2022/2022-11-07-de-levenssaga/)
-* [De geschiedenis van de levenssaga](https://tiamopastoor.com/blog/2022/2022-12-11-de-levenssaga-de-lange-weg-tot-hier/) => hoe dit project ontstond uit een idee en een kort verhaaltje toen ik een klein kind was
-* [Het genreprobleem voor de jeugd](https://tiamopastoor.com/blog/2023/2023-01-10-het-genreprobleem-voor-de-jeugd/) => over het ontwikkelen van een betere genrelijst om verhalen in te delen
-* [De levenssaga vs de échte geschiedenis](https://tiamopastoor.com/blog/2023/2023-01-18-/de-levenssaga-vs-de-echte-geschiedenis/) => hoe waarheidsgetrouw is het en waar maak ik expres veranderingen?
-* [Hoe ik de levenssaga website ontwikkelde](https://tiamopastoor.com/blog/2023/2023-01-22-hoe-ik-de-levenssaga-website-ontwikkelde/)
-* [Hoe ontwerp je een wereldkaart voor een verzonnen wereld?](https://tiamopastoor.com/blog/2023/2023-01-18-de-levenssaga-hoe-ontwerp-je-een-wereld-die-niet-bestaat/)
-* [De geheime tijdlijn die de levenssaga laat werken](https://tiamopastoor.com/blog/2023/2023-02-02-levenssaga-hoe-ik-de-algemene-tijdlijn-maakte/)
-* [Hoe maak je een visuele identiteit voor moderne sprookjes?](https://tiamopastoor.com/blog/2023/2023-01-25-levenssaga-een-visuele-identiteit-voor-moderne-sprookjes/) => over hoe ik de lay-out, icoontjes en dergelijke van dit project ontwikkelde
-* [Over de levenssaga en duistere verhalen](https://tiamopastoor.com/blog/2023/2023-01-14-over-de-levenssaga-en-duistere-verhalen/) => gaat over de balans tussen het schrijven van de duistere kanten van onze geschiedenis, en verhalen die toch optimistisch en voor kinderen zijn
-* [Schrijftip: leer van folklore](https://tiamopastoor.com/blog/2023/2023-01-06-schrijftip-leer-van-folklore/)
-* [De toekomst van print media](https://tiamopastoor.com/blog/2023/2023-01-28-de-toekomst-van-print-media-digitaal-website/) => over hoe deze website is opgezet zodat ik het met één druk op de knop kan omzetten naar een fysiek boek, en vooral _waarom_
+* [Aankondiging van de Levenssaga](/nl/huis-van-wijsheid/wisdom/announcement-of-the-saga-of-life/)
+* [De geschiedenis van de Levenssaga](/nl/huis-van-wijsheid/wisdom/the-long-road-to-here/) => hoe dit project ontstond uit een idee en een kort verhaaltje toen ik een klein kind was
+* [Het genreprobleem voor de jeugd](/nl/huis-van-wijsheid/wisdom/the-genre-problem-for-youth/) => over het ontwikkelen van een betere genrelijst om verhalen in te delen
+* [De Levenssaga vs de échte geschiedenis](/nl/huis-van-wijsheid/wisdom/saga-of-life-vs-real-history/) => hoe waarheidsgetrouw is het en waar maak ik expres veranderingen?
+* [Hoe ik de Levenssaga website ontwikkelde](/nl/huis-van-wijsheid/wisdom/how-i-developed-the-saga-of-life-website/)
+* [Hoe ontwerp je een wereldkaart voor een verzonnen wereld?](/nl/huis-van-wijsheid/wisdom/how-do-you-design-a-world-that-doesnt-exist/)
+* [De geheime tijdlijn die de Levenssaga laat werken](/nl/huis-van-wijsheid/wisdom/how-i-made-the-general-timeline/)
+* [Hoe maak je een visuele identiteit voor moderne sprookjes?](/nl/huis-van-wijsheid/wisdom/a-visual-identity-for-modern-fairy-tales/) => over hoe ik de lay-out, icoontjes en dergelijke van dit project ontwikkelde
+* [Over de Levenssaga en duistere verhalen](/nl/huis-van-wijsheid/wisdom/about-the-saga-of-life-and-dark-stories/) => gaat over de balans tussen het schrijven van de duistere kanten van onze geschiedenis, en verhalen die toch optimistisch en voor kinderen zijn
+* [Schrijftip: leer van folklore](/nl/huis-van-wijsheid/wisdom/writing-tip-learn-from-folklore/)
+* [De toekomst van print media](/nl/huis-van-wijsheid/wisdom/the-future-of-print-media/) => over hoe deze website is opgezet zodat ik het met één druk op de knop kan omzetten naar een fysiek boek, en vooral _waarom_
 
 Daarnaast kan je altijd mijn [portfolio](https://portfolio.tiamopastoor.com) bezoeken voor een overzicht van al mijn werk en mijn laatste projecten.
 

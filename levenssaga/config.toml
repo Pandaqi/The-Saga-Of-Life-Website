@@ -51,6 +51,9 @@ summaryLength = 20
 [markup.goldmark.renderer]
   unsafe = true
 
+[markup.goldmark.parser]
+  wrapStandAloneImageWithinParagraph = false
+
 [search]
   enable = true
   facets = ['cycle', 'timeperiod', 'bundle', 'genre']

@@ -1889,6 +1889,53 @@ a:hover .story-icon:not(.inversion-disabled) {
   border-left-color: var(--scheme-section-link);
 }
 
+.article-update {
+  border-left-color: var(--scheme-section-link);
+}
+
+// Article images and galleries
+.reader .article-figure {
+  margin: var(--space-5xl) auto;
+  text-align: center;
+}
+
+.reader .article-figure img {
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  margin: 0 auto;
+  border-radius: var(--corner-radius-s);
+}
+
+.reader .article-figure figcaption {
+  margin-top: var(--space-m);
+  font-size: var(--font-size-xs);
+  font-style: italic;
+  line-height: var(--line-height-snug);
+  opacity: var(--opacity-85);
+}
+
+.image-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  gap: var(--space-3xl) var(--space-xl);
+  align-items: start;
+  margin: var(--space-5xl) 0;
+}
+
+.image-gallery .article-figure {
+  margin: 0;
+}
+
+.image-gallery .article-figure img,
+.image-gallery > img {
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  margin: 0 auto;
+  border-radius: var(--corner-radius-s);
+}
+
 // -----------------------------------------------------------------------------
 // Reading tools: text size, progress bar, word lookup, shortcuts
 // -----------------------------------------------------------------------------
