@@ -68,12 +68,7 @@ The actual content of its `_index.md` page is the little poem at the start of ea
 
 ## Design
 
-The website has two _themes_:
-
-* `levenssaga_public` => this is the actual public website with all its styles and logic, and thus the default
-* `epub` => if this is turned on, building the website creates an epub instead. (In the `config.toml` file, I can select which exact stories I want to bundle and which I want to ignore.)
-
-@TODO: The `epub` theme will probably be removed. It is faster and easier to just copy-paste the stories and use some Pandoc commands to generate an epub, than maintain this unwieldy website-to-epub approach for the entire thing.
+The website uses the `levenssaga_public` theme: it has all the styles and logic for the public website.
 
 ### Fonts
 
@@ -119,34 +114,10 @@ This website is 99% text, with a few images for the general design and layout/ma
 
 The only other images are for each _story_: an icon and (in the future) book cover.
 
-* Make the original drawings in `.png`. The EPUB will need it.
-* But convert to `.webp` and use that on the website itself, as it has a far smaller file size.
+* Make the original drawings in `.png`.
+* Convert to `.webp` and use that on the website itself, as it has a far smaller file size.
 
-## Epub Theme
-
-### How do I change this?
-
-- Inside the theme folder, there's a `stylesheet.css` file for the visual styles.
-- The `single.html` file determines the look and content of the individual chapters AND the table of contents.
-- The `section.html` file is for the first/overview page of books (with the poem and anything else I might want to add)
-
-### How to create the epub?
-
-* Switch `config.toml` to the contents of `config_epub.toml`
-* (Optional: add the files from the `content_epub` folder to the root of `content`.)
-* In `config.toml`, change the `ignoreFiles` property to contain only the exact titles of stories you DO want in your epub.
-* Open a command line, go to the website folder, type `hugo` and press Enter.
-* Now, everything inside the `public` folder is the content of your epub. Zip that, change the extension to `.epub`
-
-### Other Notes
-
-There are several files in which we practically execute the same _double loop_ (through books => chapters in each book):
-
-* `index.opf` => must register all files and media that are inside the ebook, including ID and order. (If one misses, or is attributed wrongly, it fails.)
-* `index.ncx` => generates the navigation/hierarchy that ereaders can use to make the book easy to traverse.
-* `single.xhtml` => generates the HTML for the _table of contents_. (For EPUB 3, this can be used for navigation too, and so it's marked like that.)
-
-**Lesson Learned:** a list in a list is achieved by adding the second list _inside_ the `<li>` element.
+## Other Notes
 
 **Lesson Learned:** `_index.md` turns its folder into a section. `.Section` generally returns only the _root section_. 
 

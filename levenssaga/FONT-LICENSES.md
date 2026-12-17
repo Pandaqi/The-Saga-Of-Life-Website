@@ -31,8 +31,8 @@ The original licences are stored next to the files under `fonts/licenses/`.
 The default Gentium Book Plus and Camelot Caps files are self-hosted in
 `themes/sagaoflife/static/css/`.
 
-Regenerate after adding new characters or stories:
+Regenerate after adding new characters or stories (from the site folder):
 
 ```bash
-python scripts/fetch-fonts.py
+python ../../scripts/fetch-fonts.py
 ```

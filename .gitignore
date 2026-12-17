@@ -10,13 +10,3 @@ levenssaga/.hugo_build.lock
 levenssaga/resources/
 levenssaga/public/
 pagefind/
-
-# exports for books and book covers (extremely large files)
-deliverables/
-__pycache__/
-
-# publishing pipeline (local only, never commit)
-levenssaga/scripts/publish/
-levenssaga/scripts/publish-all.sh
-levenssaga/scripts/publish-json.sh
-levenssaga/.publish-profile/

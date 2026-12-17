@@ -247,6 +247,27 @@
       "cycle": "De Beschavingen van Belofte",
       "cycle_number": 3,
       "pair": 5
+    },
+    "krachtwoningen-gereedschapsstenen": {
+      "number": 16,
+      "title": "Krachtwoningen & Gereedschapsstenen",
+      "cycle": "De Krachten van Vuur",
+      "cycle_number": 4,
+      "pair": 1
+    },
+    "vuurvogels-vlammendieven": {
+      "number": 17,
+      "title": "Vuurvogels & Vlammendieven",
+      "cycle": "De Krachten van Vuur",
+      "cycle_number": 4,
+      "pair": 2
+    },
+    "donderkoningen-drakenvleugels": {
+      "number": 18,
+      "title": "Donderkoningen & Drakenvleugels",
+      "cycle": "De Krachten van Vuur",
+      "cycle_number": 4,
+      "pair": 3
     }
   }
 }
