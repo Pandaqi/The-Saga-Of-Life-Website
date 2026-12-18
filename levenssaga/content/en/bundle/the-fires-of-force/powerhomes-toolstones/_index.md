@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "/bundle/the-fires-of-force/powerhomes-toolstones/"
+url: "books/powerhomes-toolstones"
 type: bundle
 bundle: true
 bundleSlug: "powerhomes-toolstones"

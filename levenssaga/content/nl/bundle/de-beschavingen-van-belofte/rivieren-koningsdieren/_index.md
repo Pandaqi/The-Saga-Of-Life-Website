@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "/bundle/de-beschavingen-van-belofte/rivieren-koningsdieren/"
+url: "books/rivieren-koningsdieren"
 type: bundle
 bundle: true
 bundleSlug: "rivieren-koningsdieren"

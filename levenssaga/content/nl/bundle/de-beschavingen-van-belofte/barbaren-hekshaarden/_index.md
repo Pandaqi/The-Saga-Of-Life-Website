@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "/bundle/de-beschavingen-van-belofte/barbaren-hekshaarden/"
+url: "books/barbaren-hekshaarden"
 type: bundle
 bundle: true
 bundleSlug: "barbaren-hekshaarden"

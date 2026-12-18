@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "/bundle/het-ontstaan-van-somnia/droomdinos-knuffelgoden/"
+url: "books/droomdinos-knuffelgoden"
 type: bundle
 bundle: true
 bundleSlug: "droomdinos-knuffelgoden"

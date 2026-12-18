@@ -101,7 +101,8 @@
 # HOMEPAGE
 [home-page-intro]
     other = """Welkom bij &ldquo;<em>De Levenssaga</em>&rdquo; (<a href="/nl/over/">wat is dat?</a>). 
-    Begin bij het <a href="/nl/books/het-ontstaan-van-somnia/de-verbannen-familie">eerste verhaal</a>. Of lees de laatste verhalen hieronder. 
+    Verhalen staan op zichzelf en kun je in elke volgorde lezen. Samen vormen ze één grote saga over het leven. 
+    Nieuw hier? Kies hieronder een <a href="/nl/genre/starter/">starterverhaal</a>, of lees het <a href="/nl/melodies/the-creation-of-somnia/the-banished-siblings/">allereerste verhaal</a>. 
     Of <a href="#verhalen-zoeken">zoek een specifiek verhaal</a>."""
 
 # BOOK OVERVIEW
@@ -478,6 +479,9 @@
   other = "zacht, cartoony, en erg dun"
 
 # FOOTER
+[footer-standalone]
+  other = "Verhalen staan op zichzelf en kun je in elke volgorde lezen. Samen vormen ze één grote saga over het leven."
+
 [footer-stories]
   other = "Hieronder staan de laatste tien verhalen."
 
@@ -546,6 +550,9 @@
 [bookshelf-read]
   other = "Gelezen"
 
+[bookshelf-search-placeholder]
+    other = "Zoek op titel, personage, genre of onderwerp ..."
+
 [bookshelf-showing]
     other = "Toont {shown} van {total} verhalen"
 
@@ -562,6 +569,7 @@
   other = """Hier zie je welke verhalen je <a href="#stories-progress">aan het lezen bent</a>, 
   welke je nog <a href="#stories-unread">niet hebt gelezen</a>, 
   en welke je al hebt <a href="#stories-read">uitgelezen</a>.
+  Gebruik het zoekvak om elk verhaal te vinden op titel, flaptekst, personage, genre, onderwerp, cyclus of boek. Tijdens het zoeken zie je meteen alle resultaten.
   """
 
 [timeline]
@@ -727,6 +735,21 @@
 
 [home-page-hints]
   other = """Tip: gebruik de <button type="button" class="inline-link changeLanguageBtn">{{ .LanguageListener }}</button> om een andere taal te kiezen. Probeer de <button type="button" class="inline-link changeFontBtn">{{ .FontButton }}</button> voor een ander lettertype en grotere tekst, of bekijk <a href="{{ .BookshelfURL }}">je boekenkast</a> om te zien wat je al gelezen hebt."""
+
+[home-starters-heading]
+  other = "Nieuw hier?"
+
+[home-starters-intro]
+  other = "De verhalen staan op zichzelf en kun je in elke volgorde lezen. Onzeker? Kies hieronder een van de <strong>starterverhalen</strong>."
+
+[starter-overview-link]
+  other = "Bekijk alle starterverhalen"
+
+[home-latest-heading]
+  other = "Nieuwste verhalen"
+
+[home-latest-intro]
+  other = "De tien laatst verschenen verhalen."
 
 [home-books-heading]
   other = "De boeken"

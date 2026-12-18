@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "/bundle/the-chain-of-food/planteaters-fleshfeasters/"
+url: "books/planteaters-fleshfeasters"
 type: bundle
 bundle: true
 bundleSlug: "planteaters-fleshfeasters"

@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "/bundle/the-chain-of-food/poisonthieves-grainfleas/"
+url: "books/poisonthieves-grainfleas"
 type: bundle
 bundle: true
 bundleSlug: "poisonthieves-grainfleas"

@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "/bundle/the-people-of-promise/memorysins-horrigins/"
+url: "books/memorysins-horrigins"
 type: bundle
 bundle: true
 bundleSlug: "memorysins-horrigins"

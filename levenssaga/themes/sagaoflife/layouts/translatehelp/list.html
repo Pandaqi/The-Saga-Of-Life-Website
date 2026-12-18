@@ -15,7 +15,7 @@
   {{ range $book_section.Pages }}
     {{ if eq .Params.uniqueID $cycle_id }}
       {{ $folder := path.Base (path.Dir .File.Path) }}
-      {{ $book_page = .Site.GetPage (printf "/books/%s/%s" $folder ($story | urlize)) }}
+      {{ $book_page = .Site.GetPage (printf "/melodies/%s/%s" $folder ($story | urlize)) }}
     {{ end }}
   {{ end }}
   {{ with $book_page }}{{ .RelPermalink }}{{ end }}

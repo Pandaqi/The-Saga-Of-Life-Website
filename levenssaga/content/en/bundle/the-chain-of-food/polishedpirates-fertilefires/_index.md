@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "/bundle/the-chain-of-food/polishedpirates-fertilefires/"
+url: "books/polishedpirates-fertilefires"
 type: bundle
 bundle: true
 bundleSlug: "polishedpirates-fertilefires"

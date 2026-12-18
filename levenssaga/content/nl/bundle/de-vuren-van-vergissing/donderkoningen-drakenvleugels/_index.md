@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "/bundle/de-vuren-van-vergissing/donderkoningen-drakenvleugels/"
+url: "books/donderkoningen-drakenvleugels"
 type: bundle
 bundle: true
 bundleSlug: "donderkoningen-drakenvleugels"

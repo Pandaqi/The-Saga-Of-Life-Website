@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "/bundle/de-keten-van-voedsel/gifdieven-graanvliegen/"
+url: "books/gifdieven-graanvliegen"
 type: bundle
 bundle: true
 bundleSlug: "gifdieven-graanvliegen"

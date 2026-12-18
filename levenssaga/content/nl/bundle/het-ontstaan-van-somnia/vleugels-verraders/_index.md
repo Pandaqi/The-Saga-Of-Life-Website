@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "/bundle/het-ontstaan-van-somnia/vleugels-verraders/"
+url: "books/vleugels-verraders"
 type: bundle
 bundle: true
 bundleSlug: "vleugels-verraders"

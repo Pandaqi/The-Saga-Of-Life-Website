@@ -2,6 +2,9 @@
 
 {{ $base_url := .Site.BaseURL | relLangURL }}
 <footer id="site-footer" class="site-footer">
+  <div class="footer-standalone max-w-content mx-auto text-center mb-6xl">
+    <p>{{ i18n "footer-standalone" }} <a href="{{ "/genre/starter/" | relLangURL }}">{{ i18n "starter-overview-link" }}</a></p>
+  </div>
   <div class="footer-container flex flex-wrap gap-xl max-w-page mx-auto justify-around">
     <nav class="w-full max-w-footer-nav max-medium:max-w-full">
       <h2 class="drop-cap-lg font-size-h3 my-xl">{{ (i18n "story" (dict "Count" 2)) | humanize }}</h2>

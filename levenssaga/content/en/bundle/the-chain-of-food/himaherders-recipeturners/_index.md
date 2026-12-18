@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "/bundle/the-chain-of-food/himaherders-recipeturners/"
+url: "books/himaherders-recipeturners"
 type: bundle
 bundle: true
 bundleSlug: "himaherders-recipeturners"

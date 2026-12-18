@@ -1758,6 +1758,29 @@ a:hover .story-icon:not(.inversion-disabled) {
   }
 }
 
+// Starter stories and latest stories on the home page
+.home-starters,
+.home-latest {
+  padding-top: var(--space-2xl);
+}
+
+.footer-standalone {
+  text-align: center;
+  margin-bottom: var(--space-6xl);
+}
+
+.footer-standalone p {
+  margin: 0;
+}
+
+.footer-standalone a {
+  color: var(--scheme-footer-link);
+}
+
+.footer-standalone a:hover {
+  color: var(--scheme-footer-link-hover);
+}
+
 // Books on the home page
 .home-books {
   padding-top: var(--space-2xl);

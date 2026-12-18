@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "/bundle/de-beschavingen-van-belofte/godenzonen-stamdromen/"
+url: "books/godenzonen-stamdromen"
 type: bundle
 bundle: true
 bundleSlug: "godenzonen-stamdromen"

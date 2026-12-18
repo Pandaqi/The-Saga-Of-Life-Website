@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "/bundle/de-vuren-van-vergissing/krachtpatsers-smijtstenen/"
+url: "books/krachtpatsers-smijtstenen"
 type: bundle
 bundle: true
 bundleSlug: "krachtpatsers-smijtstenen"

@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "/bundle/het-ontstaan-van-somnia/dromenspelers-tijdverdelers/"
+url: "books/dromenspelers-tijdverdelers"
 type: bundle
 bundle: true
 bundleSlug: "dromenspelers-tijdverdelers"

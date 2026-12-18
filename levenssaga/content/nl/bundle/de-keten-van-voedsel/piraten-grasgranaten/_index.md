@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "/bundle/de-keten-van-voedsel/piraten-grasgranaten/"
+url: "books/piraten-grasgranaten"
 type: bundle
 bundle: true
 bundleSlug: "piraten-grasgranaten"

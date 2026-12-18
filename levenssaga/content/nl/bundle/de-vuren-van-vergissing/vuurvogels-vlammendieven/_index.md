@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "/bundle/de-vuren-van-vergissing/vuurvogels-vlammendieven/"
+url: "books/vuurvogels-vlammendieven"
 type: bundle
 bundle: true
 bundleSlug: "vuurvogels-vlammendieven"

@@ -3,7 +3,7 @@ title: "Where do I start?"
 type: "about"
 ---
 
-Welcome to the Saga of Life! Great to hear you're ready to jump into this fantastical, sprawling saga. Of course, it _does_ feel a little overwhelming, doesn't it? Breaking a story into many short stories---a so-called "frame story"---makes them more approachable and accessible, but also means there's no clear beginning or end.
+Welcome to the Saga of Life! Great to hear you're ready to jump into this fantastical, sprawling saga. All stories are standalone and can be read in any order. Together they form a bigger saga of life. Of course, it _does_ feel a little overwhelming, doesn't it? Breaking a story into many short stories---a so-called "frame story"---makes them more approachable and accessible, but also means there's no clear beginning or end.
 
 This page will help you get started.
 
@@ -21,9 +21,9 @@ Some stories _are_ more connected than others. To help you out with those, I lis
 
 But even then, you need some place to _start_. You need a first story. An entrance into the Saga of Life.
 
-For this, I created the [Starter](/en/genre/starter) category.
+For this, I created the [Starter](/en/genre/starter/) category, which gives an overview of all starter stories.
 
-It contains any stories that I deem a good "starter". I aim to write one such story per cycle. 
+It contains any stories that I deem a good "starter". I aim to write one or two starter stories per cycle. 
 
 Those stories will rely on (almost) no previous knowledge or stories. They will be about something crucial and intrinsic to the Saga of Life, which means it automatically introduces you to the world and what you can expect. They will be true starters, whose events lead into many other stories.
 

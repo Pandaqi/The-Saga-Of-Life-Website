@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "/bundle/the-chain-of-food/horrorstables-spacefables/"
+url: "books/horrorstables-spacefables"
 type: bundle
 bundle: true
 bundleSlug: "horrorstables-spacefables"

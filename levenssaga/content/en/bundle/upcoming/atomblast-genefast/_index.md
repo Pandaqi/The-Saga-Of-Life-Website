@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "/bundle/upcoming/atomblast-genefast/"
+url: "books/atomblast-genefast"
 type: bundle
 bundle: true
 bundleSlug: "atomblast-genefast"

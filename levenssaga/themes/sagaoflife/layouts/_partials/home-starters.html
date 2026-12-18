@@ -1,0 +1,20 @@
+{{- /* Starter stories on the home page, oldest first. */ -}}
+{{- $all_stories := partialCached "func/get-flat-story-list.html" . -}}
+{{- $starters := slice -}}
+{{- range $all_stories.Reverse -}}
+  {{- if in .Params.genre "Starter" -}}
+    {{- $starters = $starters | append . -}}
+  {{- end -}}
+{{- end -}}
+{{- if $starters -}}
+<section class="home-starters max-w-page mx-auto mb-10xl" aria-labelledby="home-starters-heading">
+  <h2 id="home-starters-heading" class="text-center">{{ i18n "home-starters-heading" }}</h2>
+  <p class="text-center max-w-content mx-auto">{{ i18n "home-starters-intro" | safeHTML }}</p>
+  <nav class="summary-grid">
+    {{- range $starters -}}
+      {{ partial "summary.html" . }}
+    {{- end -}}
+  </nav>
+  <p class="text-center mt-5xl"><a class="btn inline-block w-auto" href="{{ "/genre/starter/" | relLangURL }}">{{ i18n "starter-overview-link" }}</a></p>
+</section>
+{{- end -}}

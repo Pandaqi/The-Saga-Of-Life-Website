@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "/bundle/the-people-of-promise/barbarians-witchhunts/"
+url: "books/barbarians-witchhunts"
 type: bundle
 bundle: true
 bundleSlug: "barbarians-witchhunts"

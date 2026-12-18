@@ -41,7 +41,7 @@ Sterker nog, de website is open source! Je kan gratis de gehele inhoud en code z
 
 Dus je hoeft geen account te maken, de verhalen stoppen niet ineens na twee hoofdstukken, het staat je vrij om alles te lezen, en je mist niks.
 
-**Nieuw hier?** Begin bij het [allereerste verhaal](/nl/books/het-ontstaan-van-somnia/de-verbannen-familie). Of één van de [Starter verhalen](/nl/genre/starter/).
+**Nieuw hier?** Verhalen staan op zichzelf en kun je in elke volgorde lezen. Samen vormen ze één grote saga over het leven. Onzeker waar je moet beginnen? Kies een van de [starterverhalen](/nl/genre/starter/), of begin bij het [allereerste verhaal](/nl/melodies/the-creation-of-somnia/the-banished-siblings/).
 
 **Op zoek naar iets?** Gebruik de vele zoekfuncties op de website! Onderin vind je een [zoekbalk](#zoekbalk). Onderaan elk boek staat informatie waarop je kunt klikken. Op de [voorpagina](/nl/#verhalen-zoeken) kan je zoeken per tijdperk/cyclus/genre. 
 
@@ -77,7 +77,7 @@ De boeken zijn **fysiek (paperback)** en **digitaal (ebook)** te koop. Zoek op "
 
 Elk boek is een _bundel_ van twee verhalen uit een ander tijdperk in Somnia. Er zijn tien tijdperken: om de vijf bundels heb je ze dus allemaal één keer gezien.
 
-Bij elke bundelpagina staat ook een link om het boek te kopen. Dit is [de eerste bundel](/nl/bundle/droomdinos-knuffelgoden). Of gebruik [dit overzicht van alle bundels](/nl/bundle/).
+Bij elke bundelpagina staat ook een link om het boek te kopen. Dit is [de eerste bundel](/nl/books/droomdinos-knuffelgoden/). Of gebruik [dit overzicht van alle bundels](/nl/bundle/).
 
 Het heeft mijn voorkeur als je _niet_ bij Bol.com koopt, want die pakken een belachelijk groot deel van de opbrengst af. (Ditzelfde geldt voor de andere "grote" websites die bijna iedereen gebruikt en dus een monopolie hebben waarvan ze misbruik maken.) Elke andere winkel is prima en betrouwbaar, de prijs is overal hetzelfde.
 

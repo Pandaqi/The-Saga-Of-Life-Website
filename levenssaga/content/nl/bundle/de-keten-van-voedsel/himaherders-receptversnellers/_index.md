@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "/bundle/de-keten-van-voedsel/himaherders-receptversnellers/"
+url: "books/himaherders-receptversnellers"
 type: bundle
 bundle: true
 bundleSlug: "himaherders-receptversnellers"

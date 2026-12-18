@@ -101,8 +101,8 @@
 # HOMEPAGE
 [home-page-intro]
     other = """Welcome to &ldquo;<em>The Saga of Life</em>&rdquo; (<a href="/en/about/">what's that?</a>). 
-    Start with the <a href="/en/books/the-creation-of-somnia/the-banished-siblings">first story</a>. 
-    Or read the latest stories below. 
+    Stories are standalone and can be read in any order. Together they form a bigger saga of life. 
+    New here? Pick a <a href="/en/genre/starter/">starter story</a> below, or read the <a href="/en/melodies/the-creation-of-somnia/the-banished-siblings/">very first story</a>. 
     Or <a href="#verhalen-zoeken">search a specific story</a>."""
 
 # BOOK OVERVIEW
@@ -478,6 +478,9 @@
   other = "soft, cartoony, and very thin"
 
 # FOOTER
+[footer-standalone]
+  other = "Stories are standalone and can be read in any order. Together they form a bigger saga of life."
+
 [footer-stories]
   other = "Below are the ten latest stories."
 
@@ -546,6 +549,9 @@
 [bookshelf-read]
   other = "Read"
 
+[bookshelf-search-placeholder]
+    other = "Search by title, character, genre or topic ..."
+
 [bookshelf-showing]
     other = "Showing {shown} of {total} stories"
 
@@ -562,6 +568,7 @@
     other = """Here you see which stories you <a href="#stories-progress">are currently reading</a>,
     which you <a href="#stories-unread">haven't read yet</a>, 
     and which you <a href="#stories-read">have already read</a>.
+    Use the search box to find any story by title, blurb, character, genre, topic, cycle or book. While you search, all matches are shown at once.
     """
 
 [timeline]
@@ -727,6 +734,21 @@
 
 [home-page-hints]
   other = """Tip: use the <button type="button" class="inline-link changeLanguageBtn">{{ .LanguageListener }}</button> to pick another language. Try the <button type="button" class="inline-link changeFontBtn">{{ .FontButton }}</button> for another typeface and text size, or open <a href="{{ .BookshelfURL }}">your bookshelf</a> to see what you have read."""
+
+[home-starters-heading]
+  other = "New here?"
+
+[home-starters-intro]
+  other = "The stories are standalone and can be read in any order. Unsure? Pick one of the <strong>starter stories</strong> below."
+
+[starter-overview-link]
+  other = "See all starter stories"
+
+[home-latest-heading]
+  other = "Latest stories"
+
+[home-latest-intro]
+  other = "The ten most recently published stories."
 
 [home-books-heading]
   other = "The books"

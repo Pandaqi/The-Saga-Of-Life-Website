@@ -3,7 +3,7 @@ title: "Waar moet ik beginnen?"
 type: "about"
 ---
 
-Welkom bij De Levenssaga! Fijn dat je in deze fantastische, rijke wereld wilt duiken. Maar het voelt wel een beetje overweldigend, of niet? Zo'n raamvertelling als dit, opgebroken in veel kleine verhaaltjes, maakt het veel toegankelijker en sneller te lezen, maar zorgt ook dat er geen duidelijk begin of eind is.
+Welkom bij De Levenssaga! Fijn dat je in deze fantastische, rijke wereld wilt duiken. Alle verhalen staan op zichzelf en kun je in elke volgorde lezen. Samen vormen ze één grote saga over het leven. Maar het voelt wel een beetje overweldigend, of niet? Zo'n raamvertelling als dit, opgebroken in veel kleine verhaaltjes, maakt het veel toegankelijker en sneller te lezen, maar zorgt ook dat er geen duidelijk begin of eind is.
 
 Deze pagina zal je helpen.
 
@@ -23,9 +23,9 @@ Doorgaans zal dit simpelweg op chronologische volgorde zijn, want dat is toch he
 
 Maar zelfs dan heb je een plek nodig om te _beginnen_. Een eerste verhaal. Een introductie of ingang tot De Levenssaga.
 
-Hiervoor maakte ik de [Starter](/nl/genre/starter) categorie.
+Hiervoor maakte ik de [Starter](/nl/genre/starter/) categorie, met een overzicht van alle starterverhalen.
 
-Het bevat verhalen die ik zou aanmerken als een goede "starter". Ik richt op één Starter verhaal per cyclus.
+Het bevat verhalen die ik zou aanmerken als een goede "starter". Ik streef naar één of twee starterverhalen per cyclus.
 
 Deze verhalen leunen niet of nauwelijks op voorgaande verhalen of kennis. Ze zullen gaan over iets dat cruciaal en kernachtig is voor De Levenssaga, zodat je meteen de best mogelijke introductie hebt tot de wereld en wat je kunt verwachten. Het zijn ware starters, met gebeurtenissen die _leiden_ tot vele andere verhalen.
 

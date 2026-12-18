@@ -22,7 +22,7 @@ enableRobotsTXT = true
         "companionship", "founding-of-floria", "seafarship", "second-conflict",
         "bruised-balance", "envoyage"]
       genreList = [
-        "Breinbreker", "Gesprekken", "Actief", "Gevecht", "Maatschappij", "Magie", "Mythe", "Mysterie", "Wetenschap", "Technologie", "Eng", "Avontuur", "Reizen", "Goden", "Creativiteit", "Grappig", "Verdrietig", "Familie", "Vriendschap", "Liefde", "Educatief", "Groeien", "Ontstaan", "Ontdekking", "Overleven", "Misdaad", "Spionage", "Waargebeurd", "Belangrijk", "Toekomst", "Macht"]
+        "Breinbreker", "Gesprekken", "Actief", "Gevecht", "Maatschappij", "Magie", "Mythe", "Mysterie", "Wetenschap", "Technologie", "Eng", "Avontuur", "Reizen", "Goden", "Creativiteit", "Grappig", "Verdrietig", "Familie", "Vriendschap", "Liefde", "Educatief", "Groeien", "Ontstaan", "Ontdekking", "Overleven", "Misdaad", "Spionage", "Waargebeurd", "Belangrijk", "Toekomst", "Macht", "Starter"]
     
   [languages.en]
     contentDir = 'content/en'
@@ -40,9 +40,9 @@ enableRobotsTXT = true
         "Brainteaser", "Dialogue", "Active", "Battle", "Society", "Magic", "Myth", "Mystery",
         "Science", "Technology", "Scary", "Adventure", "Travel", "Gods", "Creativity", "Funny",
         "Sad", "Family", "Friendship", "Love", "Educational", "Growth", "Creation",
-        "Discovery", "Survival", "Crime", "Espionage", "Truestory", "Important", "Future", "Power" ]
+        "Discovery", "Survival", "Crime", "Espionage", "Truestory", "Important", "Future", "Power", "Starter" ]
 
-#ignoreFiles = ['nl/books/[^De Verbannen Familie | ^De Pluizenaars | ^_index.md]']
+#ignoreFiles = ['nl/melodies/[^De Verbannen Familie | ^De Pluizenaars | ^_index.md]']
 summaryLength = 20
 
 [pagination]
@@ -66,7 +66,7 @@ summaryLength = 20
 
 # This does not apply to SECTION pages, unfortunately
 [permalinks]
-  #books = "/books/:sections[last]/:filename"
+  #melodies = "/melodies/:sections[last]/:filename"
 
 [taxonomies]
   timeperiod = 'timeperiod'

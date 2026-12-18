@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "/bundle/the-creation-of-somnia/wings-traitors/"
+url: "books/wings-traitors"
 type: bundle
 bundle: true
 bundleSlug: "wings-traitors"

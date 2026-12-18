@@ -40,7 +40,7 @@ In fact, the website is entirely open source! You can view or download its entir
 
 So you don't have to make an account, the stories don't suddenly stop after two chapters, there are no ads or popups, you can read everything and will miss nothing.
 
-**New here?** Start with the [very first story](/en/books/the-creation-of-somnia/the-banished-siblings). Or one of the [Starter stories](/en/genre/starter/).
+**New here?** Stories are standalone and can be read in any order. Together they form a bigger saga of life. Unsure where to start? Pick one of the [starter stories](/en/genre/starter/), or begin with the [very first story](/en/melodies/the-creation-of-somnia/the-banished-siblings).
 
 **Looking for something?** There are many ways to navigate this website. Below is a very powerful [search bar](#zoekbalk). Every story lists clickable information about itself, such as the characters included. On the [front page](/en/#verhalen-zoeken) you can search based on time period or genre.
 
@@ -74,7 +74,7 @@ The books can be bought as **paperback** or **ebook**. Search for "The Saga of L
 
 Each book is a _bundle_ of two subsequent stories. (The same cycle, two subsequent time periods.) There are 10 time periods, which means you've been everywhere once after reading 5 subsequent bundles.
 
-You can also visit each bundle's page to find a direct link for purchase. This is [the first bundle](/en/bundle/dreamdinos-animalgods). Or use the [overview of all bundles](/en/bundle).
+You can also visit each bundle's page to find a direct link for purchase. This is [the first bundle](/en/books/dreamdinos-animalgods/). Or use the [overview of all bundles](/en/bundle/).
 
 Please support the smaller book stores. Larger stores are _not_ cheaper, yet they abuse their power to strike very unfavorable deals and keep most of the money for themselves. (In the Netherlands, for example, I'd always argue against buying from Bol.com.) I've been publishing for many years and can confidently say that one purchase from a smaller book store usually gives me 5x more profit than an identical purchase from the big, established websites.
 

@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "/bundle/the-creation-of-somnia/dreamdinos-animalgods/"
+url: "books/dreamdinos-animalgods"
 type: bundle
 bundle: true
 bundleSlug: "dreamdinos-animalgods"

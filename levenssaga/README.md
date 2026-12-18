@@ -84,7 +84,7 @@ Set `reviewed: true` in a story's `_index.md` when you finish checking it.
 
 ```
 content/<lang>/
-  books/<cycle>/<story>/        # _index.md, chapter-1.md ... notes.md, print.md
+  melodies/<cycle>/<story>/     # _index.md, chapter-1.md ... notes.md, print.md
   bundle/<cycle>/<bundle>/      # bundle page, grouped by cycle
   characters/<character>.md     # character pages, linked from stories automatically
   cycle/<cycle>/_index.md       # cycle intro

@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "/bundle/de-keten-van-voedsel/planteneters-vleesvreters/"
+url: "books/planteneters-vleesvreters"
 type: bundle
 bundle: true
 bundleSlug: "planteneters-vleesvreters"

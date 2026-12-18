@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "/bundle/de-keten-van-voedsel/rampstallen-ruimteknallen/"
+url: "books/rampstallen-ruimteknallen"
 type: bundle
 bundle: true
 bundleSlug: "rampstallen-ruimteknallen"

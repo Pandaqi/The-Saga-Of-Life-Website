@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "/bundle/de-beschavingen-van-belofte/maanplukken-wonderdrukken/"
+url: "books/maanplukken-wonderdrukken"
 type: bundle
 bundle: true
 bundleSlug: "maanplukken-wonderdrukken"

@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "/bundle/the-creation-of-somnia/turtles-shadowshifters/"
+url: "books/turtles-shadowshifters"
 type: bundle
 bundle: true
 bundleSlug: "turtles-shadowshifters"

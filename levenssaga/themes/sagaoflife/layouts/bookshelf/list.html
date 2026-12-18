@@ -13,32 +13,38 @@
        data-label-empty="{{ i18n "bookshelf-section-empty" }}">
     <form id="bookshelf-search" class="search-form bookshelf-search" role="search">
       <label for="bookshelf-query" class="sr-only">{{ i18n "search-query-label" }}</label>
-      <input type="search" id="bookshelf-query" name="q" placeholder="{{ i18n "search-placeholder" }}" autocomplete="off">
+      <input type="search" id="bookshelf-query" name="q" placeholder="{{ i18n "bookshelf-search-placeholder" }}" autocomplete="off">
       <input type="submit" value="{{ i18n "search" }}">
     </form>
     <p id="bookshelf-status" class="bookshelf-status" aria-live="polite"></p>
   </div>
 
-  <a name="stories-progress" class="invisible-link"></a>
-  <h2 class="text-center drop-cap">{{ i18n "bookshelf-reading" }}</h2>
-  <ul class="summary-grid" id="stories-progress">
-    <li><em>{{ $loading_text }}</em></li>
-  </ul>
-  <p class="bookshelf-section-status" data-section-status="progress" aria-live="polite"></p>
+  <section class="bookshelf-section" data-shelf-section="progress">
+    <a name="stories-progress" class="invisible-link"></a>
+    <h2 class="text-center drop-cap">{{ i18n "bookshelf-reading" }}</h2>
+    <ul class="summary-grid" id="stories-progress">
+      <li><em>{{ $loading_text }}</em></li>
+    </ul>
+    <p class="bookshelf-section-status" data-section-status="progress" aria-live="polite"></p>
+  </section>
 
-  <a name="stories-unread" class="invisible-link"></a>
-  <h2 class="text-center drop-cap">{{ i18n "bookshelf-unread" }}</h2>
-  <ul class="summary-grid" id="stories-unread">
-    <li><em>{{ $loading_text }}</em></li>
-  </ul>
-  <p class="bookshelf-section-status" data-section-status="unread" aria-live="polite"></p>
+  <section class="bookshelf-section" data-shelf-section="unread">
+    <a name="stories-unread" class="invisible-link"></a>
+    <h2 class="text-center drop-cap">{{ i18n "bookshelf-unread" }}</h2>
+    <ul class="summary-grid" id="stories-unread">
+      <li><em>{{ $loading_text }}</em></li>
+    </ul>
+    <p class="bookshelf-section-status" data-section-status="unread" aria-live="polite"></p>
+  </section>
 
-  <a name="stories-read" class="invisible-link"></a>
-  <h2 class="text-center drop-cap">{{ i18n "bookshelf-read" }}</h2>
-  <ul class="summary-grid" id="stories-read">
-    <li><em>{{ $loading_text }}</em></li>
-  </ul>
-  <p class="bookshelf-section-status" data-section-status="read" aria-live="polite"></p>
+  <section class="bookshelf-section" data-shelf-section="read">
+    <a name="stories-read" class="invisible-link"></a>
+    <h2 class="text-center drop-cap">{{ i18n "bookshelf-read" }}</h2>
+    <ul class="summary-grid" id="stories-read">
+      <li><em>{{ $loading_text }}</em></li>
+    </ul>
+    <p class="bookshelf-section-status" data-section-status="read" aria-live="polite"></p>
+  </section>
 
   <div class="bookshelf-controls">
     <button type="button" id="bookshelf-more" class="inline-block w-auto">{{ i18n "bookshelf-more" }}</button>
@@ -51,7 +57,28 @@
       {{ $id := .Params.uniqueID }}
       {{ $color := partial "func/color-scheme.html" . }}
       {{ $icon_url := partial "func/get-icon-url.html" (dict "type" "story" "title" $id) }}
-      <span data-url="{{ .RelPermalink }}" data-story-id="{{ $id }}" data-title="{{ .Title }}" data-content="{{ .Params.blurb | markdownify }}" data-icon="{{ $icon_url }}" data-timeperiod="{{ $color }}"></span>
+      {{ $terms := slice .Title $id }}
+      {{ with .Params.blurb }}{{ $terms = $terms | append (. | markdownify | plainify) }}{{ end }}
+      {{ $story := . }}
+      {{ range slice "genre" "character" "teaches" "refers" "happens" "prequel" "godlink" }}
+        {{ with index $story.Params . }}{{ $terms = $terms | append (printf "%v" .) }}{{ end }}
+      {{ end }}
+      {{ with .Params.cycle }}
+        {{ $terms = $terms | append . }}
+        {{ with site.GetPage (printf "/cycle/%s" .) }}{{ $terms = $terms | append .Title }}{{ end }}
+      {{ end }}
+      {{ with .Params.timeperiod }}
+        {{ $terms = $terms | append . }}
+        {{ with site.GetPage (printf "/timeperiod/%s" .) }}{{ $terms = $terms | append .Title }}{{ end }}
+      {{ end }}
+      {{ with .Params.bundle }}
+        {{ $terms = $terms | append . }}
+        {{ range first 1 (where site.Pages "Params.bundleSlug" .) }}{{ $terms = $terms | append .Title }}{{ end }}
+      {{ end }}
+      {{ range .Pages }}
+        {{ if partial "func/test-if-chapter.html" . }}{{ $terms = $terms | append .Title }}{{ end }}
+      {{ end }}
+      <span data-url="{{ .RelPermalink }}" data-story-id="{{ $id }}" data-title="{{ .Title }}" data-content="{{ .Params.blurb | markdownify }}" data-search="{{ delimit $terms " " | plainify }}" data-icon="{{ $icon_url }}" data-timeperiod="{{ $color }}"></span>
     {{ end }}
   </span>
 {{ end }}

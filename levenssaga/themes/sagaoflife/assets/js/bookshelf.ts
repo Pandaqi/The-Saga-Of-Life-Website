@@ -6,6 +6,7 @@ type ShelfItem = {
   id: string
   title: string
   content: string
+  search: string
   icon: string
   timeperiodClass: string
 }
@@ -18,6 +19,7 @@ const MAX_LIMIT = 100000
 
 export default {
   containers: {} as Record<SectionName, HTMLElement | null>,
+  sections: {} as Record<SectionName, HTMLElement | null>,
   dataNode: null as HTMLElement | null,
   appNode: null as HTMLElement | null,
   searchForm: null as HTMLFormElement | null,
@@ -48,6 +50,11 @@ export default {
       unread: document.getElementById("stories-unread"),
       read: document.getElementById("stories-read"),
     }
+    this.sections = {
+      progress: document.querySelector('[data-shelf-section="progress"]'),
+      unread: document.querySelector('[data-shelf-section="unread"]'),
+      read: document.querySelector('[data-shelf-section="read"]'),
+    }
     this.dataNode = document.getElementById("hidden-bookshelf-metadata")
     this.appNode = document.getElementById("bookshelf-app")
     this.searchForm = document.getElementById("bookshelf-search") as HTMLFormElement
@@ -73,6 +80,7 @@ export default {
       id: child.dataset.storyId || "",
       title: child.dataset.title || "",
       content: child.dataset.content || "",
+      search: child.dataset.search || "",
       icon: child.dataset.icon || "",
       timeperiodClass: child.dataset.timeperiod || "",
     })).filter((item) => item.url && item.id && item.title)
@@ -101,7 +109,6 @@ export default {
       this.searchForm.addEventListener("submit", (event) => {
         event.preventDefault()
         this.query = this.searchInput?.value.trim() || ""
-        this.limit = PAGE_SIZE
         this.render()
       })
     }
@@ -111,9 +118,8 @@ export default {
         window.clearTimeout(this.timer)
         this.timer = window.setTimeout(() => {
           this.query = this.searchInput?.value.trim() || ""
-          this.limit = PAGE_SIZE
           this.render()
-        }, 150)
+        }, 120)
       })
     }
 
@@ -137,10 +143,26 @@ export default {
     return text.normalize("NFD").replace(/\p{Diacritic}/gu, "").toLowerCase()
   },
 
-  matches(item: ShelfItem, query: string) {
-    if (!query) { return true }
-    const haystack = this.normalize(item.title + " " + item.content)
-    return haystack.includes(query)
+  tokenize(text: string) {
+    return this.normalize(text).split(/\s+/).filter(Boolean)
+  },
+
+  matchesToken(haystack: string, token: string) {
+    if (haystack.includes(token)) { return true }
+    // Simple plural fallback: "pirates" also finds "pirate", "stories" finds "story".
+    if (token.length > 3 && token.endsWith("ies")) {
+      if (haystack.includes(token.slice(0, -3) + "y")) { return true }
+    }
+    if (token.length > 3 && token.endsWith("s")) {
+      if (haystack.includes(token.slice(0, -1))) { return true }
+    }
+    return false
+  },
+
+  matches(item: ShelfItem, tokens: string[]) {
+    if (!tokens.length) { return true }
+    const haystack = this.normalize(item.search || (item.title + " " + item.content))
+    return tokens.every((token) => this.matchesToken(haystack, token))
   },
 
   statusFor(item: ShelfItem): SectionName {
@@ -151,12 +173,13 @@ export default {
   },
 
   render() {
-    const query = this.normalize(this.query)
+    const tokens = this.tokenize(this.query)
+    const searching = tokens.length > 0
     const groups: Record<SectionName, ShelfItem[]> = { progress: [], unread: [], read: [] }
     const matched: ShelfItem[] = []
 
     for (const item of this.items) {
-      if (!this.matches(item, query)) { continue }
+      if (!this.matches(item, tokens)) { continue }
       matched.push(item)
       groups[this.statusFor(item)].push(item)
     }
@@ -164,13 +187,13 @@ export default {
     let largest = 0
     let shownTotal = 0
     for (const name of Object.keys(groups) as SectionName[]) {
-      this.renderSection(name, groups[name])
+      this.renderSection(name, groups[name], searching)
       largest = Math.max(largest, groups[name].length)
-      shownTotal += Math.min(this.limit, groups[name].length)
+      shownTotal += searching ? groups[name].length : Math.min(this.limit, groups[name].length)
     }
 
     if (this.statusNode) {
-      if (this.query && matched.length === 0) {
+      if (searching && matched.length === 0) {
         this.statusNode.textContent = this.noneLabel.replace("{query}", this.query)
       } else {
         this.statusNode.textContent = this.showingLabel
@@ -179,7 +202,7 @@ export default {
       }
     }
 
-    const hasMore = largest > this.limit
+    const hasMore = !searching && largest > this.limit
     if (this.moreButton) { this.moreButton.hidden = !hasMore }
     if (this.allButton) { this.allButton.hidden = !hasMore }
 
@@ -187,26 +210,32 @@ export default {
     ProgressSaver.updateSummaries()
   },
 
-  renderSection(name: SectionName, items: ShelfItem[]) {
+  renderSection(name: SectionName, items: ShelfItem[], searching: boolean) {
     const container = this.containers[name]
     if (!container) { return }
     container.textContent = ""
 
+    const section = this.sections[name]
+    if (section) { section.hidden = searching && items.length === 0 }
+
+    const limit = searching ? items.length : this.limit
     if (!items.length) {
-      const empty = document.createElement("li")
-      const text = document.createElement("em")
-      text.textContent = this.emptyLabel
-      empty.appendChild(text)
-      container.appendChild(empty)
+      if (!searching) {
+        const empty = document.createElement("li")
+        const text = document.createElement("em")
+        text.textContent = this.emptyLabel
+        empty.appendChild(text)
+        container.appendChild(empty)
+      }
     } else {
-      for (const item of items.slice(0, this.limit)) {
+      for (const item of items.slice(0, limit)) {
         this.displaySummary(item, item.url, container)
       }
     }
 
     const count = document.querySelector(`[data-section-status="${name}"]`) as HTMLElement | null
     if (count) {
-      count.textContent = items.length ? `${Math.min(this.limit, items.length)} / ${items.length}` : ""
+      count.textContent = items.length ? `${Math.min(limit, items.length)} / ${items.length}` : ""
     }
   },
 

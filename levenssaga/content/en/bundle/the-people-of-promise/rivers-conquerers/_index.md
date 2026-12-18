@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "/bundle/the-people-of-promise/rivers-conquerers/"
+url: "books/rivers-conquerers"
 type: bundle
 bundle: true
 bundleSlug: "rivers-conquerers"

@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "/bundle/upcoming/goldgrabbers-jealousjabbers/"
+url: "books/goldgrabbers-jealousjabbers"
 type: bundle
 bundle: true
 bundleSlug: "goldgrabbers-jealousjabbers"

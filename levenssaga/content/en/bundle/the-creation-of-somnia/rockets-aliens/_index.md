@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "/bundle/the-creation-of-somnia/rockets-aliens/"
+url: "books/rockets-aliens"
 type: bundle
 bundle: true
 bundleSlug: "rockets-aliens"

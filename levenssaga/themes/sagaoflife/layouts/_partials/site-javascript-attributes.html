@@ -63,7 +63,7 @@
 </div>
 {{- end }}
 
-{{- $has_lookup := or (partial "func/test-if-chapter.html" .) (eq .Type "wisdom") (eq .Type "about") (and (eq .Kind "page") (eq .Section "characters")) (and (eq .Kind "page") (in .RelPermalink "/books/")) -}}
+{{- $has_lookup := or (partial "func/test-if-chapter.html" .) (eq .Type "wisdom") (eq .Type "about") (and (eq .Kind "page") (eq .Section "characters")) (and (eq .Kind "page") (in .RelPermalink "/melodies/")) -}}
 {{- if $has_lookup -}}
   {{- $lookup := partial "func/get-lookup-data.html" . -}}
   {{- $lookup_json := $lookup | jsonify -}}

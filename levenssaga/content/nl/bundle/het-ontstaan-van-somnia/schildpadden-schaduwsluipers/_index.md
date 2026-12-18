@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "/bundle/het-ontstaan-van-somnia/schildpadden-schaduwsluipers/"
+url: "books/schildpadden-schaduwsluipers"
 type: bundle
 bundle: true
 bundleSlug: "schildpadden-schaduwsluipers"

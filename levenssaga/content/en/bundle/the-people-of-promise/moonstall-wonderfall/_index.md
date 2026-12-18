@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "/bundle/the-people-of-promise/moonstall-wonderfall/"
+url: "books/moonstall-wonderfall"
 type: bundle
 bundle: true
 bundleSlug: "moonstall-wonderfall"

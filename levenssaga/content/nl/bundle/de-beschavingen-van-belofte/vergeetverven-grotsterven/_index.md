@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "/bundle/de-beschavingen-van-belofte/vergeetverven-grotsterven/"
+url: "books/vergeetverven-grotsterven"
 type: bundle
 bundle: true
 bundleSlug: "vergeetverven-grotsterven"

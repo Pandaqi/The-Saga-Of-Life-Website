@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "/bundle/het-ontstaan-van-somnia/raketten-ruimtewezens/"
+url: "books/raketten-ruimtewezens"
 type: bundle
 bundle: true
 bundleSlug: "raketten-ruimtewezens"

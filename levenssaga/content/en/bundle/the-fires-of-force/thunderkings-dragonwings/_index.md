@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "/bundle/the-fires-of-force/thunderkings-dragonwings/"
+url: "books/thunderkings-dragonwings"
 type: bundle
 bundle: true
 bundleSlug: "thunderkings-dragonwings"

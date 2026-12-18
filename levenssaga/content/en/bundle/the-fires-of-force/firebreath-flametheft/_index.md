@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "/bundle/the-fires-of-force/firebreath-flametheft/"
+url: "books/firebreath-flametheft"
 type: bundle
 bundle: true
 bundleSlug: "firebreath-flametheft"

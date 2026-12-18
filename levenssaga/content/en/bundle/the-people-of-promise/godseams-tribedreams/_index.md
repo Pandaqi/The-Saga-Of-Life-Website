@@ -1,4 +1,7 @@
 ---
+aliases:
+  - "/bundle/the-people-of-promise/godseams-tribedreams/"
+url: "books/godseams-tribedreams"
 type: bundle
 bundle: true
 bundleSlug: "godseams-tribedreams"
