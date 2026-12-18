@@ -62,7 +62,9 @@ Tresmo was appalled to hear this. It did not match all that he had personally se
 
 "He will be ... _struck off the list_?"
 
-Tresmo wanted to interrupt again. The same thing as always. Another plot. Another assassination. Another emperor kicked off the throne through foul means. It was never going to change, was it? He had seen the cycle for a thousand years, and he imagined he'd see it happen until he died. Or could he stop it?
+Tresmo wanted to interrupt again. The same thing as always. Another plot. Another assassination. Another emperor kicked off the throne through foul means. Again, and again, and again. It was never going to change, was it?
+
+He had seen the cycle for a thousand years, and he imagined he'd see it happen until he died. Or could he stop it?
 
 But no, his interruption was lost amongst the clouds. His slow and deep voice was no match for hundreds of birds singing over each other.
 

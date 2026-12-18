@@ -5,13 +5,13 @@ date: 2025-04-12
 uniqueID: "the-flickerless-flame"
 
 book: true
-reviewed: false
+reviewed: true
 timeperiod: cloudtority
 cycle: fires-of-force
 bundle: "vuurvogels-vlammendieven"
 character: ["Prebuha", "Mamatos", "Tresmo", "Hoofdwolk", "Dilova", "Fiante", "Feria", "Alix", "Permiox"]
 prequel: ["the-great-bustairs", "the-sign-of-the-river", "the-saltstone-smashers"]
-refers: ["Garda", "Lovelijn", "Bos van de Gevallenen", "Berenarchitecten", "Oude Schildpadden", "Harap", "Slingerkooi", "Asha-stam", "Jagu-stam", "Dracs", "Vuurvogels"]
+refers: ["Garda", "Liefdeslijn", "Bos van de Gevallenen", "Berenarchitecten", "Oude Schildpadden", "Harap", "Slingerkooi", "Asha-stam", "Jagu-stam", "Dracs", "Vuurvogels"]
 happens: ["Eeuwige Branden van Tresmo", "Geboorte van Gigants", "De Gok van de Alchemist"]
 godlink: ["Feria", "Permiox"]
 genre: ["Actief", "Verdrietig", "Liefde", "Familie", "Ontdekking", "Ontstaan", "Overleven", "Belangrijk", "Magie", "Wetenschap"]
@@ -25,8 +25,8 @@ timeline:
     yearend: -2000
 
 readability:
-  - words: 16082
-    lines: 1452
+  - words: 16315
+    lines: 1521
     score: 6
 
 ---

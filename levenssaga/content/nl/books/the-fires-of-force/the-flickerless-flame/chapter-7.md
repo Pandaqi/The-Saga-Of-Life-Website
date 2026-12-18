@@ -5,11 +5,13 @@ weight: 7
 
 Terwijl de menigte dieren op de vlucht sloeg voor de hongerige vuren, vonden ze toch energie en adem om een bijzonder schouwspel op te merken. Of misschien grepen ze het juist aan omdat ze dachten dat ze op het punt stonden te sterven.
 
-Vuurvogels. De prachtige wezens verzamelden zich met tientallen, met duizenden, en kwamen toen omlaag om rond de vuren te fladderen. Hun vleugels leken _helemaal niet_ te bewegen, maar ze hadden duidelijk kracht en controle, zowel in de lucht als op de grond. Eén in het bijzonder straalde eeuwige schoonheid en kracht uit.
+Vuurvogels. De geschubde, hagedisachtige wezens verzamelden zich met tientallen, met duizenden, en kwamen toen omlaag om rond de vuren te fladderen. Hun piepkleine vleugels leken _helemaal niet_ te bewegen, maar ze hadden duidelijk kracht en controle, zowel in de lucht als op de grond. Eén in het bijzonder straalde eeuwige schoonheid en kracht uit.
 
-De vogels waren een vrij nutteloze brandweer, dacht Prebuha, want ze _zaten alleen maar_ rond de vlammen. Ze zongen tegen het vuur en warmden hun veren alsof dit hun versie van schoonheidsslaap was.
+De vogels waren een vrij nutteloze brandweer, dacht Prebuha, want ze _zaten alleen maar_ rond de vlammen. Ze zongen tegen het vuur en warmden hun schubben alsof dit hun versie van schoonheidsslaap was. Ze botsten tegen elkaar en tegen bomen op, want hun zicht was berucht slecht.
 
-_Natuurlijk, beste lezer, gebruikte ze het woord 'brandweer' niet speciaal, want dat bestond nog niet. Dieren waren eerder zelden vuur tegengekomen, en als dat gebeurde, gingen ze op de vlucht. Alleen roofdieren kwamen snel terug, of gemakkelijke prooien: wie net in de vlammen was gestorven. Om dieren de taak te geven in de buurt te blijven en vuur te bestrijden, stond voor hen gelijk aan iemand de taak geven vissen te leren op het land te lopen. Nu ze DACHTEN dat ze vuur konden beheersen en maken, was de uitvinding van brandweerkazernes niet ver meer aan de horizon, dat kan ik je wel zeggen._
+_Natuurlijk, beste lezer, gebruikte ze het woord 'brandweer' niet, want dat bestond nog niet. Dieren waren eerder zelden vuur tegengekomen, en als dat gebeurde, gingen ze op de vlucht. Alleen roofdieren kwamen snel terug, of gemakkelijke prooien: wie net in de vlammen was gestorven._
+
+_Vuur bestrijden in plaats van vluchten? Voor hen was dat als vissen vragen op het land te lopen. Nu ze DACHTEN dat ze vuur konden beheersen en maken, was de uitvinding van brandweerkazernes niet ver weg, dat kan ik je wel zeggen._
 
 Al snel overstemde het zingen van de vuurvogels het gewone geknetter en de plotselinge explosies van vuur dat door bomen heen vrat. Terwijl ze voorbij renden, werden de vuurvogels één grote kleurrijke baan die hun vertelde waar ze _niet_ heen moesten, want daar is vuur. Ze leken zelf niet bang, ze vlogen weg wanneer een brand te gretig werd, en Prebuha's jaloezie op de vogels laaide weer in haar op.
 

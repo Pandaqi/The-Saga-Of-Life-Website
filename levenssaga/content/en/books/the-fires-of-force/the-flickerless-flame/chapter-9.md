@@ -10,21 +10,37 @@ Running away was out of the question, said the firewall at Prebuha's back.
 
 In her peripheral vision, she was glad to see beings escape. Some customers of Dilova, who had mostly suffered the disaster in silence. Some members of Prebuha's folk, who gave their leader a final guilty glance before jumping through a gap in the fire.
 
-The gaps didn't stay long. Feria approached one, hoping to push her unconscious husband through it, but arrived too late. 
+The gaps didn't stay long. Feria approached one, hoping to push her unconscious husband through it, but arrived too late.
 
-Prebuha climbed Tresmo anyway. She punched her sharp nails into his hardening bark until she had a secure hold far above the ground. Large felines couldn't climb, everyone knew that.
+"Prebuha!" yelled Mamotas, dragged away by two jaguars. "What do we do?"
+
+"Fight!" she yelled. "Form a circle! Hold the line!"
+
+Nobody listened. Her tribe scattered. A group of Gosti ran straight past her, close enough to touch.
+
+"Where are you going? I gave an order!"
+
+One turned. "Your orders? Your _selfish_ wish brought us here! If you hadn't chased that sorcerer, we could have escaped long ago!"
+
+"I ... we can still---"
+
+"Take her!" someone screamed at the jaguars. "Take Prebuha and leave us alone!"
+
+Prebuha froze. Her own tribe. The ones who had trusted her. They stood there with angry, terrified faces and offered her to the enemy.
+
+She climbed Tresmo anyway. She punched her sharp nails into his hardening bark until she had a secure hold far above the ground. Large felines couldn't climb, everyone knew that.
 
 "Get down, you coward," they screamed at her.
 
 "Permiox!" yelled Prebuha, ignoring them. "Here!" 
 
-It was now or never. She would ask him to freeze her health as it was now, so she could come down and beat the jaguars. She might have had even better days than this one---she would never know---but _no more days_ after this on looked most likely.
+It was now or never. She would ask him to freeze her health as it was now, so she could come down and beat the jaguars. She might have had even better days than this one---she would never know---but _no more days_ after this one looked most likely.
 
 A yelling fox cast spells behind his back as flame fingers reached for him. The circle shrunk. Tresmo had to retract his longest branches or risk being ignited already.
 
 "No, no, no," he muttered endlessly. "Not like this. Please. Not like this. My ... my seeds ... my children ... they're not ready ..."
 
-"Jaxian is speaking to you, sloth filth!" yelled the jaguar leader. "If you don't come down ... we'll start killing at random."
+"Jaxion is speaking to you, sloth filth!" yelled the jaguar leader. "If you don't come down ... we'll start killing at random."
 
 "_Why?_" yelled Prebuha, tears streaming down her face. "I never hurt you. They never hurt you. You will likely die with us in these fires."
 
@@ -50,13 +66,17 @@ The Jagu tribe had seen it too. Permiox had given them a path to Prebuha, but th
 
 The fire claimed the first unlucky customers of Dilova's restaurant, who arrived only days ago in a completely functional forest. The others, even now, spent effort blaming Feria and aggressively asking "where is the help of the gods now?"
 
-Prebuha's face contorted. She felt horrible, sick, her longs filled with nothing but smoke and ashes. She coughed up blood; her right eye, dried-out, refused to open any longer. 
+Prebuha's face contorted. She felt horrible, sick, her lungs filled with nothing but smoke and ashes. She coughed up blood. Her right eye, dried-out, refused to open any longer.
 
 "It's the same everywhere. Everyone keeps fighting! All the time! All these people are _one family_, supportive of the gods, eating the same food, living on the same lands, and _still they attack each other_. Physical or otherwise."
 
 "How else could life develop?" asked the jaguar, trying to nip at Prebuha's feet. "Must defend your place when attacked. Must avenge your family. Or they'll walk all over you, taking your homes, taking your food. Be happy we let you live this long."
 
-"No. _No!_ Where I come from, we had peace for a thousand years. And we lived _well_. It _is possible_." 
+"No. _No!_ Where I come from, we had peace for a thousand years. And we lived _well_. It _is possible_."
+
+She had always believed everyone deserved a voice. It had worked in Harap, one city with one people. Here, every tribe had its own god, its own throne, its own truth. Give everyone a voice, and they shouted at each other. Split them into smaller groups, and each group chose a leader to protect them from the others.
+
+Maybe people did not want a vote. Maybe they wanted someone to decide.
 
 She realized she'd made her decision. If she froze her world now, that cycle of war and vengeance would indeed never end. But if she didn't, if she tried more negotiations tomorrow, she might just return Somnia to eternal peace. She might just let the Jagu and Asha tribes drop their vengeance. Before things could get even worse for the godchildren. 
 
@@ -74,7 +94,7 @@ At this, the leader nodded.
 
 "Permiox can _freeze_ that thing forever. You'd stay strong, even as you get old. You'd move just as fast as you do now, oh very fast jaguar. If I give you this magic ..."
 
-Prebuha swallowed. The fires had reached Tresmo. His first leaves had turned to ash, and only a ferocious shaking of the branch could put it out. The problem of getting out alive was by no means solved yet, of which Tresmo reminded them all with every earth-shattering phrase uttered. 
+Prebuha swallowed. The fires had reached Tresmo. His first leaves had turned to ash, and only a ferocious shaking of the branch could put it out. The problem of getting out alive was by no means solved yet, as Tresmo reminded them with every earth-shattering phrase.
 
 "... if we give you that, will you let us all go? For good?"
 
@@ -110,13 +130,13 @@ Halfway the spell, the other jaguars roared and attacked the animals they held c
 
 Gosti grabbed their tools, their sharp stones, and defended themselves. Mamotas did so too, but the poor creature lost his tool when a tail slapped it out of his hand. He jumped after it, almost straight into the fire, preferring that over fighting weaponless.
 
-The deer merchant successfully caught a tiger with his antlers. A tug of war ensued, digging their heals into the ashes, until the scuffle ended in a draw. With a mighty swing, the deer threw himself and the tiger into the fires together, never to return.
+The deer merchant successfully caught a tiger with his antlers. A tug of war ensued, digging their heels into the ashes, until the scuffle ended in a draw. With a mighty swing, the deer threw himself and the tiger into the fires together, never to return.
 
 Feria focused on her magic. She tapped into the beating hearts all around her, singled out the enemies ... and she felt so exhausted, so done, for what would it all matter if they burned to death in the end?
 
 She started stilling the beat of their hearts anyway.
 
-A cry of ... triumph? She cracked open on eye to see Mamotas jump out of the fire, holding his tool.
+A cry of ... triumph? She cracked open one eye to see Mamotas jump out of the fire, holding his tool.
 
 But the scorching heat of the flames had melted it. The stone had blended with wood and leaves, creating a much larger circular shape. Even when Mamotas dropped it, because it _was_ still on fire, the bonds did not break. The wheel ran over his attacker. It kept rolling, faster and faster, until it also rolled over the Jagu leader.
 

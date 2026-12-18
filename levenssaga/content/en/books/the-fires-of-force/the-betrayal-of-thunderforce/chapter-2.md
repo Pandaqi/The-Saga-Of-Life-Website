@@ -32,7 +32,7 @@ Everyone looked at Klaudios. He stayed silent for a while, giving everyone his i
 
 "Gatagrip speaks wisely," he said finally. "The law is clear. Once punished for a crime, you are clean again. Until we find proof of Gatagrip---"
 
-"You're a _fool_!" yelled his wife. As Gatagrip lifted her own son Empero, and clutched him to his chest, the empress did the same thing with her own son. They were roughly the same age. They even looked the same, as all these people were each other's uncles, nephews, aunts and other not-so-distant relatives.
+"You're a _fool_!" yelled his wife. As Gatagrip lifted her own son Empero, and clutched him to his chest, the empress did the same thing with her own son, Brittanikos. They were roughly the same age. They even looked the same, as all these people were each other's uncles, nephews, aunts and other not-so-distant relatives.
 
 The funeral continued without the empress. Not another word was spoken about the suspicious death of Krispos, even though everyone was still _thinking_ about it. Tresmo was a magical tree, yes, but he couldn't read thoughts. He was ancient enough, though, to still be in touch with the old nature of the gods. He could _feel_ the anxiety, the hatred, the thirst for revenge among the people of the Senate.
 
@@ -108,15 +108,15 @@ Gatagrip ran up the stairs, which are mostly a suggestion to a powerful large wo
 
 The cats escaped just then. But they forgot the message they left behind.
 
-Gatagrip was quick to act. She left Empero sleeping and brought the evidence to emperor Klaudius. Tresmo can't tell you what happened then, as he wasn't close enough to the Emperor's Palace to hear.
+Gatagrip was quick to act. She left Empero sleeping and brought the evidence to emperor Klaudios. Tresmo can't tell you what happened then, as he wasn't close enough to the Emperor's Palace to hear.
 
 When Empero woke up, he didn't even know he'd almost been murdered. The house was empty. He felt cold, unsafe, and alone. He ran through the streets, yelling if anyone had seen his mom.
 
 At some point, they all started pointing him towards the same place.
 
-The largest forum of Amor, where Klaudius had dragged out his current wife---the empress---to shame her for her deeds.
+The largest forum of Amor, where Klaudios had dragged out his current wife---the empress---to shame her for her deeds.
 
-And so, the leaves observed sadly, the cycle repeated. Precisely what the empress hoped to avoid, happened because of her: Klaudius pushed his current wife aside, though he really did love her. He thanked Gatagrip for bringing this proof to him, and became more and more friendly with her.
+And so, the leaves observed sadly, the cycle repeated. Precisely what the empress hoped to avoid, happened because of her: Klaudios pushed his current wife aside, though he really did love her. He thanked Gatagrip for bringing this proof to him, and became more and more friendly with her.
 
 What happened next should be no surprise. At least not to a tree that has been seeing these things for thousands of years now.
 

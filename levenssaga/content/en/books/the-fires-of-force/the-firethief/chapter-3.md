@@ -6,9 +6,9 @@ The Chameleon-of-many-names set up his stall. He held an ultra-wide, almost pain
 
 The Tattlerat stood at the edge of the plaza, ready to take notes on whatever happened. He always thought he was invisible, hidden. But, well, he was no chameleon. When camouflage was in your blood, everyone else stuck out like a sore thumb.
 
-"It's going to work this time!" he yelled across the forum at the rat. The gossip gerbil sighed and gave him a quick gesture that was the rat version of a thumbs-up. "I'll be rich! Beloved! I can feel it in my colorful bones!"
+"It's going to WORK this time!" he yelled across the forum at the rat. The gossip gerbil sighed and gave him a quick gesture that was the rat version of a thumbs-up. "I'll be RICH! BELOVED! I can feel it in my COLORFUL bones!"
 
-The chameleon climbed on top of his stall and yelled: "Magical clothes! Made of magical wool! Buy it now! Only five gold apiece! Don't want to miss it!"
+The chameleon climbed on top of his stall and yelled: "Magical clothes! Made of MAGICAL wool! Buy it NOW! Only five gold apiece! Don't want to MISS it!"
 
 Pivoting his entire business idea in one day had left him without sleep. It involved negotiating with several shepherds, haggling for a magical razor from a dodgy witch, and somehow learning how to knit while the moon was high, but he had done it.
 
@@ -24,7 +24,7 @@ Two elephants, who were already on high alert, were informed of the fire. Their 
 
 They made a short detour first. Dousing the fire was only one of their jobs; the other one was to catch any criminals fleeing the scene.
 
-The jeweler had, quite eagerly, agreed to fulfill this job. Being a rhinoceros made them stronger than almost any thief anyway.
+The jeweler had, quite eagerly, agreed to fulfill this job. Being a rhinoceros made them stronger than almost any thief anyway. The reward was generous, and the rhino never passed up a reward---or a chance to be seen as the hero of the hour.
 
 They slowed down their truck as they passed the jeweler. They expected him to be rebuilding his shop, but he just sat among the ashes. Bewildered. A statue.
 
@@ -60,7 +60,7 @@ The Firetrunks of Toxotes immediately went there. They had to fight a crowd of a
 
 The crumbling of a massive temple is no easy task. The consequences are also far more severe than a simple house fire.
 
-The elephants had to battle through smoke and uneven terrain to get close. A few firebirds swooped down to look for survivors, and came up with a hefty haul of unlucky merchants.
+The elephants had to battle through smoke and uneven terrain to get close. A few firebirds swooped down to look for survivors. Their eyesight was famously terrible, so it was a small miracle they came up with a hefty haul of unlucky merchants.
 
 Ollimo moved his focus to something in the corner of his eye. Vague shadows, covered by pillars and jagged stones, leaving through another exit.
 
@@ -104,7 +104,7 @@ Before he could change colors, the chameleon-of-many-names became a chameleon-of
 
 The Tattlerat wrote it all down impassively.
 
-"Yes," said the chameleon, "and write down that there were _fifty_ of them, and that they were big and strong and had weapons, and that they stole my clothes because they were _so beautiful_, and---"
+"Yes," said the chameleon. "And write down that there were _FIFTY_ of them. They were BIG and STRONG and had WEAPONS. They stole my clothes because they were _SO BEAUTIFUL_, and---"
 
 "I deal in juicy gossip. But you can also go too far." The rat dashed away, following the escapades of a male boar dressed like a lovely princess.
 
@@ -130,7 +130,7 @@ Dilova herself was talking to two horse-like creatures, but they were the size o
 
 "The gods want to help, Dilova, but their paws are tied." She turned to the other horse, who was playing with food. "Epoh, you sure we can smuggle grain into the city? Past the guarded city walls? "
 
-"Yeah, yeah, yeah, don't worry friendy. As long as Dilova is prepared to become a _bakery_ for life."
+"Yeah, yeah, yeah, don't worry, friend. As long as Dilova is prepared to become a _bakery_ for life."
 
 All of them muted themselves and looked at the four intruders.
 

@@ -10,7 +10,11 @@ By the time the stone had reached the ground, it had picked up so much speed tha
 
 That was Ollimo's assessment after a quick study of the scene. Alone. His father still didn't feel like helping, or doing anything at all. He couldn't be in two places at once, though. This meant he had to allow a distracting fire on the other side of the city to persist.
 
-He'd struggled to get here. The streets around the temple were still full of debris, but also full of animals sitting on the stones with that same glassy look as his father. Mumbling how everything didn't matter, and they didn't care, and they didn't feel like doing anything. All those animals had been previous visitors of the temple, some even its owners.
+He'd struggled to get here. The streets around the temple were still full of debris, but also full of animals sitting on the stones with that same glassy look as his father. Mumbling how everything didn't matter, and they didn't care, and they didn't feel like doing anything.
+
+All those animals had been previous visitors of the temple, some even its owners. In Amor, such beings were called _fire-caged_. _The eye of Tresmo be not jealous of them,_ the saying went.
+
+The first sentient tree was locked inside his frozen flames. But these beings had been locked inside something worse: a fire that had gone out.
 
 He could identify the bird criminal now. But did he dare follow her? Would the same happen to him? Was it already happening? Almost every second, he asked himself if he still cared. If he still _wanted_ to help the Amori, to save them from fires. How much he was willing to give.
 

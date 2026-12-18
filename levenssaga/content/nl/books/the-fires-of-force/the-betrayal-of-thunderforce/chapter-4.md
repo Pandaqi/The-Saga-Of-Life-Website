@@ -45,7 +45,7 @@ Zijn moeder had tranen in haar ogen, hoewel ze wanhopig probeerde ze te verberge
 
 Zijn vader had geen idee. Sterker nog, hij gedroeg zich een beetje kinderachtig. Hij schrokte de helft van de paddenstoelen op zijn eigen bord naar binnen, mompelend dingen als "heel erg lekker" en "zie je, helemaal niet vergiftigd".
 
-Het zal je niet verrassen, beste lezer, dat de volgende ochtend de koorts Klaudios had getroffen, even verschrikkelijk als mysterieus. Tegen de avond was de keizer dood.
+Het zal je niet verrassen, beste lezer, dat de volgende ochtend de koorts Klaudios had getroffen, even verschrikkelijk als mysterieus. Tegen de avond was de keizer dood. Klaudios' andere zoon, Brittanikos, stierf slechts enkele dagen later. Gatagrip had geen rivaal in leven gelaten. Het officiële verhaal noemde het opnieuw een plotselinge, mysterieuze koorts.
 
 Gatagrip, voor wie de aanblik en geur van gif niet vreemd was, had de borden verwisseld toen Empero behulpzaam voor de afleiding zorgde.
 
@@ -98,6 +98,10 @@ Empero was erin geslaagd het boek van zich af te duwen. Met een grom legde hij h
 "Ah! Ik heb je _goed_ opgeleid," zei Sinnika, die doorging met het schrijven van zijn verslag van dat noodlottige banket. "Alix geloofde dat alle problemen neerkwamen op energie. Te weinig eten? Je hebt meer energie nodig om het te laten groeien! Te weinig ruimte? Gebruik energie om een woestenij in huizen en tuinen te veranderen."
 
 Sinnika tekende een zigzagsymbool aan de rand van zijn papier. "Let op de hoofdstukken over bliksem. Alix geloofde dat je die kon vangen als een eindeloze energiebron. Het zou een eindeloze voedselvoorziening voor Amor kunnen zijn."
+
+_Natuurlijk, beste lezer, hadden dieren nog geen elektriciteit, of iets wat erop leek. De Oude Schildpadden hadden ooit Elektro van de goden gekregen. Maar dat geschenk werd net zo snel teruggenomen toen ze te machtig werden en zich tijdens Het Eerste Conflict tegen hen keerden._
+
+_Twee metgezellen---een schildpad en een landschildpad---zorgden er nu voor dat hun geheime onderwaterstad geheim bleef._
 
 Empero's gezicht kreeg een mengeling van verdriet en hoop. "Misschien hoef ik dan nooit meer hongerende kinderen weg te sturen ..."
 

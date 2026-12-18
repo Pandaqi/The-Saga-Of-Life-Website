@@ -3,9 +3,7 @@ title: "Het Heerlijke Masker"
 weight: 4
 ---
 
-Dilova's restaurant was weer verhuisd. Tresmo was nu een verre mijlpaal in het landschap, wat ze vervelend vond. Hij had kunnen helpen de vosvormige tovenaar sneller te vinden---en hij had iets voor hen opgeofferd. Het had Prebuha een lange onderhandeling gekost om de Hoofdwolken opzettelijk te laten regenen, waardoor de kleine branden werden gedoofd.
-
-Maar in ruil daarvoor, als onderdeel van de ruilhandel, moest Tresmo beloven dat hij _nooit_ nog groter zou worden dan hij nu was. Anders zou hij, in hun woorden, "duidelijk wolkenterritorium binnendringen" en dat was "net zo onnatuurlijk als wanneer vogels duidelijk wolkenterritorium binnendringen", wat gepaard ging met een zijdelingse blik naar Dilova.
+Dilova's restaurant was weer verhuisd. Tresmo was nu een verre mijlpaal in het landschap, wat ze vervelend vond. Hij had ook kunnen helpen de vosvormige tovenaar sneller te vinden.
 
 Ze kon echter niet lang verlangend naar Tresmo blijven kijken, want er was een hele _karavaan_ klanten aangekomen om van haar eetdiensten te genieten.
 
@@ -17,13 +15,13 @@ Mompelend in zichzelf scharrelde hij weg. Hij dwaalde echter niet ver, voordat h
 
 Dilova zuchtte. Weer een slechte dag.
 
-Verschillende olifanten dwongen haar het restaurant groter te maken. Ze begon naar meer branden aan de horizon te zoeken. De branden hier hadden geen ruimte meer: eentje was gedoofd nadat een olifant erdoorheen was gestampt, en eentje doordat ze te veel noten en bladeren tegelijk erin had gegooid.
+Verschillende olifanten dwongen haar het restaurant groter te maken. Ze begon naar meer branden aan de horizon te zoeken. De branden hier waren niet meer genoeg. Er ging er één uit nadat een olifant erdoorheen stampte, en één nadat ze te veel noten en bladeren tegelijk erin gooide.
 
 Olifanten waren al vreemd genoeg, dat waren ze. Maar toen een gemengde groep _neushoorns_ en grote _katachtigen_ bij een vuur ging liggen en specifiek om Dilova en haar "beroemde gerechten" vroeg, moest ze toegeven aan haar nieuwsgierigheid.
 
 "Jullie zijn helemaal uit Garda gekomen? Alleen voor mij?" vroeg ze. Op drukke dagen als deze probeerde ze niet te onthouden wat klanten wilden. Met haar snavel kraste ze tekeningen van het gevraagde eten in de bomen om hen heen.
 
-"Maar natuurlijk!" zei een donkergrijze neushoorn. "Nou ja, niet _alleen_ voor jou, maar we wilden je legendarische warme vuren niet missen nu we langskwamen. Nogal wat warme vuren, zien we. Maar ze doven automatisch, hè? Zijn we veilig?"
+"Maar natuurlijk!" zei een donkergrijze neushoorn. "Een neushoorn van mijn kaliber steekt de zee niet over zonder dat er geschenken en gunsten naar hem terugvloeien." Hij tikte op de gouden bladspeld op zijn gewaad. "Maar we wilden je legendarische warme vuren niet missen nu we langskwamen. Nogal wat warme vuren, zien we. Maar ze doven automatisch, hè? Zijn we veilig?"
 
 Dilova loog met een snel knikje. Ze bloosde, wat zich bij een oude vogel uitte doordat haar veren rood werden.
 
@@ -47,7 +45,7 @@ De neushoorn glimlachte. Hij droeg kleren, een heel nieuwe uitvinding, gemaakt v
 
 Ze maakte nog een ronde en bezorgde het bestelde eten bij de neushoorns. Hun dieet bestond grotendeels uit schors, knoppen en nog meer licht geroosterde schors, maar het beetje bessen erop verrukte hen het meest.
 
-Was dit---was dit een of ander bijzonder wezen? Koninklijk bloed? Ze wist dat veel dieren en beschavingen zich snel hadden ontwikkeld op Garda. Ze benoemden hun eigen leiders, wat de goden boos maakte, wat hen weer boos maakte. Prebuha had echter kort over haar vlucht van die plek gesproken, en daarbij specifiek gezegd dat we maar beter allemaal bij de grote boze katten uit de buurt konden blijven.
+Was dit---was dit een of ander bijzonder wezen? Koninklijk bloed? Veel dieren en beschavingen hadden zich snel ontwikkeld op Garda en benoemden hun eigen leiders. Dat maakte de goden boos, wat hen weer boos maakte. Prebuha had echter kort over haar vlucht van die plek gesproken. Daarbij had ze specifiek gezegd dat we maar beter allemaal bij de grote boze katten uit de buurt konden blijven.
 
 Moest ze klanten weigeren? Het werd behoorlijk druk, en ze werd uitgerekt tussen meerdere vuren over een groot gebied. Ze wierp nog één laatste blik op Fiante, maar nee, dit was een _heel_ slechte dag.
 
@@ -61,7 +59,7 @@ Deze neushoorn leek vriendelijk genoeg. Ze zou iedereen blijven binnenlaten---
 
 Een andere kat naast hem was het ermee eens en zei al "energieker" te voelen. Of in zijn woorden: "klaar om wat meer prooien te slaan".
 
-De neushoorns waren niet _zo_ uitbundig. De planten die zij aten hadden geen vuur gezien, want dat zou ze gewoon verbranden. Dilova experimenteerde echter met het leggen van de planten _boven_ het vuur, in plaats van er onbeschermd in. Tot nu toe veelbelovende resultaten.
+De neushoorns waren niet _zo_ uitbundig. De planten die zij aten hadden geen vuur gezien, want dat zou ze gewoon verbranden. Dilova experimenteerde echter met het leggen van de planten _boven_ het vuur, in plaats van er direct in. Tot nu toe veelbelovende resultaten.
 
 Dilova begroette nog meer klanten en besloot haar rijdende restaurant uit te breiden naar een vuurmuur die ze aan de horizon had opgemerkt.
 
@@ -69,33 +67,21 @@ ___
 
 Prebuha vond het leven vol ongemakken. Takken te stekelig om op te slapen. Per ongeluk op een egel staan. Weer een ruzie met Mamotas de Gosti, haar goede vriend die meer geïnteresseerd leek in het schrijven van verhalen---spijkerschrift op kleitabletten---dan in het daadwerkelijk leiden van deze mensen.
 
-Maar vandaag leerde ze het grootste ongemak van allemaal kennen: in een reusachtige boom zitten terwijl die ruzie heeft met onweerswolken.
+Maar vandaag leerde ze het grootste ongemak van allemaal kennen: in een reusachtige boom zitten terwijl die ruzie heeft met een onweerswolk.
 
 "Waarom zouden wij jullie helpen?" donderde de Hoofdwolk. "Jullie helpen ons nooit, hè?"
-
-"Als hulp alleen wordt gegeven wanneer er eerst hulp is ontvangen, zou niemand ooit helpen," zei Tresmo verdrietig. "De tijd zal komen dat wij iets voor jullie kunnen doen, dat weet ik zeker."
-
-"We hebben al eens voor jullie geregend. Een fout. Te vrijgevig. Jullie zijn gewoon hebberig en willen ons beheersen."
-
-De grootte van de Hoofdwolk en het aantal blikseminslagen leken rechtstreeks verband te houden met zijn woede. Hij moest letterlijk stoom verliezen voordat hij klein genoeg was om te dalen, zodat zijn ogen weer zichtbaar werden. Verschillende dieren onder Prebuha klaagden onmiddellijk over de plotselinge mist.
-
-"Alsjeblieft," zei Tresmo, "we hebben vriendschap en eenheid nodig, vooral in tijden als deze. Ik ben geboren uit de prachtige magie en vriendelijkheid van de godenkinderen. Ik zal alles doen wat in mijn macht ligt om het bos te redden, de dieren onderdak te bieden en een ramp te voorkomen."
 
 "We zouden een standbeeld voor je kunnen bouwen," zei Prebuha, terwijl ze de onderhandeling begon met naar haar mening een vrij stevig aanbod. Iedereen die naar macht hongerde, hield van standbeelden van zichzelf. Precies de reden waarom ze die _niet_ bouwden in Harap, haar grote thuisstad waar iedereen eigenlijk gelijk was geweest.
 
 "Meh. Bah. Kan me niet schelen," zei de wolk.
 
-"We zouden ..." Wat wilden wolken? Meer stoom? Meer water? Hun persoonlijke territorium aan de hemel, alsof Prebuha dat zou kunnen geven? Nee, in elke onderhandeling wilde iemand iets wat die echt _niet_ kon krijgen. Iets zo vergezocht dat ze ervoor moesten ruilen, net zoals Harap moest ruilen met Sumiser voor edelmetalen en specerijen die daar simpelweg niet groeiden.
-
-Wolken hadden de hemel al. Dus ...
-
 "We zouden een plek op het land voor je kunnen bouwen?"
 
 "Ah. Ja. Nu komen we op stoom."
 
-"Absoluut niet," zei Tresmo. "Landgeschillen, gebrek aan ruimte, dat is precies wat de bondgenoten van de godenkinderen uit elkaar scheurt. Ze willen altijd _meer_ land. _Beter_ land. Jullie hebben de hele hemel al, lege ruimte zover het oog reikt, is dat niet genoeg?"
+"Absoluut niet," zei Tresmo. "Jullie hebben de hele hemel al. Is dat niet genoeg?"
 
-"Nee, stomme boom. Kijk hoe groot ik ben," zei Hoofdwolk, terwijl hij zich zo dun uitstrekte dat de mist het hele bos bedekte.
+"Nee, stomme boom. Kijk hoe groot ik ben," zei de Hoofdwolk, terwijl hij zich zo dun uitstrekte dat de mist het hele bos bedekte.
 
 Tresmo zuchtte. "Als je niets nuttigs of volwassens kunt zeggen, is het wijzer om helemaal niets te zeggen."
 
@@ -103,13 +89,15 @@ Tresmo zuchtte. "Als je niets nuttigs of volwassens kunt zeggen, is het wijzer o
 
 "Mijn excuses, je hebt gelijk, ik neem het terug. Je moet gewoon nooit meer iets zeggen."
 
-De mist benevelde haar zicht. Prebuha klom hoger en hoger, bijna tot Tresmo's bladerdak, maar kon nog steeds niet veel zien. Het Bos van de Gevallenen was bezaaid met kleine lichtjes. Kleine brandjes, wist ze nu, al zagen ze eruit als sterren in een grijzige melkweg. In de richting van Dilova's restaurant zag ze echter een grote menigte bewegende gedaanten, waaronder zelfs enkele dieren die ze uit haar thuisland kende. Het wakkerde een beetje vreugde in haar hart aan.
+Prebuha beloofde afwezig aan de Hoofdwolk dat ze de details zou uitwerken, alleen om hem weg te krijgen.
+
+Harap had geen kroon. Iedereen had een stem, elke regio bestuurde zichzelf, en duizend jaar lang was dat genoeg geweest. Het was ook genoeg geweest om haar te laten verstoten. Vandaag, kijkend naar de branden, geloofde ze nog steeds dat het weer kon werken.
+
+Toen de mist optrok, was het Bos van de Gevallenen bezaaid met kleine lichtjes. Brandjes, wist ze nu, al zagen ze eruit als sterren in een grijzige melkweg. De natuurlijke gaten waren van hierboven ook duidelijk: brede donkere plekken waar niets wilde branden. Bij Dilova's restaurant had zich een menigte bewegende gedaanten verzameld, met daarbij dieren die ze uit haar thuisland kende. Het wakkerde een beetje vreugde in haar hart aan.
 
 Het waren de lichten aan de horizon die haar zorgen baarden.
 
-Prebuha beloofde afwezig aan Hoofdwolk dat ze de details zou uitwerken en een mooi huis op het land zou vinden, alleen om hem weg te krijgen.
-
-Want toen de mist begon op te trekken, waren de gebeurtenissen aan de horizon verblindend, ook al wierp Tresmo's kolossale omvang nog steeds een permanente schaduw over het bos.
+Zelfs in Tresmo's permanente schaduw was de rand van het bos verblindend.
 
 De rand van het bos stond _helemaal_ in brand. Een paar vossen probeerden het te stoppen---vossen! De tovenaar! Prebuha voelde zich vandaag bijzonder sterk. Kijk hoe makkelijk ze in Tresmo was geklommen, mogelijk het hoogste ding van Somnia. Ze was ook wijs, want ze had de wolken beetgenomen---dachten die echt dat ze een stad voor gefrustreerde mistwezens zou bouwen? Zij zou voor altijd zo moeten _blijven_.
 

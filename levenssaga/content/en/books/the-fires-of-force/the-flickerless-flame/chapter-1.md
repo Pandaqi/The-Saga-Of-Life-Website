@@ -4,13 +4,13 @@ weight: 1
 ---
 Dilova ran the most unpredictable restaurant in all of Somnia. You didn't know when the food was ready, you didn't know what it would cost, and you didn't even know where to find it. 
 
-Still, she was overloaded with customers, especially since the Loveline blockade was lifted. Made a real show of it, the gods, they did. Few animals---this included Dilova, who had always kept up her friendship with Cosmo---knew it had actually been a disaster out of their control. A disaster with a silver lining.
+She was one of the first birds: small and bright, with a single strong leg. Still, she was overloaded with customers, especially since the Loveline blockade was lifted. Made a real show of it, the gods, they did. Few animals---this included Dilova, who had always kept up her friendship with Cosmo---knew it had actually been a disaster out of their control. A disaster with a silver lining.
 
 She grabbed a few more nuts and threw them straight into a temporary forest fire. In her mind, a countdown started. Humming to herself, she flew away, collected more nuts and leaves, served a slab of meat to a grumpy wolf, and came back in time to collect her nuts. The fire moved on shortly afterwards, as if satisfied with a roasting well done.
 
 She was right on top of the old Loveline, near the new town they called Amor. At least, at this point in time. She always had to keep following the fire, wherever it went.
 
-As one of the first birds, she didn't mind. She could fly anywhere with ease. It was her sick father, lacking proper wings, his mind broken long ago, that made travel cumbersome.
+As one of the first birds, she didn't mind. She could fly anywhere with ease. It was her sick father that made travel cumbersome: a tiny dinosaur-like creature, lacking proper wings, his mind broken long ago.
 
 Fortunately, her regular customers paid well for the food. Some with word of mouth, attracting new customers, half of whom would undoubtedly end up in the wrong place as her restaurant had already moved. Some paid with exotic food from the new continent called Garda. Dilova tried some herself, but usually gave her gifts a trial by fire. Over time, she'd grown a deep understanding of which foods _liked_ being heated and which resisted by simply turning to _ashes_.
 
@@ -24,9 +24,11 @@ A large specimen covered in black stripes nodded to Dilova, then told a bone-shi
 
 "Deer deer," said the others in unison. 
 
-The narrator sipped his tea, which hadn't been intended as such, but, well, Dilova still couldn't predict exactly where the fires went or how hot they ran. She did stop worrying, though, that they would spread and burn down the Forest of the Fallen. As quick as they came, every fire also vanished without a trace.
+The narrator sipped his tea, which hadn't been intended as such, but, well, Dilova still couldn't predict exactly where the fires went or how hot they ran.
 
-Dilova had seen some of those _firebirds_ when flying amongst the highest clouds. The Chiefclouds with the biggest mouth, openly talking of kicking the gods out and ruling Somnia themselves. She could believe this tale about their _arrogance_ easily.
+She did stop worrying, though, that a fire would burn down the Forest of the Fallen. The forest was full of natural gaps: bare ash, cold wet ground, and spots already plucked clean of fuel. A fire that reached such a gap ran out of fuel and died.
+
+Dilova had seen _firebirds_ when flying amongst the highest clouds. Scaled, lizard-like creatures with tiny wings, quick as lightning, and eyesight so poor they could barely see the trees they crashed into. She could believe this tale about their _arrogance_ easily.
 
 "And so the twin firebirds grew older, and for a time all was well. Their wings were strong and carried them, on travels all around the world and back. But time, well, it comes for us all. At least, Ardex has made it so. And so their health started to fall, their beauty a memory of long ago."
 

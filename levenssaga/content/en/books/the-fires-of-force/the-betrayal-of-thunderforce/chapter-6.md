@@ -114,6 +114,12 @@ They both stumbled backward, but not for long. He was too interested to see the 
 
 Or maybe ...
 
+Heat! The missing energy had to become _heat_! Thunder was not just light. It was also warmth! If he could catch that warmth, he would have an endless supply of energy for Amor.
+
+He tinkered eagerly with his device, raising it higher to catch the next strike. Thunder struck right above him. The device sparked, shook, and burst apart.
+
+A thick bolt of thunder shot sideways, straight toward the wooden walls of Amor. Empero threw his head back and laughed, loud and long, his fur standing on end. "Sinnika will write about me!" he cried. "This is the moment my name enters the history books, now and forever!"
+
 The thunderstorm passed him by. It made for Amor with terrifying speed.
 
 Empero asked the messenger to give a cryptic message to Sinnika: _Make sure the mission succeeds, whatever it takes._ His tutor supported the plot against his mother, and he hoped he'd understand the message too. If Gatagrip survived this, who knows what damage she could do as she clawed her way back to Amor.
@@ -125,3 +131,5 @@ Empero continued writing down measurements and trying to complete Alix' plan. Bu
 With a mixture of joy and disappointment, he trotted back to Amor.
 
 There, he found a city engulfed in flames.
+
+_At least, that is how the historians of that time wrote it down. Tresmo saw none of it. He could only read about it on papyrus made from his own bark._

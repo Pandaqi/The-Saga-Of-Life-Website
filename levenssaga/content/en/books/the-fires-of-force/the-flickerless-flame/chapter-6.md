@@ -14,17 +14,21 @@ _After being freed from Pendulum Prison, dear reader, he'd been fascinated by th
 
 Prebuha stalked the cave restlessly. In most spots, the heat was too much to bear for long, which made her dry skin itchy. She immediately addressed her tribe. "Any of you who are tired or hurt, you can rest here for a bit. Everyone who feels capable, keep fighting the fires."
 
-Feria was about to address everyone too, then closed her mouth. Not a single protest. Not a single thing to _add_ herself. The tribe had effortlessly shifted to Prebuha's new command, even before she finished speaking, and had set up a long line to haul water from ... somewhere. It was too dark, and too misty, to see further than a tail's breadth in all directions.
+Feria was about to address everyone too, then closed her mouth. Not a single protest. Not a single thing to _add_ herself.
 
-Without tools, however, they used an inefficient method that involved Gosti cupping their primitive hands and desperately hoping not too much water spilled.
+The tribe had already shifted to Prebuha's command before she finished speaking. They formed lines to pass flat stones and thick branches toward the flames. Gosti and sloths took turns smashing the fire with all their strength.
+
+It was too dark, and too misty, to see further than a tail's breadth in all directions.
+
+_They had no idea why it worked, dear reader. Sometimes a good hard whack put a fire out. Sometimes the fire only laughed. They had found the trick by accident, saw it work often enough, and repeated it. Nobody could explain it, so nobody could improve it._
 
 "It seems Ismaraldah was right about you after all," she mumbled. "Should've visited Harap when I had the chance. Ugh, deadheart time travelers. Always turn out to be right."
 
 Then she went inside to meet Alix and help create tools.
 
-Even a goddess had no certain foothold in that pitch-black darkness. She had to find him by _noise_, as Alix loudly banged stone against stone.
+Even a goddess had no certain foothold in that pitch-black darkness. She had to find him by _noise_, as Alix loudly banged stone against stone. He had no hands, so he pinned one stone to the ground with his tail and hammered it with both front paws.
 
-Feria assumed he tried to chip them into _hollow_ stones to carry water, or to throw on top of the fire and suck away the oxygen needed to burn. But with Alix, you never knew.
+Feria assumed he tried to chip them into _flat_ stones to smother the fire with. He had shown them how to cut flames off from fresh air, after all. But with Alix, you never knew.
 
 "I know it's hard," she said, trying to cut through the noise. "But you shouldn't let our son do whatever he pleases. So young? Such power? Freezing someone in the same state forever, how does that even work? And then using it on others behind our backs?"
 
@@ -35,6 +39,8 @@ Alix briefly stopped torturing the stones. "He's smart, maybe smarter than I, an
 "Then let's make it permanent!" said Alix excitedly. "Ask Permiox to fix our love forever, as it is now."
 
 Feria nudged his cheek and sighed. "But what if, tomorrow, we'd love each other even _more_?"
+
+Alix opened his mouth, but only looked at her. Even with the forest burning, he forgot everything when she smiled like that. That was exactly why he wanted to freeze it.
 
 Whenever Alix stopped clanging stones, silence smothered Feria like a blanket. Suspicious silence. No more crackling of fire. The fur on her back stood right up, and her connection to the web of life tingled like a struck guitar string. 
 
@@ -104,7 +110,7 @@ Panic broke the formation that had little promise anyway.
 
 Prebuha saw the animals most dear to her scatter in different directions, barely escaping teeth and claws.
 
-The largest jaguar wanted her all for herself. She defended ferociously, catching his claws in hers, screaming louder than him, swiping his entire body to the side when he dared leap at her.
+The largest jaguar wanted her all for herself. His name was Jaxion, leader of the Pricecats, a band of mercenaries from Garda. She defended ferociously, catching his claws in hers and screaming louder than him. She swiped his entire body to the side when he dared leap at her.
 
 Feria jumped into the brawl, closed her eyes, and tried to distinguish one heart from another. Friends needed to be spared; foes needed to be stopped.
 

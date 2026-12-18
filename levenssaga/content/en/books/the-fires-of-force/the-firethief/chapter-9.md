@@ -136,11 +136,13 @@ Streamers of purple and blue smoke appeared around Permiox. His body seemed elec
 
 "I am your father!" yelled Alix. "I demand it! Freeze my health with your powers, do it. For me. For Feria. Freeze your own health too. We will survive. We will ..."
 
-Alix coughed and stopped moving. "We will visit those beautiful faraway planets Feria talked about. We will study the magical depths of the oceans. We will discover _why_ gravity is the way it is, son, there must be a _fascinating_ reason, like ... like ..."
+Alix coughed. "We will visit those beautiful faraway planets Feria talked about. We will study the magical depths of the oceans. We will discover _why_ gravity is the way it is, son, there must be a _fascinating_ reason, like ... like ..."
+
+Then he stopped moving.
 
 Permiox kept preparing a spell, kept crying for his father, but never executed it.
 
-All that left him was a small trickle of magic. A river through the air, if you will, that was blown away by the fires, out of the hideout.
+All that left Permiox was a small trickle of magic. A river through the air, if you will, that was blown away by the fires, out of the hideout.
 
 Permiox looked up at Wilplink. Together they might have saved Alix. He could have lowered the chances of him dying here to near zero. The elephant firefighters just outside might have saved Alix, if they didn't hate the fox too.
 

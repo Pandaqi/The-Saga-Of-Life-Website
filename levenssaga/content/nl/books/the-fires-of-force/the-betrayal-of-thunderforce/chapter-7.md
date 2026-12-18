@@ -9,13 +9,17 @@ Van de veertien wijken waren er tien volledig verwoest. Het was gemakkelijker de
 
 De meer _poëtisch_ aangelegden beschreven het als een "zee van vlammen" die de eeuwige vlammen van Tresmo in het niet deed vallen. De bewuste boom zelf ontsnapte, misschien dankzij zijn omhulsel van magisch vuur, volledig ongedeerd. Omdat hij een van de weinige overeind gebleven bomen was, zorgde dat ervoor dat de meeste papyrus in de volgende jaren van zijn schors werd gemaakt.
 
-De meer _praktisch_ aangelegden deden uitspraken als "AAAH" en "NEEE" en "GA WEG". Ze hadden het te druk met zichzelf redden om aan metaforen en rijm te denken. Alleen Sinnika had de tijd om dat te doen, want zodra hij Empero's bericht ontving, had hij onmiddellijk het plan in werking gezet en bevond hij zich veilig buiten de muren van Amor.
+De meer _praktisch_ aangelegden deden uitspraken als "AAAH" en "NEEE" en "GA WEG". Ze hadden het te druk met zichzelf redden om aan metaforen en rijm te denken.
+
+Alleen Sinnika had de tijd om dat te doen. Zodra hij Empero's bericht ontving, had hij onmiddellijk het plan in werking gezet en bevond hij zich veilig buiten de muren van Amor. Voordat hij de stad verliet, had hij Tresmo nog één keer in het geheim bezocht, en de oude boom zijn excuses gefluisterd.
 
 Toen Empero terugkeerde, blafte hij onmiddellijk een lange lijst bevelen.
 
 Er moest water uit de aquaducten worden gehaald en naar de brand worden gebracht.
 
-Helaas: welke houder ze ook probeerden, hij lekte. De dieren zouden bij de brand aankomen met amper water over. Empero stuurde een zoektocht uit naar de olifanten van Toxotes, de kleinkinderen van de eerste brandweerlieden, maar kon ze niet vinden. Als hij ze niet had weggestuurd, was de Grote Brand misschien een Kleine Brand geweest die amper een uur had geduurd.
+Helaas: welke houder ze ook probeerden, hij lekte. De dieren zouden bij de brand aankomen met amper water over.
+
+Empero stuurde een zoektocht uit naar de olifanten van Toxotes, de kleinkinderen van de eerste brandweerlieden, maar kon ze niet vinden. Als hij ze niet had weggestuurd, was de Grote Brand misschien een Kleine Brand geweest die amper een uur had geduurd.
 
 Maar hij _had_ ze weggestuurd. En hij had ook bijna alle financiering voor de _Vigiles_ geschrapt. Deze groep slaven was bedoeld als zowel hun politiemacht als hun brandweer 's nachts, een uitvinding van keizer Augustos.
 
@@ -87,7 +91,7 @@ Sinnika knikte naar zijn soldaten om het werk af te maken. "Wie zei dat Empero o
 
 _Ik zal de rest van die nacht niet beschrijven, beste lezer. Om die donkere vlek uit je hart te houden. Gatagrip was een smerig wezen met een honger naar macht, ja. Maar haar vermoorden was nog steeds moord. Iets wat Tresmo nu al eeuwenlang opnieuw, en opnieuw, en opnieuw en opnieuw had zien gebeuren. Hij is moe van het vertellen van hetzelfde oude verhaal. Misschien herhaalt de geschiedenis zich niet precies, maar ze rijmt zeker._
 
-De volgende keer dat Empero zijn gezicht liet zien, naderden veel minder dieren uit het Gewone Volk hem. Sterker nog, ze deinsden terug. Hij kreeg boze blikken, starende ogen, heimelijke blikken en geroddel achter zijn rug.
+De volgende keer dat Empero zijn gezicht liet zien, naderden veel minder dieren uit het Gewone Volk hem. Sterker nog, ze deinsden terug. Hij kreeg boze blikken, starende ogen, heimelijke blikken en geroddel achter zijn rug. Het konijnengezin dat hun zoon naar hem had genoemd, stak nu de straat over als het hem zag aankomen.
 
 Al snel stond het in alle papieren. Het was het geroddel van de Senatoren voordat Empero was aangekomen om de vergadering te leiden, en het was hun geroddel nadat hij was vertrokken. Een zeker wezen dat de Roddelrat heette, was er snel bij om dit gerucht te verspreiden en voegde gaandeweg steeds meer details toe.
 

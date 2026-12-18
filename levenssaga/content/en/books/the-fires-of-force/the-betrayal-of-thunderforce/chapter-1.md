@@ -26,6 +26,10 @@ Exactly what the Senate had feared, they had made happen: the Amor Republic beca
 
 And, oh, dear reader, Augostos did his best. He was probably right to do as he did. Some beings whisper he was the _best_ emperor they ever had. A compliment Augostos didn't mind hearing. That, however, only made what happened afterwards even _worse_.
 
+He also brought back Amor's first proper police and fire brigade, the _Vigiles_. It had been tried before. The rich rhino Crassus and his private firemen only saved homes that carried his precious _insurance seal_.
+
+An earlier elephant fire brigade had also faded away. With no serious fires for years, nobody took the practice seriously anymore. Only a chameleon kept yapping about fire until Augostos finally listened.
+
 As soon as one emperor was crowned, the Senate already planned its downfall---a word which here means "poison, kill, betray or publicly shame them". Following Augostos, behind a wall of flames, the leaves saw Tiberios crowned emperor.
 
 He is of no interest to his story, dear reader. You can forget his name, as so many have. Yes, the First Conflict ended when he was around, and he did well winning that war. But his wife ... she was another beast entirely.
@@ -75,6 +79,8 @@ He didn't kill Gatagrip. He didn't punish her with a terrible death. He merely _
 It was there, on a remote island and without power, that Gatagrip birthed a son. Her husband died just after learning she was pregnant, but not before supposedly saying: "I don't think anything produced by me and Gatagrip could possibly be good for the state or the people."
 
 She decided it was no use hiding her ambition anymore. She wasn't coy about it: she called her son _Empero_.
+
+They say that, once, Gatagrip visited a seer on the island. The seer told her: _Your son will be emperor and he will be your death._ Gatagrip did not even blink. _Let him kill me, as long as he becomes emperor,_ she said.
 
 Every day of his life, she told him he was meant to be emperor. And Empero would smile and respond, in a naïve high-pitched voice, saying "Yes! I want to be the _best_ emperor Amor has ever seen!"
 

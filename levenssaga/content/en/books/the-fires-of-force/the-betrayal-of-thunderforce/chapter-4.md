@@ -44,7 +44,7 @@ His mother had tears in her eyes, though she desperately tried to hide them.
 
 His father had no clue. In fact, he acted a bit childish. He gobbled up half the mushrooms on his own plate, mumbling things like "very very tasty" and "see, not poisoned at all".
 
-It should come as no surprise, dear reader, that the following morning, a fever had struck Klaudios, as terrible as it was mysterious. By nightfall, the emperor was dead.
+It should come as no surprise, dear reader, that the following morning, a fever had struck Klaudios, as terrible as it was mysterious. By nightfall, the emperor was dead. Klaudios' other son, Brittanikos, died only days later. Gatagrip had not left a rival alive. The official story called it another sudden, mysterious fever.
 
 Gatagrip, no stranger to the look and smell of poison, had switched the plates when Empero helpfully created the distraction.
 
@@ -96,7 +96,11 @@ Empero had managed to push the book off of him. With a grunt, he placed it on hi
 
 "Ah! I _have_ trained you well," said Sinnika, who continued writing his account of that fateful banquet. "Alix believed all problems came down to energy. Too little food? You need more energy to grow it! Too little space? Use energy to transform a wasteland into homes and gardens."
 
-Sinnika drew a zigzag symbol at the edge of his paper. "Focus on the chapters about lightning. Alix believed you could capture it as an endless source of energy. It might an endless food supply for Amor."
+Sinnika drew a zigzag symbol at the edge of his paper. "Focus on the chapters about lightning. Alix believed you could capture it as an endless source of energy. It might mean an endless food supply for Amor."
+
+_Of course, dear reader, animals had no electricity yet, or anything close to it. The Ancient Turtles had once been gifted Elektro by the gods. But that gift was taken away when they grew too powerful and turned against them in the First Conflict._
+
+_Two companions---a turtle and a tortoise---now made sure their secret underwater city stayed secret._
 
 Empero's face turned a mixture of sad and hopeful. "Maybe I'd never have to turn away starving children again ..."
 

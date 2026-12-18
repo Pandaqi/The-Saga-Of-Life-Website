@@ -35,7 +35,9 @@ Empero luisterde hiernaar met een strak gezicht. Voor degenen in de kamer leek h
 
 "Niets zal ooit de prachtige stad Amor breken," zei hij zelfverzekerd. Hij sprong van de troon en nam de lekkende emmers weg voordat ze allemaal vergaderingen hielden in een plas. "Niets zal Amor kwaad doen zolang ik keizer ben."
 
-"Hoor, hoor!" antwoordde de menigte, die altijd snel klaarstond om te glimlachen en te applaudisseren.
+"Hoor, hoor!" antwoordde de menigte, die altijd snel klaarstond om te glimlachen en te applaudisseren. Op straat wierpen kinderen bloemblaadjes naar zijn poten, en één arm gezin van konijnen noemde hun jongste zoon naar hem.
+
+In het paleis glimlachte de Elite veel minder. Toen Empero de belastingen verlaagde, klaagde een rijke senator dat zijn banketten nu één gang minder hadden. De andere senatoren knikten ernstig.
 
 De olifant trompette gefrustreerd. "Dan kom ik niet meer terug. Ik hou er niet bijzonder van levend te verbranden."
 
@@ -60,6 +62,8 @@ Empero genoot van de tijd alleen met Sinnika. Terug naar het studeren, terug naa
 Hoewel hij steeds meer weg wilde van de pagina.
 
 "De theorie klinkt degelijk en zo," zei Empero tegen zijn vossenleraar. "Alix zegt dat alles gemaakt is van kleinere dingen. En dat die dingen geladen zijn: of positief of negatief. Of _ja_ of _nee_, +1 of -1. Daarom is alles, als je ze combineert, nog steeds neutraal---of 0. Anders zouden we ons tot alles aangetrokken voelen als magneten!"
+
+_En inderdaad, beste lezer, ze gebruikten Romeinse cijfers, die geen nul en geen negatieve getallen kennen. Ik vertaal de getallen voor je gemak._
 
 "En?" vroeg Sinnika nieuwsgierig.
 
@@ -101,17 +105,17 @@ Empero kon zijn troon nauwelijks verlaten. Hij werd overspoeld met verzoeken van
 
 "Dat is geen sterk argument," zei Sinnika dan. En al snel kon Empero het verzoek amper meer horen door het boze, gefluisterde debat tussen zijn linker- en rechteroor.
 
-Tot iedereen opzij moest stappen toen een groot gezelschap binnenkwam. Een vreemde samenkomst van verschillende soorten, nationaliteiten en uniformen. Wat soldaten, wat edelen, een dichter en zelfs wat Jurads.
+Tot iedereen opzij moest stappen toen een groot gezelschap binnenkwam. Een vreemde samenkomst van verschillende soorten, nationaliteiten en uniformen. Wat soldaten, wat edelen, een dichter en zelfs wat Krystianen.
 
 "Empero! Wij vertrouwen op je vriendelijkheid en genade!" zeiden de edelen. "Onze stad, de op een na grootste van het Amori Keizerrijk, heeft een ramp geleden."
 
-"En de Jurads bij je grens worden wreed aangevallen vanwege ons geloof!" zei een religieuze vrouw.
+"En de Krystianen bij je grens worden wreed aangevallen vanwege ons geloof!" zei een religieuze vrouw.
 
 Empero's gezicht vertrok van bezorgdheid. "Dat is verschrikkelijk nieuws. Ik stuur meteen hulp en---"
 
-"We hebben geen soldaten meer over," fluisterde Sinnika in zijn oor. "En de Jurads maken geen deel uit van ons keizerrijk."
+"We hebben geen soldaten meer over," fluisterde Sinnika in zijn oor. "En de Krystianen maken geen deel uit van ons keizerrijk."
 
-"Laat ze sterven," fluisterde Gatagrip. "Een ramp is een ramp. En de Jurads geloven in sprookjes, natuurlijk worden ze aangevallen."
+"Laat ze sterven," fluisterde Gatagrip. "Een ramp is een ramp. En de Krystianen geloven in sprookjes, natuurlijk worden ze aangevallen."
 
 "Nee, nee," zei Empero hardop. Het gefluister in zijn oor was zo luid geworden, zo aanhoudend, dat alle anderen het ook konden horen. "Ik zou geen goede keizer zijn als ik niet---"
 
@@ -133,7 +137,7 @@ Zijn moeder trok hem terug naar de troon en maakte hem bijna doof met haar geflu
 
 "Ik doe het niet---"
 
-"Stuur alle Jurads deze kamer uit. Nee, uit heel Amor. Wij geloven hier in de Amori-goden, in geen andere."
+"Stuur alle Krystianen deze kamer uit. Nee, uit heel Amor. Wij geloven hier in de Amori-goden, in geen andere."
 
 Empero worstelde om zich uit de ijzeren greep van zijn moeder te bevrijden. Dit zag er niet goed uit, dacht hij onmiddellijk. Dit verpestte zijn reputatie bij het Gewone Volk.
 

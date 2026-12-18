@@ -1305,21 +1305,7 @@ a:hover .story-icon:not(.inversion-disabled) {
 }
 
 .book-promo {
-  display: flex;
-  align-items: flex-start;
-  gap: var(--space-6xl);
-  max-width: var(--width-content);
-  margin: var(--space-8xl) auto;
-  padding: var(--space-4xl);
-  border: var(--border-width-thin) solid var(--color-border-muted);
-  border-radius: var(--corner-radius-m);
-  background-color: var(--btn-bg);
   color: var(--scheme-text);
-}
-
-.book-promo-cover {
-  flex: 0 0 var(--width-book-promo-cover);
-  display: block;
 }
 
 .book-promo-cover img {
@@ -1393,10 +1379,6 @@ a:hover .story-icon:not(.inversion-disabled) {
 
 .book-promo-more {
   margin: var(--space-m) 0 0;
-}
-
-.book-promo--locked {
-  margin-top: 0;
 }
 
 .story-lock-card .book-promo {
@@ -1480,37 +1462,9 @@ a:hover .story-icon:not(.inversion-disabled) {
   text-align: center;
 }
 
-@media (max-width: t.$breakpoint-medium) {
-  .book-promo {
-    flex-direction: column;
-    align-items: center;
-    gap: var(--space-xl);
-    padding: var(--space-xl);
-  }
-
-  .book-promo-cover {
-    flex: none;
-    width: var(--width-bundle-card-cover);
-    max-width: 100%;
-  }
-
-  .book-promo-body {
-    width: var(--width-full);
-  }
-
-  .book-promo-title {
-    text-align: center;
-  }
-
-  .book-promo .buy-buttons {
-    justify-content: center;
-  }
-
-}
-
-/* Stack the showcase earlier than the default promo: the large cover needs
-   room for the text column beside it. The cover stays large but capped,
-   centered, with the buttons wrapping below it and every text line centered. */
+/* Stack the showcase on smaller screens: the large cover needs room for the
+   text column beside it. The cover stays large but capped, centered, with the
+   buttons wrapping below it and every text line centered. */
 @media (max-width: t.$breakpoint-large) {
   .book-promo--showcase {
     flex-direction: column;
@@ -1537,6 +1491,10 @@ a:hover .story-icon:not(.inversion-disabled) {
 
   .book-promo--showcase .book-promo-title {
     text-align: center;
+  }
+
+  .book-promo--showcase .buy-buttons {
+    justify-content: center;
   }
 }
 

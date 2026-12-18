@@ -3,7 +3,7 @@ title: "Epiloog"
 weight: 10
 ---
 
-De overlevenden hadden meerdere dagen gewacht, hoestend en volhoudend op een piepklein stukje land rond Tresmo. Permiox had het gedaan. Hij had het hele vuur _bevroren_, waardoor het voor altijd bleef branden, zonder echt te branden. Tresmo zat opgesloten in een kooi van vuur, maar een die nooit echt zou veranderen.
+De overlevenden hadden meerdere dagen gewacht, hoestend en volhoudend op een piepklein stukje land rond Tresmo. Permiox had het gedaan. Hij had het hele vuur _bevroren_, waardoor het voor altijd bleef branden, zonder echt te branden. Tresmo zat opgesloten in een kooi van vuur die nooit zou veranderen.
 
 Een boom kan niet bewegen.
 
@@ -13,11 +13,13 @@ Die daad had Permiox uitgeput, die dagenlang naast zijn vader sliep. Prebuha von
 
 Fiante had een slechte dag. En nog een slechte dag. Toen een middelmatige dag, maar Dilova hield hem vast, omhelsde hem en behandelde het alsof het de beste dag was die haar vader ooit had gehad. Want in vergelijking was dat ook zo.
 
-Na dagen van vuur en rook voelde elk beetje frisse lucht alsof je ademen opnieuw had uitgevonden. Na eindeloze duisternis leek zelfs de zwakste maan helder en hoopvol. Na te hebben gezien hoe rampzalig dingen _konden_ aflopen, zoals het lot van jaguar Jaxion, leek elke minder erge uitkomst een goddelijke gift.
+Na dagen van vuur en rook voelde elk beetje frisse lucht alsof je ademen ontdekte. Na eindeloze duisternis leek zelfs de zwakste maan helder en hoopvol. Na te hebben gezien hoe slecht dingen _konden_ aflopen, zoals het lot van jaguar Jaxion, leek elke mildere uitkomst een goddelijke gift.
 
 Ze nam de slechte dagen van haar vader voor lief; die maakten de goede dagen nog meer waard.
 
-Dilova wilde haar restaurant voortzetten met de vuren rond Tresmo. Het zou de arme boom in ieder geval gezelschap houden. Maar het had geen zin. Toen Ardex langskwam, noemde hij het _dood vuur_. Het kon je nog steeds verbranden, maar verwarmde je niet meer. Het kon nachtdieren nog steeds storen, maar gaf niet genoeg licht om op te reizen. Alle slechtste eigenschappen van vuur, geen enkele goede. Tresmo zelf was onbereikbaar, behalve voor die dieren die hoog konden vliegen en het in de kooi konden uithouden.
+Dilova wilde haar restaurant voortzetten met de vuren rond Tresmo. Het zou de arme boom in ieder geval gezelschap houden. Maar het had geen zin. Toen Ardex langskwam, noemde hij het _dood vuur_. Het kon je nog steeds verbranden, maar verwarmde je niet meer. Het kon nachtdieren nog steeds storen, maar gaf niet genoeg licht om op te reizen. Alle slechtste eigenschappen van vuur, geen enkele goede.
+
+Niemand kon Tresmo bereiken, behalve dieren die hoog konden vliegen en de kooi konden uithouden. Dus verhuisde Dilova haar restaurant naar Amor en gebruikte daar weer echt, levend vuur, gemaakt met Alix' ontdekkingen.
 
 Prebuha's huid zat onder de brandwonden, die langzaam littekens werden. Toch liep ze rechterop dan ooit tevoren. Blij dat veel leden van haar stam hadden overleefd. Blij om het simpele feit dat Mamotas langsliep en naar haar dag vroeg, of dat ze een andere luiaard kon vragen water te brengen wanneer ze zelf te zwak was.
 
@@ -45,6 +47,16 @@ Alix grijnsde en drukte zijn neus tegen zijn zoon.
 
 Permiox keek alleen maar uitgeput. Prebuha hoorde hem verklaren dat hij die smerige magie nooit meer zou gebruiken. Hij leek er bang voor---nee, hij leek bang voor _zichzelf_.
 
+Dilova ging naast hem zitten. "Ik wilde de magie ooit. Voor mijn vader. Een volmaakte dag, voor altijd."
+
+"En nu?"
+
+Ze keek toe hoe Fiante over zijn eigen poten struikelde, lachte om niets en een vlinder achternazat met vleugels te klein om te vliegen.
+
+"Nu denk ik dat een volmaakte dag alleen volmaakt is omdat de volgende dag slechter kan zijn. Of beter." Ze duwde Permiox met haar vleugel aan. "Bedankt dat je die me niet gaf."
+
+Permiox glimlachte, heel even maar.
+
 "Nou ja," zei Alix. Hij was alweer stenen tegen elkaar aan het slaan, in een poging zijn vuurmaakkunst opnieuw te creëren. Ondanks ieders duidelijke protesten.
 
 "Wij vertrekken zeker," zei Prebuha, "voordat je ons weer in brand kunt steken. Je bent een rare, alchemist. Ik wens je het beste. De wereld zal vooruitgaan dankzij jouw uitvindingen."
@@ -53,7 +65,13 @@ Hij was alweer afgeleid en keek verlangend naar Feria. Zijn ogen waren zo groot 
 
 Ze moest Tresmo van verre toewuiven, omdat ze niet dichterbij kon komen. Daarna verzamelde ze een paar van de nieuwe werktuigen die per ongeluk in de branden waren gesmeed, zoals stenen die rond hout waren gesmolten, wat maakte wat Alix een _hamer_ noemde.
 
-Ten slotte verzamelde ze haar stam en zocht ze een nieuwe plek om te verblijven. Een verblijf permanenter dan deze mislukte poging, hoopte ze. Een verblijf waar ze de _vrede en welvaart_ kon bereiken waarvan ze voelde dat die mogelijk moesten zijn.
+De dieren met slagtanden die waren achtergebleven---olifanten, neushoorns, walrussen en anderen met slagtanden of hoorns---vertrokken niet. Ze vestigden zich rond Tresmo, zorgden voor hem, brachten hem water, zongen voor de bevroren vlammen en bewaakten hem.
+
+Prebuha bleef ook. Haar eigen volk had zich tegen haar gekeerd, en haar oude manier van gelijke stemmen had gefaald. Dus nam ze de leiding, niet als één stem tussen gelijken, maar als hun koningin. Een koningin die zou luisteren, beslissen en haar volk nooit zou laten branden. Een welwillende dictator, als zoiets kon bestaan.
+
+Ze noemden zichzelf de Trusks, naar hun slagtanden. Onder koningin Prebuha werden ze de eerste grote beschaving aan deze kant van de Liefdeslijn.
+
+Tresmo's vier zaden vlogen op de wind de wereld over. Ergens zouden nieuwe Gigants uit hen groeien.
 
 "Maar hoe ontstaat vuur eigenlijk?" vroeg Permiox' wegstervende stem achter haar. "Waarom werkt het zoals het werkt? Waar komt de energie in de eerste plaats vandaan? Hoe werkt het _precies_? Er zijn zo veel onbeantwoorde---"
 
@@ -75,7 +93,7 @@ Liefde. Wat een uitvinding. Een recente, en nu al had die het onmogelijke mogeli
 
 _Bij elke gebeurtenis, beste lezer, word ik herinnerd aan de balans van het leven. Je kunt de meeste dingen voor goeds gebruiken, maar ook voor kwaads. Vuur kan je verwarmen en je eten beter maken, of je levend verbranden. Veel momenten in je leven zullen geweldig zijn, en je hebt het gevoel dat je het voor altijd zo wilt houden, maar ze zijn alleen geweldig omdat andere momenten slecht waren._
 
-Dilova begreep die balans nu. Prebuha onderhandelde zich erheen. Alleen een koppige Alchemist leek dit cruciale deel van het leven maar nooit te bestuderen.
+Dilova begreep die balans nu. Prebuha onderhandelde en voerde bevel tot ze er was. Alleen een koppige Alchemist leek dit cruciale deel van het leven maar nooit te bestuderen.
 
 Feria kon alleen boos op zichzelf zijn. Alix had dit altijd gedaan. Hij had altijd kennis en wetenschap boven alles gesteld. _Natuurlijk_ had hij deze beslissing genomen, en natuurlijk leek die volkomen logisch voor hem en vond hij niet dat hij die hoefde te communiceren. Die nacht was hun liefde voor elkaar prima geweest, maar niets bijzonders.
 
@@ -85,7 +103,7 @@ Feria zou hem onmiddellijk verlaten en hem nooit meer vergeven, als de magie haa
 
 Niets ging haar innerlijke wereld veranderen, of de zijne.
 
-_Helaas, beste lezer, was de spreuk niet precies en beheerst genoeg om bij het bevriezen van liefde te stoppen._
+_Helaas, beste lezer, was de spreuk niet precies en beheerst genoeg om bij het bevriezen van liefde te stoppen. Hij bevroor ook zijn liefde voor leren. Vanaf die dag kon Alix nooit meer nieuwe wijsheid opdoen._
 
 De as van het Bos van de Gevallenen werd snel vergeten. Overschreven. Begraven. Een betekenisloos, armoedig stadje genaamd Amor lag vlakbij en hongerde naar een uitbreiding of twee. Een paar heuvels waren niet genoeg, ze wilden er minstens zeven.
 

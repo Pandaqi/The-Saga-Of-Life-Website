@@ -38,7 +38,7 @@ Ardex froze. He raised his paw as if to step back, then thought the better of it
 
 Ardex sighed, steam blowing over Ruby's face. "A violent protest by the meat-eaters."
 
-"The Trusks, who built Amor, had a monarchy. A single leader, often a mad one that took away freedom. What did it take to replace it with the Amori Republic? Where, at least, multiple beings get a vote?"
+"The Trusks, who built Amor, had a monarchy. A single leader---first Queen Prebuha, then often mad ones that took away freedom. What did it take to replace it with the Amori Republic? Where, at least, multiple beings get a vote?"
 
 "You've made your point. I can't ... see or control large movements in history. I _can_ eradicate a filthy set of criminals blowing up parts of Amor. I want to feel ... useful."
 

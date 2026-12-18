@@ -39,7 +39,7 @@ Ardex verstijfde. Hij hief zijn poot alsof hij wilde terugstappen, maar bedacht 
 
 Ardex zuchtte, stoom blazend over Ruby's gezicht. "Een gewelddadig protest van de vleeseters."
 
-"De Trusks, die Amor bouwden, hadden een monarchie. Eén leider, vaak een waanzinnige die de vrijheid afnam. Wat was er nodig om die te vervangen door de Amori Republiek? Waar tenminste meerdere wezens een stem krijgen?"
+"De Trusks, die Amor bouwden, hadden een monarchie. Eén leider---eerst koningin Prebuha, daarna vaak waanzinnigen die de vrijheid afnamen. Wat was er nodig om die te vervangen door de Amori Republiek? Waar tenminste meerdere wezens een stem krijgen?"
 
 "Je hebt je punt gemaakt. Ik kan ... grote bewegingen in de geschiedenis niet zien of beheersen. Ik _kan_ wel een stel vuile misdadigers uitroeien die delen van Amor opblazen. Ik wil me ... nuttig voelen."
 

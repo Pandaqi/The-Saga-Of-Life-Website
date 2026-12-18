@@ -16,7 +16,7 @@ The jeweler's shop was one of the homes that was destroyed _again_ in the fire. 
 
 In response, the rhino merely stared into the distance and mumbled: "Nobody defeats the Tamli kings."
 
-In the days that followed, many victims of Alix had recovered their passion. Somebody reminded them of _why_ they woke up every day, of why they did what they did, and at some point the color would return in their fur.
+In the days that followed, many of the _fire-caged_ recovered their passion. Somebody reminded them of _why_ they woke up every day, of why they did what they did. At some point, the color would return in their fur.
 
 Everyone except the jeweler. His home was gone, his business gone, and nobody could pay for luxuries any time soon, anyway. He had no answers.
 
@@ -24,7 +24,11 @@ Dilova briefly tried to recruit him as her second waiter, joining her father wit
 
 The boar took one good look, then sighed as if he'd seen this a million times before. "Well, that's the risk you take, isn't it?"
 
-"What?" asked Ollimo. Permiox sat on his back, and he had personally saved him from the collapsing building. Alix, however, could not be saved. "Why can't his passion return? Permiox claims his father did nothing different."
+"What?" asked Ollimo. Permiox sat on his back, and he had personally saved him from the collapsing building. Alix, however, could not be saved.
+
+Alix had died in the hideout, beneath a beam he could not lift, with his son beside him. This fox had discovered how to make fire and shown the elephants how fire could be fought with water. He had stolen the spark from half of Amor. Yet he spent his last breath asking for more time to learn.
+
+"Why can't his passion return?" asked Ollimo. "Permiox claims his father did nothing different."
 
 "Why, Ollimo, do you and your father risk your life, and work so hard, to fight fires?"
 

@@ -2,7 +2,7 @@
 title: "Epilogue"
 weight: 10
 ---
-The survivors had waited for multiple days, coughing and enduring on a tiny pocket of land around Tresmo. Permiox had done it. He'd _frozen_ the entire fire, causing it to burn forever, without actually burning. Keeping Tresmo locked in a cage of fire, but one would never actually change.
+The survivors had waited for multiple days, coughing and enduring on a tiny pocket of land around Tresmo. Permiox had done it. He'd _frozen_ the entire fire, causing it to burn forever without actually burning. Tresmo was locked in a cage of fire that would never change.
 
 A tree could not move. 
 
@@ -12,11 +12,13 @@ The act had drained Permiox, who slept for days next to his father. Prebuha didn
 
 Fiante had a bad day. And another bad day. Then a mediocre day, yet Dilova clung to him, and hugged him, and treated it like it was the best day her father had ever had. Because in contrast, it was. 
 
-After days of fire and smoke, every bit of fresh air felt like you rediscovered breathing. After endless darkness, even the weakest moon seemed bright and hopeful. After seeing how disastrous things _could_ end, like jaguar Jaxion's fate, every less severe outcome seemed like a godly gift.
+After days of fire and smoke, every bit of fresh air felt like discovering breathing. After endless darkness, even the weakest moon seemed bright and hopeful. After seeing how badly things _could_ end, like jaguar Jaxion's fate, every milder outcome seemed like a godly gift.
 
 She would take the bad days of her father; they'd make the good days worth even more.
 
-Dilova wanted to continue her restaurant, using the fires around Tresmo. It would keep the poor tree company, in any case. But it was no use. When Ardex visited, he called it _dead fire_. It could still burn you, but didn't warm you anymore. It could still disturb night animals, but didn't emit sufficient light for travel. All the worst properties of fire, none of the good. Tresmo itself was unreachable, except to those animals who could fly high and endure being inside the cage.
+Dilova wanted to continue her restaurant, using the fires around Tresmo. It would keep the poor tree company, in any case. But it was no use. When Ardex visited, he called it _dead fire_. It could still burn you, but didn't warm you anymore. It could still disturb night animals, but didn't emit sufficient light for travel. All the worst properties of fire, none of the good.
+
+Nobody could reach Tresmo except animals who could fly high and endure the cage. So Dilova moved her restaurant into Amor and used real, living fire again, created with Alix' discoveries.
 
 Prebuha's skin was covered in burns, which slowly became scars. Yet she walked more upright than ever before. Happy many of her tribe survived. Happy for the simple act of Mamotas running past and asking about her day, or being able to ask another sloth to bring her water when she was too weak herself.
 
@@ -44,15 +46,31 @@ Alix grinned and nuzzled his son.
 
 Permiox just looked drained. Prebuha heard him declare he'd never use that foul magic again. He seemed scared of it---no, he seemed scared of _himself_.
 
+Dilova sat beside him. "I wanted the magic once. For my father. A perfect day, forever."
+
+"And now?"
+
+She watched Fiante stumble over his own feet, laugh at nothing, and chase a butterfly with wings too small to fly.
+
+"Now I think a perfect day is only perfect because the next day can be worse. Or better." She nudged Permiox with her wing. "Thank you for not giving it to me."
+
+Permiox smiled, just a little.
+
 "Oh well," said Alix. He was banging stones together already, trying to recreate his creation of fire. Despite everyone's obvious protests.
 
 "We are certainly leaving," said Prebuha, "before you can set us on fire again. You're a strange one, alchemist. I wish you the best. The world will advance thanks to your inventions."
 
 He was distracted already, longingly looking at Feria. His eyes were large as those of an owl, and still not enough to portray his love for her.
 
-She had to wave at Tresmo from afar, unable to get closer anymore. Then she gathered some of the new tools that had been accidentally forged in the fires, such as stones melted around wood, creating what Alix called a _hammer_. 
+She had to wave at Tresmo from afar, unable to get closer anymore. Then she gathered some of the new tools that had been accidentally forged in the fires, such as stones melted around wood, creating what Alix called a _hammer_.
 
-Finally, she collected her tribe and searched for a new place to stay. A residence more permanent than this failed attempt, she hoped. A residence where she could reach the _peace and prosperity_ she felt must be possible.
+The tusk-wearing animals who had stayed behind---elephants, rhinos, walruses, and others with tusks or horns---did not leave. They settled around Tresmo, cared for him, brought him water, sang to the frozen flames, and guarded him.
+
+Prebuha stayed too. Her own folk had turned on her, and her old ways of equal voices had failed. So she took charge, not as one voice among equals, but as their queen. A queen who would listen, decide, and never let her people burn. A benevolent dictator, if such a thing could exist.
+
+They called themselves the Trusks, after their tusks. Under Queen Prebuha, they became the first great civilization this side of the Loveline.
+
+Tresmo's four seeds flew across the world on the wind. Somewhere, new Gigants would grow from them.
 
 "But how does fire get started?" asked Permiox' fading voice behind her. "Why does it work the way it does? Where does the energy come from in the first place? How _exactly_ does it work? There are so many unanswered---"
 
@@ -74,7 +92,7 @@ Love. What an invention. A recent one, and already it had made the impossible po
 
 _With every event, dear reader, I am reminded of the balance of life. You can use most things for good, but also for bad. Fire can warm you and enhance your food, or burn you to death. Many moments in your life will be great, and you feel you want to keep it that way forever, but they are only great because other moments were bad._
 
-Dilova understood that balance now. Prebuha negotiated her way there. Only a stubborn Alchemist seemed to never study this crucial part of life.
+Dilova understood that balance now. Prebuha negotiated and commanded her way there. Only a stubborn Alchemist seemed to never study this crucial part of life.
 
 Feria could only be angry at herself. Alix had always done this. He'd always pursued knowledge and science above all else. _Of course_ he had made this decision, and of course it seemed perfectly logical to him and he hadn't needed to communicate it. That night, their love for each other had been fine, but nothing special.
 
@@ -84,7 +102,7 @@ Feria would leave him at once and never forgive him again, if only the magic did
 
 Nothing was going to change her inner world, or his.
 
-_Unfortunately, dear reader, the spell wasn't precise and controlled enough to stop at freezing love._
+_Unfortunately, dear reader, the spell wasn't precise and controlled enough to stop at freezing love. It froze his love for learning too. From that day on, Alix could never gain new wisdom again._
 
 The ashes of the Forest of the Fallen were quickly forgotten. Overwritten. Buried. A meaningless, shoddy town called Amor was located nearby and hungry for an expansion or two. A few hills were not enough, they wanted at least seven. 
 
@@ -92,7 +110,7 @@ The burned soil proved fertile. A few families of wolves quickly turned into man
 
 Tresmo and Jaxion weren't dead, but they might as well have been. They built the streets and temples of Amor around him and his flickerless flames. As if they were an invisible obstacle, something you circumvented without looking, some overgrown landmark in the terrain.
 
-A landmark that became the beating heart of the beautiful city Amor. Were firebirds flew overhead, wooden homes were built closely together, and a legendary restaurant---with the oddest of waiters, _creating_ fire on demand using Alix' discoveries---kept the inhabitants well-fed.
+A landmark that became the beating heart of the beautiful city Amor. Where firebirds flew overhead, wooden homes were built closely together, and a legendary restaurant---with the oddest of waiters, _creating_ fire on demand using Alix' discoveries---kept the inhabitants well-fed.
 
 A spark of civilization? Or the beginning of its end?
 

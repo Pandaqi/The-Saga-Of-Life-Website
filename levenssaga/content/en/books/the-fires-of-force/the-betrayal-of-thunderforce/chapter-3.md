@@ -78,7 +78,11 @@ Though Empero was perhaps growing too old for it, Gatagrip suddenly had more tim
 
 As Empero met his tutor more often, this _confusion_ slowly made place for _understanding_.
 
-"Your mother is like ... like fire," said Sinnika. The older man was a giant fox. He looked like he lived in a cave and ate bugs for breakfast, but his body was strong and his mind was sharp. "She acts. She gets what she wants _now_. No matter ... no matter the cost."
+"Your mother is like ... like fire," said Sinnika. The older man was a giant fox. He looked like he lived in a cave and ate bugs for breakfast, but his body was strong and his mind was sharp.
+
+Sinnika was a Stoic: he believed the whole world was one community, and that even slaves deserved humane treatment. He had tried to retire several times, but Empero refused to let him go. In the good years, some said Sinnika was the virtual ruler of Amor, with the emperor merely following his whispers.
+
+"She acts. She gets what she wants _now_. No matter ... no matter the cost."
 
 Sinnika kept shaking his head as he explained the latest events. Empero always missed this, because his mother kept him locked up inside and told him to study, study, study. 
 
@@ -96,7 +100,7 @@ Empero grew to his full height, furious, briefly standing on his hind legs. "Are
 
 "See what I mean?" said Sinnika calmly. "You mustn't let emotions rule you, boy, if you want to be the best emperor there ever was. An emperor has to be calm. Wise. Listen to advice and make a rational judgement."
 
-Empero shrunk to his boyish size and focused on his work again, taking a writing feather between his jaws. "Sure. Then I'l be as _boring_ as you. You never broke a single law in your life, or, you know, achieved anything."
+Empero shrunk to his boyish size and focused on his work again, taking a writing feather between his jaws. "Sure. Then I'll be as _boring_ as you. You never broke a single law in your life, or, you know, achieved anything."
 
 "I was sentenced to death," said Sinnika, staying composed. "But Klaudios was merciful and made it exile instead. And then Gatagrip convinced him to give me a second chance. And I do believe she was right---you still have much to learn, boy, and I am the only one who can teach you well!"
 

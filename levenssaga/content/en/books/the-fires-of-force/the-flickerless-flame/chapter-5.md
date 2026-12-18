@@ -84,13 +84,11 @@ Prebuha's tribe members looked at her as if to tell her the same thing: to stop 
 
 ___
 
-Dilova realized she had made a real mess of things by the time it was too late. She'd flown to the fires on the horizon, happy to have enough heat for the barrage of customers. Only to realize these weren't small fires anymore, it was a wall closing in on them.
+Dilova realized she had made a real mess of things by the time it was too late. She'd flown to the fires on the horizon, happy to have enough heat for the barrage of customers. Then she realized these weren't small fires anymore. It was a wall closing in on them.
 
 She'd alerted everyone in her restaurant at once, of course she had. The fastest and strongest of them, mostly the cats, rhinos and deer, had fled at once. Dilova was sad to see them selfish, but also glad to see them escape. At least, that's what she assumed.
 
-As she flew towards Tresmo to seek aid, the tree bickered with clouds again, the area was suspiciously devoid of sloths, and she saw that most animals were still trapped in the forest. Fog blinded them at the best of times, and the wall of fire simply cut off all escape otherwise.
-
-"No, go save that sloth! She still has to build a city for us!" 
+As she flew towards Tresmo to seek aid, she saw that most animals were still trapped in the forest. Fog blinded them at the best of times, and the wall of fire simply cut off all escape otherwise.
 
 "I am a _tree_. I cannot _move_ or _spit water_ on fires too far away to see."
 
@@ -100,7 +98,7 @@ Dilova landed on his branches with a flurry of frantic flutters, stopping all co
 
 "I am not sure," admitted Tresmo. 
 
-His roof of leaves kept the forest shaded and cold, out of sunlight at all times. And after every rainstorm, he'd be dripping droplets on the dirt for days. He'd assumed that the fires always went out before because the Forest of the Fallen was permanently cold and wet. He had no backup plan.
+His roof of leaves kept the forest shaded and cold, out of sunlight at all times. After every rainstorm, he dripped droplets on the dirt for days. He'd assumed the fires always went out because the Forest of the Fallen was permanently cold and wet. He had no backup plan.
 
 "I will bear fruit soon," said Tresmo eventually. "My first seeds. _Sapient seeds._" 
 

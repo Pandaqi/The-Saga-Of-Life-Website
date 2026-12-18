@@ -11,7 +11,11 @@ Tegen de tijd dat de steen de grond bereikte, had die zoveel snelheid opgebouwd 
 
 Dat was Ollimo's beoordeling na een snelle studie van de plek. In zijn eentje. Zijn vader had nog steeds geen zin om te helpen, of om wat dan ook te doen. Hij kon echter niet op twee plekken tegelijk zijn. Dit betekende dat hij een afleidingsbrand aan de andere kant van de stad moest laten voortduren.
 
-Hij had zich hierheen geworsteld. De straten rond de tempel lagen nog vol puin, maar ook vol dieren die op de stenen zaten met dezelfde glazige blik als zijn vader. Mompelend dat alles er niet toe deed, en dat het hun niets kon schelen, en dat ze nergens zin in hadden. Al die dieren waren eerdere bezoekers van de tempel geweest, sommigen zelfs de eigenaren ervan.
+Hij had zich hierheen geworsteld. De straten rond de tempel lagen nog vol puin, maar ook vol dieren die op de stenen zaten met dezelfde glazige blik als zijn vader. Mompelend dat alles er niet toe deed, en dat het hun niets kon schelen, en dat ze nergens zin in hadden.
+
+Al die dieren waren eerdere bezoekers van de tempel geweest, sommigen zelfs de eigenaren ervan. In Amor werden zulke wezens _vuurgekooid_ genoemd. _Het oog van Tresmo zij niet jaloers op hen,_ luidde het gezegde.
+
+De eerste bewuste boom zat opgesloten in zijn bevroren vlammen. Maar deze wezens zaten opgesloten in iets ergers: een vuur dat was gedoofd.
 
 Hij kon de vogelachtige misdadigster nu identificeren. Maar durfde hij haar te volgen? Zou hem hetzelfde overkomen? Gebeurde het al? Bijna elke seconde vroeg hij zich af of het hem nog steeds kon schelen. Of hij de Amori nog steeds wilde _helpen_, wilde redden van branden. Hoeveel hij bereid was te geven.
 

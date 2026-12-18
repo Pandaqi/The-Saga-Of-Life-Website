@@ -5,7 +5,7 @@ weight: 2
 
 In een klein huisje, dicht bij het Rijdende Restaurant van Dilova en de Flakkerloze Vlammen van Tresmo, wierp een klein katachtig wezen de dobbelstenen. Ze landden op precies de getallen die hij nodig had om het spel te winnen. Alweer. Die kracht was de reden waarom de Reddingsploeg Wilplink ooit inhuurde, maar ze geloofden nog steeds dat het een truc moest zijn en dat ze hem op een dag zouden ontmaskeren.
 
-Een reusachtige vuurvogel, die met haar hoofd tegen het plafond stootte dat al twee keer was verhoogd, naderde.
+Een reusachtige vuurvogel naderde. Ze was geschubd als een hagedis, met vleugels die te snel zoemden om te volgen. Ze stootte met haar hoofd tegen het plafond, dat al twee keer was verhoogd.
 
 "We hebben een grotere ruimte nodig," klaagde Ruby. "Dit is zo ... zo ... ik kan hier niet _ademen_!"
 
@@ -15,7 +15,7 @@ Niemand reageerde, want hun Meesteres begon elk gesprek zo.
 
 "En de andere?" vroeg Wilplink. Hij smeet zijn lege kroes door de kamer. Hoe onwaarschijnlijk ook, hij ontweek onderweg de houten pilaren en landde onbeschadigd op een plank.
 
-"Niet belangrijk," zei Ruby. "Het is smerig! Iemand moet ingrijpen! Goden kunnen hun macht niet misbruiken om een stad die ze niet leuk vinden tot de grond toe af te branden."
+"Niet belangrijk," zei Ruby. De vierde was door Ardex' eigen vlammen gevallen. Ze bewonderde de vuurgod veel te veel om zijn naam te noemen, en ze had hem in het geheim ontmoet. "Het is smerig! Iemand moet ingrijpen! Goden kunnen hun macht niet misbruiken om een stad die ze niet leuk vinden tot de grond toe af te branden."
 
 "O alsjeblieft," zei een wezen onder hen. Een mol verborgen in de schaduwen. "Herinner me er eens aan hoe _wij_ Amor hebben verworven, hmhmhm?"
 
@@ -23,7 +23,7 @@ Niemand reageerde, want hun Meesteres begon elk gesprek zo.
 
 Iedereen knikte. Ze waren verenigd in hun gemeenschappelijke zaak---De Reddingsploeg van Ruby en God---ondanks hun verschillen.
 
-_De Trusks, beste lezer, waren een stam van grotendeels slagtanddragende dieren die zich rond de bewuste boom Tresmo vestigden. Ze aanbaden hem, ze zorgden voor hem, gevangen als hij zat in zijn kooi van vuur. Ze werden al snel de eerste geavanceerde beschaving aan deze kant van de Lovelijn, en creëerden zelfs hun eigen taal. Tot de onvermijdelijke ondergang door de wolven, tot groot verdriet van hun luiaardleider._
+_De Trusks, beste lezer, waren een stam van grotendeels slagtanddragende dieren die zich rond de bewuste boom Tresmo vestigden. Ze aanbaden hem, ze zorgden voor hem, gevangen als hij zat in zijn kooi van vuur. Ze werden al snel de eerste geavanceerde beschaving aan deze kant van de Liefdeslijn, en creëerden zelfs hun eigen taal. Tot de onvermijdelijke ondergang door de wolven, tot groot verdriet van hun luiaardleider._
 
 "Wilplink," zei Ruby geïrriteerd, "hou op met je pochen en plan ons volgende protest."
 
@@ -53,7 +53,9 @@ Ruby's ogen straalden. Ze keek door het piepkleine raam alsof _vrede, vrijheid e
 
 "Ik zei het je al," zei Wilplink. "We hadden gewoon moeten wachten. De godenkinderen vechten net zoveel onderling als wij. Alixader de Reus probeert al tientallen jaren alle stadstaten van hen te verenigen, zonder veel succes. Laatst hoorde ik dat hij helemaal op Garda zat, gevangen in een sneeuwstorm of zoiets. Hij had de steun van de meedogenloze Delja, maar niet meer sinds hun verraad aan Tikidas."
 
-"_We hebben lang genoeg gewacht!_" schreeuwde Ruby, terwijl er een klein vuurstraaltje aan haar snavel ontsnapte.
+"_We hebben lang genoeg gewacht!_" schreeuwde Ruby, terwijl er een klein vuurstraaltje aan haar snavel ontsnapte. "En waar zouden we zelfs heen gaan? De muren worden bewaakt, de poorten worden in de gaten gehouden. Ik ben in deze stad geboren, en iedereen in deze kamer ook. Amor is een gevangenis, Wilplink. Een prachtige gevangenis, maar een gevangenis. Ik ga er niet in dood."
+
+"Onderhandelingen hebben nog nooit iemands leven verbeterd," voegde ze eraan toe. "Alleen actie."
 
 Haar maag gromde. Die van Wilplink gromde terug. Schotels die nooit eten hadden gezien werden van de tafel geduwd, om ruimte te maken voor een grote kaart van Amor. Samen zochten ze naar hun volgende reddingsmissie, terwijl ze wachtten tot hun metgezellen terugkwamen.
 
@@ -113,6 +115,6 @@ Wat misdadigersbendes betreft, hield Wilplink zichzelf vaak voor, was dit zeker 
 
 Ruby nam een paar van de diamanten, die ze zou verkopen voor wat Amor ook nodig had om bevrijd te worden. De overgebleven buit werd gelijk verdeeld onder de metgezellen.
 
-"Ik moet gaan," zei Ruby, zonder verdere vragen toe te staan. "Bereid je voor op onze volgende missie. Verlies je geloof niet. En Wilplink, zorg alsjeblieft dat de _kansen in ons voordeel zijn_."
+"Ik moet gaan," zei Ruby, zonder verdere vragen toe te staan. "Bereid je voor op onze volgende missie. Geen kleine brandjes meer. De volgende keer slaan we toe waar het pijn doet. Verlies je geloof niet. En Wilplink, zorg alsjeblieft dat de _kansen in ons voordeel zijn_."
 
 "Ik ben geen tovenaar of zoiets," gromde hij. Toen ging hij aan de slag: welke andere rampen konden een huis treffen, maar hen in staat stellen te stelen en ongehavend en onopgemerkt te ontsnappen?

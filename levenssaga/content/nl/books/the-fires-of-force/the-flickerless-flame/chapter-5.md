@@ -85,13 +85,11 @@ Prebuha's stammeleden keken haar aan alsof ze haar hetzelfde wilden zeggen: hou 
 
 ___
 
-Dilova besefte dat ze er een enorme puinhoop van had gemaakt toen het te laat was. Ze was naar de branden aan de horizon gevlogen, blij dat ze genoeg hitte had voor de stroom klanten. Om erachter te komen dat dit geen kleine brandjes meer waren: het was een muur die op hen afkwam.
+Dilova besefte dat ze er een enorme puinhoop van had gemaakt toen het te laat was. Ze was naar de branden aan de horizon gevlogen, blij dat ze genoeg hitte had voor de stroom klanten. Maar dit waren geen kleine brandjes meer. Het was een muur die op hen afkwam.
 
 Ze had natuurlijk onmiddellijk iedereen in haar restaurant gewaarschuwd. De snelsten en sterksten van hen, vooral de katten, neushoorns en herten, waren meteen gevlucht. Dilova vond het droevig dat ze egoïstisch waren, maar ook blij dat ze ontsnapten. Althans, dat nam ze aan.
 
-Terwijl ze naar Tresmo vloog om hulp te zoeken, stond de boom weer met wolken te kibbelen, was het gebied verdacht leeg van luiaards, en zag ze dat de meeste dieren nog steeds in het bos gevangen zaten. Mist verblindde hen in de beste tijden, en de vuurmuur sneed anderszins gewoon elke ontsnappingsroute af.
-
-"Nee, ga die luiaard redden! Ze moet nog een stad voor ons bouwen!"
+Terwijl ze naar Tresmo vloog om hulp te zoeken, zag ze dat de meeste dieren nog steeds in het bos gevangen zaten. Mist verblindde hen in de beste tijden, en de vuurmuur sneed anderszins gewoon elke ontsnappingsroute af.
 
 "Ik ben een _boom_. Ik kan niet _bewegen_ of water spuwen op branden die te ver weg zijn om te zien."
 
@@ -101,7 +99,7 @@ Dilova landde op zijn takken met een wervelwind van paniekerig gefladder, waardo
 
 "Ik weet het niet zeker," gaf Tresmo toe.
 
-Zijn bladerdak hield het bos altijd in de schaduw en koud, buiten het zonlicht. En na elke regenstorm drupte hij dagenlang druppels op de aarde. Hij had aangenomen dat de branden altijd eerder uitgingen omdat het Bos van de Gevallenen permanent koud en nat was. Hij had geen achterplan.
+Zijn bladerdak hield het bos altijd in de schaduw en koud, buiten het zonlicht. Na elke regenstorm drupte hij dagenlang druppels op de aarde. Hij had aangenomen dat de branden altijd uitgingen omdat het Bos van de Gevallenen permanent koud en nat was. Hij had geen tweede plan.
 
 "Ik zal binnenkort vrucht dragen," zei Tresmo uiteindelijk. "Mijn eerste zaden. _Denkende zaden._"
 

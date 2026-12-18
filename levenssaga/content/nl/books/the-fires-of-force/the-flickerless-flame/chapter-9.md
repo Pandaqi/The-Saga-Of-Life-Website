@@ -13,6 +13,22 @@ In haar ooghoeken zag ze tot haar opluchting wezens ontsnappen. Enkele klanten v
 
 De gaten bleven niet lang open. Feria naderde er een in de hoop haar bewusteloze echtgenoot erdoor te duwen, maar kwam te laat.
 
+"Prebuha!" schreeuwde Mamotas, die door twee jaguars werd meegetrokken. "Wat doen we?"
+
+"Vechten!" schreeuwde ze. "Vorm een kring! Houd de linie!"
+
+Niemand luisterde. Haar stam spatte uiteen. Een groep Gosti rende vlak langs haar heen, dichtbij genoeg om aan te raken.
+
+"Waar gaan jullie heen? Ik heb een bevel gegeven!"
+
+Een draaide zich om. "Jouw bevelen? Jouw _egoïstische_ wens bracht ons hier! Als je niet achter die tovenaar aan was gegaan, waren we allang ontsnapt!"
+
+"Ik ... we kunnen nog steeds---"
+
+"Pak haar!" schreeuwde iemand tegen de jaguars. "Pak Prebuha en laat ons met rust!"
+
+Prebuha verstarde. Haar eigen stam. Degenen die haar hadden vertrouwd. Ze stonden daar met woedende, doodsbange gezichten en boden haar aan de vijand aan.
+
 Prebuha klom toch in Tresmo. Ze sloeg haar scherpe nagels in zijn hard wordende schors tot ze ver boven de grond een stevige greep had. Grote katachtigen konden niet klimmen, dat wist iedereen.
 
 "Kom naar beneden, lafaard," schreeuwden ze naar haar.
@@ -59,6 +75,10 @@ Prebuha's gezicht vertrok. Ze voelde zich vreselijk, ziek, haar longen gevuld me
 
 "Nee. _Nee!_ Waar ik vandaan kom, hadden we duizend jaar vrede. En we leefden _goed_. Het _is mogelijk_."
 
+Ze had altijd geloofd dat iedereen een stem verdiende. Het had gewerkt in Harap, één stad met één volk. Hier had elke stam zijn eigen god, zijn eigen troon, zijn eigen waarheid. Geef iedereen een stem, en ze schreeuwden tegen elkaar. Verdeel ze in kleinere groepen, en elke groep koos een leider om hen tegen de anderen te beschermen.
+
+Misschien wilden mensen geen stem. Misschien wilden ze iemand die besliste.
+
 Ze besefte dat ze haar besluit had genomen. Als ze haar wereld nu bevroor, zou die cyclus van oorlog en wraak inderdaad nooit eindigen. Maar als ze dat niet deed, als ze morgen meer onderhandelingen probeerde, zou ze Somnia misschien juist de eeuwige vrede teruggeven. Ze zou de Jagu- en Asha-stammen hun wraak misschien gewoon laten varen. Voordat de dingen voor de godenkinderen nog erger konden worden.
 
 Alle wonden die ze de afgelopen dagen had opgelopen, zouden misschien gewoon genezen.
@@ -75,7 +95,7 @@ Hierop knikte de leider.
 
 "Permiox kan dat ding voor altijd _bevriezen_. Je blijft sterk, ook als je oud wordt. Je blijft net zo snel bewegen als nu, o heel snelle jaguar. Als ik je deze magie geef ..."
 
-Prebuha slikte. De branden hadden Tresmo bereikt. Zijn eerste bladeren waren tot as veranderd en alleen een hevig schudden van de tak kon het vuur doven. Het probleem om levend te ontsnappen was nog allerminst opgelost, waar Tresmo hen allen aan herinnerde met elke aardschokkende zin die hij uitsprak.
+Prebuha slikte. De branden hadden Tresmo bereikt. Zijn eerste bladeren waren tot as veranderd en alleen een hevig schudden van de tak kon het vuur doven. Het probleem om levend te ontsnappen was nog allerminst opgelost, en Tresmo herinnerde hen daar met elke aardschokkende zin aan.
 
 "... als we je dat geven, laten jullie ons dan allemaal gaan? Voorgoed?"
 

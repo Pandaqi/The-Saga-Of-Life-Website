@@ -22,19 +22,21 @@ A lot of head-scratching. Alix had to move to a different lectern, as everyone w
 
 "Please get to the point, love."
 
-"Consider the firebirds," said Alix after a pause. All eyes switched to the elegant birds lounging besides the fires. "Because more heat means more energy, hotter things move faster, processes happen faster. That's why animals have evolved to keep themselves warm. That's why firebirds are attracted to _heat_, not _fires_ per se."
-
-"Hmpf. I still think it's obvious _they_ caused all these fires," said a Gosti, arms crossed.
+"Consider the firebirds," said Alix after a pause. All eyes switched to the scaled creatures lounging besides the fires. "Because more heat means more energy, hotter things move faster, processes happen faster. That's why animals have evolved to keep themselves warm. That's why firebirds are attracted to _heat_, not _fires_ per se."
 
 "Now, keep looking at the firebirds," said Alix. "To our eyes, their wings don't seem to move. How is that even possible? How can they fly?"
 
 He let them all ponder the answer for a bit, which was an interesting decision when surrounded by fire.
 
-It gave them time, though, to study the firebirds for a bit longer and notice something odd: the fires they surrounded were _shrinking_. Slowly. Too slowly to save them. But they definitely softened the fire's edge, and once content, they would abruptly launch themselves into the sky and be gone.
+It gave them time to study the firebirds longer and notice something odd: the fires they surrounded were _shrinking_. Slowly. Too slowly to save them. But they definitely softened the fire's edge, and once content, they would abruptly launch themselves into the sky and be gone.
 
 "The reason," said Alix, when nobody else gave the answer, "is that the wings of the firebird move _too fast_. We only register the wing once in a while, when it's in roughly the same place, so it looks like an unmoving bird to us. Just like their wings, heat is created by particles inside things moving _really fast_. I have never tried, but I wouldn't be surprised if you _burned_ your paw when you tried to touch a firebird's wing."
 
-The group of animals moved as one again. They neared Tresmo, who took in the fires with large frightened eyes. 
+The group of animals moved as one again. They neared Tresmo, who took in the fires with large frightened eyes.
+
+"Every time one of my trees shakes or falls," Tresmo groaned, "I feel hotter."
+
+Alix froze. "_Fascinating._" He pointed at the great tree. "Tresmo is the whole forest, isn't he? Like one giant body. His trees are the little things. When they shake and fall, the whole forest heats up. Heat is not a thing. Heat is _movement_."
 
 "So ... we _grab_ the little things?" asked the deer. "Make the ants inside the fire stop moving?"
 
@@ -52,7 +54,7 @@ They all shook their head.
 
 "Energy must be conserved, as you all---no, of course you don't know," said Alix, frustration boiling almost as hot as his body at the moment. "To get the heat out of the fires, it has to go _somewhere else_. We have to convert it, make it jump onto something that's more ... safe."
 
-Prebuha yelped and dodged a burning tree just before it fell to the earth. Another wound, this time on her shoulder. Her vision swam from the smoke, the fog, the oppressive everlasting darkness in Tremo's shadow. 
+Prebuha yelped and dodged a burning tree just before it fell to the earth. Another wound, this time on her shoulder. Her vision swam from the smoke, the fog, the oppressive everlasting darkness in Tresmo's shadow.
 
 Should she ask to freeze her health before things get even worse? The signs seemed clear. Things would only get _worse_ from here on out. With half a confident step, half a doubtful step, she made for Permiox.
 
@@ -104,7 +106,7 @@ Alix held his son close, and Feria even closer, and chastised himself for being 
 
 "And then what? We'd be caught inside a hellish cage forever too," said Alix. "No, son. No more use of your powers. Stay close. Stay even closer. We will ... we will ..."
 
-He hadn't eaten for too long. Alix' massive brain required massive amounts of energy to be able to function. It shut down, followed by his body, as he fell against Feria---unconscious.
+He hadn't eaten for too long. Alix' massive brain needed massive amounts of energy. It shut down, followed by his body, as he fell against Feria---unconscious.
 
 The firebirds saved themselves, of course. Only a _single_ firebird body lay in the ashes, crumpled and broken, but perfectly in its center, as if it was put there on purpose by a Chiefcloud.
 
@@ -113,6 +115,8 @@ Could it ...
 Could they come to their aid ...
 
 Gaps appeared in the fire. Unnatural gaps. Smashed away by something; puddles formed nearby. Were the clouds going to rain for them? Were they that eager to save their favorite sloth that promised them a city?
+
+A line of tusk-wearing animals---elephants, rhinos, walruses---had stayed behind, breaking trees and beating at the flames with flat stones. They were not running.
 
 Prebuha had no time to ponder it.
 

@@ -7,9 +7,9 @@ De Kameleon-met-veel-namen zette zijn kraam op. Hij hield een uiterst brede, bij
 
 De Roddelrat stond aan de rand van het plein, klaar om aantekeningen te maken van wat er ook gebeurde. Hij dacht altijd dat hij onzichtbaar was, verborgen. Maar ja, hij was geen kameleon. Als camouflage in je bloed zat, stak al het andere er als een zere vinger boven uit.
 
-"Deze keer gaat het werken!" schreeuwde hij het plein over naar de rat. De roddelgerbil zuchtte en gaf hem een snel gebaar dat de rattenversie van een duim omhoog was. "Ik word rijk! Geliefd! Ik voel het in al mijn kleurrijke botten!"
+"Deze keer gaat het WERKEN!" schreeuwde hij het plein over naar de rat. De roddelgerbil zuchtte en gaf hem een snel gebaar dat de rattenversie van een duim omhoog was. "Ik word RIJK! GELIEFD! Ik voel het in al mijn KLEURRIJKE botten!"
 
-De kameleon klom bovenop zijn kraam en schreeuwde: "Magische kleren! Gemaakt van magische wol! Koop het nu! Slechts vijf goudstukken per stuk! Mag je niet missen!"
+De kameleon klom bovenop zijn kraam en schreeuwde: "Magische kleren! Gemaakt van MAGISCHE wol! Koop het NU! Slechts vijf goudstukken per stuk! Mag je niet MISSEN!"
 
 Zijn hele bedrijfsidee in één dag omgooien had hem zonder slaap achtergelaten. Het omvatte onderhandelen met verschillende herders, afdingen op een magisch scheermes bij een onbetrouwbare heks, en op de een of andere manier leren breien terwijl de maan hoog stond, maar hij had het gedaan.
 
@@ -25,7 +25,7 @@ Twee olifanten, die al op scherp stonden, werden op de hoogte gebracht van de br
 
 Ze maakten eerst een korte omweg. Het vuur doven was maar een van hun taken; de andere was het vangen van misdadigers die van het toneel vluchtten.
 
-De juwelier had vrij gretig ingestemd om deze taak te vervullen. Als neushoorn was hij sowieso sterker dan bijna elke dief.
+De juwelier had vrij gretig ingestemd om deze taak te vervullen. Als neushoorn was hij sowieso sterker dan bijna elke dief. De beloning was royaal, en de neushoorn sloeg nooit een beloning af---of de kans om als de held van het moment te worden gezien.
 
 Ze remden af toen ze de juwelier passeerden. Ze verwachtten dat hij zijn winkel aan het herbouwen was, maar hij zat gewoon tussen de as. Verbijsterd. Een standbeeld.
 
@@ -61,7 +61,7 @@ De Brandslurven van Toxotes gingen er onmiddellijk heen. Ze moesten vechten tege
 
 Het instorten van een reusachtige tempel is geen eenvoudige opgave. De gevolgen zijn ook veel ernstiger dan bij een eenvoudige huisbrand.
 
-De olifanten moesten door rook en oneffen terrein vechten om dichtbij te komen. Een paar vuurvogels doken neer om naar overlevenden te zoeken en kwamen boven met een flinke buit ongelukkige handelaren.
+De olifanten moesten door rook en oneffen terrein vechten om dichtbij te komen. Een paar vuurvogels doken neer om naar overlevenden te zoeken. Hun zicht was berucht slecht, dus het was een klein wonder dat ze bovenkwamen met een flinke buit ongelukkige handelaren.
 
 Ollimo verlegde zijn aandacht naar iets in zijn ooghoek. Vage schaduwen, beschut door pilaren en scherpe stenen, die via een andere uitgang vertrokken.
 
@@ -105,7 +105,7 @@ Voordat hij van kleur kon veranderen, werd de kameleon-met-veel-namen een kamele
 
 De Roddelrat schreef het allemaal onbewogen op.
 
-"Ja," zei de kameleon, "en schrijf op dat het er _vijftig_ waren, en dat ze groot en sterk waren en wapens hadden, en dat ze mijn kleren stalen omdat ze _zo mooi_ waren, en---"
+"Ja," zei de kameleon. "En schrijf op dat het er _VIJFTIG_ waren. Ze waren GROOT en STERK en hadden WAPENS. Ze stalen mijn kleren omdat ze _ZO MOOI_ waren, en---"
 
 "Ik handel in sappig geroddel. Maar je kunt ook te ver gaan." De rat schoot weg en volgde de avonturen van een mannetjes-everzwijn gekleed als een lieftallige prinses.
 

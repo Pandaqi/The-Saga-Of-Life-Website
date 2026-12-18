@@ -27,6 +27,10 @@ Precies wat de Senaat had gevreesd, hadden ze laten gebeuren: de Amori Republiek
 
 En, o, beste lezer, Augustos deed zijn best. Hij had waarschijnlijk gelijk om te doen wat hij deed. Sommige wezens fluisteren dat hij de _beste_ keizer was die ze ooit hebben gehad. Een compliment dat Augustos graag hoorde. Dat maakte echter alleen wat er daarna gebeurde opnieuw _erger_.
 
+Ook bracht hij Amor's eerste echte politie- en brandweermacht terug, de _Vigiles_. Het was eerder geprobeerd. De rijke neushoorn Crassus en zijn privé-brandweerlieden redden alleen huizen met zijn kostbare _verzekerzegel_.
+
+Een eerdere olifantenbrandweer was ook weggekwijnd. Zonder ernstige branden in jaren nam niemand de praktijk nog serieus. Alleen een kameleon bleef maar over brand zeuren tot Augustos eindelijk luisterde.
+
 Zodra er één keizer was gekroond, plande de Senaat al zijn val---een woord dat hier betekent "vergiftigen, doden, verraden of publiekelijk te schande maken". Na Augustos zagen de bladeren achter een muur van vlammen Tiberios tot keizer kronen.
 
 Hij is voor dit verhaal niet interessant, beste lezer. Je kunt zijn naam vergeten, zoals zoveel anderen hebben gedaan. Ja, Het Eerste Conflict eindigde toen hij aan de macht was, en hij deed het goed in het winnen van die oorlog. Maar zijn vrouw ... die was een heel ander beest.
@@ -76,6 +80,8 @@ Hij doodde Gatagrip niet. Hij strafte haar niet met een verschrikkelijke dood. H
 Daar, op een afgelegen eiland en zonder macht, bracht Gatagrip een zoon ter wereld. Haar echtgenoot stierf kort nadat hij hoorde dat ze zwanger was, maar niet voordat hij zogenaamd zei: "Ik denk niet dat iets wat door mij en Gatagrip wordt voortgebracht ooit goed kan zijn voor de staat of het volk."
 
 Ze besloot dat het geen zin meer had haar ambitie te verbergen. Ze deed er niet geheimzinnig over: ze noemde haar zoon _Empero_.
+
+Men zegt dat Gatagrip ooit op het eiland een ziener bezocht. De ziener vertelde haar: _Je zoon zal keizer worden en hij zal je dood zijn._ Gatagrip knipperde niet eens met haar ogen. _Laat hem me doden, als hij maar keizer wordt,_ zei ze.
 
 Elke dag van zijn leven vertelde ze hem dat hij voorbestemd was keizer te worden. En Empero glimlachte en antwoordde, met een naïeve hoge stem: "Ja! Ik wil de _beste_ keizer worden die Amor ooit heeft gezien!"
 

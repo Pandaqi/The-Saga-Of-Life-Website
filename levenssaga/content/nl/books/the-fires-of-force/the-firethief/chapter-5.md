@@ -89,7 +89,7 @@ De deur ging dicht.
 
 "Hoe vaak moet ik nog zeggen dat ik geen tovenaar of zoiets ben?" Wilplink sloeg zijn kroes op tafel. Hij kraakte en brak in verschillende stukken van precies gelijke grootte. "Ik beïnvloed _kansen_. Ik kan onze kans om langs de wachten te komen _een beetje groter_ maken. Ik kan het slot van een deur _een beetje makkelijker te openen_ maken. Als we de missie met maar drie man proberen---"
 
-"Ik wacht niet langer," zei Ruby. Ze draaide zich één laatste keer gewelddadig om en blies de deur uit de scharnieren. Eindelijk voelde ze dat ze weer kon ademen. "Het plan is degelijk. Als het lukt, heeft Amor geen andere keuze dan zich binnen een maancyclus over te geven."
+"Ik wacht niet langer," zei Ruby. Ze draaide zich één laatste keer gewelddadig om en blies de deur uit de scharnieren. Eindelijk voelde ze dat ze weer kon ademen. "Het plan is degelijk. Drie voedselopslagen, dan het zwakste stuk van de muur. Als het lukt, heeft Amor geen andere keuze dan zich binnen een maancyclus over te geven."
 
 "En de olifant?" vroeg Mmhmmhmm. "Hij verschijnt op elke plek. Te snel naar mijn smaak."
 

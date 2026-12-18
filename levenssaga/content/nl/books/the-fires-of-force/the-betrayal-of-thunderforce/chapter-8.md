@@ -63,7 +63,9 @@ Tresmo was ontzet toen hij dit hoorde. Het klopte niet met alles wat hij persoon
 
 "Hij wordt ... _van de lijst geschrapt_?"
 
-Tresmo wilde weer onderbreken. Hetzelfde als altijd. Weer een complot. Weer een moordaanslag. Weer een keizer die met vuile middelen van de troon werd geschopt. Het ging nooit veranderen, hè? Hij had de cyclus duizend jaar lang gezien, en hij stelde zich voor dat hij het zou zien gebeuren tot hij stierf. Of kon hij het stoppen?
+Tresmo wilde weer onderbreken. Hetzelfde als altijd. Weer een complot. Weer een moordaanslag. Weer een keizer die met vuile middelen van de troon werd geschopt. Weer, en weer, en weer. Het ging nooit veranderen, hè?
+
+Hij had de cyclus duizend jaar lang gezien, en hij stelde zich voor dat hij het zou zien gebeuren tot hij stierf. Of kon hij het stoppen?
 
 Maar nee, zijn onderbreking was verloren tussen de wolken. Zijn langzame en diepe stem kon niet op tegen honderden vogels die over elkaar heen zongen.
 

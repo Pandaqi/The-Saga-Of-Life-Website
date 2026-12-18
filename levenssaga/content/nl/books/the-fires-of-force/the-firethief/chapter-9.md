@@ -137,11 +137,13 @@ Sluiers van paarse en blauwe rook verschenen rond Permiox. Zijn lichaam leek ge√
 
 "Ik ben je vader!" schreeuwde Alix. "Ik eis het! Bevries mijn gezondheid met je krachten, doe het. Voor mij. Voor Feria. Bevries ook je eigen gezondheid. We zullen overleven. We zullen ..."
 
-Alix hoestte en stopte met bewegen. "We zullen die prachtige verre planeten bezoeken waar Feria over sprak. We zullen de magische diepten van de oceanen bestuderen. We zullen ontdekken _waarom_ de zwaartekracht is zoals ze is, zoon, er moet een _fascinerende_ reden zijn, zoals ... zoals ..."
+Alix hoestte. "We zullen die prachtige verre planeten bezoeken waar Feria over sprak. We zullen de magische diepten van de oceanen bestuderen. We zullen ontdekken _waarom_ de zwaartekracht is zoals ze is, zoon, er moet een _fascinerende_ reden zijn, zoals ... zoals ..."
+
+Toen stopte hij met bewegen.
 
 Permiox bleef een spreuk voorbereiden, bleef huilen om zijn vader, maar voerde hem nooit uit.
 
-Alles wat hem verliet was een klein straaltje magie. Een rivier door de lucht, zo je wilt, die door de branden weg waaide, de schuilplaats uit.
+Alles wat Permiox verliet was een klein straaltje magie. Een rivier door de lucht, zo je wilt, die door de branden weg waaide, de schuilplaats uit.
 
 Permiox keek op naar Wilplink. Samen hadden ze Alix misschien kunnen redden. Hij had de kans dat hij hier stierf tot bijna nul kunnen verlagen. De brandweerolifanten net buiten hadden Alix kunnen redden, als ze de vos niet ook haatten.
 

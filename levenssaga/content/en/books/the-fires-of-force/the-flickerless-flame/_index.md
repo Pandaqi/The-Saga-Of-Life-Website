@@ -25,9 +25,9 @@ timeline:
     yearend: -2000
 
 readability:
-  - words: 15219
-    lines: 1454
-    score: 7
+  - words: 15486
+    lines: 1521
+    score: 6
 
 ---
 

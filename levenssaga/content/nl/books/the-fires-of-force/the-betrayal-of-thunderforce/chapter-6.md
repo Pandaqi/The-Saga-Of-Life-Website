@@ -115,6 +115,12 @@ Ze struikelden beiden achteruit, maar niet lang. Hij was te geïnteresseerd in d
 
 Of misschien ...
 
+Hitte! De ontbrekende energie moest _hitte_ worden! Donder was niet alleen licht. Het was ook warmte! Als hij die warmte kon vangen, zou hij een eindeloze energievoorraad voor Amor hebben.
+
+Hij sleutelde gretig aan zijn apparaat en hees het hoger om de volgende inslag op te vangen. De donder sloeg recht boven hem in. Het apparaat vonkte, schudde en barstte uit elkaar.
+
+Een dikke straal donder schoot zijwaarts, recht op de houten muren van Amor af. Empero wierp zijn hoofd achterover en lachte, hard en lang, zijn vacht recht overeind. "Sinnika zal over me schrijven!" riep hij. "Dit is het moment waarop mijn naam de geschiedenisboeken ingaat, nu en voor altijd!"
+
 Het onweer trok aan hem voorbij. Het ging met angstaanjagende snelheid op Amor af.
 
 Empero vroeg de boodschapper een cryptische boodschap aan Sinnika te geven: _Zorg dat de missie slaagt, wat er ook gebeurt._ Zijn leraar steunde het complot tegen zijn moeder, en hij hoopte dat hij de boodschap ook zou begrijpen. Als Gatagrip dit overleefde, wie weet welke schade ze kon aanrichten terwijl ze zich een weg terug naar Amor vocht.
@@ -126,3 +132,5 @@ Empero bleef metingen opschrijven en probeerde Alix' plan te voltooien. Maar nu 
 Met een mengeling van vreugde en teleurstelling draafde hij terug naar Amor.
 
 Daar trof hij een stad aan die in vlammen was gehuld.
+
+_Althans, zo schreven de geschiedschrijvers van die tijd het op. Tresmo zag er niets van. Hij kon er alleen over lezen op papyrus gemaakt van zijn eigen schors._

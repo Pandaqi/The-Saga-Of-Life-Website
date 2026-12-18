@@ -33,7 +33,7 @@ Iedereen keek naar Klaudios. Hij bleef een tijdje stil en schonk iedereen zijn i
 
 "Gatagrip spreekt wijs," zei hij uiteindelijk. "De wet is duidelijk. Zodra je voor een misdaad bent gestraft, ben je weer schoon. Tot we bewijs vinden van Gatagrip---"
 
-"Je bent een _dwaas_!" schreeuwde zijn vrouw. Terwijl Gatagrip haar eigen zoon Empero optilde en hem tegen haar borst drukte, deed de keizerin hetzelfde met haar eigen zoon. Ze waren ongeveer even oud. Ze zagen er zelfs hetzelfde uit, want al deze mensen waren elkaars ooms, neven, tantes en andere niet zo verre verwanten.
+"Je bent een _dwaas_!" schreeuwde zijn vrouw. Terwijl Gatagrip haar eigen zoon Empero optilde en hem tegen haar borst drukte, deed de keizerin hetzelfde met haar eigen zoon, Brittanikos. Ze waren ongeveer even oud. Ze zagen er zelfs hetzelfde uit, want al deze mensen waren elkaars ooms, neven, tantes en andere niet zo verre verwanten.
 
 De begrafenis ging verder zonder de keizerin. Er werd geen woord meer gesproken over de verdachte dood van Krispos, hoewel iedereen er nog steeds aan _dacht_. Tresmo was een magische boom, ja, maar hij kon geen gedachten lezen. Hij was echter oud genoeg om nog in contact te staan met de oude aard van de goden. Hij kon de spanning, de haat en de dorst naar wraak onder de mensen van de Senaat _voelen_.
 

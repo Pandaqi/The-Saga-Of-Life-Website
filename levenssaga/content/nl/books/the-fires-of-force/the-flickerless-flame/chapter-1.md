@@ -5,13 +5,13 @@ weight: 1
 
 Dilova runde het meest onvoorspelbare restaurant van heel Somnia. Je wist niet wanneer het eten klaar was, je wist niet wat het zou kosten, en je wist niet eens waar je het kon vinden.
 
-Toch werd ze overspoeld door klanten, vooral sinds de blokkade van de Lovelijn was opgeheven. De goden hadden er een hele show van gemaakt, zeg maar. Weinig dieren---ook Dilova niet, die altijd haar vriendschap met Cosmo had onderhouden---wisten dat het eigenlijk een ramp was geweest die buiten hun controle lag. Een ramp met een zilveren randje.
+Ze was een van de eerste vogels: klein en helder, met één sterk been. Toch werd ze overspoeld door klanten, vooral sinds de blokkade van de Liefdeslijn was opgeheven. De goden hadden er een hele show van gemaakt, zeg maar. Weinig dieren---ook Dilova niet, die altijd haar vriendschap met Cosmo had onderhouden---wisten dat het eigenlijk een ramp was geweest die buiten hun controle lag. Een ramp met een zilveren randje.
 
 Ze pakte nog wat noten en gooide ze recht in een tijdelijke bosbrand. In haar hoofd begon een aftelling. Al neuriënd vloog ze weg, verzamelde meer noten en bladeren, serveerde een moot vlees aan een chagrijnige wolf en kwam terug op het moment dat ze haar noten kon ophalen. De brand trok kort daarna verder, alsof hij tevreden was met een geslaagd roosterresultaat.
 
-Ze zat precies bovenop de oude Lovelijn, dicht bij de nieuwe stad die ze Amor noemden. Althans, op dit moment in de tijd. Ze moest altijd de brand blijven volgen, waar die ook heen ging.
+Ze zat precies bovenop de oude Liefdeslijn, dicht bij de nieuwe stad die ze Amor noemden. Althans, op dit moment in de tijd. Ze moest altijd de brand blijven volgen, waar die ook heen ging.
 
-Als een van de eerste vogels vond ze dat niet erg. Ze kon overal moeiteloos heenvliegen. Het was haar zieke vader, die geen behoorlijke vleugels had en wiens geest lang geleden was gebroken, die het reizen omslachtig maakte.
+Als een van de eerste vogels vond ze dat niet erg. Ze kon overal moeiteloos heenvliegen. Het was haar zieke vader die het reizen omslachtig maakte: een piepklein, dinosaurusachtig wezen, zonder behoorlijke vleugels, wiens geest lang geleden was gebroken.
 
 Gelukkig betaalden haar vaste klanten goed voor het eten. Sommigen met mond-tot-mondreclame, die nieuwe klanten aantrok, van wie de helft ongetwijfeld op de verkeerde plek zou belanden omdat haar restaurant alweer verhuisd was. Sommigen betaalden met exotisch eten van het nieuwe continent Garda. Dilova probeerde het zelf wel eens, maar meestal onderwierp ze haar giften aan een vuurproef. In de loop der tijd had ze een diep begrip ontwikkeld van welk eten _graag_ verwarmd werd en welk eten weerstand bood door simpelweg in _as_ te veranderen.
 
@@ -25,9 +25,11 @@ Een groot exemplaar met zwarte strepen knikte naar Dilova en vertelde toen een v
 
 "Hert hert," zeiden de anderen in koor.
 
-De verteller nipte van zijn thee, die niet als thee bedoeld was geweest, maar goed, Dilova kon nog steeds niet precies voorspellen waar de branden heengingen of hoe heet ze brandden. Ze was wel opgehouden met zich zorgen te maken dat ze zich zouden verspreiden en het Bos van de Gevallenen zouden platbranden. Zo snel als ze kwamen, verdween elke brand ook weer zonder een spoor achter te laten.
+De verteller nipte van zijn thee, die niet als thee bedoeld was geweest, maar goed, Dilova kon nog steeds niet precies voorspellen waar de branden heengingen of hoe heet ze brandden.
 
-Dilova had een paar van die _vuurvogels_ gezien toen ze tussen de hoogste wolken vloog. De Hoofdwolken met de grootste mond, die openlijk spraken over het wegjagen van de goden en zelf over Somnia heersen. Ze kon dit verhaal over hun _arrogantie_ makkelijk geloven.
+Ze was ook opgehouden met zich zorgen te maken dat een brand het Bos van de Gevallenen zou platbranden. Het bos zat vol natuurlijke gaten: kale as, koude natte grond en plekken waar al niets meer te verbranden viel. Een brand die zo'n gat bereikte, liep zonder brandstof en ging uit.
+
+Dilova had _vuurvogels_ gezien toen ze tussen de hoogste wolken vloog. Geschubde, hagedisachtige wezens met piepkleine vleugels, snel als de bliksem, en ogen zo slecht dat ze de bomen waar ze tegenaan vlogen nauwelijks zagen. Ze kon dit verhaal over hun _arrogantie_ makkelijk geloven.
 
 "En zo werden de tweeling-vuurvogels ouder, en een tijdlang was alles goed. Hun vleugels waren sterk en droegen hen op reizen de hele wereld rond en terug. Maar ja, de tijd komt voor ons allemaal. Althans, Ardex heeft dat zo geregeld. En dus begon hun gezondheid af te nemen, hun schoonheid een herinnering van lang geleden."
 
@@ -81,7 +83,7 @@ Het hert grijnsde. Alle branden waren nu gedoofd, verdergetrokken naar een ander
 
 "Hert hert!"
 
-"We willen jou ook niet verliezen," zei hij terwijl hij de rest van zijn stomende thee in de struiken gooide. "Over een paar weken reizen we weer terug door de Lovelijn. En dan zouden we jou en je restaurant graag nog in leven willen zien."
+"We willen jou ook niet verliezen," zei hij terwijl hij de rest van zijn stomende thee in de struiken gooide. "Over een paar weken reizen we weer terug door de Liefdeslijn. En dan zouden we jou en je restaurant graag nog in leven willen zien."
 
 "Het zou ... nee, ga er niet van uit ... het is ..." Ze keek weer naar vader en fluisterde toen: "Het zou niet voor _mij_ zijn."
 

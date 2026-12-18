@@ -83,7 +83,7 @@ summaryLength = 20
   # "glow" (soft halo), "outline" (crisp halo), "move-text" (move text away
   # from the cover), "hover-fade" (cover fades out on hover) or
   # "hover-reveal" (cover appears on hover).
-  summaryCoverStyle = "glow"
+  summaryCoverStyle = "move-text"
   exportJavascriptIndexes = false
   timelineVertical = true
   debugCriticalStyle = false

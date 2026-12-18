@@ -23,19 +23,21 @@ Veel hoofdgekrab. Alix moest naar een ander spreekgestoelte verhuizen, want iede
 
 "Kom alsjeblieft ter zake, liefje."
 
-"Kijk naar de vuurvogels," zei Alix na een pauze. Alle ogen gingen naar de elegante vogels die naast de vuren luierden. "Omdat meer hitte meer energie betekent, bewegen hetere dingen sneller, verlopen processen sneller. Daarom hebben dieren zich ontwikkeld om zichzelf warm te houden. Daarom voelen vuurvogels zich aangetrokken tot _hitte_, niet tot _vuur_ op zich."
-
-"Hmpf. Ik denk nog steeds dat het duidelijk is dat _zij_ al deze branden hebben veroorzaakt," zei een Gosti met gekruiste armen.
+"Kijk naar de vuurvogels," zei Alix na een pauze. Alle ogen gingen naar de geschubde wezens die naast de vuren luierden. "Omdat meer hitte meer energie betekent, bewegen hetere dingen sneller, verlopen processen sneller. Daarom hebben dieren zich ontwikkeld om zichzelf warm te houden. Daarom voelen vuurvogels zich aangetrokken tot _hitte_, niet tot _vuur_ op zich."
 
 "Blijf nu naar de vuurvogels kijken," zei Alix. "Voor onze ogen lijken hun vleugels niet te bewegen. Hoe is dat zelfs mogelijk? Hoe kunnen ze vliegen?"
 
 Hij liet hen allemaal even over het antwoord nadenken, een interessante keuze wanneer je door vuur omringd bent.
 
-Het gaf hun echter de tijd om de vuurvogels wat langer te bestuderen en iets vreemds op te merken: de branden die ze omringden werden _kleiner_. Langzaam. Te langzaam om hen te redden. Maar ze verzachtten zeker de rand van het vuur, en zodra ze tevreden waren, schoten ze plotseling de lucht in en waren verdwenen.
+Het gaf hun de tijd om de vuurvogels langer te bestuderen en iets vreemds op te merken: de branden die ze omringden werden _kleiner_. Langzaam. Te langzaam om hen te redden. Maar ze verzachtten zeker de rand van het vuur, en zodra ze tevreden waren, schoten ze plotseling de lucht in en waren verdwenen.
 
 "De reden," zei Alix toen niemand anders het antwoord gaf, "is dat de vleugels van de vuurvogel _te snel_ bewegen. We zien een vleugel maar af en toe, wanneer hij ongeveer op dezelfde plek is, dus lijkt het voor ons op een vogel die niet beweegt. Net als hun vleugels wordt hitte gemaakt door deeltjes in dingen die _heel snel_ bewegen. Ik heb het nooit geprobeerd, maar het zou me niet verbazen als je je poot _verbrandt_ als je de vleugel van een vuurvogel aanraakt."
 
 De groep dieren bewoog zich weer als één geheel. Ze naderden Tresmo, die de branden met grote angstige ogen opnam.
+
+"Elke keer dat een van mijn bomen schudt of valt," kreunde Tresmo, "voel ik me heter."
+
+Alix verstarde. "_Fascinerend._" Hij wees naar de reusachtige boom. "Tresmo is het hele bos, hè? Als één reusachtig lichaam. Zijn bomen zijn de kleine dingetjes. Wanneer ze schudden en vallen, wordt het hele bos warmer. Hitte is geen ding. Hitte is _beweging_."
 
 "Dus ... we _grijpen_ de kleine dingetjes?" vroeg het hert. "De mieren in het vuur laten stoppen met bewegen?"
 
@@ -105,7 +107,7 @@ Alix hield zijn zoon dicht tegen zich aan, en Feria nog dichter, en schold zichz
 
 "En dan? Dan zitten we voor altijd gevangen in een helse kooi," zei Alix. "Nee, zoon. Geen gebruik meer van je krachten. Blijf dichtbij. Blijf nog dichterbij. We zullen ... we zullen ..."
 
-Hij had te lang niet gegeten. Alix' enorme brein had enorme hoeveelheden energie nodig om te kunnen functioneren. Het schakelde uit, gevolgd door zijn lichaam, toen hij tegen Feria aan viel---bewusteloos.
+Hij had te lang niet gegeten. Alix' enorme brein had enorme hoeveelheden energie nodig. Het schakelde uit, gevolgd door zijn lichaam, toen hij tegen Feria aan viel---bewusteloos.
 
 De vuurvogels redden zichzelf natuurlijk. Slechts _één_ enkel vuurvogellichaam lag in de as, verkreukeld en gebroken, maar precies in het midden ervan, alsof het daar opzettelijk was neergelegd door een Hoofdwolk.
 
@@ -114,6 +116,8 @@ Zou het ...
 Zouden zij hun te hulp kunnen komen ...
 
 Er verschenen gaten in het vuur. Onnatuurlijke gaten. Door iets weggeslagen; vlakbij vormden zich plassen. Gingen de wolken soms voor hen regenen? Waren ze zo gretig om hun favoriete luiaard te redden die hun een stad had beloofd?
+
+Een rij dieren met slagtanden---olifanten, neushoorns, walrussen---was achtergebleven, brak bomen en sloeg de vlammen met platte stenen. Ze gingen niet op de vlucht.
 
 Prebuha had geen tijd om erover na te denken.
 

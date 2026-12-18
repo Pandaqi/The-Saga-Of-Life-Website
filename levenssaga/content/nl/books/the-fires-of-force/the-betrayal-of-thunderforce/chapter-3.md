@@ -79,7 +79,11 @@ Hoewel Empero misschien te oud werd voor verhaaltjes voor het slapengaan, had Ga
 
 Naarmate Empero zijn leraar vaker ontmoette, maakte deze _verwarring_ langzaam plaats voor _begrip_.
 
-"Je moeder is net ... net vuur," zei Sinnika. De oudere man was een reusachtige vos. Hij zag eruit alsof hij in een grot woonde en insecten at als ontbijt, maar zijn lichaam was sterk en zijn geest scherp. "Zij handelt. Zij krijgt wat ze wil _nu_. Ongeacht ... ongeacht de prijs."
+"Je moeder is net ... net vuur," zei Sinnika. De oudere man was een reusachtige vos. Hij zag eruit alsof hij in een grot woonde en insecten at als ontbijt, maar zijn lichaam was sterk en zijn geest scherp.
+
+Sinnika was een stoïcijn: hij geloofde dat de hele wereld één gemeenschap was, en dat zelfs slaven menselijk behandeld moesten worden. Hij had meerdere keren geprobeerd met pensioen te gaan, maar Empero weigerde hem te laten gaan. In de goede jaren zeiden sommigen dat Sinnika de werkelijke heerser van Amor was, met de keizer die slechts zijn gefluister volgde.
+
+"Zij handelt. Zij krijgt wat ze wil _nu_. Ongeacht ... ongeacht de prijs."
 
 Sinnika schudde steeds zijn hoofd terwijl hij de nieuwste gebeurtenissen uitlegde. Empero miste dit altijd, omdat zijn moeder hem binnen opgesloten hield en tegen hem zei dat hij moest studeren, studeren, studeren.
 

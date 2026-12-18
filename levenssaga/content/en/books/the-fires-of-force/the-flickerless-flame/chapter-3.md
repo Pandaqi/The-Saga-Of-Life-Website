@@ -4,7 +4,7 @@ weight: 3
 ---
 As lightning struck the Forest of the Fallen, all sensible beings ran away from it. Alix the Alchemist, a weak and cursed fox, walked straight at it instead. 
 
-It was his turn to capture the flame and keep it alive. The previous one only lasted three days because a Gosti fumbled and dropped it in a puddle. This resulted in the events that reinforced the name of this cursed forest, and which Alix did not intend to repeat. 
+It was his turn to capture the flame and keep it alive. The previous one only lasted three days because a Gosti fumbled and dropped it in a puddle. Alix did not intend to repeat that.
   
 Perhaps it was his relationship with nobody less than a Goddess that gave him the reckless confidence. Perhaps the beautiful phenomenon of lightning was just---
 
@@ -16,7 +16,9 @@ He ran straight at the smoldering embers, scattered around the location where th
 
 "Yes!" yelled Alix. His teeth held a long stick that was mostly untouched, but burning on one end. A torch, Feria called it. Her brother Ardex, God of Fire, had made many of these long ago. 
 
-But Feria had cut herself off from her family. She encouraged Alix, and all animals really, but Alix was clearly much cleverer than all of them combined, to discover things for themselves. Stand on their own paws. More and more, they were able to _capture_ fire as it occurred naturally. Not _create_ it yet, but Feria trusted that would be figured out soon after.
+But Feria had cut herself off from her family. She encouraged Alix and all animals to discover things for themselves. Stand on their own paws. And Alix was clearly cleverer than all of them combined.
+
+More and more, they were able to _capture_ fire as it occurred naturally. Not _create_ it yet, but Feria trusted that would be figured out soon after.
 
 The heat from the torch dried Alix' eyes. Feria had to look away too, but their child had no issue staring straight at it.
 
@@ -46,7 +48,7 @@ Love? Energy too.
 
 Everything was energy, Alix said as he woke up in the morning, as he watched his son capture another fire, and as he went to bed. He said it quietly now, though, for it had driven Feria mad after some time.
 
-How do you stop a fire? You take the energy away. If it has no fuel for burning, then it won't be burning.
+How do you stop a fire? You cut it off from the air, as if smothering an animal. Take away its air, and its energy dies with it.
 
 Just as his paws started to hurt, Alix managed the trick again. To his mind, the fire seemed a living being, which yelped in surprise as it was suddenly forced to go out. One moment, the flames rose high and entire trees turned black, the next moment it was like Alix had sucked in all the flames like a reverse dragon.
 
@@ -54,17 +56,19 @@ Just as his paws started to hurt, Alix managed the trick again. To his mind, the
 
 Love. It had arrived on Somnia, the same day that the Loveline fell and opened up the rest of the continent to the godchildren. The same day they founded a new city, which they proclaimed would be the beautiful, rich, cultural heart of all life.
 
-Some day in the future, that was. Distant future. Right now, it was some backwater town with disgruntled wolves, where every home looked like an accident. The spot was strategically chosen, that Alix could understand. A bunch of easy-to-defend hills, with a fertile river running straight through it, and all of that in the heart of the continent. But well away from the treacherous coast, which would make it vulnerable to attacks from Ancient Turtles and the like. 
+Some day in the future, that was. Distant future. Right now, it was some backwater town with disgruntled wolves, where every home looked like an accident. The spot was strategically chosen. Easy-to-defend hills, a fertile river running straight through, all in the heart of the continent. And well away from the treacherous coast, which would make it vulnerable to Ancient Turtles and the like.
 
 The grandiose almost-town of Amor was also at risk of burning down.
 
-Somehow, the legend had spread---and Alix had liked this at first, mythical as it was, but now came to see the downsides of it---that the fires extinguished themselves. 
+Somehow, the legend had spread---and Alix had liked this at first, mythical as it was, but now came to see the downsides of it---that the fires extinguished themselves.
 
-_This was a lie, dear reader. It was Alix and his family, sometimes helped by friends for the godchildren, that manually put out every fire in the way Alix just demonstrated._
+_They often did, dear reader. The Forest of the Fallen was full of natural firebreaks: bare ash, cold wet soil, and gaps already plucked clean of fuel. A fire that reached such a gap died there. Alix and his family put out the few fires that threatened Amor._
+
+_Usually. This summer was the hottest anyone could remember, and thunder from the Chiefclouds struck again and again. The gaps had dried out. Sparks jumped across them. The old balance broke._
 
 He'd been distracted by Feria's beautiful eyes, and his fascination with thunder. The thunderstorm hadn't obliged and stopped existing after _one_ strike. It had struck multiple times, in multiple places, and their reaction was hopelessly delayed.
 
-Alix' child immediately raised his paws. He had incredibly short whiskers, unlike his father, but they glowed whenever he started to use magic. Real magic. Not tricks. He was a demigod, after all. 
+Their son, Permiox, immediately raised his paws. He had incredibly short whiskers, unlike his father, but they glowed whenever he started to use magic. Real magic. Not tricks. He was a demigod, after all.
 
 "NO! Not the moment," yelled Alix. "Too risky. We'll fix it the usual way."
 

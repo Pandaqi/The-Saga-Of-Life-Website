@@ -57,6 +57,12 @@ Dus waarom werkte het zo? Wat waren de regels? Was het echt ... magie?
 
 Soms hadden zijn experimenten iets opgeleverd dat hij een _magneet_ noemde. Twee stukken metaal die automatisch naar elkaar toe bewogen. Maar zwaartekracht was anders. Bovendien had hij geen reden om te geloven dat _iedereen en alles_ van dat metaal gemaakt was.
 
+En toch trok elk voorwerp met massa aan elk ander voorwerp. Hij had het gemeten.
+
+Een steen trok net zo goed aan een veer als een veer aan een steen. De kracht was alleen zo zwak dat je een hele planeet vol deeltjes nodig had voordat je die kon voelen.
+
+De zwaartekracht, had hij ooit in zijn eigen notities geschreven, was een zwakke kracht in elk deeltje met massa. En elk deeltje trok aan elk ander. Hij kon zich niet herinneren dat hij het had geschreven. Hij kon zich niet herinneren hoe hij erachter was gekomen.
+
 Had het iets met de deeltjes binnenin te maken? Bestond er een "zwaartekrachtdeeltje"? En kwam dat simpelweg _heel veel_ voor in de kern van hun planeet?
 
 Hij schudde zijn hoofd en mompelde theorieën tegen zijn zoon Permiox, die zijn eigen experimenten deed. Of liever gezegd: heel, heel onhandig was. Hij klom met verschillende voorwerpen een ladder op naar het plafond, liet ze toen op de vloer vallen en mat hoe lang de val duurde.

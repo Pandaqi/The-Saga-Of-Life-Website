@@ -51,7 +51,7 @@ De zwaartekracht zorgde ervoor dat dit automatisch gebeurde: de aquaducten helde
 
 De kameleon stond ongeveer halverwege en legde voorwerp na voorwerp in het water.
 
-"Het gaat werken! Geloof me! Het wordt geweldig! Binnenkort, mijn vriend, zijn we rijk."
+"Het gaat WERKEN! Geloof me! Het wordt GEWELDIG! Binnenkort, mijn vriend, zijn we RIJK."
 
 Een rat bekeek het werk sceptisch. En maakte aantekeningen.
 
@@ -59,11 +59,11 @@ De rat bladerde terug naar een eerdere papyruspagina om de uitspraak voor te lez
 
 De kameleon flitste rood. Dat deed een omstander, een everzwijn, verrast stilstaan.
 
-"Ja! Jij daar! Heb je ooit een boodschap willen sturen naar iemand? Maar die woont zo ver weg, en je hebt geen zin om dagen te reizen?"
+"Ja! JIJ daar! Heb je ooit een boodschap willen sturen naar iemand? Maar die woont ZO ver weg, en je hebt geen zin om dagen te reizen?"
 
 "Nee?" zei het everzwijn.
 
-"O." De kameleon flitste een andere kleur. "Vergeet dat! Maar denk hier eens aan: heb je ooit een boodschap willen sturen naar iemand ... maar wilde je niet dat die wist dat jij het was? Een liefdesbrief, misschien? _An onoma_," zei de kameleon plechtiger, terwijl hij de tong van de godenkinderen gebruikte om _zonder naam_ te zeggen.
+"O." De kameleon flitste een andere kleur. "Vergeet dat! Maar denk HIER eens aan: heb je ooit een boodschap willen sturen naar iemand ... maar wilde je niet dat die wist dat jij het was? Een LIEFDESBRIEF, misschien? _An onoma_," zei de kameleon plechtiger, terwijl hij de tong van de godenkinderen gebruikte om _zonder naam_ te zeggen.
 
 Het everzwijn grijnsde. "Mijn kleurrijke vriend, wat een interessant idee. Dus ... ik kan iemand bedreigen en die komt er nooit achter dat ik het was?"
 
@@ -73,7 +73,7 @@ Het everzwijn liep naar het aquaduct toe. De kameleon had een van de weinige ple
 
 Hij begreep het snel. De kameleon had boodschappen geschreven op een nieuwe uitvinding genaamd _papyrus_, ze vervolgens in klei- of houten hulsjes gestopt en ze in het water gegooid. Veel van deze geheime boodschappen waren al stroomafwaarts gedreven. De eerste was in de Rijkehuizenwijk door een nieuwsgierig kind uit het water gevist.
 
-"Zie je! Communicatie wordt nu veel makkelijker! Stop je boodschap gewoon in, zeg, een glazen fles, en gooi die dan in het juiste aquaduct! _Wat een uitvinding!_" zei de kameleon over zijn eigen werk. "Slechts één goudstuk per boodschap, beste heer---"
+"Zie je! Communicatie wordt nu VEEL makkelijker! Stop je boodschap gewoon in, zeg, een glazen fles, en gooi die dan in het JUISTE aquaduct! _Wat een UITVINDING!_" zei de kameleon over zijn eigen werk. "Slechts één goudstuk per boodschap, beste heer---"
 
 "Bedankt voor de uitleg."
 
@@ -87,7 +87,7 @@ Ollimo had onvermoeibaar gewerkt, met zijn slurf tijdelijk water opgezogen om de
 
 Tegen de middag was de juwelierswinkel zwart, ingezakt en bedekt met water. Maar het vuur was uit, en het had, gezegend zij allen die trompetteren, zich niet naar andere huizen verspreid.
 
-De juwelier zelf, een dier zo behangen met goud en fijne zijde dat je de soort eronder moest raden, huilde, klaagde en eiste gerechtigheid van willekeurige voorbijgangers.
+De juwelier zelf was een dier zo behangen met goud en fijne zijde dat je de soort eronder moest raden. Hij huilde, klaagde en eiste gerechtigheid van willekeurige voorbijgangers. Een neushoorn onder de zijde. Hij had zijn hele leven op beloningen gebouwd: elk compliment, elk goudstuk, elke uitnodiging voor een chique feest. Niets werd voor niets gedaan. Niets was de moeite waard zonder dank of betaling.
 
 Een klein peloton soldaten deed onderzoek. Het was niet veel van een politiemacht, maar dan weer wel, dacht Ollimo, maakten de openbare diensten momenteel niet hun glorietijd door.
 

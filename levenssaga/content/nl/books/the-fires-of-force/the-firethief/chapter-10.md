@@ -17,7 +17,7 @@ De winkel van de juwelier was een van de huizen die _opnieuw_ door de brand werd
 
 Als antwoord staarde de neushoorn alleen in de verte en mompelde: "Niemand verslaat de Tamli-koningen."
 
-In de dagen daarna kregen veel slachtoffers van Alix hun passie terug. Iemand herinnerde hen eraan _waarom_ ze elke dag wakker werden, waarom ze deden wat ze deden, en op een gegeven moment keerden de kleuren terug in hun vacht.
+In de dagen daarna kregen veel van hen die _vuurgekooid_ waren hun passie terug. Iemand herinnerde hen eraan _waarom_ ze elke dag wakker werden, waarom ze deden wat ze deden. Op een gegeven moment keerden de kleuren terug in hun vacht.
 
 Iedereen behalve de juwelier. Zijn huis was weg, zijn zaak weg, en niemand kon sowieso binnenkort luxe betalen. Hij had geen antwoorden.
 
@@ -25,7 +25,11 @@ Dilova probeerde hem even in te lijven als haar tweede ober, naast haar vader me
 
 Het everzwijn keek één keer goed, en zuchtte alsof hij dit al een miljoen keer eerder had gezien. "Tja, dat is het risico dat je neemt, nietwaar?"
 
-"Wat?" vroeg Ollimo. Permiox zat op zijn rug, en hij had hem persoonlijk gered uit het instortende gebouw. Alix kon echter niet worden gered. "Waarom komt zijn passie niet terug? Permiox beweert dat zijn vader niets anders deed."
+"Wat?" vroeg Ollimo. Permiox zat op zijn rug, en hij had hem persoonlijk gered uit het instortende gebouw. Alix kon echter niet worden gered.
+
+Alix was in de schuilplaats gestorven, onder een balk die hij niet kon optillen, met zijn zoon naast zich. Deze vos had ontdekt hoe je vuur maakt en de olifanten laten zien hoe je vuur met water kon bestrijden. Hij had de vonk uit de helft van Amor gestolen. Toch gebruikte hij zijn laatste adem om te vragen om meer tijd om te leren.
+
+"Waarom komt zijn passie niet terug?" vroeg Ollimo. "Permiox beweert dat zijn vader niets anders deed."
 
 "Waarom, Ollimo, wagen jij en je vader je leven en werken jullie zo hard om branden te bestrijden?"
 

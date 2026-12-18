@@ -5,7 +5,7 @@ date: 2025-05-12
 uniqueID: "the-betrayal-of-thunderforce"
 
 book: true
-reviewed: false
+reviewed: true
 timeperiod: companionship
 cycle: fires-of-force
 bundle: "donderkoningen-drakenvleugels"
@@ -24,8 +24,8 @@ timeline:
     yearend: 55
 
 readability:
-  - words: 17287
-    lines: 1459
+  - words: 17930
+    lines: 1517
     score: 6
 
 ---

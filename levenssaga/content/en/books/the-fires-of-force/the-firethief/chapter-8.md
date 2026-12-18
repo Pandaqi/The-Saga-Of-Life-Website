@@ -56,6 +56,12 @@ So why did it work this way? What were the rules? Was it truly ... magic?
 
 On occasion, his experiments had yielded something he called a _magnet_. Two pieces of metal that automatically moved towards each other. But gravity was different. Besides, he had no reason to believe _everyone and everything_ was made of that metal. 
 
+And yet every object with mass pulled on every other object. He had measured it.
+
+A stone pulled on a feather as surely as the feather pulled on the stone. The pull was just so weak that you needed a whole planet's worth of particles before you could feel it.
+
+Gravity, he had once written in his own notes, was a weak force inside every particle with mass. And every particle attracted every other. He could not remember writing it. He could not remember how he had worked it out.
+
 Was it something about the particles inside? Was there a "gravity particle"? And it simply occurred a _lot_ inside the core of their planet?
 
 He shook his head, muttering theories to his son Permiox, who did his own experiments. Or was really, really clumsy. He carried different objects towards the ceiling, climbing a ladder, then dropped them to the floor and measured how long the fall took.
@@ -114,7 +120,7 @@ The elephants lowered their tusks, ready to repel a new attack by Alix. His son 
 
 "You ... you've studied aging and dying, father. You should know bet---"
 
-The fires inside the city raged on. The elephants started drawing water from the aqueduct, while Alex violently pulled the chair out of the water again.
+The fires inside the city raged on. The elephants started drawing water from the aqueduct, while Alix violently pulled the chair out of the water again.
 
 Both were obstructed by something else coming down the stream. Piles and piles of bottles, platters, mugs, bags, anything that could contain a message. The objects climbed over each other, pushed along by the waves, to get down the aqueduct faster.
 

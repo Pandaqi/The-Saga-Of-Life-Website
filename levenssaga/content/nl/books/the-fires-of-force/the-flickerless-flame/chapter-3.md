@@ -5,7 +5,7 @@ weight: 3
 
 Toen de bliksem het Bos van de Gevallenen trof, renden alle verstandige wezens ervandaan. Alix de Alchemist, een zwakke en vervloekte vos, liep er juist recht op af.
 
-Het was zijn beurt om de vlam te vangen en in leven te houden. De vorige had het maar drie dagen volgehouden omdat een Gosti stuntelde en hem in een plas liet vallen. Dat had geleid tot de gebeurtenissen die de naam van dit vervloekte bos hadden versterkt, en die Alix niet van plan was te herhalen.
+Het was zijn beurt om de vlam te vangen en in leven te houden. De vorige had het maar drie dagen volgehouden omdat een Gosti stuntelde en hem in een plas liet vallen. Alix was niet van plan dat te herhalen.
 
 Misschien was het zijn relatie met niemand minder dan een godin die hem het roekeloze zelfvertrouwen gaf. Misschien was het prachtige verschijnsel bliksem gewoon---
 
@@ -17,7 +17,9 @@ Hij rende recht op de smeulende sintels af, verspreid rond de plek waar de bliks
 
 "Ja!" schreeuwde Alix. Zijn tanden hielden een lange stok vast die grotendeels onaangetast was, maar aan één kant brandde. Een fakkel, noemde Feria het. Haar broer Ardex, God van Vuur, had er lang geleden veel van gemaakt.
 
-Maar Feria had zich van haar familie losgemaakt. Ze moedigde Alix aan---en eigenlijk alle dieren, al was Alix duidelijk veel slimmer dan allemaal samen---om dingen zelf te ontdekken. Op eigen poten te staan. Steeds vaker waren ze in staat vuur te _vangen_ zoals het van nature ontstond. Nog niet om het te _maken_, maar Feria vertrouwde erop dat ze dat snel daarna zouden uitvogelen.
+Maar Feria had zich van haar familie losgemaakt. Ze moedigde Alix en alle dieren aan om dingen zelf te ontdekken. Op eigen poten te staan. En Alix was duidelijk veel slimmer dan allemaal samen.
+
+Steeds vaker waren ze in staat vuur te _vangen_ zoals het van nature ontstond. Nog niet om het te _maken_, maar Feria vertrouwde erop dat ze dat snel daarna zouden uitvogelen.
 
 De hitte van de fakkel droogde Alix' ogen uit. Feria moest ook wegkijken, maar hun kind had er geen moeite mee er recht in te staren.
 
@@ -47,25 +49,27 @@ Liefde? Ook energie.
 
 Alles was energie, zei Alix wanneer hij 's ochtends wakker werd, wanneer hij zijn zoon nog een vuur zag vangen en wanneer hij naar bed ging. Nu zei hij het zachtjes, want na een tijdje had het Feria stapelgek gemaakt.
 
-Hoe stop je een vuur? Je neemt de energie weg. Als het geen brandstof heeft om te verbranden, dan brandt het niet.
+Hoe stop je een vuur? Je snijdt het af van de lucht, alsof je een dier smorend. Neem zijn lucht weg, en zijn energie sterft met hem.
 
 Net toen zijn poten pijn begonnen te doen, lukte Alix het trucje weer. In zijn gedachten leek het vuur een levend wezen, dat verrast jankte omdat het plotseling werd gedwongen uit te gaan. Het ene moment stegen de vlammen hoog op en werden hele bomen zwart, het volgende moment was het alsof Alix alle vlammen had opgezogen als een omgekeerde draak.
 
 "Magie begint nog steeds bij zijn aanraking," zei Feria met een glimlach, terwijl ze haar kind dicht tegen zich aan hield. "Ja, ja, ook bij _jouw_ aanraking. Denk niet dat ik dat kan vergeten, liefje."
 
-Liefde. Het was op Somnia aangekomen, dezelfde dag dat de Lovelijn viel en de rest van het continent voor de godenkinderen opende. Dezelfde dag dat ze een nieuwe stad stichtten, waarvan ze uitriepen dat het het mooie, rijke, culturele hart van al het leven zou worden.
+Liefde. Het was op Somnia aangekomen, dezelfde dag dat de Liefdeslijn viel en de rest van het continent voor de godenkinderen opende. Dezelfde dag dat ze een nieuwe stad stichtten, waarvan ze uitriepen dat het het mooie, rijke, culturele hart van al het leven zou worden.
 
-Ooit in de toekomst, was dat. Verre toekomst. Op dit moment was het een of ander gat met ontevreden wolven, waar elk huis eruitzag als een ongeluk. De plek was strategisch gekozen, dat kon Alix begrijpen. Een stel makkelijk te verdedigen heuvels, met een vruchtbare rivier die er dwars doorheen liep, en dat alles in het hart van het continent. Maar goed weg van de verraderlijke kust, die het kwetsbaar zou maken voor aanvallen van Oude Schildpadden en dergelijke.
+Ooit in de toekomst, was dat. Verre toekomst. Op dit moment was het een of ander gat met ontevreden wolven, waar elk huis eruitzag als een ongeluk. De plek was strategisch gekozen. Makkelijk te verdedigen heuvels, een vruchtbare rivier die er dwars doorheen liep, en dat alles in het hart van het continent. En goed weg van de verraderlijke kust, die het kwetsbaar zou maken voor Oude Schildpadden en dergelijke.
 
 De grootse bijna-stad Amor liep ook gevaar om af te branden.
 
 Op de een of andere manier had de legende zich verspreid---en Alix had dat eerst mooi gevonden, mythisch als het was, maar begon nu de nadelen ervan in te zien---dat de branden zichzelf doofden.
 
-_Dit was een leugen, beste lezer. Het waren Alix en zijn familie, soms geholpen door vrienden van de godenkinderen, die elke brand met de hand doofden zoals Alix net liet zien._
+_Dat deden ze vaak ook, beste lezer. Het Bos van de Gevallenen lag vol natuurlijke vuurbarrières: kale as, koude natte grond en gaten waar al niets meer te verbranden viel. Een brand die zo'n gat bereikte, ging daar uit. Alix en zijn familie doofden de paar branden die Amor bedreigden._
+
+_Meestal. Deze zomer was de heetste die iemand zich kon herinneren, en de donder van de Hoofdwolken sloeg keer op keer in. De gaten waren uitgedroogd. Vonken sprongen eroverheen. Het oude evenwicht brak._
 
 Hij was afgeleid door Feria's mooie ogen en zijn fascinatie voor donder. De onweersbui had niet de hoffelijkheid gehad om na _één_ inslag op te houden met bestaan. Hij had meerdere keren ingeslagen, op meerdere plekken, en hun reactie was hopeloos vertraagd.
 
-Alix' kind hief onmiddellijk zijn poten op. Hij had ongelooflijk korte snorharen, anders dan zijn vader, maar ze gloeiden wanneer hij magie begon te gebruiken. Echte magie. Geen trucjes. Hij was tenslotte een halfgod.
+Hun zoon, Permiox, hief onmiddellijk zijn poten op. Hij had ongelooflijk korte snorharen, anders dan zijn vader, maar ze gloeiden wanneer hij magie begon te gebruiken. Echte magie. Geen trucjes. Hij was tenslotte een halfgod.
 
 "NEE! Niet nu," schreeuwde Alix. "Te riskant. We lossen het op de gebruikelijke manier op."
 

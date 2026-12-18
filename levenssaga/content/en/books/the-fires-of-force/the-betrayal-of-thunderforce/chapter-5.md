@@ -34,7 +34,9 @@ Empero listened to this with a straight face. To those in the room, he'd look as
 
 "Nothing will ever break the beautiful city of Amor," he said confidently. He leapt off the throne and took the leaky buckets away before all of them were holding meetings inside a pool. "Nothing will harm Amor as long as I'm emperor."
 
-"Hear, hear!" responded the crowd, who were always quick to smile and applaud.
+"Hear, hear!" responded the crowd, who were always quick to smile and applaud. On the streets, children threw flower petals at his paws, and one poor family of rabbits named their youngest son after him.
+
+At the palace, the Elite smiled far less. When Empero lowered taxes, a wealthy senator complained that his banquets now had one course fewer. The other senators nodded gravely.
 
 The elephant trumpeted in frustration. "Then I'm not returning again. I don't particularly enjoy burning to death."
 
@@ -59,6 +61,8 @@ Empero relished the time alone with Sinnika. Back to studying, back to his young
 Although, increasingly, he wanted to move away from the page.
 
 "The theory looks sound and all," said Empero to his fox tutor. "Alix says that everything is made out of smaller things. And that those things are charged: either positive or negative. Either _yes_ or _no_, +1 or -1. That's why, when you combine them, everything is still neutral---or 0. Otherwise we'd be attracted to everything like magnets!"
+
+_And indeed, dear reader, they used Roman numerals, which have no zero and no negative numbers. I translate the numbers for your convenience._
 
 "And?" Sinnika asked curiously.
 
@@ -100,17 +104,17 @@ Empero could scarcely leave his throne. He was swamped with requests from Common
 
 "That's not a strong argument," Sinnika would say. And before long, Empero would barely be able to hear the request over the angry whispered debate between his left ear and his right ear.
 
-Until everyone had to step aside as a large party entered. A weird assembly of different species, nationalities and uniforms. Some soldiers, some nobles, a poet, and even some Jurads.
+Until everyone had to step aside as a large party entered. A weird assembly of different species, nationalities and uniforms. Some soldiers, some nobles, a poet, and even some Krystians.
 
 "Empero! We rely upon your kindness and grace!" said the nobles. "Our city, the second largest in the Amor Empire, has suffered disaster."
 
-"And the Jurads near your border are being viciously attacked for our faith!" said a religious woman.
+"And the Krystians near your border are being viciously attacked for our faith!" said a religious woman.
 
 Empero's face scrunched up in worry. "That is terrible news. I will send aid at haste and---"
 
-"We don't have any soldiers left to spare," whispered Sinnika in his ear. "And the Jurads are not part of our empire."
+"We don't have any soldiers left to spare," whispered Sinnika in his ear. "And the Krystians are not part of our empire."
 
-"Let them die," whispered Gatagrip. "Disaster is disaster. And the Jurads believe in fairy tales, of course they're attacked."
+"Let them die," whispered Gatagrip. "Disaster is disaster. And the Krystians believe in fairy tales, of course they're attacked."
 
 "No, no," Empero said out loud. The whispering in his ear had become so loud, so insistent, that everyone else could hear it too. "I would not be a proper emperor if I didn't---"
 
@@ -132,7 +136,7 @@ His mother yanked him back to the throne and nearly deafened him with her whispe
 
 "I will not---"
 
-"Send all Jurads out of this room. No, out of Amor entirely. We believe in the Amori Gods here, none other."
+"Send all Krystians out of this room. No, out of Amor entirely. We believe in the Amori Gods here, none other."
 
 Empero struggled to break free from his mother's iron grip. This didn't look good, he immediately thought. This ruined his reputation with the Commonfolk. 
 

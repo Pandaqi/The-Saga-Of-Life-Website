@@ -47,15 +47,19 @@ De woedende menigte was bij de haven aangekomen. Een dappere soldaat _wierp_ zij
 
 Empero zwaaide vaarwel, met tranen in zijn ogen, terwijl hij Amor voorgoed verliet. Als staatsvijand had hij geen andere keuze dan _zichzelf_ te verbannen naar een beroemd afgelegen eiland, waar hij verschillende andere Elite-leden zou ontmoeten die hij in de loop der jaren daarheen had gestuurd ...
 
+Het eiland was vervloekt, zeiden sommigen. Een Gigant die daar uit een van Tresmo's verspreide zaden was ontsproten, had er zijn thuis gemaakt, en hij bestrafte iedereen die daarheen was verbannen.
+
+Eten en water waren er overvloedig, maar op het moment dat een balling ernaar reikte, trokken de takken terug en droogden de bronnen op. Eindeloze honger. Eindeloze dorst. Een eeuwigheid van reiken naar wat je nooit kon vasthouden.
+
 ___
 
 Empero had geen erfgenaam voor de troon achtergelaten. Sinnika had zich daar wel gepositioneerd, maar was niet lang na Empero's vertrek gestorven. Sinnika kreeg de grootste begrafenis die Tresmo ooit had gezien, met de meeste aanwezigen, en allemaal spraken ze over zijn wijsheid en loyaliteit.
 
 Dit betekende dat het Amori Keizerrijk opnieuw plotseling zonder leider was. Net als toen Gulios Kaisar was vermoord, vroeger, toen het nog de Amori Republiek was. En ongeveer hetzelfde gebeurde als toen: na een korte burgeroorlog belandde er één keizer op de troon die zichzelf nog _meer macht_ gaf---net als Augustos---om Amor te kunnen opruimen en dingen voor elkaar te krijgen. Dit zou een tijdje doorgaan, waarbij elke keizer na Empero probeerde een grotere dictator te worden. Ze zagen Empero's heerschappij als een voorbeeld, niet als een waarschuwing.
 
-Er is een eeuw voorbijgegaan, dacht Tresmo, en we zijn precies terug waar we begonnen.
+Er is een eeuw voorbijgegaan, dacht Tresmo, en niets zal mijn wereld veranderen. We zijn precies terug waar we begonnen.
 
-Of waar we waren?
+Of waren we?
 
 Tresmo was een morele boom---wat niet van al zijn Gigant-kinderen gezegd kon worden---en toegewijd aan de waarheid. Alles wat hij persoonlijk had gezien, al die begrafenissen, vergaderingen en meer, was absoluut wat er was gebeurd.
 
@@ -83,7 +87,9 @@ _Ja, beste lezer, licht en hitte komen altijd samen. Overal waar de geschiedenis
 
 Of, misschien, dacht Tresmo, is het andersom. Waar er vuur is, zal er altijd ook licht zijn. Als de geschiedenis zich toch altijd zou blijven herhalen, laat het dan zo zijn. Voor elke krankzinnige keizer, elk onrecht, elke oorlog vind je wezens die opstaan, hun uiterste best doen en iedereen hoop geven.
 
-Niet lang nadat hij zichzelf had verbannen en dit trieste inzicht had gehad, pleegde Empero zelfmoord.
+Niet lang nadat hij zichzelf had verbannen en dit trieste inzicht had gehad, stierf Empero. Sommige bronnen beweren dat trouwe volgelingen van Gatagrip hem hebben laten vermoorden. Anderen zeggen dat hij een einde aan zijn eigen leven maakte.
+
+Maar degenen die het dichtst bij de waarheid staan, fluisteren dat het waarschijnlijk gewoon malaria was. Een koorts gestuurd door Febris, de God van de Koorts, net als degene die Klaudios velde. De geschiedenis verkoos, zoals altijd, de dramatischere versie.
 
 En dus, uiteindelijk, was Empero een goede keizer? Was de saga van Gatagrip, Sinnika en Empero er een die positief was voor Amor, of negatief? Of was de helft ervan positief en de helft negatief, wat leidde tot een neutrale keizer? Heeft Empero Amor echt in brand gestoken, onschuldigen gedood en zijn eigen moeder vermoord? Of was dit de kijk op de gebeurtenissen die de Elite het best uitkwam?
 

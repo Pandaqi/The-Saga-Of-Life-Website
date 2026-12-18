@@ -46,15 +46,19 @@ The angry masses had arrived on the harbor. A brave soldier _threw_ his spear a 
 
 Empero waved goodbye, tears in his eyes, as he left Amor for good. Being a public enemy, he had no other choice than to exile _himself_ to a famous remote island where he'd meet several other Elite he had sent there over the years ...
 
+The island was cursed, some said. A Gigant who had sprouted there from one of Tresmo's scattered seeds had made it its home, and it punished everyone banished there.
+
+Food and water were plentiful, but the moment an exile reached for them, the branches pulled back and the springs dried up. Endless hunger. Endless thirst. An eternity of reaching for what you could never hold.
+
 ___
 
 Empero had left no heir to the throne. Sinnika had positioned himself there, but had died not long after he left. Sinnika received the largest funeral Tresmo had ever seen, with the most people attending, and all of them talking about his wisdom and loyalty.
 
 This meant the Amor Empire was, again, suddenly without a leader. Just as it had been when Gulios Kaisar was murdered, back when it was still the Amor Republic. And roughly the same thing happened as back then: after a brief civil war, one emperor landed on the throne and gave himself even _more power_---just like Augostos---to be able to clean up Amor and get things done. This would continue for a while, with every emperor after Empero trying to become more of a dictator. They saw Empero's reign as an example, not as a warning.
 
-A century has passed, Tresmo thought, and we're right back where we started.
+A century has passed, Tresmo thought, and nothing's going to change my world. We're right back where we started.
 
-Or where we?
+Or were we?
 
 Tresmo was a moral tree---which couldn't be said for all his Gigant children---and devoted to the truth. Everything he'd personally seen, all those funerals, meetings and more, was absolutely what happened.
 
@@ -82,7 +86,9 @@ _Yes, dear reader, light and heat always come together. Wherever history talks a
 
 Or, maybe, Tresmo thought, it's the other way around. Wherever there's fire, there will always be light too. If history was always going to repeat itself, then let this be how it is. For every mad emperor, every injustice, every war, you can find the beings standing up, trying their best and giving everyone hope.
 
-Not long after exiling himself, and making this sad realization, Empero committed suicide.
+Not long after exiling himself, and making this sad realization, Empero died. Some sources state that loyal followers of Gatagrip had him murdered. Others say he took his own life.
+
+But those closest to the truth whisper it was probably just malaria---a fever sent by Febris, God of Fever, much like the one that took Klaudios. History, as always, preferred the more dramatic version.
 
 And so, in the end, was Empero a good emperor? Was the saga of Gatagrip, Sinnika and Empero one that was positive for Amor, or negative? Or was one half of it positive, and one half negative, leading to a neutral emperor? Did Empero actually set Amor on fire, kill innocents, and murder his own mother? Or was this the view of events that suited the Elite best?
 

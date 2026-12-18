@@ -4,7 +4,7 @@ weight: 2
 ---
 In a small cottage, near the Restaurant of Dilova and the Flickerless Flames of Tresmo, a small catlike creature threw the dice. They landed on the exact numbers he needed to win the game. Again. That power is what caused the Rescue Squad to hire Wilplink in the first place, but they still believed it had to be a trick and they'd unmask him one day.
 
-A massive firebird, bumping her head into the ceiling that had been raised twice already, approached.
+A massive firebird approached. It was scaled like a lizard, with wings that hummed too fast to follow. It bumped her head into the ceiling, which had been raised twice already.
 
 "We need a bigger space," complained Ruby. "This is so ... so ... I can't _breathe_ in here!"
 
@@ -14,7 +14,7 @@ Nobody reacted, for their Master started every conversation this way.
 
 "And the other one?" asked Wilplink. He threw his drained mug across the room. However unlikely, it avoided the wooden pillars along the way and landed on a shelf without breaking.
 
-"Not important," said Ruby. "It's foul! Someone has to step in! Gods can't just abuse their power to burn a city they don't like to the ground."
+"Not important," said Ruby. The fourth had fallen to Ardex' own flames. She admired the fire god far too much to name him, and had been meeting him in secret. "It's foul! Someone has to step in! Gods can't just abuse their power to burn a city they don't like to the ground."
 
 "Oh please," said a creature below them. A mole hidden in shadows. "Remind me how _we_ acquired Amor, hmhmhm?"
 
@@ -52,7 +52,9 @@ Ruby's eyes shone. She looked through the tiny window as if _peace, freedom and 
 
 "I told you," said Wilplink. "Should've just waited. The godchildren fight each other as much as us. Alixader the Giant has been trying to unify all their city states for decades now, without much success. Last I heard, he was all the way on Garda, trapped in a snow-storm-or-something. They had the support of the ruthless Delja, but not anymore, since their betrayal of Tikidas."
 
-"_We've waited long enough!_" screamed Ruby, a small firebreath escaping her beak. 
+"_We've waited long enough!_" screamed Ruby, a small firebreath escaping her beak. "And where would we even go? The walls are guarded, the gates are watched. I was born in this city, and so was everyone else in this room. Amor is a jail, Wilplink. A beautiful jail, but a jail. I will not die in it."
+
+"Negotiations never improved anyone's life," she added. "Only action."
 
 Her stomach growled. Wilplink's growled in response. Platters that had never seen food were shoved off the table, to make space for a large map of Amor. Together, the two of them searched for their next rescue mission, as they waited for their companions to return.
 
@@ -112,6 +114,6 @@ As far as criminal gangs go, Wilplink often told himself, this was surely the le
 
 Ruby took some of the diamonds, which she'd sell for whatever Amor needed to be freed. The remaining spoils were shared equally among the companions. 
 
-"I must go," said Ruby, not allowing any more questions. "Prepare for our next mission. Do not lose faith. And Wilplink, please _make_ the odds in our favor."
+"I must go," said Ruby, not allowing any more questions. "Prepare for our next mission. No more small fires. Next time we strike somewhere that hurts. Do not lose faith. And Wilplink, please _make_ the odds in our favor."
 
 "I'm not a wizard-or-something," he grumbled. Then he set to work: what other disasters could befall a home, but allow them to steal and get out unscathed and unnoticed?

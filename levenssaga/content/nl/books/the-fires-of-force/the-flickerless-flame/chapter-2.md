@@ -5,7 +5,9 @@ weight: 2
 
 Nu leek het Prebuha duidelijk dat ze een fout had gemaakt. Een boom kan niet bewegen. Hij kan niet vluchten. Je nieuwe thuis in zijn schaduw bouwen betekende leven in permanente duisternis en kou.
 
-Gelukkig was het maar een tijdelijk thuis. Om haar volk tevreden te stellen, dat grotendeels nog niet gewend was aan reizen. Het was even geleden sinds haar thuisland door een ramp was verwoest en ze zich met geweld bij andere volken had moeten aansluiten. Ze was nu volwassen, in de bloei van haar leven, leider van deze rommelige mengelmoes van stammen. Haar onderhandelingsvaardigheden waren op de proef gesteld, in meerdere talen. Neerstrijken onder een ongewoon grote boom was het laatste compromis waarop ze het eens werden.
+Gelukkig was het maar tijdelijk. Het stelde haar volk tevreden, dat grotendeels nog niet gewend was aan reizen. Het was even geleden sinds haar thuisland was verwoest en ze zich met geweld bij andere volken had moeten aansluiten.
+
+Ze was nu volwassen, in de bloei van haar leven, leider van deze rommelige mengelmoes van stammen. Haar onderhandelingsvaardigheden waren op de proef gesteld in meerdere talen. Neerstrijken onder een ongewoon grote boom was het laatste compromis waarop ze het eens werden.
 
 Prebuha's argument was toegegeven niet al te sterk geweest. Als luiaard hing ze gewoon graag aan takken. Deze boom had een machtige stam, dikke kleurrijke takken, helemaal fijn en zacht, een knus bed voor luiaards om op te slapen---tot hij tegen haar begon te praten.
 
@@ -17,9 +19,9 @@ Opgeschrikt gleed Prebuha van haar slaapplek. Ze moest een lagere tak grijpen om
 
 De boom schudde hevig en maakte---was het _gegrinnik_? "Een dag zonder willekeurige branden, _dat_ zou pas een zeldzaam ongeluk zijn."
 
-Prebuha klom voorzichtig weer omhoog. Ze durfde haar klauwen niet meer diep in de boomstam te zetten. Na een tijdje omhoog te hebben gestaard, ontdekte ze uiteindelijk een groot aantal _ogen_, alsof ze uit de boom waren gesneden door de vaardigste Berenarchitecten.
+Prebuha klom voorzichtig weer omhoog. Ze durfde haar klauwen niet meer diep in de boomstam te zetten. Na een tijdje omhoog te hebben gestaard, ontdekte ze uiteindelijk een groot aantal _ogen_, alsof ze waren gebeeldhouwd door de vaardigste Berenarchitecten.
 
-Net voorbij de boom, door gaten in het bladerdak, vormden zich donkere wolken. Ze was wel eens wat bewuste wolken tegengekomen, bijvoorbeeld wanneer die opzettelijk mist maakten om Prebuha de verkeerde kant op te sturen. Ze leken altijd boos, alsof het recept om er een te maken _chagrijnigheid_ was met een scheutje _vermeend onrecht_. Een bewuste _boom_ had ze zich echter nooit voorgesteld.
+Net voorbij de boom, door gaten in het bladerdak, vormden zich donkere wolken. Ze had die boze wolken wel eens mist zien maken, alsof het recept _chagrijnigheid_ was met een scheutje _vermeend onrecht_. Een bewuste _boom_ had ze zich echter nooit voorgesteld.
 
 "Ben je daar niet bang voor?" vroeg Prebuha, niet zeker wat ze anders moest zeggen. Haar stammeleden waren bezig hun schuilplaatsen voor de nacht in te richten. Sommigen keken met een verwarde uitdrukking omhoog. "Of ben je magisch beschermd tegen bosbranden?"
 
@@ -129,4 +131,4 @@ De ramp leek overal heen te gaan waar Prebuha heen ging.
 
 Dilova's verzoek bleef in haar hoofd hangen. Een manier om dingen voor altijd hetzelfde te houden? Ze zou nooit gezonder zijn dan nu. Hoe langer ze wachtte, hoe meer rampen hen konden treffen, misschien wel de helft van de stam doden. Misschien nog voordat de dag voorbij was.
 
-Terwijl Tresmo een paar Kleine Wolken smeekte om het bos nat te _regenen_, liep Prebuha naar hem toe om te vragen waar deze tovenaar zich bevond.
+Terwijl Tresmo jammerde dat de vlammen zijn eigen takken bereikten, liep Prebuha naar hem toe om te vragen waar deze tovenaar zich bevond.

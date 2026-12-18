@@ -4,11 +4,13 @@ weight: 7
 ---
 As the crowd of animals fled the hungry fires, they found energy and breath to remark a special sight to behold. Or perhaps they latched onto it precisely because they thought they were about to die.
 
-Firebirds. The beautiful creatures flocked together, by the dozens, by the thousands, and then came down to flutter around the fires. Their wings did not seem to move _at all_, but they had clear power and control, both in the air and on the ground. One especially radiated eternal beauty and strength.
+Firebirds. The scaled, lizard-like creatures flocked together, by the dozens, by the thousands, and then came down to flutter around the fires. Their tiny wings did not seem to move _at all_, but they had clear power and control, both in the air and on the ground. One especially radiated eternal beauty and strength.
 
-The birds were a pretty useless fire brigade, Prebuha thought, as they merely _sat around_ the flames. They sang at it, and warmed their feathers as if this was their version of beauty sleep.
+The birds were a pretty useless fire brigade, Prebuha thought, as they merely _sat around_ the flames. They sang at it, and warmed their scales as if this was their version of beauty sleep. They bumped into each other and into trees, for their eyesight was famously terrible.
 
-_Of course, dear reader, she did not use the word 'fire brigade' specifically, for that didn't exist yet. Animals had rarely encountered fire before, and if so, ran away. Only predators came back soon, or easy prey: whoever just died in the flames. To them, giving animals the job to stay around and fight fire was like giving someone the job to teach fishes how to walk on land. Now that they THOUGHT they could control and create fire, the invention of fire stations wasn't far on the horizon, I can tell you._
+_Of course, dear reader, she did not use the word 'fire brigade', for that didn't exist yet. Animals had rarely encountered fire before, and if so, ran away. Only predators came back soon, or easy prey: whoever just died in the flames._
+
+_To them, telling animals to stay and fight fire was like telling fishes to walk on land. Now that they THOUGHT they could control and create fire, the invention of fire stations wasn't far off, I can tell you._
 
 Soon, the singing from the firebirds overtook the regular crackles and sudden explosions of fire eating through trees. As they ran past, the firebirds blurred into one large colorful path telling them where _not_ to go, for there be fires. They didn't seem scared themselves, flying away whenever a fire was too greedy, and Prebuha's jealousy of the birds lit up inside her once more.
 

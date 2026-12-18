@@ -3,7 +3,7 @@ title: "De Vonk van Uitvinding"
 weight: 6
 ---
 
-Het voordeel van een bos dat permanent in duisternis is gehuld, is dat branden gemakkelijk te zien zijn. Gemakkelijk te tellen, gemakkelijk in te schatten. Terwijl ze allemaal vochten om ze te doven, in plaats van alleen te vluchten, was het niet moeilijk het verschil op te merken en te beseffen dat ze de bosbrand _aan het verslaan waren_.
+Het voordeel van een bos dat permanent in duisternis is gehuld, is dat branden gemakkelijk te zien zijn. Gemakkelijk te tellen, gemakkelijk in te schatten. Terwijl ze terugvochten in plaats van alleen te vluchten, was het niet moeilijk het verschil op te merken: ze waren de bosbrand _aan het verslaan_.
 
 Ze hadden minstens een derde van het bos verloren, bijna de helft. Louter as en zwarte vingers duwden tegen hun rug. En het bluswerk was zwaar---als je het al zo kon noemen---dus Alix ging aan de slag om _gereedschap_ te maken voor iedereen. Door te vertrouwen op Feria's goddelijke zicht en reuk verkenden ze de omgeving verder en vonden ze een kleine grot en een handjevol stenen.
 
@@ -15,17 +15,21 @@ _Nadat hij uit de Slingerkooi was bevrijd, beste lezer, was hij gefascineerd ger
 
 Prebuha ijsbeerde onrustig door de grot. Op de meeste plekken was de hitte te veel om lang te verdragen, waardoor haar droge huid jeukte. Ze sprak onmiddellijk haar stam toe. "Wie van jullie moe of gewond is, kan hier even rusten. Iedereen die zich ertoe in staat voelt, blijft de branden bestrijden."
 
-Feria wilde ook iedereen toespreken, maar sloot toen haar mond. Geen enkel protest. Niets wat zij er zelf aan _toe te voegen_ had. De stam was moeiteloos overgegaan op Prebuha's nieuwe bevel, zelfs voordat ze was uitgesproken, en had een lange rij gevormd om water aan te slepen van ... ergens. Het was te donker en te mistig om verder dan een staartbreedte in elke richting te kunnen kijken.
+Feria wilde ook iedereen toespreken, maar sloot toen haar mond. Geen enkel protest. Niets wat zij er zelf aan _toe te voegen_ had.
 
-Zonder gereedschap gebruikten ze echter een inefficiënte methode waarbij de Gosti hun primitieve handen tot een kommetje vouwden en wanhopig hoopten dat er niet te veel water morste.
+De stam was al overgegaan op Prebuha's bevel voordat zij was uitgesproken. Ze vormden rijen om platte stenen en dikke takken naar de vlammen door te geven. Gosti en luiaards gingen om beurten het vuur met al hun kracht te lijf.
+
+Het was te donker en te mistig om verder dan een staartbreedte in elke richting te kunnen kijken.
+
+_Ze hadden geen idee waarom het werkte, beste lezer. Soms doofde een goede harde klap een brand. Soms lachte het vuur hen alleen maar uit. Ze hadden de truc bij toeval ontdekt, zagen dat hij vaak genoeg werkte, en herhaalden hem. Niemand kon het uitleggen, dus niemand kon het verbeteren._
 
 "Het lijkt erop dat Ismaraldah toch gelijk over je had," mompelde ze. "Ik had Harap moeten bezoeken toen ik de kans had. Bah, harteloze tijdreizigers. Blijken altijd gelijk te hebben."
 
 Toen ging ze naar binnen om Alix te ontmoeten en te helpen gereedschap te maken.
 
-Zelfs een godin had geen houvast in die pikzwarte duisternis. Ze moest hem op het _geluid_ zien te vinden, want Alix sloeg luid steen tegen steen.
+Zelfs een godin had geen houvast in die pikzwarte duisternis. Ze moest hem op het _geluid_ zien te vinden, want Alix sloeg luid steen tegen steen. Hij had geen handen, dus zette hij één steen met zijn staart op de grond en hamerde er met beide voorpoten op.
 
-Feria nam aan dat hij ze wilde uithollen tot _holle_ stenen om water te dragen, of om ze op het vuur te gooien en de zuurstof weg te zuigen die nodig was om te branden. Maar bij Alix wist je het nooit.
+Feria nam aan dat hij ze wilde bijhouwen tot _platte_ stenen om het vuur ermee te smoren. Hij had hun immers laten zien hoe je vlammen van verse lucht afsneed. Maar bij Alix wist je het nooit.
 
 "Ik weet dat het moeilijk is," zei ze, proberend door het lawaai heen te dringen. "Maar je moet onze zoon niet laten doen waar hij zin in heeft. Zo jong? Zoveel kracht? Iemand voor altijd in dezelfde staat bevriezen, hoe werkt dat überhaupt? En het dan achter onze rug om op anderen gebruiken?"
 
@@ -36,6 +40,8 @@ Alix stopte even met het martelen van de stenen. "Hij is slim, misschien slimmer
 "Laten we het dan permanent maken!" zei Alix opgewonden. "Vraag Permiox onze liefde voor altijd vast te zetten, zoals ze nu is."
 
 Feria duwde zachtjes tegen zijn wang en zuchtte. "Maar wat als we morgen nog _meer_ van elkaar zouden houden?"
+
+Alix opende zijn mond, maar keek haar alleen aan. Zelfs met het bos in brand vergat hij alles als ze zo glimlachte. Precies daarom wilde hij het vastzetten.
 
 Wanneer Alix stopte met het slaan van stenen, verstikte de stilte Feria als een deken. Verdachte stilte. Geen geknetter van vuur meer. De vacht op haar rug ging recht overeind staan, en haar verbinding met het web van het leven tintelde als een aangeslagen gitaarsnaar.
 
@@ -105,7 +111,7 @@ Paniek brak de formatie die toch al weinig belofte had.
 
 Prebuha zag de dieren die haar het dierbaarst waren in verschillende richtingen uiteenspatten, terwijl ze amper aan tanden en klauwen ontsnapten.
 
-De grootste jaguar wilde haar helemaal voor zichzelf. Ze verdedigde zich fel, ving zijn klauwen met de hare, schreeuwde harder dan hij en veegde zijn hele lichaam opzij wanneer hij het waagde naar haar te springen.
+De grootste jaguar wilde haar helemaal voor zichzelf. Zijn naam was Jaxion, leider van de Prijskatten, een bende huurlingen uit Garda. Ze verdedigde zich fel. Ze ving zijn klauwen met de hare en schreeuwde harder dan hij. Ze veegde zijn hele lichaam opzij wanneer hij het waagde naar haar te springen.
 
 Feria sprong midden in het gevecht, sloot haar ogen en probeerde het ene hart van het andere te onderscheiden. Vrienden moesten worden gespaard; vijanden moesten worden tegengehouden.
 

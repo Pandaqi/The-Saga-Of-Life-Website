@@ -4,7 +4,9 @@ weight: 2
 ---
 It seemed obvious now to Prebuha that she'd made a mistake. A tree cannot move. It cannot flee. Building your new home in its shadow meant living in permanent darkness and cold. 
 
-Fortunately, it was only a temporary home. To satisfy her people, most of whom weren't used to traveling yet. It had been a while since her homeland was destroyed in a disaster and she'd had to merge with other folks by force. She was an adult now, in the prime of her life, leader of this messy mixture of tribes. Her negotiation skills had been tested, in multiple languages. Settling underneath an abnormally large tree was the latest compromise on which they settled.
+Fortunately, it was only temporary. It satisfied her people, most of whom weren't used to traveling yet. It had been a while since her homeland was destroyed and she'd had to merge with other folks by force.
+
+She was an adult now, in her prime, leader of this messy mixture of tribes. Her negotiation skills had been tested in multiple languages. Settling underneath an abnormally large tree was the latest compromise on which they settled.
 
 Prebuha's argument, admittedly, hadn't been too strong. Being a sloth, she just liked hanging from branches. This particular tree had a massive trunk, thick colorful branches, nice and soft all the way, a cozy bed for sloths to sleep on---until it started talking to her.
 
@@ -16,9 +18,9 @@ Startled, Prebuha slid off her sleeping spot. She had to catch a lower branch to
 
 The tree shook violently and made---was it _chuckling_? "A day without random fires, _that_ wood be a rare accident."
 
-Prebuha carefully climbed back up. She didn't dare dig her claws deep into the tree trunk anymore. After staring upwards for a while, she finally discovered a multitude of _eyes_, as if carved out of the tree by the most skillful of Bearchitects.
+Prebuha carefully climbed back up. She didn't dare dig her claws deep into the tree trunk anymore. After staring upwards for a while, she finally discovered a multitude of _eyes_, as if carved by the most skillful of Bearchitects.
 
-Just past it, through holes in the canopy, dark clouds were forming. She had run into the sentient clouds on occasion, such as when they purposely created fog to send Prebuha the wrong way. They always seemed angry, as if the recipe to create one was _grumpiness_ with a dash of _perceived injustice_. She had never imagined a sentient _tree_, though.
+Just past it, through holes in the canopy, dark clouds were forming. She had seen those angry clouds create fog before, as if the recipe was _grumpiness_ with a dash of _perceived injustice_. She had never imagined a sentient _tree_, though.
 
 "Doesn't that scare you?" asked Prebuha, not sure what else to say. Her tribe members were busy arranging their shelters for the night. Some looked up with a puzzled expression. "Or are you magically protected from forest fires?"
 
@@ -128,4 +130,4 @@ Disaster seemed to go wherever Prebuha went.
 
 Dilova's request stuck in her mind. A way to keep things the same forever? She would never be healthier than she was now. The longer she waited, the more disasters could befall them, maybe kill half the tribe. Maybe before the day was over.
 
-As Tresmo begged a few Smallclouds to _rain_ on the forest, Prebuha went to ask him about the whereabouts of this sorcerer.
+As Tresmo wailed about the flames reaching his own branches, Prebuha went to ask him about the whereabouts of this sorcerer.

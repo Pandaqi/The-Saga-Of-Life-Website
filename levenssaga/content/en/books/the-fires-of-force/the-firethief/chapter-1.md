@@ -34,7 +34,7 @@ They jumped on their truck, holding a lid on top of the barrels to prevent spill
 
 Olfaman looked truly frightened for what they might find. He pushed their truck to go even faster, putting all his weight at the front. 
 
-Ollimo could only admire his father and his selfless passion. So much so that he gaped and nearly fell of the truck. Father had never explained why he started the very first fire brigade, only revealed scars and many warning tales about fire. 
+Ollimo could only admire his father and his selfless passion. So much so that he gaped and nearly fell off the truck. Father had never explained why he started the very first fire brigade, only revealed scars and many warning tales about fire.
 
 As they entered Richersoul, the sun rose. Commerce was starting, stalls were built, and all their arrogant rich tails refused to sweep aside. Olfaman swerved and adjusted skillfully, every heartbeat, tongue licking trunk. These maneuvers emptied the outer barrels and threw accidental waterfalls over a grumpy raccoon. 
 
@@ -50,7 +50,7 @@ Gravity made this happen automatically: the aqueducts were slightly slanted down
 
 The chameleon stood about halfway and placed object after object in the water.
 
-"It's going to work! Believe me! It will be great! Before long, my friend, we will be rich."
+"It's going to WORK! Believe me! It will be GREAT! Before long, my friend, we will be RICH!"
 
 A rat eyed the work skeptically. And took notes.
 
@@ -58,11 +58,11 @@ The rat flipped to an earlier papyrus page to read back the statement. "But you 
 
 The chameleon flashed red. This prompted a bystander, a boar, to stop in surprise.
 
-"Yes! You there! Have you ever wanted to send a message to someone? But they live so far away, and you don't feel like traveling for days?"
+"Yes! YOU there! Have you ever wanted to send a message to someone? But they live SO far away, and you don't feel like traveling for days?"
 
 "No?" said the boar.
 
-"Oh." The chameleon flashed a different color. "Forget that! But think of this: have you ever wanted to send a message to someone ... but didn't want them to know it was you? A love letter, mayhaps? _An onoma_," said the chameleon more formally, using the tongue of the godchildren to say _without name_.
+"Oh." The chameleon flashed a different color. "Forget that! But think of THIS: have you ever wanted to send a message to someone ... but didn't want them to know it was you? A LOVE letter, mayhaps? _An onoma_," said the chameleon more formally, using the tongue of the godchildren to say _without name_.
 
 The boar grinned. "My colorful friend, what an interesting idea. So ... I can threaten someone and they never knew it was me?"
 
@@ -72,7 +72,7 @@ The boar stepped up to the aqueduct. The chameleon had selected one of the few p
 
 He quickly understood. The chameleon had been writing messages on a new invention called _papyrus_, then placing them inside clay or wooden containers and throwing them in the water. Many of these secret messages had already floated downstream. The first one was snatched out of the water in the Richerhouse district by a curious child.
 
-"See! Communication will be much easier now! Just drop your message in, say, a glass bottle, and then drop it in the right aqueduct! _What an invention!_" said the chameleon about his own work. "Only one gold coin per message, good sir---"
+"See! Communication will be MUCH easier now! Just drop your message in, say, a glass bottle, and then drop it in the RIGHT aqueduct! _What an INVENTION!_" said the chameleon about his own work. "Only one gold coin per message, good sir---"
 
 "Thanks for the explanation."
 
@@ -86,7 +86,7 @@ Ollimo had worked tirelessly, using his trunk to suck in water temporarily and r
 
 By afternoon, the jeweler's shop was black, caved-in, and covered in water. But the fire was out, and it, bless all who trumpet, had not spread to any other homes.
 
-The jeweler himself, an animal so decked out in gold and fine silk that you had to guess the species below, cried, and moaned, and demanded justice from random passers-by.
+The jeweler himself was an animal so decked out in gold and fine silk that you had to guess the species below. He cried, and moaned, and demanded justice from random passers-by. A rhinoceros beneath the silk. He had built his whole life on rewards: every compliment, every gold coin, every invitation to a fashionable party. Nothing was done for free. Nothing was worth doing without thanks or payment.
 
 A small platoon of soldiers investigated. It was not much of a police force, but then again, Ollimo thought that public services were not living their glory days right now.
 

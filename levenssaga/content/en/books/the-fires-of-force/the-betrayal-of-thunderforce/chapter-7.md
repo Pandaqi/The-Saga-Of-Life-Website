@@ -8,13 +8,17 @@ Of the fourteen districts, ten were completely destroyed. It was easier to count
 
 The more _poetically_ inclined described it as a "sea of flames" that dwarfed those of Tresmo. The sentient tree himself, perhaps thanks to his enclosure of magic fire, escaped completely unharmed. Being one of the few trees left standing, this caused most papyrus in the next years to have been made from his bark.
 
-The more _practically_ inclined made statements such as "AAAH" and "NOOO" and "GET AWAAAY". They were too busy saving themselves to think of metaphors and rhymes. Only Sinnika had the time to do so, as upon receiving Empero's message, he had immediately put the plan into action and was safely outside of the Amor walls.
+The more _practically_ inclined made statements such as "AAAH" and "NOOO" and "GET AWAAAY". They were too busy saving themselves to think of metaphors and rhymes.
+
+Only Sinnika had the time to do so. Upon receiving Empero's message, he had immediately put the plan into action and was safely outside of the Amor walls. Before leaving the city, he had visited Tresmo one last time in secret, and whispered an apology to the old tree.
 
 When Empero returned, he immediately barked a long list of orders. 
 
 Water was to be gathered from the aqueducts and brought to the fire. 
 
-Unfortunately, no matter the container they tried, it was leaky. The animals would arrive at the fire with barely any water to spare. Empero send out a search for the Toxotes elephants, grandchildren of the first firefighters, but could not find them. If he hadn't sent them away, maybe the Great Fire would have been a Mini Fire that lasted for barely an hour.
+Unfortunately, no matter the container they tried, it was leaky. The animals would arrive at the fire with barely any water to spare.
+
+Empero sent out a search for the Toxotes elephants, grandchildren of the first firefighters, but could not find them. If he hadn't sent them away, maybe the Great Fire would have been a Mini Fire that lasted for barely an hour.
 
 But he _had_ sent them away. Just as he had cut almost all funding from the _Vigiles_. This group of slaves was meant to be both their police force and their fire brigade at night, an invention by emperor Augostos.
 
@@ -86,7 +90,7 @@ Sinnika nodded to his soldiers to finish the job. "Who said Empero sent us?"
 
 _I will not describe the rest of that night, dear reader. To keep that dark stain out of your heart. Gatagrip was a foul being with a lust for power, yes. But murdering her was still murder. Something Tresmo had seen happen again, and again, and again, and again for centuries now. He is tired of telling the same old story. Maybe history doesn't exactly repeat itself, but it certainly rhymes._
 
-The next time Empero showed his face, far less Commonfolk animals approached him. In fact, they shied away. He received scowls, glares, furtive glances and gossip behind his back.
+The next time Empero showed his face, far less Commonfolk animals approached him. In fact, they shied away. He received scowls, glares, furtive glances and gossip behind his back. The family of rabbits who had named their son after him now crossed the street when they saw him coming.
 
 Soon it was all over the papers. It was the gossip of the Senators before Empero had arrived to lead the meeting, and it was their gossip after he had left. A certain being called the Tattlerat was quick to spread this rumor, adding more and more details as he went.
 

@@ -88,7 +88,7 @@ The door shut.
 
 "How many times do I have to say I'm not a wizard-or-something?" Wilplink smashed his mug into the table. It cracked and broke into several pieces of exactly equal size. "I manipulate _chance_. I can make us _a bit more likely_ to get past the guards. I can make the lock on a door _a bit easier to open_. If we try the mission with just the three of us---"
 
-"I am not _waiting_ any longer," said Ruby. She turned around violently, one final time, and blasted the door off its hinges. She finally felt like she could breathe again. "The plan is sound. If we succeed, Amor has no choice but to surrender within a moon cycle."
+"I am not _waiting_ any longer," said Ruby. She turned around violently, one final time, and blasted the door off its hinges. She finally felt like she could breathe again. "The plan is sound. Three food storages, then the weakest part of the wall. If we succeed, Amor has no choice but to surrender within a moon cycle."
 
 "And the elephant?" asked Mmhmmhmm. "He shows up at every site. Too quickly for my taste."
 

@@ -5,13 +5,13 @@ date: 2025-04-12
 uniqueID: "the-firethief"
 
 book: true
-reviewed: false
+reviewed: true
 timeperiod: first-conflict
 cycle: fires-of-force
 bundle: "vuurvogels-vlammendieven"
 character: ["Ardex", "Feria", "Eeris", "Alix", "Permiox", "Boaris", "Mmhmmhmm", "Ruby", "Wilplink", "Olfaman", "Ollimo", "Dilova", "Quili", "Epoh", "Chamtaid", "Roddelrat"]
 prequel: ["the-flickerless-flame", "the-grainpeckers"]
-refers: ["Toxotes", "Rijkzielwijk", "Amori Republiek", "Het Rijdende Restaurant", "Lovelijn", "Garda", "Delja", "Tikidas", "Farmorwijk", "Berenarchitect", "Trusks", "Dontaiden", "Tamli-koningen", "Drakenliaan", "Hemelpaleis", "Slingerkooi", "Hemelmaterie", "Vlamvreter", "Alixader de Reus", "Gorrillas"]
+refers: ["Toxotes", "Rijkzielwijk", "Amori Republiek", "Het Rijdende Restaurant", "Liefdeslijn", "Garda", "Delja", "Tikidas", "Farmorwijk", "Berenarchitect", "Trusks", "Dontaiden", "Tamli-koningen", "Drakenliaan", "Hemelpaleis", "Slingerkooi", "Hemelmaterie", "Vlamvreter", "Alixader de Reus", "Gorrillas"]
 happens: ["De Gorillagoden", "Dood van Alix", "Gevangenneming van Ruby", "Vloek van de Lekke Emmers"]
 godlink: ["Ardex", "Feria", "Eeris"]
 genre: ["Actief", "Verdrietig", "Maatschappij", "Familie", "Liefde", "Goden", "Wetenschap", "Waargebeurd", "Misdaad", "Groeien"]
@@ -24,8 +24,8 @@ timeline:
     yearend: -300
 
 readability:
-  - words: 16459
-    lines: 1540
+  - words: 16865
+    lines: 1584
     score: 6
 
 ---
