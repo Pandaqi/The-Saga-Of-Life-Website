@@ -14,6 +14,8 @@ character: ["Paunet", "Pi Kid", "Doorngoud", "Karlos Vaan", "Arap", "Widagai"]
 prequel: []
 refers: ["Origina", "Garda", "Apranië","Apenrijk", "Cariboon", "Barbala", "Kleintocht", "Matenhaven", "Liefdeslelie", "Madaska", "Ziel van Darus", "Midterrazee", "Raad van Kame", "Raad van Pi", "Oerschildpad duikt op", "Alasti", "Liefdesmuur", "Vijftig Boomtorens van Luiland", "Casbrita", "Frambozi", "Dolfijnenpas", "Laterwater", "Gulvi", "Hemelvoorwerpen", "Balkze", "Pompoencake", "Kompaankettingen", "Chef", "Zwartbaard", "Heldehaven", "Soliduri"]
 happens: ["Raad van Pi", "Piratenrepubliek", "Paunets Verraad", "Einde Negenjaarsoorlog"]
+
+teaches: ["Gouden Eeuw van de Piraterij", "Piraten", "Kapers", "Piratenrepubliek", "Democratie aan Boord", "Zeeroverij", "Caribisch Gebied", "Kolonisatie", "Handel", "Zeevaart", "Zeeslagen", "William Kidd", "Zwartbaard", "Stede Bonnet", "Benjamin Hornigold", "Charles Vane", "Negenjarige Oorlog", "Kaperbrieven", "Marine", "Muiterij", "Schatkaarten", "Kolonialisme", "Democratie", "Vrijheid"]
 godlink: ["Pi Kid"]
 genre: ["Actief", "Verdrietig", "Familie", "Avontuur", "Reizen", "Gevecht", "Geschiedenis"]
 

@@ -12,10 +12,10 @@ bundle: "barbarians-witchhunts"
 character: ["Catia", "Felicia", "Chef", "Dormas", "Fonza", "The Wise Owl"]
 prequel: []
 refers: ["Amor", "El Bjib", "Heavenmatter", "Firebraid", "Fishfool", "Thunder Medicine", "Simmersauce", "Cricket Treatment", "Slumberland", "Traferia", "Companions"]
-happens: []
+happens: ["Illness of Catia", "Disappearance of Felicia's Parents", "Death of Dormas", "Witch Hunt for Felicia", "Burning of Catia", "Confession to the Landlord"]
 godlink: ["The Wise Owl"]
 genre: ["Dialogue", "Sad", "Society", "Growth", "History", "Crime"]
-teaches: ["Witch Hunts", "Medieval Medicine"] 
+teaches: ["Witch Hunts", "Medieval Medicine", "Witch Trials", "Middle Ages", "Superstition", "Enlightenment", "Peer Pressure", "Groupthink", "Social Psychology", "Loss of Knowledge", "Oppression", "Burning at the Stake", "Public Health", "Faith and Church", "Inquisition", "Perseverance", "Resilience"]
 
 blurb: "Catia is severely ill. Her family buys the best healers with very questionable methods, until, out of desperation, she is caught up in a witch hunt---unintentionally pulling others into it too."
 

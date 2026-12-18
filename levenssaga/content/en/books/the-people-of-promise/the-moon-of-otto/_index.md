@@ -15,7 +15,7 @@ refers: ["Moonreading", "Sunreading", "Amor", "Barbarians", "Traferia", "Krystan
 happens: ["Rise of Ottomoon Empire", "Fall of Ottomoon Empire", "Fall of Kristinapel"]
 godlink: ["Chonib", "Enra"]
 genre: ["Dialogue", "Sad", "Love", "Creativity", "History", "Society"]
-teaches: ["Ottoman Empire", "Byzantine Empire", "Renaissance", "Charles the Second", "Columbus"]
+teaches: ["Ottoman Empire", "Byzantine Empire", "Renaissance", "Charles the Second", "Columbus", "Fall of Constantinople", "Istanbul", "Devshirme", "Janissaries", "Ottoman Conquests", "Discovery of America", "Silk Road", "Islamic Art", "Architecture", "Mosques", "Trade", "Middle Ages", "Fall of the Ottoman Empire", "World War I", "Middle East", "Art and Culture"]
 
 blurb: "A mysterious Moonreader helps Otto's empire grow into the largest in the world. But when Otto is endangered, his childish sons, an enslaved soldier, and the moon herself must act to keep the Empire together---or tear it apart."
 

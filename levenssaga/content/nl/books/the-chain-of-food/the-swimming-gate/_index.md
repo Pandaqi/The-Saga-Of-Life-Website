@@ -16,7 +16,7 @@ character: ['Ardex', 'Bella', 'Cosmo', 'Darus', 'Eeris', 'Feria', 'Gulvi', 'Hana
 prequel: ['the-banished-siblings']
 refers: ['Wraak van Vader', 'Hemelpaleis', "Hemelvoorwerpen", 'Hanahs Hemelportaal', 'Vuurring', 'Hemelse Bloemen van Eeris', 'Windvlaagvleugel', "Troon van de Toekomst", "Zyme", "Dalas", "Vlamvreter", "Hespryhond", "Boek der Betekenis", "Laterwater", "Zielscheurder", "Midterrazee", "Somsgevuld", "Dagrivier"]
 happens: ['Eerste Planteneters']
-teaches: ['Levenskenmerken']
+teaches: ["Levenskenmerken", "Definitie van Leven", "Eencelligen", "Meercelligen", "Cellen", "Fotosynthese", "Zuurstof", "Cambrische Explosie", "Evolutie", "Planteneters", "Voedselketen", "Zeeleven", "Voedingsstoffen", "Celdeling", "Metabolisme", "Aanpassing"]
 godlink: ['Ardex', 'Bella', 'Cosmo', 'Darus', 'Eeris', 'Feria', 'Gulvi', 'Hanah']
 genre: ["Starter", 'Belangrijk', 'Overleven', 'Ontstaan', 'Educatief', 'Familie', 'Goden', 'Gesprekken', "Biologie"]
 

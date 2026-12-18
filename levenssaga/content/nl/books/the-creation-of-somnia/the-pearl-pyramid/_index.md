@@ -12,7 +12,7 @@ cycle: creation-of-somnia
 bundle: "schildpadden-schaduwsluipers"
 character: ['Jaco', 'Gidi', 'Halek', 'Anniwe', 'Isis']
 prequel: ['the-turtle-town']
-teaches: ['Egyptische mythologie']
+teaches: ["Egyptische mythologie", "Isis en Osiris", "Ra", "Farao", "Piramides", "Mummificatie", "Hiërogliefen", "Egyptische Architectuur", "Kalksteen", "Woestijn", "Nijl", "Landbouw", "Duingazelles", "Geloof en Religie", "Dood en Begrafenisrituelen"]
 refers: ['Volgers van Ra', 'Religie van de Verbannelingen', 'Wo Opperwolk', 'Donte', 'Ra', 'Woestijnglas', 'Parelpiramide', 'Grijpglas', 'Ondergang van de Duingazelles', 'Koninklijke Duingazelles', 'Recht van de Sterkste Tijger', 'Heldehaven', 'Bank van Heldehaven', 'Het Drijvende Ei']
 happens: ['Ongewenste Koning van Floria', 'Het Eerste Graszaadje', 'Uitsterven van de Schaduwsluipers', 'Vloek van Isis', 'Het Parelpad']
 godlink: ['Isis']

@@ -16,7 +16,7 @@ refers: ["Origina", "Garda", "Compana", "Traferia", "Hemelvoorwerpen", "Windvlaa
 happens: ["Ontdekking Agricultuur", "Diefstal Steen van Zekerstof", "Versnelde Plantengroei"]
 godlink: ["Cosmo"]
 genre: ["Gesprekken", "Vriendschap", "Ontdekking", "Educatief", "Belangrijk", "Gevecht", "Macht", "Biologie"]
-teaches: ["Agricultuur"]
+teaches: ["Agricultuur", "Landbouw", "Neolithische Revolutie", "Planten Domesticeren", "Zaden en Zaaien", "Irrigatie", "Gewassen", "Maïs", "Voedselopslag", "Voedseloverschot", "Handel", "Beschaving", "Seizoenen", "Dorpsleven"]
 
 blurb: "Dieren hebben door de oorlog geen tijd meer om voedsel te zoeken. De meest waardeloze vechters worden bevolen snel een oplossing te vinden---maar de een na de ander verdwijnt tijdens het zoeken."
 

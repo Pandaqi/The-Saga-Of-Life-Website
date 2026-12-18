@@ -16,7 +16,7 @@ character: ['Ardex', 'Oeros', 'Gaia']
 prequel: []
 refers: ["Voorspelling van Guds", "Hemelvoorwerpen", "Hemelpaleis", "Dalas", "Zyme", "Aardewaker", "Luchtdanser", "Zonnestraler", "Tuinen van Eden"]
 happens: ["Ontstaan Vuurring", "Ontstaan Vlamvreter", "Opsluiting Ardex", "Geboorte Ardex"]
-teaches: []
+teaches: ["Griekse Mythologie", "Ontstaansmythes", "Oppergoden", "Profetieën", "Betekenis van het Leven", "Ouderschap", "Hoogmoed", "Godenoorlogen", "Mythevorming", "Goed en Kwaad", "Vrije Wil", "Verantwoordelijkheid", "Eenzaamheid", "Elementen", "Tuin van Eden", "Religie"]
 godlink: ['Ardex']
 genre: ["Starter", "Breinbreker", "Verdrietig", "Familie", "Ontstaan", "Goden", "Biologie"]
 

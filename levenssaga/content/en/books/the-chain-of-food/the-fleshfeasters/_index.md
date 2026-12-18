@@ -13,7 +13,7 @@ character: ["Feria", "Ardex", "Darus", "Eeris", "Magim", "Higgis", "Hespryhound"
 prequel: ["the-swimming-gate"]
 refers: ["First Carnivores", "CARN Conspiracy", "Firering", "Heavenmatter", "Soulsplitter", "Immortality", "Nightriver", "Aparant River", "Impossible Wall of Darus", "Mayfill", "Saursea", "Mouth of Din", "Origina"]
 happens: ["Allowance of Carnivores", "Creation of Maybemountains", "Fourth Giant Extinction", "Split of Volarde", "Metamorphosis of Higgis"]
-teaches: ["Evolution", "Evolution of Carnivores", "Chain of Food"]
+teaches: ["Evolution", "Evolution of Carnivores", "Chain of Food", "Carnivores", "Meat Eaters", "Hunting Techniques", "Teeth and Claws", "Mass Extinction", "Insects", "Adaptation", "Ecology", "Natural Selection", "Speciation", "Climate Change"]
 godlink: ["Feria"]
 genre: ["Active", "Scary", "Society", "Educational", "Survival", "Gods", "Travel", "Biology"]
 

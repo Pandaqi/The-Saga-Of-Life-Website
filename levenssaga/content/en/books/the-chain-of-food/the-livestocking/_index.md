@@ -15,7 +15,7 @@ refers: ["Babblebrothers", "Second Conflict", "Bearchitects", "Heavenmatter", "C
 happens: ["Wederopbouw Chef's Trots", "Diefstal Hemelvoorwerpen"]
 godlink: ["Hespryhound"]
 genre: ["Active", "Sad", "Scary", "Survival", "Technology", "Growth", "Snackstory"]
-teaches: ["Farming Life"]
+teaches: ["Farming Life", "Animal Husbandry", "Livestock Farming", "Dairy", "Meat Production", "Animal Welfare", "Factory Farming", "Food Chain", "Domestication", "Milk", "Cows", "Pigs", "Chickens", "Animal Rights", "Agriculture"]
 
 blurb: "During an inspection of the farm, Kuku accidentally reveals how terribly the animals are treated. The farmer has only two weeks to save his precious farm, as he is out for revenge."
 

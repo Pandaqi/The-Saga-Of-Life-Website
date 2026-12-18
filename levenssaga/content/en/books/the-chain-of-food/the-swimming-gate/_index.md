@@ -13,7 +13,7 @@ character: ['Ardex', 'Bella', 'Cosmo', 'Darus', 'Eeris', 'Feria', 'Gulvi', 'Hana
 prequel: ['the-banished-siblings']
 refers: ["Father's Revenge", 'Heavenly Palace', "Heavenmatter", "Hanah's Heavenportal", 'Firering', 'Heavenly Flowers of Eeris', 'Windgustwing', "Throne of Tomorrow", "Zyme", "Dalas", "Flamefeaster", "Hespryhound", "Book of Meaning", "Fartherwater", "Soulsplitters", "Midterrasea", "Mayfill", "Dayriver"]
 happens: ['First Herbivores']
-teaches: ['Characteristics of Life']
+teaches: ["Characteristics of Life", "Definition of Life", "Single-Celled Organisms", "Multicellular Organisms", "Cells", "Photosynthesis", "Oxygen", "Cambrian Explosion", "Evolution", "Herbivores", "Food Chain", "Marine Life", "Nutrients", "Cell Division", "Metabolism", "Adaptation"]
 godlink: ['Ardex', 'Bella', 'Cosmo', 'Darus', 'Eeris', 'Feria', 'Gulvi', 'Hanah']
 genre: ["Starter", 'Important', 'Survival', 'Creation', 'Educational', 'Family', 'Gods', 'Dialogue', "Biology"]
 

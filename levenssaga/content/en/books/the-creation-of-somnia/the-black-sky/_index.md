@@ -14,7 +14,7 @@ prequel: []
 refers: ["Aprania", "Gulvi", "Raketa", "Donte's Rule", "Nordic Iceplates", "Apra", "Floatfences", "Weapons of Kran", "Howlnight", "Wise Owl", "Valton", "Nibuwe System"]
 happens: ["Rocketrace of Aprania", "Bluff of Kran", "Whistlehaven", "Mindy's Research"]
 godlink: ['Sand King']
-teaches: ["Newton's First Law", "Climate Change"]
+teaches: ["Newton's First Law", "Climate Change", "Inertia", "Force and Motion", "Global Warming", "Air Pollution", "Greenhouse Gases", "Koala", "Pikas", "Endangered Species", "Extinction", "Rockets", "Space Travel", "Nuclear Weapons", "Environment", "Ecology"]
 genre: ['Active', 'Sad', 'Love', 'Growth', 'Survival', 'Future', 'Travel', 'Espionage']
 
 timeline:

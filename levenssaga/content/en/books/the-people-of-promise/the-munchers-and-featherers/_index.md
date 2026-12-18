@@ -15,7 +15,7 @@ refers: ["Indus", "Schola", "Asha Tribe", "Jagu Tribe", "Darus Stones"]
 happens: ["Asha Tribe Split", "War with Jagu"]
 godlink: ["Ardex"]
 genre: ["Dialogue", "Sad", "Society", "Survival", "Biology", "Battle"]
-teaches: ["Hunters and Gatherers", "Genetic Diversification"]
+teaches: ["Hunters and Gatherers", "Genetic Diversification", "Genetic Diversity", "Prehistory", "Stone Age", "Tribes", "Hunting", "Gathering", "Food Scarcity", "War and Revenge", "Human Evolution", "Migration", "Language", "Culture", "Climate Change", "Agricultural Revolution", "Cannibalism"]
 
 blurb: "A clever tribe of hunters and gatherers meets another tribe hoarding all the available food in the area. Neither is sure if they can trust the other, and their cultural differences soon lead to unpredictable consequences."
 

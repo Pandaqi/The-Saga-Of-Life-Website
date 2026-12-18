@@ -11,10 +11,10 @@ bundle: "barbaren-hekshaarden"
 character: ["Catia", "Felicia", "Chef", "Dormas", "Fonza", "De Wijze Uil"]
 prequel: []
 refers: ["Amor", "El Bjib", "Hemelvoorwerpen", "Vuurvlecht", "Dondermedicijn", "Simmersaus", "Krekelbehandeling", "Rijk van Luiaards", "Traferia", "Kompanen"]
-happens: [] # ??
+happens: ["Ziekte van Catia", "Verdwijning Ouders Felicia", "Dood van Dormas", "Heksenjacht op Felicia", "Brandstapel van Catia", "Bekentenis bij de Landheer"]
 godlink: ["De Wijze Uil"] # ??
 genre: ["Gesprekken", "Verdrietig", "Maatschappij", "Groeien", "Geschiedenis", "Misdaad"]
-teaches: ["Heksenjachten", "Middeleeuwse Geneeskunde"] 
+teaches: ["Heksenjachten", "Middeleeuwse Geneeskunde", "Heksenprocessen", "Middeleeuwen", "Bijgeloof", "Verlichting", "Groepsdruk", "Groepsdenken", "Sociale Psychologie", "Kennisverlies", "Onderdrukking", "Brandstapel", "Volksgezondheid", "Geloof en Kerk", "Inquisitie", "Doorzettingsvermogen", "Volhouden"]
 blurb: "Catia raakt ernstig ziek. Haar familie koopt de beste genezers met wel héél mysterieuze methoden, totdat ze uit wanhoop verwikkeld raakt in een heksenjacht---en anderen daarin onbedoeld meesleurt."
 
 timeline:

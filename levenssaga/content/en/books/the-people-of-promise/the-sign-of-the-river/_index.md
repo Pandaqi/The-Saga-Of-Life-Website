@@ -15,7 +15,7 @@ refers: ["Harap", "Indus", "Heavywater", "Sumiser", "Akradi", "The Great Bathhou
 happens: ["Demise of Indus"]
 godlink: ["Ismaraldah", "Jacintah"]
 genre: ["Dialogue", "Scary", "Society", "Growth", "Educational", "History", "Mystery"]
-teaches: ["Harappa Civilization", "Sumer Civilization", "Clay Bullae"]
+teaches: ["Harappa Civilization", "Sumer Civilization", "Clay Bullae", "Indus Valley Civilization", "Mesopotamia", "Cuneiform", "Clay Tablets", "Seals", "Trade", "Twin Rivers", "Tigris and Euphrates", "Indus", "Irrigation", "Urban Planning", "Great Bath", "Archaeology", "Great Flood", "Ancient Civilizations"]
 
 blurb: "At a crucial negotiation, Prebuha receives the prophecy that her civilization will die. But the message is signed by somebody who isn't supposed to exist."
 

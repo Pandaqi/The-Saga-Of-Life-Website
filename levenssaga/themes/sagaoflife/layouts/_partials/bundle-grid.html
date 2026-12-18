@@ -3,7 +3,7 @@
     {{ $stories := where site.Pages "Params.bundle" .Params.bundleSlug }}
     {{ if gt (len $stories) 0 }}
       {{ $book := partial "func/get-book.html" (dict "context" . "bundle" .Params.bundleSlug) }}
-      <section class="summary summary--bundle">
+      <section class="summary summary--bundle" data-bundle-title="{{ .Title }}" data-bundle-number="{{ printf "%03d" (partial "func/bundle-number.html" .) }}">
         <a href="{{ .RelPermalink }}" class="neutral-link block w-full h-full p-4xl bundle-card">
           {{ if and $book $book.has_cover }}
             <div class="bundle-card-cover">

@@ -11,13 +11,15 @@
       {{ with $cycle_page }}· <a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}
     </p>
     <h1>{{ .Title }}</h1>
-    <div class="start-poem italic">
-      {{ .Content }}
-    </div>
+    {{ if not $book }}
+      <div class="start-poem italic">
+        {{ .Content }}
+      </div>
+    {{ end }}
   </header>
 
   {{ if $book }}
-    {{ partial "book-promo.html" (dict "context" . "bundle" .Params.bundleSlug "book" $book "variant" "showcase" "heading" (i18n "buy-book-heading")) }}
+    {{ partial "book-promo.html" (dict "context" . "bundle" .Params.bundleSlug "book" $book "heading" (i18n "buy-book-heading") "intro" .Content) }}
   {{ else if .Params.purchaseURL }}
     <p class="text-center mb-6xl">
       <a class="btn inline-block w-auto" href="{{ .Params.purchaseURL }}" target="_blank" rel="noopener">{{ i18n "bundle-buy" }}</a>

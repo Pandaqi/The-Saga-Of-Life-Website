@@ -13,6 +13,8 @@ character: ["Kirren", "Arren", "Jannih", "Begha-ti-Rec"]
 prequel: ["the-alien-creatures"]
 refers: ["Omnobereus", "Appareus", "Nimadwarf", "Dinnifee", "AR-BOT", "AR-GLASS", "Nibuwe System", "CAJAR", "HERO", "Dalas", "Heavenmatter", "Heavenly Flowers of Eeris", "Firering", "Hespryhound", "Stone of Destinydust", "Book of Meaning", "Radio Silence of Platsu", "Sultry Sea", "Somnia", "Giant System", "Fairy System", "Trevran"]
 happens: ["Colony Snakereus", "Evolution AR-BOT", "Poisonining of Planets"]
+
+teaches: ["Space Travel", "Artificial Intelligence", "Robots", "Evolution", "Cosmic Food Chain", "Extraterrestrial Life", "Colonization", "Planet Destruction", "Ecology", "Cooperation", "Technology", "Trust", "Sacrifice", "Food Chain", "Astronomy"]
 godlink: ["Hespryhound"]
 genre: ["Active", "Scary", "Sad", "Family", "Survival", "Technology", "Science", "Biology", "Battle"]
 

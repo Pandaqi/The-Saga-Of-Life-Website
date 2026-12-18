@@ -14,6 +14,8 @@ character: ['Ardex', 'Bella', 'Cosmo', 'Darus', 'Eeris', 'Feria', 'Gulvi', 'Hana
 prequel: []
 refers: ['Huilnacht', 'Midterrazee', 'Troon van de Toekomst', 'Oerschildpadden', 'Vernietiging van het Oostenwoud', 'Levenslogboek', 'Paraat', 'Darussteen', 'Elwoda', 'Rekenwouden', 'Onmogelijke Muur van Darus', 'Amor', 'Hoge Heuvels', 'Groene Pad', 'Groepsgevesten', 'Apra', 'Uitvinding Vuur', 'Geiserzand', 'Equid', 'Taxis', 'Mare', 'Thon', 'Prijskatten', 'Blokkade van Barto', 'Garda', 'Origina']
 happens: ['Vreesvulkaan', 'Ontvoering Bella', 'Het Verklapte Geheim', 'Tweede aanval van Preza', 'Dwergen', 'Delja']
+
+teaches: ["Oude Griekenland", "Perzische Oorlogen", "Slag bij Marathon", "Perzisch Rijk", "Sparta", "Athene", "Griekse Stadstaten", "Geografie", "Landkaarten", "Mythologie", "Oorlogsstrategie", "Loyaliteit", "Moed"]
 godlink: ['Bella']
 genre: ['Gesprekken', 'Verdrietig', 'Familie', 'Ontstaan', 'Goden', 'Reizen', 'Mysterie', "Geschiedenis"]
 

@@ -2,7 +2,7 @@
 title: "Saga of Life: Three Year Anniversary"
 date: 2024-12-05
 description: "A three-year update on The Saga of Life: what went well, what went wrong, and what changes for the future."
-type: wisdom
+type: update
 translationKey: "saga-of-life-three-year-anniversary"
 ---
 

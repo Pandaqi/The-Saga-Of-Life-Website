@@ -15,7 +15,7 @@ refers: ["Origina", "Garda", "Compana", "Traferia", "Heavenmatter", "Windgustwin
 happens: ["Discovery Agriculture", "Theft Stone of Destinydust", "Accelerated Plant Growth"]
 godlink: ["Cosmo"]
 genre: ["Dialogue", "Friendship", "Discovery", "Educational", "Important", "Battle", "Power", "Biology"]
-teaches: ["Agriculture"]
+teaches: ["Agriculture", "Farming", "Neolithic Revolution", "Plant Domestication", "Seeds and Sowing", "Irrigation", "Crops", "Maize", "Food Storage", "Food Surplus", "Trade", "Civilization", "Seasons", "Village Life"]
 
 blurb: "The war leaves animals with no time to hunt for food anymore. The most worthless fighters are commanded to find a solution fast---but one after the other disappears as they try."
 

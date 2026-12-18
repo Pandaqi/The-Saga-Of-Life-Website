@@ -15,7 +15,7 @@ refers: ["Amor", "Council of Kame", "Giant Wolves", "Flamefeaster", "Grapi", "Ti
 happens: ["Death Mindless Monarch", "Betrayal of the Hens"]
 godlink: ["Solong", "Bar-Bar"]
 genre: ["Active", "Society", "Power", "Growth", "History", "Espionage", "Educational"]
-teaches: ["Romans", "Barbarians", "Huns", "Law"]
+teaches: ["Romans", "Barbarians", "Huns", "Law", "Roman Empire", "Roman Law", "Germanic Tribes", "Attila", "Witness Testimony", "Marriage Law", "Patriarchy", "Civil War", "Migration Period", "Justice", "Fall of the Roman Empire"]
 
 blurb: "The Amor king has gone mad. His commands are nonsensical and unfair. No proud Amori wants to dirty their paws to solve the problem, so they turn to the unpredictable Barbarians for a dark mission."
 

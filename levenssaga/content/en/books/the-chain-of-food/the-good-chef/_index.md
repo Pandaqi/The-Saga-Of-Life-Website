@@ -13,6 +13,8 @@ character: ["Chef", "Minnekeria", "Perzwa", "Sulliwe", "Olm"]
 prequel: []
 refers: ["Origina", "Floria", "Traferia", "Second Throne of Darus", "Impossible Wall of Darus", "Bumpbaracht", "Turnbacktulips", "Dinodear", "Fishfool", "Book of Meaning", "Amor", "Loveline", "Primas", "Snakesoup", "Strawberry Forest", "Fruitgard", "Heroeshaven", "Green Path", "Mateshaven", "Madaska", "Saursea", "Mouth of Din", "Poison Belt", "Paraat", "Soliduri", "Schola", "Karma", "Giants", "Explosie Poison Bomb", "Esprante", "Slumberland", "Nordic Ice Sheets", "Dawndoris", "Equator"]
 happens: ["Invention Gripglass", "Banishment Desert Foxes", "Fake Poisoning of Sulliwe"]
+
+teaches: ["Cooking", "Recipes", "Bread", "Baking", "Photosynthesis", "Agriculture", "Domestication", "Food Preparation", "Food Preservation", "Fermentation", "Karma", "Hinduism", "Buddhism", "Travel", "Geography", "Biomes", "Rainforest", "Sharing and Care"]
 godlink: ["Minnekeria"]
 genre: ["Dialogue", "Discovery", "Travel", "Gods", "Crime", "Growth", "Biology"]
 

@@ -12,11 +12,11 @@ cycle: fires-of-force
 bundle: "thunderkings-dragonwings"
 character: []
 prequel: []
-refers: []
-happens: []
+refers: ["Ba-Shi", "Dragonpowder", "Dragons", "Dragonwings", "Emperor", "Floria", "Amor", "Somnia", "Crusaders", "Firearms"]
+happens: ["Refusal of Ba-Shi", "The Dragon Myth", "Invention of Dragonpowder", "Dragonproof Defenses", "Rise of Firearms"]
 godlink: []
 genre: []
-teaches: []
+teaches: ["Chemical Energy", "Gunpowder", "Combustion", "Oxidizers", "Saltpeter", "Explosives", "Chemical Reactions", "Chemistry", "Alchemy", "Chinese History", "Crusades", "Knights", "Medieval Warfare", "Firearms", "Pistols", "Dragon Mythology", "Creativity", "Pacifism"]
 
 blurb: "When called upon to fight for his nation, Ba-Shi points at the mighty enemy dragons and not-so-politely declines. The emperor does not accept this; an explosive race for dragon-resistant defenses inspires the best and worst of life's creativity."
 

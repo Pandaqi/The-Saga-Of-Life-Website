@@ -16,7 +16,7 @@ character: ["Bella", "Darus", "Ardex", "Eeris", "Donat", "Eonada", "Fonatos", "G
 prequel: ["the-fleshfeasters"]
 refers: ["Boek der Betekenis", "Gifgordel", "Troon van de Toekomst"]
 happens: ["Gifdiefstal van Connidoe", "Explosie Gifbom", "Ontstaan Gifgordel", "Eerste Gifslang"]
-teaches: ["Evolutie", "Vergif", "Familietrauma", "Fossieldatering"]
+teaches: ["Evolutie", "Vergif", "Familietrauma", "Fossieldatering", "Gifslangen", "Giftige Dieren", "Natuurlijke Selectie", "Conodonten", "Erfelijkheid", "Koudbloedige Dieren", "Warmbloedige Dieren", "Aanpassing", "Prooidieren", "Ecologie"]
 godlink: ["Bella", "Darus", "Ardex", "Eeris"]
 genre: ["Actief", "Familie", "Ontdekking", "Educatief", "Ontstaan", "Mythe", "Gevecht", "Biologie"]
 

@@ -10,7 +10,7 @@ timeperiod: black-hole
 cycle: creation-of-somnia
 bundle: "dreamdinos-animalgods"
 character: ['Ardex', 'Bella', 'Cosmo', 'Darus', 'Eeris', 'Feria', 'Gulvi', 'Hanah', 'Sand King']
-teaches: ['Gravity', 'Earth Core', 'Earth Crust', 'Moon Creation', 'DNA', 'Enzymes', 'Atmosphere']
+teaches: ["Gravity", "Earth Core", "Earth Crust", "Moon Creation", "DNA", "Enzymes", "Atmosphere", "Plate Tectonics", "Tides", "Water", "Carbon", "Origin of Life", "Single-Celled Organisms", "Evolution", "Solar System", "Planet Formation", "Amino Acids", "Proteins"]
 refers: ["Father's Wrath", 'Heavenly Palace', 'Mares', "Zyme"]
 happens: ['Creation of Sandcreatures', "Darus' Impossible Wall", 'First Sea', 'Throne of Tomorrow', 'Tectonic Plates', 'Discovery DNA']
 godlink: ['Sand King']

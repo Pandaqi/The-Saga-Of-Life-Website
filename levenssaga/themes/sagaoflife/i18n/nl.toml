@@ -236,6 +236,24 @@
 [bundle-back]
     other = "Alle bundels"
 
+[bundle-sort-newest]
+    other = "Nieuwste bundels eerst"
+
+[bundle-sort-oldest]
+    other = "Oudste bundels eerst"
+
+[bundle-reverse]
+    other = "Keer volgorde om"
+
+[bundle-search-label]
+    other = "Zoek bundels"
+
+[bundle-search-placeholder]
+    other = "Zoek bundels op naam of nummer"
+
+[bundle-no-results]
+    other = "Geen bundels gevonden."
+
 [taxonomy-timeperiod]
     other = "Hieronder staan alle verhalen uit het tijdperk &ldquo;<em>{{ . }}</em>&rdquo;."
 

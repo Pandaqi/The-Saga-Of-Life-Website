@@ -15,7 +15,7 @@ refers: ["Ismaraldah", "Didrik", "Tamli", "Gupramils", "First Conflict", "Throne
 happens: ["Golden Age of Schola", "Corruption of Flamefeaster", "Discovery Compana"]
 godlink: ["Ardex"]
 genre: ["Dialogue", "Sad", "Power", "Love", "Growth", "History", "Battle"]
-teaches: ["Gupta Empire", "Tamil"]
+teaches: ["Gupta Empire", "Tamil", "Indian History", "Chandragupta", "Ashoka", "Alexander the Great", "Maurya Empire", "Warfare", "Conquest", "Forgiveness", "Nonviolence", "Buddhism", "Hinduism", "Karma", "Peace", "Leadership"]
 
 blurb: "Gupra almost conquered the entire Schola territory. Until he stumbles upon his final obstacle: the Tamli kings, of whom legends claim they will never be defeated, whatever you try."
 

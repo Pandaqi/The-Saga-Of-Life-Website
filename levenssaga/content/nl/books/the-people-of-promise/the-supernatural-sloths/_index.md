@@ -15,7 +15,7 @@ refers: ["Luiland", "Babbelbroers", "De Vijftig Boomtorens", "Vlamvreter", "Drak
 happens: ["Aanval op Luiland", "Mensen Vergeten Luiland"]
 godlink: ["Ismaraldah"]
 genre: ["Actief", "Verdrietig", "Vriendschap", "Maatschappij", "Groeien", "Belangrijk", "Magie", "Goden", "Tussendoortje", "Gevecht"]
-teaches: []
+teaches: ["Natuurbehoud", "Ontbossing", "Luiaards", "Regenwoud", "Ecologie", "Biodiversiteit", "Natuur versus Cultuur", "Geluk", "Doelen", "Herinnering en Vergeten", "Ethiek", "Ontdekkingsreizen", "Toerisme", "Verantwoordelijkheid", "Mythe", "Vooroordelen"]
 
 blurb: "Op Luiland, het prachtige gebied van de Luiaards, hangt een Vloek. Een vreemdeling vindt hun gebied en is verbaasd dat mensen dit nooit eerder hebben ontdekt. Maar als de luiaards haar vragen een medicijn te vinden, blijkt al snel dat niet alle mensen te vertrouwen zijn."
 

@@ -13,6 +13,8 @@ character: ['Slupper', 'Socipi', 'Solomon', 'Akez', 'Vivienne', 'Ancient Turtle'
 prequel: []
 refers: ['Vensala', 'Treaty of Vensala', 'Council of Kame', 'Outer Rings of Alasti', 'Eruptions at Alasti', 'The Book of Truth', 'The Floating Egg', 'Horus', 'Serpentsuper', 'Gibra', 'Pillars of Gibra', 'Wise Owl']
 happens: ['Ancient Turtle Resurfaces', 'Banishment Solomon', 'Turtles Split in Two']
+
+teaches: ["Atlantis", "Plato", "Minoan Civilization", "Volcanic Eruption", "Thera", "Santorini", "Tsunami", "Sea Level Rise", "Plate Tectonics", "Sea Turtles", "Reptiles", "Evolution", "Collapse of Civilizations", "Mythology", "Archaeology"]
 godlink: ['Vivienne']
 genre: ["Mystery", "Dialogue", "Myth", "Technology", "Creation", "History"]
 

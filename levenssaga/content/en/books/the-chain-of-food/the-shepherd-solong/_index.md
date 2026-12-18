@@ -15,7 +15,7 @@ refers: ["Compana", "Dolphin Pass", "Council of Kame", "Holy Stones", "Magica", 
 happens: ["Law Against Possession Rejected", "Law Against Shepherds Rejected", "Bear Companions Stop", "Invention Sheepdog"]
 godlink: ["Solong"]
 genre: ["Active", "Sad", "Family", "Society", "Magic", "Travel", "Educational", "Snackstory"]
-teaches: ["Shepherd's Life"]
+teaches: ["Shepherd's Life", "Nomadic Pastoralism", "Animal Husbandry", "Domestication", "Herds", "Sheepdogs", "Migration", "Pastures", "Property and Ownership", "Laws", "Freedom", "Nomads"]
 
 blurb: "The Companions aim to introduce a law that might make the Shepherds go extinct. Himnib races to the Council to vote against it, but suspicious accidents keep him from arriving in time."
 

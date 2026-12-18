@@ -16,7 +16,7 @@ refers: ["Compana", "Dolfijnenpas", "Raad van Kame", "Heilige Stenen", "Magica",
 happens: ["Wet tegen Bezit Afgewezen", "Wet tegen Herders Afgewezen","Berenkompanen Stoppen", "Ontstaan Herdershond"]
 godlink: ["Solong"]
 genre: ["Actief", "Verdrietig", "Familie", "Maatschappij", "Magie", "Reizen", "Educatief", "Tussendoortje"]
-teaches: ["Herdersleven"]
+teaches: ["Herdersleven", "Nomadisch Pastoralisme", "Veeteelt", "Domesticatie", "Kuddes", "Herdershonden", "Trektochten", "Weidegronden", "Bezit en Eigendom", "Wetgeving", "Vrijheid", "Nomaden"]
 
 blurb: "De Kompanen willen een wet aannemen die de Herders kan laten uitsterven. Himnib racet naar de Raad om tegen te stemmen, maar verdachte tegenslagen houden hem op."
 

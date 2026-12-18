@@ -15,7 +15,7 @@ refers: ["Death Gulios Kaisar", "Amor", "Commonfolk", "Elite", "Consul", "Senate
 happens: ["Death Klaudios", "Death Empero", "Great Fire of Amor", "Death Gatagrip", "Death Sinnika", "Lane of Living Torches"]
 godlink: ["Sinnika"]
 genre: ["Active", "Sad", "Society", "Power", "Discovery", "Educational", "Science", "History", "Crime"]
-teaches: ["Roman Emperors", "Emperor Nero", "Historical Bias", "Light Energy", "Light Waves"]
+teaches: ["Roman Emperors", "Emperor Nero", "Historical Bias", "Light Energy", "Light Waves", "Great Fire of Rome", "History Written by Victors", "Political Propaganda", "Light", "Stoicism", "Roman Numerals", "Roman Empire", "Vigiles", "Early Christianity", "History"]
 
 blurb: "A boy, far too young, feels the fire to become the best Amori emperor ever. Controlled by his mad mother, loved by Commonfolk, hated by Elite. He believes an Alchemist's instructions provide answers; the Elite believe another fatal betrayal is overdue."
 

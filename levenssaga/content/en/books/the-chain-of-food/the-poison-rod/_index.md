@@ -13,7 +13,7 @@ character: ["Bella", "Darus", "Ardex", "Eeris", "Donat", "Eonada", "Fonatos", "G
 prequel: ["the-fleshfeasters"]
 refers: ["Book of Meaning", "Poison Belt", "Throne of Tomorrow"]
 happens: ["Poison Stolen from Connido", "Explosion Poisonbomb", "Creation Poison Belt", "First Poisonous Snake"]
-teaches: ["Evolution", "Poison", "Intergenerational Trauma", "Fossil Dating"]
+teaches: ["Evolution", "Poison", "Intergenerational Trauma", "Fossil Dating", "Venomous Snakes", "Venomous Animals", "Natural Selection", "Conodonts", "Heredity", "Cold-Blooded Animals", "Warm-Blooded Animals", "Adaptation", "Prey", "Ecology"]
 godlink: ["Bella", "Darus", "Ardex", "Eeris"]
 genre: ["Active", "Family", "Discovery", "Educational", "Creation", "Myth", "Battle", "Biology"]
 

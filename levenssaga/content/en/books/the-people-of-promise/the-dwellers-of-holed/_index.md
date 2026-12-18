@@ -12,10 +12,10 @@ bundle: "memorysins-horrigins"
 character: ["Tibre Holed", "Jassia Holed", "Zandir Holed", "Piponre Holed", "Enra", "Borrick Holed"]
 prequel: []
 refers: ["CAJARA", "Marmir", "Protection of Holed"]
-happens: []
+happens: ["Falling Light Bulbs", "Discovery of Battery", "Finding the Crashed Pilot", "Death of Zandir", "Feast of the Dwellers", "Holed Ends Again"]
 godlink: ["Enra"]
 genre: ["Brainteaser", "Family", "Sad", "Discovery", "Mystery", "Future", "Snackstory"]
-teaches: []
+teaches: ["Lost Civilizations", "Cave Paintings", "Caves", "Regression of Civilization", "Loss of Knowledge", "Archaeology", "Space Travel", "Light Bulbs", "Batteries", "Electricity", "Energy", "Animal Worship", "Mythmaking", "History", "Memory", "Survival", "Hope", "Philosophy", "Evolution", "Future"]
 
 blurb: "Light bulbs fall from the sky, animals pray to humans, and cave walls contain cryptic messages. As Tibre unravels the mysteries of Holed, he slowly loses hope that his people will survive much longer."
 

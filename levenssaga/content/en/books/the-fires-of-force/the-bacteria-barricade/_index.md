@@ -15,7 +15,7 @@ refers: ["Impossible Wall of Darus", "Throne of Tomorrow", "Father's Banishment"
 happens: ["Creation Complex Cells", "Freezing of Darus", "Chiefgods Communication Attempt", "Reveal Enyrgias"]
 godlink: ["Ardex", "Bella", "Cosmo", "Darus", "Eeris", "Feria", "Gulvi"]
 genre: ["Brainteaser", "Family", "Educational", "Discovery", "Important", "Creation", "Gods", "Science"]
-teaches: ["Mitochondria", "Kinetic Energy", "Potential Energy", "Conservation of Energy"]
+teaches: ["Mitochondria", "Kinetic Energy", "Potential Energy", "Conservation of Energy", "Eukaryotes", "Endosymbiosis", "Complex Cells", "Cell Biology", "Energy", "Photosynthesis", "Oxygen", "Bacteria", "Evolution", "Living Things"]
 
 blurb: "Ever since they landed, the demigods have been trapped in an invisible cage. As they explore how to break free, they must have angered someone. The land whithers and Ardex must master the force of energy itself to save his family."
 

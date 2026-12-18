@@ -21,7 +21,7 @@
     {{- $intro = i18n "story-locked-full-explanation" (dict "Title" $book.title) -}}
   {{- end -}}
   <section class="story-lock-card">
-    {{ partial "book-promo.html" (dict "context" $page "book" $book "variant" "locked" "heading" $heading "intro" $intro "show_free" true) }}
+    {{ partial "book-promo.html" (dict "context" $page "book" $book "heading" $heading "intro" $intro "show_free" true) }}
     {{- if gt $lock.demo_chapters 0 -}}
       {{- $chapter_one := false -}}
       {{- range $story.Pages -}}

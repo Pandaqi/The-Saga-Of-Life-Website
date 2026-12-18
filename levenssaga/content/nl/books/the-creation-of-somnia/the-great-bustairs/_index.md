@@ -14,6 +14,8 @@ character: ['Bella', 'Cosmo', 'Eeris', 'Darus', 'Dilova', 'Fiante', 'Abrahon']
 prequel: ['the-stone-dinosaurs']
 refers: ['Nachtrivier', 'Zonsonderrivier', 'Bijnabergen', 'Bloemenvelden van Bijdehand', 'De Spookvogel', 'De Midterrazee', 'Atheeni']
 happens: ['De Grote Trap', 'Traprest', 'Dracs', 'Groepsgevesten']
+
+teaches: ["Oude Griekenland", "Griekse Stadstaten", "Draco", "Geschreven Wetten", "Rechtspraak", "Filosofie", "Hoogmoed", "Pterosauriërs", "Evolutie", "Vliegen", "Toren van Babel", "Architectuur", "Goden en Mythologie"]
 godlink: ['Bella', 'Eeris', 'Cosmo', 'Darus']
 genre: ['Gesprekken', 'Maatschappij', 'Ontdekking', 'Ontstaan', 'Goden', 'Spionage', 'Misdaad', "Biologie"]
 

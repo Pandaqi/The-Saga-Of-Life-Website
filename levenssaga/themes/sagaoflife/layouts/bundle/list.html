@@ -1,19 +1,66 @@
 {{ define "main" }}
   {{ if .Params.bundle }}
     {{ partial "bundle-page.html" . }}
+  {{ else if .Params.bundleGroup }}
+    <h1 class="text-center drop-cap">{{ .Title }}</h1>
+    <div class="max-w-content mx-auto">
+      {{ .Content }}
+    </div>
+    {{ $rows := slice }}
+    {{ range .Pages }}
+      {{ $rows = $rows | append (dict "number" (partial "func/bundle-number.html" .) "page" .) }}
+    {{ end }}
+    {{ $pages := slice }}
+    {{ range sort $rows "number" "desc" }}{{ $pages = $pages | append .page }}{{ end }}
+    {{ partial "bundle-grid.html" $pages }}
   {{ else }}
     <h1 class="text-center drop-cap">{{ .Title }}</h1>
     <div class="max-w-content mx-auto">
       {{ .Content }}
     </div>
 
-    {{ if .Params.bundleGroup }}
-      {{ partial "bundle-grid.html" .Pages }}
-    {{ else }}
-      {{ range .Sections }}
-        <h2 class="text-center">{{ .Title }}</h2>
-        {{ partial "bundle-grid.html" .Pages }}
+    {{ $groups := slice }}
+    {{ range .Sections }}
+      {{ $rows := slice }}
+      {{ $max := 0 }}
+      {{ $visible := 0 }}
+      {{ range .Pages }}
+        {{ $number := partial "func/bundle-number.html" . }}
+        {{ $rows = $rows | append (dict "number" $number "page" .) }}
+        {{ $count := len (where site.Pages "Params.bundle" .Params.bundleSlug) }}
+        {{ if gt $count 0 }}
+          {{ $visible = add $visible 1 }}
+          {{ if gt $number $max }}{{ $max = $number }}{{ end }}
+        {{ end }}
+      {{ end }}
+      {{ if gt $visible 0 }}
+        {{ $pages := slice }}
+        {{ range sort $rows "number" "desc" }}{{ $pages = $pages | append .page }}{{ end }}
+        {{ $groups = $groups | append (dict "number" $max "page" . "pages" $pages) }}
       {{ end }}
     {{ end }}
+    {{ $groups = sort $groups "number" "desc" }}
+
+    <div id="bundle-overview" class="bundle-overview"
+         data-label-newest="{{ i18n "bundle-sort-newest" }}"
+         data-label-oldest="{{ i18n "bundle-sort-oldest" }}">
+      <div class="bundle-toolbar">
+        <p class="bundle-order-note" id="bundle-order-note">{{ i18n "bundle-sort-newest" }}</p>
+        <button type="button" id="bundle-sort-toggle" class="bundle-sort-toggle btn" aria-pressed="false">{{ i18n "bundle-reverse" }}</button>
+        <div class="bundle-search">
+          <label for="bundle-query" class="sr-only">{{ i18n "bundle-search-label" }}</label>
+          <input type="search" id="bundle-query" name="q" placeholder="{{ i18n "bundle-search-placeholder" }}" autocomplete="off">
+        </div>
+      </div>
+      <p id="bundle-no-results" class="bundle-no-results" hidden>{{ i18n "bundle-no-results" }}</p>
+      <div id="bundle-groups">
+        {{ range $groups }}
+          <section class="bundle-group" data-bundle-group>
+            <h2 class="text-center drop-cap">{{ .page.Title }}</h2>
+            {{ partial "bundle-grid.html" .pages }}
+          </section>
+        {{ end }}
+      </div>
+    </div>
   {{ end }}
 {{ end }}

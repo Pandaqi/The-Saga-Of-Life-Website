@@ -11,7 +11,7 @@ timeperiod: black-hole
 cycle: creation-of-somnia
 bundle: "droomdinos-knuffelgoden"
 character: ['Ardex', 'Bella', 'Cosmo', 'Darus', 'Eeris', 'Feria', 'Gulvi', 'Hanah', 'Zandkoning']
-teaches: ['Zwaartekracht', 'Aardkern', 'Aardkorst', 'Maanvorming', 'DNA', 'Enzymen', 'Atmosfeer']
+teaches: ["Zwaartekracht", "Aardkern", "Aardkorst", "Maanvorming", "DNA", "Enzymen", "Atmosfeer", "Plaattectoniek", "Getijden", "Water", "Koolstof", "Oorsprong van het Leven", "Eencelligen", "Evolutie", "Zonnestelsel", "Planeetvorming", "Aminozuren", "Eiwitten"]
 refers: ['Wraak van Vader', 'Hemelpaleis', 'Mares', "Zyme"]
 happens: ['Ontstaan van Zandwezens', 'Onmogelijke Muur van Darus', 'Eerste Zee', 'Troon van de Toekomst', 'Tektonische Platen', 'Uitvinding DNA']
 godlink: ['Zandkoning']

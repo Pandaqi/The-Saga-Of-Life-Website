@@ -15,7 +15,7 @@ refers: ["Frambozi", "Casbrita", "Elwar", "Lowlands", "Fort Le Boef", "Fort Nece
 happens: ["Elwar-Casbrita War", "Frambozi-Casbrita War"]
 godlink: ["Beeris"]
 genre: ["Dialogue", "Society", "Educational", "History", "Battle", "Creation"]
-teaches: ["American War of Independence", "Declaration of Independence", "Continental Congress"]
+teaches: ["American War of Independence", "Declaration of Independence", "Continental Congress", "Thirteen Colonies", "Tea", "Taxes", "Boston Tea Party", "George Washington", "Thomas Jefferson", "Benjamin Franklin", "John Adams", "John Jay", "Fort Ticonderoga", "American Revolution", "Colonialism", "Freedom", "Slavery", "Native Americans", "Democracy", "Independence"]
 
 blurb: "Young monkeys devise a brave plan to get rid of their oppressors. But a rebellion is hard to lead when nobody knows who to trust and everything depends on an unpredictable, mythical wonder."
 

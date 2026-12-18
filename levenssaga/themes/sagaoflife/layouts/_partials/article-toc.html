@@ -1,35 +1,6 @@
-{{- /* Nested table of contents from .Fragments.Headings (levels 2 and 3). */ -}}
+{{- /* Nested table of contents from .Fragments.Headings (all heading levels). */ -}}
 {{- $headings := .headings -}}
 {{- if and (eq (len $headings) 1) (eq (index $headings 0).Level 0) -}}
   {{- $headings = (index $headings 0).Headings -}}
 {{- end -}}
-<ul class="toc-list">
-  {{- range $headings }}
-    {{- if le .Level 3 }}
-      {{- $title := .Title | plainify | htmlUnescape }}
-      <li class="toc-item toc-level-{{ .Level }}">
-        <a href="#{{ .ID }}">{{ $title }}</a>
-        {{- with .Headings }}
-          <ul class="toc-list toc-nested">
-            {{- range . }}
-              {{- if le .Level 3 }}
-                <li class="toc-item toc-level-{{ .Level }}">
-                  <a href="#{{ .ID }}">{{ .Title | plainify | htmlUnescape }}</a>
-                  {{- with .Headings }}
-                    <ul class="toc-list toc-nested">
-                      {{- range . }}
-                        {{- if le .Level 3 }}
-                          <li class="toc-item toc-level-{{ .Level }}"><a href="#{{ .ID }}">{{ .Title | plainify | htmlUnescape }}</a></li>
-                        {{- end }}
-                      {{- end }}
-                    </ul>
-                  {{- end }}
-                </li>
-              {{- end }}
-            {{- end }}
-          </ul>
-        {{- end }}
-      </li>
-    {{- end }}
-  {{- end }}
-</ul>
+{{ partial "article-toc-items.html" (dict "headings" $headings) }}

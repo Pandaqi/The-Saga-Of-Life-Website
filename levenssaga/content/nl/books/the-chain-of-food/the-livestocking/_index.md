@@ -16,7 +16,7 @@ refers: ["Babbelbroers", "Tweede Conflict", "Berenbouwers", "Hemelvoorwerpen", "
 happens: ["Wederopbouw Chef's Trots", "Diefstal Hemelvoorwerpen"]
 godlink: ["Hespryhond"]
 genre: ["Actief", "Verdrietig", "Eng", "Overleven", "Technologie", "Groeien", "Tussendoortje"]
-teaches: ["Boerderijleven"]
+teaches: ["Boerderijleven", "Veeteelt", "Veehouderij", "Zuivel", "Vleesproductie", "Dierenwelzijn", "Bio-industrie", "Voedselketen", "Domesticatie", "Melk", "Koeien", "Varkens", "Kippen", "Dierenrechten", "Landbouw"]
 
 blurb: "Bij een inspectie van de boerderij geeft Kuku per ongeluk weg dat de dieren slecht worden behandeld. De boer krijgt twee weken om de boerderij op orde te krijgen, terwijl hij zint op wraak."
 

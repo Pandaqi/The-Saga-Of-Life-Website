@@ -13,6 +13,8 @@ bundle: "dromenspelers-tijdverdelers"
 character: ['Zandkoning', 'Meogg', 'Parog', 'Holog', 'Olombos']
 refers: ['Laatste Vlucht van Cosmo', 'Eerste Reis van Olombos', 'Uitvinding van Slaap', 'Oervogels', 'Dodo', 'Apra', 'Apenrijk', 'Gosti', 'Eiergrot', 'Ziel van Cosmo', 'Wet van de Eerste Landing', 'Komst van de Zeevaarders', 'Verre Eilanden', 'Sigriplant', 'Cristaltirans']
 happens: ['Tweede Reis van Olombos', 'Porto Volo', 'Ei van Olombos', 'Zielbeschermers']
+
+teaches: ["Slaap", "Slaapwetenschap", "Slaappatronen", "Dolfijnen", "Vogels", "Dodo", "Klaas Vaak", "Folklore", "Dromen", "Biologische Klok", "Ontdekkingsreizen", "Zeevaart", "Navigatie", "Eilanden", "Uitsterven van Diersoorten"]
 godlink: ['Zandkoning']
 genre: ["Actief", "Gevecht", "Ontdekking", "Goden", "Reizen", "Creativiteit", "Verdrietig", "Groeien", "Biologie", "Geschiedenis"]
 prequel: ['the-great-bustairs']

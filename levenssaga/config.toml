@@ -79,6 +79,11 @@ summaryLength = 20
 
 [params]
   author = "Tiamo Pastoor"
+  # How story cards with a book cover keep their text readable:
+  # "glow" (soft halo), "outline" (crisp halo), "move-text" (move text away
+  # from the cover), "hover-fade" (cover fades out on hover) or
+  # "hover-reveal" (cover appears on hover).
+  summaryCoverStyle = "glow"
   exportJavascriptIndexes = false
   timelineVertical = true
   debugCriticalStyle = false

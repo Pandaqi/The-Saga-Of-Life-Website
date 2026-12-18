@@ -16,7 +16,7 @@ refers: ["Ismaraldah", "Didrik", "Tamli", "Gupramils", "Eerste Conflict", "Troon
 happens: ["Gouden Eeuw van Schola", "Vervloeking van Vlamvreter", "Ontdekking Compana"]
 godlink: ["Ardex"]
 genre: ["Gesprekken", "Verdrietig", "Macht", "Liefde", "Groeien", "Geschiedenis", "Gevecht"]
-teaches: ["Gupta Rijk", "Tamil"]
+teaches: ["Gupta Rijk", "Tamil", "Indiase Geschiedenis", "Chandragupta", "Ashoka", "Alexander de Grote", "Maurya Rijk", "Oorlogsvoering", "Verovering", "Vergeving", "Geweldloosheid", "Boeddhisme", "Hindoeïsme", "Karma", "Vrede", "Leiderschap"]
 
 blurb: "Gupra is bijna erin geslaagd heel Schola te veroveren en vrede te brengen. Tot hij op zijn laatste obstakel stuit: de koningen van Tamli, van wie legendes zeggen dat ze nooit verslagen kunnen worden, wat je ook probeert."
 

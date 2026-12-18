@@ -16,7 +16,7 @@ refers: ["Indus", "Schola", "Ashastam", "Jagustam", "Darusstenen"]
 happens: ["Splitsing Ashastam", "Oorlog met Jagu"]
 godlink: ["Ardex"]
 genre: ["Gesprekken", "Verdrietig", "Maatschappij", "Overleven", "Biologie", "Gevecht"]
-teaches: ["Jagers en Verzamelaars", "Genetische Diversificatie"]
+teaches: ["Jagers en Verzamelaars", "Genetische Diversificatie", "Genetische Diversiteit", "Prehistorie", "Steentijd", "Stammen", "Jacht", "Verzamelen", "Voedseltekorten", "Oorlog en Wraak", "Menselijke Evolutie", "Migratie", "Taal", "Cultuur", "Klimaatverandering", "Landbouwrevolutie", "Kannibalisme"]
 
 blurb: "Een stam van jagers en verzamelaars stuit op een andere stam die al het voedsel in de omgeving opmaakt. Ze weten niet of ze elkaar kunnen vertrouwen, en hun cultuurverschillen leiden al snel tot onvoorspelbare gevolgen."
 

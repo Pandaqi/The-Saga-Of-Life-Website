@@ -15,8 +15,8 @@ bundle: "planteneters-vleesvreters"
 character: ["Feria", "Ardex", "Darus", "Eeris", "Magim", "Higgis", "Hespryhond"]
 prequel: ["the-swimming-gate"]
 refers: ["Eerste Vleeseters", "CARN Complot", "Vuurring", "Hemelvoorwerpen", "Zielscheurder", "Eeuwig Leven", "Nachtrivier", "Aparantrivier", "Onmogelijke Muur van Darus", "Somsgevuld", "Saurzee", "Mond van Din", "Origina"]
-happens: ["Toestaan Vleeseters", "Ontstaan Bijnabergen", "Vierde Reuzenuitsterving", "Losbreken Volarde"]
-teaches: ["Evolutie", "Ontstaan Vleeseten", "Voedselketen"]
+happens: ["Toestaan Vleeseters", "Ontstaan Bijnabergen", "Vierde Reuzenuitsterving", "Losbreken Volarde", "Metamorfose van Higgis"]
+teaches: ["Evolutie", "Ontstaan Vleeseten", "Voedselketen", "Carnivoren", "Vleeseters", "Jachttechnieken", "Tanden en Klauwen", "Massale Uitsterving", "Insecten", "Aanpassing", "Ecologie", "Natuurlijke Selectie", "Soortvorming", "Klimaatverandering"]
 godlink: ["Feria"]
 genre: ["Actief", "Eng", "Maatschappij", "Educatief", "Overleven", "Goden", "Reizen", "Biologie"]
 

@@ -16,7 +16,7 @@ refers: ["Harap", "Indus", "Zwaarwater", "Sumiser", "Akradi", "Het Grote Badhuis
 happens: ["Ondergang Indus"]
 godlink: ["Ismaraldah", "Jacintah"]
 genre: ["Gesprekken", "Eng", "Maatschappij", "Groeien", "Educatief", "Geschiedenis", "Mysterie"]
-teaches: ["Harappa Beschaving", "Sumer Beschaving", "Clay Bullae"]
+teaches: ["Harappa Beschaving", "Sumer Beschaving", "Clay Bullae", "Indusvallei-beschaving", "Mesopotamië", "Spijkerschrift", "Kleitabletten", "Zegels", "Handel", "Tweestromenland", "Tigris en Eufraat", "Indus", "Irrigatie", "Stadbouw", "Grote Badhuis", "Archeologie", "Zondvloed", "Oude Beschavingen"]
 
 blurb: "Bij een cruciale onderhandeling ontvangt Prebuha de voorspelling dat haar beschaving ten onder zal gaan. Maar het bericht is getekend door iemand die niet hoort te bestaan."
 

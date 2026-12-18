@@ -12,6 +12,8 @@ bundle: "sleepsorcerers-timefolders"
 character: ['Sand King', 'Meogg', 'Parog', 'Holog', 'Olombos']
 refers: ["Cosmo's Final Flight", "Olombos' First Journey", 'Invention of Sleep', 'Protobirds', 'Dodo', 'Apra', 'Apire', 'Gosti', 'Egg Cave', "Soul of Cosmo", 'Law of First Landing', 'Arrival of Seafarers', 'Faraway Islands', 'Sigriplant', 'Cristaltirans']
 happens: ["Olobmos' Second Journey", 'Porto Volo', 'Egg of Olombos', 'Soulprotectors']
+
+teaches: ["Sleep", "Sleep Science", "Sleep Patterns", "Dolphins", "Birds", "Dodo", "Sandman", "Folklore", "Dreams", "Biological Clock", "Age of Discovery", "Seafaring", "Navigation", "Islands", "Extinction"]
 godlink: ['Sand King']
 genre: ["Active", "Battle", "Discovery", "Gods", "Travel", "Creativity", "Sad", "Growth", "Biology", "History"]
 prequel: ['the-great-bustairs']

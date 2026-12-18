@@ -13,6 +13,8 @@ character: ['Ismaraldah', 'Jacintah', 'Didrik', 'Castela', 'Chimp', 'Ape Lord', 
 prequel: []
 refers: ['The Floating Egg', 'The Misplaced Egg', 'Warning for Donte', 'The Wooden Timecore', 'The Kinesh Race', 'Moved Invention of Gunpowder', 'Chiefcloud', 'Donte', 'Coconut Soccer', 'Disk Hockey', 'Comrades without King', 'Dragontimber', 'The Apex Codex', 'Roge', "Elephantic Games", "Franberri Revolution", "Elwar Revolution"]
 happens: ['Battle for Baroke', 'Birth of Amowe']
+
+teaches: ["Time Travel", "Time Paradoxes", "Cause and Effect", "Alternate History", "French Revolution", "American Revolution", "Invention of Gunpowder", "Castles", "Battles", "History", "Choices and Consequences", "Politics", "Freedom"]
 godlink: ['Ismaraldah', 'Jacintah']
 genre: ['Brainteaser', 'Active', "Battle", 'Society', 'Gods', 'Sad', 'Love', 'Survival', 'Espionage', "Snackstory"]
 

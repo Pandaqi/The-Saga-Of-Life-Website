@@ -14,6 +14,8 @@ character: ['Slupper', 'Socipi', 'Solomon', 'Akez', 'Vivienne', 'Oerschildpad', 
 prequel: []
 refers: ['Vensala', 'Verdrag van Vensala', 'Raad van Kame', 'Buitenringen bij Alasti', 'Uitbarstingen bij Alasti', 'Boek van De Waarheid', 'Het Drijvende Ei', 'Horus', 'Slangensuper', 'Gibra', 'Pilaren van Gibra', 'Wijze Uil']
 happens: ['Oerschildpad duikt op', 'Verbanning Solomon', 'Scheiding Schildpadsoorten']
+
+teaches: ["Atlantis", "Plato", "Minoïsche Beschaving", "Vulkaanuitbarsting", "Thera", "Santorini", "Tsunami", "Zeespiegelstijging", "Platentektoniek", "Zeeschildpadden", "Reptielen", "Evolutie", "Ondergang van Beschavingen", "Mythologie", "Archeologie"]
 godlink: ['Vivienne']
 genre: ['Mysterie', 'Gesprekken', 'Mythe', 'Technologie', 'Ontstaan', 'Ontdekking', "Geschiedenis"]
 

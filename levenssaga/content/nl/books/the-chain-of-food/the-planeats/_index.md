@@ -14,6 +14,8 @@ character: ["Kirren", "Arren", "Jannih", "Begha-ti-Rec"]
 prequel: ["the-alien-creatures"]
 refers: ["Omnobereus", "Appareus", "Nimadwerg", "Dinnifee", "AR-BOT", "AR-BRIL", "Nibuwe Stelsel", "CAJAR", "HERO", "Dalas", "Hemelvoorwerpen", "Hemelse Bloemen van Eeris", "Vuurring", "Hespryhond", "Steen van Zekerstof", "Boek der Betekenis", "Radiostilte van Platsu", "Zwoele Zee", "Somnia", "Reuzenstelsel", "Feeënstelsel", "Trevran"]
 happens: ["Kolonie Slangenreus", "Evolutie AR-BOT", "Vergiftiging Planeters"]
+
+teaches: ["Ruimtevaart", "Kunstmatige Intelligentie", "Robots", "Evolutie", "Kosmische Voedselketen", "Buitenaards Leven", "Kolonisatie", "Planeetvernietiging", "Ecologie", "Samenwerking", "Technologie", "Vertrouwen", "Opoffering", "Voedselketen", "Astronomie"]
 godlink: ["Hespryhond"]
 genre: ["Actief", "Eng", "Verdrietig", "Familie", "Overleven", "Technologie", "Wetenschap", "Biologie", "Gevecht"]
 

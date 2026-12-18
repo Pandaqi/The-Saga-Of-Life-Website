@@ -15,7 +15,7 @@ prequel: []
 refers: ["Apranië", "Gulvi", "Raketa", "Donte's Regel", "Noordelijke IJsplaten", "Apra", "Hanghekken", "Wapens van Kran", "Huilnacht", "Wijze Uil", "Valton", "Nibuwe Stelsel"]
 happens: ["Raketrace van Apranië", "Bluf van Kran", "Fluitvaart", "Mindy's Onderzoek"]
 godlink: ['Zandkoning']
-teaches: ['Eerste Wet van Newton', 'Klimaatverandering']
+teaches: ["Eerste Wet van Newton", "Klimaatverandering", "Traagheid", "Kracht en Beweging", "Opwarming van de Aarde", "Luchtvervuiling", "Broeikasgassen", "Koala", "Fluithazen", "Bedreigde Diersoorten", "Uitsterven", "Raketvaart", "Ruimtevaart", "Kernwapens", "Milieu", "Ecologie"]
 genre: ['Actief', 'Verdrietig', 'Liefde', 'Groeien', 'Overleven', 'Toekomst', 'Reizen', 'Spionage']
 
 timeline:

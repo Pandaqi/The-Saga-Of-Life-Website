@@ -1,0 +1,14 @@
+{{- /* Recursive TOC list. Every heading level nests under its parent; the
+       toc-level-* classes and nesting provide the visual indentation. */ -}}
+{{- $headings := .headings -}}
+{{- $nested := .nested | default false -}}
+<ul class="toc-list{{ if $nested }} toc-nested{{ end }}">
+  {{- range $headings }}
+    <li class="toc-item toc-level-{{ .Level }}">
+      <a href="#{{ .ID }}">{{ .Title | plainify | htmlUnescape }}</a>
+      {{- with .Headings }}
+        {{ partial "article-toc-items.html" (dict "headings" . "nested" true) }}
+      {{- end }}
+    </li>
+  {{- end }}
+</ul>

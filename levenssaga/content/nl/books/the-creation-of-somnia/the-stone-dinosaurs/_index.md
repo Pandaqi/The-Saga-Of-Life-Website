@@ -12,7 +12,7 @@ cycle: creation-of-somnia
 bundle: "droomdinos-knuffelgoden"
 character: ['Donte', 'Mami', 'Feria', 'Gulvi', 'Eeris', 'Darus', 'Cosmo', 'Bella', 'Ardex', 'Rexes', 'Willi Kleinwolk', 'Nisah']
 prequel: ['the-banished-siblings']
-teaches: ['Asteroïde', 'Komeet', 'Meteoriet', 'Dinosaurussen', 'Klimaatverandering', 'Evolutie', 'Vogels']
+teaches: ["Asteroïde", "Komeet", "Meteoriet", "Dinosaurussen", "Klimaatverandering", "Evolutie", "Vogels", "Meteoorinslag", "Vleeseters", "Planteneters", "Alleseters", "IJstijd", "Veren", "Massale Uitsterving", "Krijt-Paleogeen", "Pangea", "Fossielen", "Pterosauriërs", "Zoogdieren", "Aanpassing"]
 refers: ['De Langnek', 'De Vleugel', 'De Wijze Zee', 'De Levensboom', 'Het Dinonest', 'Mond van Din', 'Saurzee', 'Het Spookden', 'De Spookvogel', 'Het Groene Pad', 'Het Bruine Pad', 'Troonpad', 'Horizonreus', 'Donderwoud', "Dolfijnenpas", "Onmogelijke Muur van Darus", "Taxeies", "Zyme"]
 happens: ['Ondergang van Dinosaurussen', 'Asteroïde van Karet', 'Gosti leert Klimmen', 'Derde IJstijd', 'Rampgrotten', "Donte's Regel", "Waarschuwing voor Donte", "Schuldgevoel van de Gosti"]
 godlink: ['Nisah']

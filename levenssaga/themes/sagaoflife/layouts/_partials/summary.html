@@ -35,15 +35,25 @@
   {{ $book = partial "func/get-book.html" (dict "context" . "bundle" $bundle_slug) }}
 {{ end }}
 {{ $with_cover := and $book $book.has_cover }}
+{{ $cover_left := false }}
+{{ if $with_cover }}
+  {{ $cover_left = eq (mod (int .Weight) 2) 0 }}
+  {{ if .Params.book }}
+    {{ $siblings := where site.Pages "Params.bundle" $bundle_slug }}
+    {{ range $i, $sibling := $siblings.ByWeight }}
+      {{ if eq $sibling.RelPermalink $.RelPermalink }}{{ $cover_left = eq (mod $i 2) 1 }}{{ end }}
+    {{ end }}
+  {{ end }}
+{{ end }}
 
-<section class="summary {{ $color }}{{ if $with_cover }} summary--with-cover{{ end }}"
+<section class="summary {{ $color }}{{ if $with_cover }} summary--with-cover{{ end }}{{ if and $with_cover $cover_left }} summary--cover-left{{ end }}"
         {{ if eq $type "template" }} style="display:none;" id="hidden-summary-template" {{ end }}
         >
 
   <a href="{{ .RelPermalink }}" class="neutral-link block w-full h-full p-4xl summary-link">
 
     {{ if $with_cover }}
-      <img class="summary-book-cover" src="{{ $book.cover }}" alt="" width="300" height="450" loading="lazy" decoding="async">
+      <img class="summary-book-cover{{ if $cover_left }} summary-book-cover--left{{ end }}" src="{{ $book.cover }}" alt="" width="300" height="450" loading="lazy" decoding="async">
     {{ end }}
 
     <div class="summary-body">

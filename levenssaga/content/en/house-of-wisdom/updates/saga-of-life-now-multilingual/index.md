@@ -2,7 +2,7 @@
 title: "The Saga of Life: Now Multilingual"
 date: 2023-07-05
 description: "How I made The Saga of Life multilingual in three days: from Hugo's i18n system and translation keys to dynamic scripts and a language button."
-type: wisdom
+type: update
 translationKey: "saga-of-life-now-multilingual"
 ---
 

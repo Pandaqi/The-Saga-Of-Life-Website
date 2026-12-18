@@ -15,7 +15,7 @@ refers: ["Garda", "Loveline", "Forest of the Fallen", "Bearchitects", "Ancient T
 happens: ["Neverending Fires of Tresmo", "Birth of Gigants", "The Alchemist's Gambit"]
 godlink: ["Feria", "Permiox"]
 genre: ["Active", "Sad", "Love", "Family", "Discovery", "Creation", "Survival", "Important", "Magic", "Science"]
-teaches: ["Thermal Energy", "Discovery of Fire"]
+teaches: ["Thermal Energy", "Discovery of Fire", "Heat", "Friction", "Combustion", "Fire", "States of Matter", "Atoms", "Molecules", "Firebreaks", "Firefighting", "Forest Fires", "Ancient Greece", "Greek City-States", "Democracy", "Divide and Conquer", "Energy Transfer"]
 
 blurb: "A tempting magic comes to light, one that allows you to freeze a moment in time. When experiments with fire get out of control, the forest must choose between fleeing, or risking its lives for the magic of forever beautiful and wise."
 

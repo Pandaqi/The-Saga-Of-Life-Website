@@ -15,7 +15,7 @@ refers: ["Maanlezen", "Zonlezen", "Amor", "Barbaren", "Traferia", "Krysnadom", "
 happens: ["Opkomst Ottomaanse Rijk", "Val Ottomaanse Rijk", "Val van Kristinapal"]
 godlink: ["Chonib", "Enra"]
 genre: ["Gesprekken", "Verdrietig", "Liefde", "Creativiteit", "Geschiedenis", "Maatschappij"]
-teaches: ["Ottomaanse Rijk", "Byzantijnse Rijk", "Renaissance", "Charles de Tweede", "Colombus"]
+teaches: ["Ottomaanse Rijk", "Byzantijnse Rijk", "Renaissance", "Charles de Tweede", "Colombus", "Val van Constantinopel", "Istanbul", "Devshirme", "Janitsaren", "Ottomaanse Veroveringen", "Ontdekking van Amerika", "Zijdenroute", "Islamitische Kunst", "Architectuur", "Moskeeën", "Handel", "Middeleeuwen", "Val van het Ottomaanse Rijk", "Eerste Wereldoorlog", "Midden-Oosten", "Kunst en Cultuur"]
 
 blurb: "Dankzij een mysterieuze Maanlezer wordt Otto's rijk het grootste ter wereld. Maar als Otto in gevaar komt, moeten zijn kinderachtige zoons, een tot slaaf gemaakte soldaat en de maan zelf handelen om het rijk bij elkaar te houden---of het juist uit elkaar te trekken."
 

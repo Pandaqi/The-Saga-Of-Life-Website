@@ -15,7 +15,7 @@ refers: ["Slumberland", "Babblebrothers", "Fifty Treetowers of Slumberland", "Fl
 happens: ["Attack on Slumberland", "Humans forget Slumberland"]
 godlink: ["Ismaraldah"]
 genre: ["Active", "Sad", "Friendship", "Society", "Growth", "Important", "Magic", "Gods", "Snackstory", "Battle"]
-teaches: []
+teaches: ["Nature Conservation", "Deforestation", "Sloths", "Rainforest", "Ecology", "Biodiversity", "Nature versus Culture", "Happiness", "Goals", "Memory and Forgetting", "Ethics", "Exploration", "Tourism", "Responsibility", "Myth", "Prejudice"]
 
 blurb: "Slumberland, the beautiful territory of the sloths, is cursed. A stranger finds their home and is surprised humans never discovered it before. But when the sloths ask her to find an antidote, they quickly learn not all humans can be trusted."
 

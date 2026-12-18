@@ -14,6 +14,8 @@ character: ['Hera', 'Casjara', 'Simmo', 'Mindy', 'Vaia', 'Jacintah']
 prequel: ['the-black-sky']
 refers: ['Amor', 'Vierkei', 'Trevran', 'Bombrokken', "Mindy's Onderzoek", "Nibuwe Stelsel", "Raketrace van Apranië", 'Babbelbroers', 'Platsu', 'Steen van Platsu', "Kurijn", "Wilplink", "Cosmo"]
 happens: ['Dood Mindy', 'Oprichting CAJARA', "Radiostilte van Platsu", "Oprichting HERO"]
+
+teaches: ["Ruimtevaart", "Interstellaire Reizen", "Kolonisatie van Planeten", "Buitenaards Leven", "Eerste Contact", "Interstellaire Communicatie", "Fermi-paradox", "Radiogolven", "Zoektocht naar Leven", "Astronomie", "Planeten", "Taal en Communicatie", "Angst voor het Onbekende", "Beschaving", "Moed"]
 godlink: ["Jacintah"]
 genre: ["Gesprekken", "Eng", "Liefde", "Groeien", "Overleven", "Toekomst", "Gevecht", "Biologie"]
 

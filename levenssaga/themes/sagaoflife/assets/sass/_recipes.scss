@@ -390,13 +390,24 @@ a:hover .story-icon:not(.inversion-disabled) {
 }
 
 .text-center.drop-cap::first-letter,
+.text-center .drop-cap::first-letter {
+  float: none;
+  font-family: var(--font-family-dropcap);
+  font-style: normal;
+  font-weight: normal;
+  font-size: var(--font-size-lg);
+  line-height: 1;
+  margin: 0;
+}
+
 .text-center.drop-cap-lg::first-letter,
-.text-center .drop-cap::first-letter,
 .text-center .drop-cap-lg::first-letter {
   float: none;
-  font-family: inherit;
-  font-size: inherit;
-  line-height: inherit;
+  font-family: var(--font-family-dropcap);
+  font-style: normal;
+  font-weight: normal;
+  font-size: var(--font-size-2xl);
+  line-height: 1;
   margin: 0;
 }
 
@@ -1209,8 +1220,9 @@ a:hover .story-icon:not(.inversion-disabled) {
 
 .home-page-hints {
   margin: var(--space-m) 0 0;
-  font-size: var(--font-size-btn);
-  line-height: var(--line-height-snug);
+  font-size: var(--font-size-s);
+  line-height: var(--line-height-base);
+  opacity: var(--opacity-80);
 }
 
 .buy-buttons {
@@ -1235,14 +1247,31 @@ a:hover .story-icon:not(.inversion-disabled) {
   font-size: var(--font-size-btn);
   line-height: var(--line-height-tight);
   text-decoration: none;
-  transition: var(--transition-colors);
+  transition: var(--transition-btn);
 }
 
 .buy-btn:hover {
   background-color: var(--btn-bg-hover);
   color: var(--btn-text-hover);
-  filter: brightness(1.15);
+  filter: brightness(1.12);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-btn-hover);
   text-decoration: none;
+}
+
+.buy-btn:active {
+  transform: translateY(0);
+  box-shadow: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .buy-btn {
+    transition: var(--transition-colors);
+  }
+
+  .buy-btn:hover {
+    transform: none;
+  }
 }
 
 .buy-btn-format {
@@ -1339,6 +1368,14 @@ a:hover .story-icon:not(.inversion-disabled) {
   margin: var(--space-m) 0;
 }
 
+.book-promo-intro p {
+  margin: 0;
+}
+
+.book-promo-intro p + p {
+  margin-top: var(--space-m);
+}
+
 .book-promo-note {
   margin: 0;
 }
@@ -1366,15 +1403,16 @@ a:hover .story-icon:not(.inversion-disabled) {
   margin-bottom: var(--space-xl);
 }
 
-/* On a bundle page the showcase sits flat on the page (no box around it) and
-   uses the full page width: buy text on the left, a larger cover on the right
-   that matches the height of the text column. */
+/* Bundle and story promos sit flat on the page (no box around them) and use
+   the full page width: a large cover on the left, text and buttons on the
+   right. The blurb or title block fills the right column so the cover can be
+   tall and impressive. */
 .book-promo--showcase {
   display: flex;
-  flex-direction: row-reverse;
+  flex-direction: row;
   align-items: stretch;
   gap: var(--space-6xl);
-  max-width: var(--width-page);
+  max-width: var(--width-full);
   margin: 0 auto var(--space-8xl);
   padding: 0;
   border: none;
@@ -1394,6 +1432,19 @@ a:hover .story-icon:not(.inversion-disabled) {
   height: auto;
   aspect-ratio: var(--aspect-book-cover);
   object-fit: cover;
+}
+
+.book-promo--showcase .book-promo-body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.book-promo--showcase .book-promo-intro {
+  margin: 0 0 var(--space-l);
+  font-size: var(--font-size-base);
+  line-height: var(--line-height-base);
+  font-style: italic;
 }
 
 .story-lock-card {
@@ -1419,7 +1470,7 @@ a:hover .story-icon:not(.inversion-disabled) {
 
 .reader-demo-banner {
   max-width: var(--width-content);
-  margin: var(--space-xl) auto var(--space-2xl);
+  margin: var(--space-xl) 0 var(--space-2xl);
   padding: var(--space-m) var(--space-xl);
   border-left: var(--border-width-wide) solid var(--link-color);
   border-radius: var(--corner-radius-s);
@@ -1455,8 +1506,12 @@ a:hover .story-icon:not(.inversion-disabled) {
     justify-content: center;
   }
 
-  /* Narrow screens: the showcase cover takes the full width, the buttons
-     wrap below it and every text line is centered. */
+}
+
+/* Stack the showcase earlier than the default promo: the large cover needs
+   room for the text column beside it. The cover stays large but capped,
+   centered, with the buttons wrapping below it and every text line centered. */
+@media (max-width: t.$breakpoint-large) {
   .book-promo--showcase {
     flex-direction: column;
     align-items: center;
@@ -1468,7 +1523,7 @@ a:hover .story-icon:not(.inversion-disabled) {
   .book-promo--showcase .book-promo-cover {
     flex: none;
     width: 100%;
-    max-width: 100%;
+    max-width: var(--width-book-promo-showcase-cover);
   }
 
   .book-promo--showcase .book-promo-body {
@@ -1508,13 +1563,115 @@ a:hover .story-icon:not(.inversion-disabled) {
   object-fit: cover;
   pointer-events: none;
   user-select: none;
-  transform: translateX(50%);
+  transform: translateX(var(--summary-cover-shift-shown));
   -webkit-mask-image: var(--mask-cover-fade);
   mask-image: var(--mask-cover-fade);
 }
 
+.summary-book-cover--left {
+  right: auto;
+  left: 0;
+  transform: translateX(calc(-1 * var(--summary-cover-shift-shown)));
+  -webkit-mask-image: var(--mask-cover-fade-left);
+  mask-image: var(--mask-cover-fade-left);
+}
+
 [data-theme="contrast"] .summary-book-cover {
   display: none;
+}
+
+// Story card cover readability options, chosen with params.summaryCoverStyle.
+// The cover stays in the background in every option.
+[data-summary-cover-style="glow"] .summary--with-cover,
+[data-summary-cover-style="outline"] .summary--with-cover {
+  --summary-text-halo: var(--scheme-summary-bg);
+}
+
+[data-summary-cover-style="glow"] .summary--with-cover:hover,
+[data-summary-cover-style="glow"] .summary--with-cover:focus-within,
+[data-summary-cover-style="outline"] .summary--with-cover:hover,
+[data-summary-cover-style="outline"] .summary--with-cover:focus-within {
+  --summary-text-halo: var(--scheme-summary-hover-bg);
+}
+
+[data-summary-cover-style="glow"] .summary--with-cover .summary-body {
+  text-shadow:
+    0 0 var(--summary-halo-tight) var(--summary-text-halo),
+    0 0 var(--summary-halo-tight) var(--summary-text-halo),
+    0 0 var(--summary-halo-mid) var(--summary-text-halo),
+    0 0 var(--summary-halo-wide) var(--summary-text-halo);
+}
+
+[data-summary-cover-style="outline"] .summary--with-cover .summary-body {
+  text-shadow:
+    var(--summary-halo-outline) 0 0 var(--summary-text-halo),
+    calc(-1 * var(--summary-halo-outline)) 0 0 var(--summary-text-halo),
+    0 var(--summary-halo-outline) 0 var(--summary-text-halo),
+    0 calc(-1 * var(--summary-halo-outline)) 0 var(--summary-text-halo),
+    var(--summary-halo-outline) var(--summary-halo-outline) 0 var(--summary-text-halo),
+    calc(-1 * var(--summary-halo-outline)) var(--summary-halo-outline) 0 var(--summary-text-halo),
+    var(--summary-halo-outline) calc(-1 * var(--summary-halo-outline)) 0 var(--summary-text-halo),
+    calc(-1 * var(--summary-halo-outline)) calc(-1 * var(--summary-halo-outline)) 0 var(--summary-text-halo);
+}
+
+[data-summary-cover-style="move-text"] .summary--with-cover .summary-link {
+  padding-right: calc(var(--space-4xl) + var(--summary-cover-text-offset));
+}
+
+[data-summary-cover-style="move-text"] .summary--with-cover.summary--cover-left .summary-link {
+  padding-right: var(--space-4xl);
+  padding-left: calc(var(--space-4xl) + var(--summary-cover-text-offset));
+}
+
+@media (max-width: t.$breakpoint-medium) {
+  [data-summary-cover-style="move-text"] {
+    --summary-cover-text-offset: var(--summary-cover-text-offset-mobile);
+  }
+}
+
+[data-summary-cover-style="hover-fade"] .summary-book-cover {
+  transition: var(--transition-summary-cover);
+}
+
+[data-summary-cover-style="hover-fade"] .summary:hover .summary-book-cover,
+[data-summary-cover-style="hover-fade"] .summary:focus-within .summary-book-cover {
+  opacity: var(--opacity-0);
+}
+
+[data-summary-cover-style="hover-reveal"] .summary-book-cover {
+  opacity: var(--opacity-15);
+  transform: translateX(var(--summary-cover-shift-hidden));
+  transition: var(--transition-summary-cover);
+}
+
+[data-summary-cover-style="hover-reveal"] .summary-book-cover--left {
+  transform: translateX(calc(-1 * var(--summary-cover-shift-hidden)));
+}
+
+[data-summary-cover-style="hover-reveal"] .summary:hover .summary-book-cover,
+[data-summary-cover-style="hover-reveal"] .summary:focus-within .summary-book-cover {
+  opacity: var(--opacity-100);
+  transform: translateX(var(--summary-cover-shift-shown));
+}
+
+[data-summary-cover-style="hover-reveal"] .summary:hover .summary-book-cover--left,
+[data-summary-cover-style="hover-reveal"] .summary:focus-within .summary-book-cover--left {
+  transform: translateX(calc(-1 * var(--summary-cover-shift-shown)));
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-summary-cover-style="hover-fade"] .summary-book-cover,
+  [data-summary-cover-style="hover-reveal"] .summary-book-cover {
+    transition: none;
+  }
+
+  [data-summary-cover-style="hover-reveal"] .summary-book-cover {
+    transform: translateX(var(--summary-cover-shift-shown));
+  }
+
+  [data-summary-cover-style="hover-reveal"] .summary-book-cover--left {
+    transform: translateX(calc(-1 * var(--summary-cover-shift-shown)));
+  }
 }
 
 .story-book-available {
@@ -1578,6 +1735,51 @@ a:hover .story-icon:not(.inversion-disabled) {
   font-size: var(--font-size-2xs);
   font-style: italic;
   opacity: var(--opacity-80);
+}
+
+// Bundle overview toolbar: sort note, reverse toggle and live search
+.bundle-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-m);
+  max-width: var(--width-content);
+  margin: 0 auto var(--space-5xl);
+}
+
+.bundle-order-note {
+  margin: 0;
+  font-size: var(--font-size-btn);
+  font-style: italic;
+  opacity: var(--opacity-75);
+}
+
+.bundle-sort-toggle {
+  width: var(--width-auto);
+  margin: 0;
+}
+
+.bundle-search {
+  flex: 1 1 auto;
+  min-width: 0;
+  max-width: var(--width-content);
+}
+
+.bundle-search input[type="search"] {
+  width: var(--width-full);
+  padding: var(--space-m) var(--space-l);
+  border: var(--border-width-thin) solid var(--color-border-muted);
+  border-radius: var(--corner-radius-s);
+  background-color: var(--color-input-bg);
+  color: var(--color-input-text);
+  font-size: var(--font-size-btn);
+}
+
+.bundle-no-results {
+  margin: var(--space-4xl) 0;
+  font-style: italic;
+  text-align: center;
 }
 
 @media (max-width: t.$breakpoint-medium) {
@@ -1886,11 +2088,12 @@ a.wisdom-badge:focus-visible {
 }
 
 /* Every TOC entry uses the same (small) size. Level depth is shown only by
-   indentation; the list content sits slightly away from its left border. */
-.toc-list {
+   indentation; the list content sits slightly away from its left border.
+   `ul.toc-list` has enough specificity to beat the base list reset. */
+ul.toc-list {
   position: relative;
   margin: 0;
-  padding: 0 0 0 var(--space-l);
+  padding: 0 0 0 var(--space-2xl);
   border-left: var(--border-width-thin) solid var(--color-border-muted);
   list-style-type: none;
   font-size: var(--font-size-2xs);
@@ -1913,11 +2116,29 @@ a.wisdom-badge:focus-visible {
   text-decoration: underline;
 }
 
-.toc-nested {
-  margin: var(--space-3xs) 0 var(--space-3xs) var(--space-xl);
+ul.toc-list.toc-nested {
+  margin: var(--space-3xs) 0;
   padding-left: 0;
   border-left: none;
   font-size: inherit;
+}
+
+/* Indentation follows the real heading level, so skipped levels still shift
+   further to the right. */
+.toc-item.toc-level-3 > a {
+  padding-left: var(--space-xl);
+}
+
+.toc-item.toc-level-4 > a {
+  padding-left: var(--space-5xl);
+}
+
+.toc-item.toc-level-5 > a {
+  padding-left: var(--space-7xl);
+}
+
+.toc-item.toc-level-6 > a {
+  padding-left: var(--space-9xl);
 }
 
 .toc-current > a,
@@ -1934,7 +2155,7 @@ a.wisdom-badge:focus-visible {
 }
 
 .article-related--top {
-  margin: var(--space-xl) 0 var(--space-m);
+  margin: var(--space-xl) 0 var(--space-5xl);
 }
 
 .article-related p {

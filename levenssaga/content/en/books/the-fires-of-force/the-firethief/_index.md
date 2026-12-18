@@ -15,7 +15,7 @@ refers: ["Toxotes", "Richersoul District", "Amori Republic", "Restaurant Dilova"
 happens: ["The Gorilla Gods", "Death of Alix", "Capture of Ruby", "Curse of the Leaky Buckets"]
 godlink: ["Ardex", "Feria", "Eeris"]
 genre: ["Active", "Sad", "Society", "Family", "Love", "Gods", "Science", "History", "Crime", "Growth"]
-teaches: ["Gravitational Force", "Gravitational Energy", "History of Rome"]
+teaches: ["Gravitational Force", "Gravitational Energy", "History of Rome", "Gravity", "Mass and Weight", "Universal Gravitation", "Roman Republic", "Roman Empire", "Etruscans", "Roman Senate", "Consuls", "Aqueducts", "Vigiles", "Fire Brigade", "Roman Civil Service", "Citizenship", "Freedom"]
 
 blurb: "A gang of thieves terrorizes innocents, abusing fire and war on the city walls. Nobody can catch them, and all who try soon lose the will to live. The first ever fire brigade stands alone, albeit clumsily, in preventing the collapse of mighty Amor."
 

@@ -1,19 +1,17 @@
-{{- /* A cover plus buy buttons for a bundle.
+{{- /* A cover plus buy buttons for a bundle, always in the full-width showcase layout.
        Input: dict "context" PAGE "bundle" SLUG (optional) "book" BOOK (optional)
-       "variant" "default|locked|showcase" "heading" TEXT "intro" HTML
-       "show_free" BOOL "compact" BOOL */ -}}
+       "heading" TEXT "intro" HTML "show_free" BOOL "compact" BOOL */ -}}
 {{- $context := .context -}}
 {{- $book := .book -}}
 {{- if not $book -}}
   {{- $book = partial "func/get-book.html" (dict "context" $context "bundle" .bundle) -}}
 {{- end -}}
 {{- if $book -}}
-{{- $variant := .variant | default "default" -}}
 {{- $heading := .heading | default (i18n "buy-book-heading") -}}
 {{- $intro := .intro | default "" -}}
 {{- $show_free := .show_free | default false -}}
 {{- $compact := .compact | default false -}}
-<section class="book-promo book-promo--{{ $variant }}" aria-label="{{ i18n "buy-book-heading" }}">
+<section class="book-promo book-promo--showcase" aria-label="{{ i18n "buy-book-heading" }}">
   {{- if $book.has_cover -}}
   <a class="book-promo-cover" href="{{ $book.bundle_url }}">
     <img src="{{ $book.cover }}" alt="{{ i18n "buy-book-cover-alt" (dict "Title" $book.title) }}" width="300" height="450" loading="lazy" decoding="async">
@@ -25,7 +23,7 @@
     </p>
     <h2 class="book-promo-title">{{ $heading }}</h2>
     <p class="book-promo-book">{{- if $book.bundle_url -}}<a href="{{ $book.bundle_url }}">{{ $book.title }}</a>{{- else -}}{{ $book.title }}{{- end -}}</p>
-    {{- with $intro }}<p class="book-promo-intro">{{ . | safeHTML }}</p>{{ end -}}
+    {{- with $intro }}<div class="book-promo-intro">{{ . | safeHTML }}</div>{{ end -}}
     {{- if $book.has_links -}}
       {{- if not $compact }}<p class="book-promo-note">{{ i18n "buy-book-note" }}</p>{{ end -}}
       {{ partial "buy-buttons.html" (dict "links" $book.links "context" $context "compact" $compact) }}

@@ -15,7 +15,7 @@ character: ['Ardex', 'Oeros', 'Gaia']
 prequel: []
 refers: ["Prophecy of Guds", "Heavenmatter", "Heavenly Palace", "Dalas", "Zyme", "Earthwaker", "Skydancer", "Sunbeamer", "Garden of Eden"]
 happens: ["Creation Firering", "Creation Firefeaster", "Jailing of Ardex", "Birth of Ardex"]
-teaches: []
+teaches: ["Greek Mythology", "Creation Myths", "Supreme Gods", "Prophecies", "Meaning of Life", "Parenting", "Hubris", "Wars of the Gods", "Mythmaking", "Good and Evil", "Free Will", "Responsibility", "Loneliness", "Elements", "Garden of Eden", "Religion"]
 godlink: ['Ardex']
 genre: ["Starter", "Brainteaser", "Sad", "Family", "Creation", "Gods", "Biology"]
 

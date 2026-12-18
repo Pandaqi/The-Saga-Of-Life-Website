@@ -11,7 +11,7 @@ cycle: creation-of-somnia
 bundle: "turtles-shadowshifters"
 character: ['Jaco', 'Gidi', 'Halek', 'Anniwe', 'Isis']
 prequel: ['the-turtle-town']
-teaches: ['Egyptian Mythology']
+teaches: ["Egyptian Mythology", "Isis and Osiris", "Ra", "Pharaoh", "Pyramids", "Mummification", "Hieroglyphs", "Egyptian Architecture", "Limestone", "Desert", "Nile", "Agriculture", "Gazelles", "Belief and Religion", "Death and Burial Rituals"]
 refers: ['Followers of Ra', 'Religion of the Banished', "Florisian Faith", 'Wo Chiefcloud', 'Donte', 'Ra', 'Desertglass', 'Pearl Pyramid', 'Gripglass', 'Demise of the Gazelles', 'Royal Gazelles', 'Survival of the Toughest Tiger', 'Heroeshaven', 'Bank of Heroeshaven', 'The Floating Egg']
 happens: ['Unwanted King of Floria', 'The First Grass Seed', 'Shadowshifter Extinction', 'Curse of Isis', 'The Pearlpath']
 godlink: ['Isis']

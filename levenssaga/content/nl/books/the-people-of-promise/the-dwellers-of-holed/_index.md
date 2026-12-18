@@ -12,10 +12,10 @@ bundle: "vergeetverven-grotsterven"
 character: ["Tibre Hol", "Jassia Hol", "Zandir Hol", "Piponre Hol", "Enra", "Borrick Hol"]
 prequel: []
 refers: ["CAJARA", "Marmir", "Bescherming van Hol"]
-happens: []
+happens: ["Vallende Gloeilampen", "Ontdekking Batterij", "Vondst Brokkenpiloot", "Dood Zandir", "Feest van de Dwellers", "Hol Eindigt Opnieuw"]
 godlink: ["Enra"]
 genre: ["Breinbreker", "Familie", "Verdrietig", "Ontdekking", "Mysterie", "Toekomst", "Tussendoortje"]
-teaches: []
+teaches: ["Verloren Beschavingen", "Grottekeningen", "Grotten", "Terugval van Beschaving", "Kennisverlies", "Archeologie", "Ruimtevaart", "Gloeilampen", "Batterijen", "Elektriciteit", "Energie", "Dierenverering", "Mythevorming", "Geschiedenis", "Geheugen", "Overleven", "Hoop", "Filosofie", "Evolutie", "Toekomst"]
 
 blurb: "Op de planeet Hol vallen gloeilampen uit de lucht, vereren dieren de mensen, en bevatten de grotmuren vage boodschappen. Terwijl Tibre de mysteries van Hol ontrafelt, verliest hij steeds meer de hoop dat zijn Holbewoners nog lang zullen leven."
 

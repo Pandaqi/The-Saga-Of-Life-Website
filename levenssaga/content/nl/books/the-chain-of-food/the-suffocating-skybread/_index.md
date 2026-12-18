@@ -14,6 +14,8 @@ character: ["Dannis", "Pin", "Bitz", "Bilara", "Apenheer", "Didrik", "Widagai"]
 prequel: []
 refers: ["Godelieven", "Vrijdieven", "Zuidelijke IJsplaten", "Elwar", "Cariboon", "Casbrita", "Origina", "Spooklanden", "Hemelvoorwerpen", "Steen van Zekerstof", "Frambozenbos", "Duivenland", "Juradom", "Zeepaardstrand", "Berenbouwers", "Windvlaagvleugel", "Pi", "Liefdesmuur", "Balkze", "Midterrazee", "Hongerbij", "Afspraak van Haggel", "Magie van Langleven", "Knobbelprijs", "Hemelse Bloemen van Eeris", "Sikkel-B"]
 happens: ["Ontdekking Kunstmest", "Gebruik Mosterdgas", "Knobbelprijs voor Bitz", "Escalatie Tweede Conflict"]
+
+teaches: ["Eerste Wereldoorlog", "Guano", "Stikstof", "Kunstmest", "Haber-Bosch", "Chemische Wapens", "Mosterdgas", "Chloorgas", "Loopgravenoorlog", "Bondgenootschappen", "Wapenwedloop", "Clara Immerwahr", "Fritz Haber", "Nobelprijs", "Explosieven", "Militaire Technologie", "Voedselvoorziening", "Eiwitten"]
 godlink: ["Didrik"]
 genre: ["Actief", "Breinbreker", "Verdrietig", "Vriendschap", "Educatief", "Belangrijk", "Geschiedenis", "Wetenschap", "Gevecht"]
 

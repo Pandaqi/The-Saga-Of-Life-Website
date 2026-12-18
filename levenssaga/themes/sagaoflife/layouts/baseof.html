@@ -1,6 +1,9 @@
 <!DOCTYPE html>
 {{ $lang := .Language.Lang }}
-<html lang="{{ $lang }}">
+{{ $cover_style := .Site.Params.summaryCoverStyle | default "glow" }}
+{{ $allowed_cover_styles := slice "glow" "outline" "move-text" "hover-fade" "hover-reveal" }}
+{{ if not (in $allowed_cover_styles $cover_style) }}{{ $cover_style = "glow" }}{{ end }}
+<html lang="{{ $lang }}" data-summary-cover-style="{{ $cover_style }}">
   <head>
     {{ block "head" . }}
       {{- partial "head.html" . -}}

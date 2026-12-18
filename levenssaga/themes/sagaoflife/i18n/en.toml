@@ -237,6 +237,24 @@
 [bundle-back]
     other = "All bundles"
 
+[bundle-sort-newest]
+    other = "Sorted newest first"
+
+[bundle-sort-oldest]
+    other = "Sorted oldest first"
+
+[bundle-reverse]
+    other = "Reverse order"
+
+[bundle-search-label]
+    other = "Search bundles"
+
+[bundle-search-placeholder]
+    other = "Search bundles by name or number"
+
+[bundle-no-results]
+    other = "No bundles match your search."
+
 [taxonomy-timeperiod]
     other = "Below are all the stories taking place in the time period &ldquo;<em>{{ . }}</em>&rdquo;."
 

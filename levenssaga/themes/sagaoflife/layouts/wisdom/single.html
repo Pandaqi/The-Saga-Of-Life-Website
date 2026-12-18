@@ -59,12 +59,12 @@
         {{ if or $newer $older }}
           <nav class="article-navigation article-navigation--blog" aria-label="{{ i18n "wisdom-more" }}">
             {{ if $newer }}
-              <a class="btn prev p-xl my-xl font-size-base" href="{{ $newer.RelPermalink }}">&laquo; {{ i18n "wisdom-newer" }} <span class="article-nav-title">{{ $newer.Title }}</span></a>
+              <a class="btn prev p-xl my-xl font-size-base" href="{{ $newer.RelPermalink }}">&laquo; <span class="article-nav-title">{{ $newer.Title }}</span></a>
             {{ else }}
               <div class="prev-disabled">{{ i18n "wisdom-latest" }}</div>
             {{ end }}
             {{ if $older }}
-              <a class="btn next p-xl my-xl font-size-base" href="{{ $older.RelPermalink }}">{{ i18n "wisdom-older" }} <span class="article-nav-title">{{ $older.Title }}</span> &raquo;</a>
+              <a class="btn next p-xl my-xl font-size-base" href="{{ $older.RelPermalink }}"><span class="article-nav-title">{{ $older.Title }}</span> &raquo;</a>
             {{ else }}
               <div class="next-disabled">{{ i18n "wisdom-oldest" }}</div>
             {{ end }}

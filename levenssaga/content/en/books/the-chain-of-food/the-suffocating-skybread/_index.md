@@ -13,6 +13,8 @@ character: ["Dannis", "Pin", "Bitz", "Bilara", "Apenheer", "Didrik", "Widagai"]
 prequel: []
 refers: ["Godesweets", "Freethieves", "Southern Icesheets", "Elwar", "Caribean", "Casbrita", "Origina", "Ghostlands", "Heavenmatter", "Stone of Destinydust", "Frambozi Forest", "Doveland", "Juradom", "Seahorse Beach", "Bearchitects", "Windgustwing", "Pi", "Lovewall", "Balkze", "Midterra Sea", "Hungerbee", "Treaty of Haggel", "Magic of Longlife", "Knobbel Price", "Heavenly Flowers", "Sikkel-B"]
 happens: ["Discovery Fertilizer", "Usage Mustard Gas", "Knobbel Price for Bitz", "Escalation Second Conflict"]
+
+teaches: ["World War I", "Guano", "Nitrogen", "Fertilizer", "Haber-Bosch Process", "Chemical Weapons", "Mustard Gas", "Chlorine Gas", "Trench Warfare", "Alliances", "Arms Race", "Clara Immerwahr", "Fritz Haber", "Nobel Prize", "Explosives", "Military Technology", "Food Supply", "Proteins"]
 godlink: ["Didrik"]
 genre: ["Active", "Brainteaser", "Sad", "Friendship", "Educational", "Important", "History", "Science", "Battle"]
 

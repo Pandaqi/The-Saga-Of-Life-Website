@@ -13,6 +13,8 @@ character: ['Bella', 'Cosmo', 'Eeris', 'Darus', 'Dilova', 'Fiante', 'Abrahon'] #
 prequel: ['the-stone-dinosaurs']
 refers: ['Nightriver', 'Sunset River', 'Maybemountains', 'Wildplains of Wit', 'The Ghostbird', 'The Midterra Sea', 'Atheeni']
 happens: ['The Big Stairs', 'Stairsleep', 'Dracs', 'Clansteads']
+
+teaches: ["Ancient Greece", "Greek City-States", "Draco", "Written Laws", "Justice", "Philosophy", "Hubris", "Pterosaurs", "Evolution", "Flight", "Tower of Babel", "Architecture", "Gods and Mythology"]
 godlink: ['Bella', 'Eeris', 'Cosmo', 'Darus']
 genre: ["Dialogue", 'Society', 'Discovery', 'Creation', 'Gods', 'Espionage', 'Crime', "Biology"]
 

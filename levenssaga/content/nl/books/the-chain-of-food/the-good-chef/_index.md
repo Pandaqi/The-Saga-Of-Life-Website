@@ -14,6 +14,8 @@ character: ["Chef", "Minnekeria", "Perzwa", "Sulliwe", "Olm"]
 prequel: []
 refers: ["Origina", "Floria", "Traferia", "Tweede Troon van Darus", "Onmogelijke Muur van Darus", "Bultbaracht", "Tegenspoedtulp", "Dinolief", "Zeezot", "Boek der Betekenis", "Amor", "Liefdesmuur", "Primas", "Slangensoep", "Frambozenbos", "Fruitgaard", "Heldehaven", "Groene Pad", "Matenhaven", "Madaska", "Saurzee", "Mond van Din", "Gifgordel", "Paraat", "Soliduri", "Schola", "Karma", "Giganten", "Explosie Gifbom", "Esprante", "Vijftig Boomtorens van Luiland", "Noordelijke IJsplaten", "Dauwdoris", "Equator"]
 happens: ["Ontstaan Grijpglas", "Verbanning Woestijnvossen", "Nepvergiftiging van Sulliwe"]
+
+teaches: ["Koken", "Recepten", "Brood", "Bakken", "Fotosynthese", "Landbouw", "Domesticatie", "Voedselbereiding", "Voedselbewaring", "Fermentatie", "Karma", "Hindoeïsme", "Boeddhisme", "Reizen", "Geografie", "Biomen", "Regenwoud", "Delen en Zorg"]
 godlink: ["Minnekeria"]
 genre: ["Gesprekken", "Ontdekking", "Reizen", "Goden", "Misdaad", "Groeien", "Biologie"]
 

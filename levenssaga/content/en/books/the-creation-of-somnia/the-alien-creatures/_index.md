@@ -13,6 +13,8 @@ character: ['Hera', 'Casjara', 'Simmo', 'Mindy', 'Vaia', 'Jacintah']
 prequel: ['the-black-sky']
 refers: ['Amor', 'Fourstone', 'Trevran', 'Bombbricks', "Mindy's Research", "Nibuwe System", "Rocketrace of Aprania", 'Babbling Brothers', 'Platsu', 'Stone of Platsu', "Kurin", "Wilplin", "Cosmo"]
 happens: ['Death Mindy', 'Creation CAJARA', "Creation HERO", "Radio Silence of Platsu"]
+
+teaches: ["Space Travel", "Interstellar Travel", "Planet Colonization", "Extraterrestrial Life", "First Contact", "Interstellar Communication", "Fermi Paradox", "Radio Waves", "Search for Life", "Astronomy", "Planets", "Language and Communication", "Fear of the Unknown", "Civilization", "Courage"]
 godlink: ["Jacintah"]
 genre: ["Dialogue", "Scary", "Love", "Growth", "Survival", "Future", "Battle", "Biology"]
 

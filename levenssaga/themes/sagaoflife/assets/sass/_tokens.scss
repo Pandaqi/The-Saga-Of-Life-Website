@@ -166,6 +166,7 @@ $z-layers: (
 
 $opacities: (
   "0": 0,
+  "15": 0.15,
   "50": 0.5,
   "66": 0.66,
   "74": 0.74,
@@ -197,7 +198,7 @@ $widths: (
   "book-home-card": 11em,
   "book-home-cover": 9em,
   "book-promo-cover": 10em,
-  "book-promo-showcase-cover": 12em,
+  "book-promo-showcase-cover": 18em,
   "bundle-card-cover": 9em,
   "bundle-card-cover-mobile": 7em,
   "book-cover-sm": 3em,
@@ -315,6 +316,7 @@ $shadow-summary: drop-shadow(0 0 2px rgba(0, 0, 0, 0.5));
 $shadow-summary-hover: drop-shadow(0 0 5px black);
 $shadow-logo: drop-shadow(0 0 5px black);
 $shadow-menu: drop-shadow(0 0 8px rgba(0, 0, 0, 0.45));
+$shadow-btn-hover: 0 6px 16px rgba(0, 0, 0, 0.28);
 
 $border-width-thin: 2px;
 $border-width-wide: 4px;
@@ -326,6 +328,8 @@ $transition-colors: color 0.3s, background-color 0.3s;
 $transition-filter: color 0.3s, filter 0.3s;
 $transition-opacity: opacity 0.3s;
 $transition-summary: background-color 0.3s, filter 0.3s;
+$transition-summary-cover: opacity 0.45s ease, transform 0.45s ease;
+$transition-btn: color 0.3s, background-color 0.3s, transform 0.2s ease, box-shadow 0.2s ease, filter 0.3s;
 $filter-invert: unquote("invert()");
 $filter-none: unquote("none");
 
@@ -431,6 +435,7 @@ $filter-none: unquote("none");
   --shadow-summary-hover: #{$shadow-summary-hover};
   --shadow-logo: #{$shadow-logo};
   --shadow-menu: #{$shadow-menu};
+  --shadow-btn-hover: #{$shadow-btn-hover};
   --border-width-thin: #{$border-width-thin};
   --border-width-wide: #{$border-width-wide};
   --border-image-slice: #{$border-image-slice};
@@ -440,6 +445,18 @@ $filter-none: unquote("none");
   --transition-filter: #{$transition-filter};
   --transition-opacity: #{$transition-opacity};
   --transition-summary: #{$transition-summary};
+  --transition-summary-cover: #{$transition-summary-cover};
+  --transition-btn: #{$transition-btn};
+
+  // Summary card cover readability options
+  --summary-halo-tight: 0.06em;
+  --summary-halo-mid: 0.18em;
+  --summary-halo-wide: 0.42em;
+  --summary-halo-outline: 0.05em;
+  --summary-cover-text-offset: 3em;
+  --summary-cover-text-offset-mobile: 0.5em;
+  --summary-cover-shift-shown: 50%;
+  --summary-cover-shift-hidden: 68%;
   --transition-theme: #{$transition-theme};
   --focus-outline-width: 2px;
   --focus-outline-offset: 2px;
@@ -456,6 +473,7 @@ $filter-none: unquote("none");
   --image-font-icons: url("#{$font-icons-url}");
   --mask-blurb: linear-gradient(to top, transparent 10%, black 50%);
   --mask-cover-fade: linear-gradient(to left, black 0%, black 50%, transparent 100%);
+  --mask-cover-fade-left: linear-gradient(to right, black 0%, black 50%, transparent 100%);
 
   // Default scheme (no color scheme class on <body>)
   --scheme-text: #{$color-text};
