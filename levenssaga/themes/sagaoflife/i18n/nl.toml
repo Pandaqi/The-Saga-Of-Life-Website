@@ -750,6 +750,9 @@
 [book-badge-available]
   other = "Boek verkrijgbaar"
 
+[book-badge-coming]
+  other = "Boek komt eraan"
+
 [opens-new-tab]
   other = "opent in een nieuw tabblad"
 
@@ -917,6 +920,9 @@
 
 [wisdom-more]
   other = "Meer uit het Huis van Wijsheid"
+
+[wisdom-related]
+  other = "Gerelateerde artikelen"
 
 [wisdom-newer]
   other = "Nieuwer artikel"

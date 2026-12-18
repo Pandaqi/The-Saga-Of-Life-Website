@@ -1,6 +1,6 @@
 {{ $class := or .class "" }}
 
-<aside class="section-metadata flex font-bold gap-sm items-center content-center {{ $class }}">
+<aside class="section-metadata flex flex-wrap font-bold gap-sm items-center content-center {{ $class }}">
 
   <!-- type is chapter, story or taxonomy -->
   {{ $type := or .type "story" }}
@@ -26,6 +26,10 @@
     {{ $chapter_num := partial "func/read-chapter-num.html" .context }}
     <span>&middot;</span><span class="dynamic-read-data chapter-name" story-id="{{ $story_id }}" chapter-num="{{ $chapter_num }}"></span>
   {{ end }}
+
+  {{ with .book }}{{ if .has_cover }}
+    <span>&middot;</span><span class="story-book-available">{{ if .has_links }}{{ i18n "book-badge-available" | upper }}{{ else }}{{ i18n "book-badge-coming" | upper }}{{ end }}</span>
+  {{ end }}{{ end }}
 
   {{ if $add_navigation }}
     {{ partial "article-navigation-pure.html" (dict "context" .context "type" "hoofdstuk") }}

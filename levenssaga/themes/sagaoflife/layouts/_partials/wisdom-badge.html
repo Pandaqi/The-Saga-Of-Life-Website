@@ -1,22 +1,37 @@
 {{- /* Colored type badge (icon + label) for a House of Wisdom article.
-       Input: page. */ -}}
-{{- $type := partial "func/get-wisdom-type.html" . -}}
-{{- $scheme := "darkblue" -}}
+       Input: page, or dict "page" PAGE with optional "href", "class", "count".
+       Each type gets one bright color taken from the time period palette. */ -}}
+{{- $page := . -}}
+{{- $href := "" -}}
+{{- $class := "" -}}
+{{- $count := "" -}}
+{{- if reflect.IsMap . -}}
+  {{- $page = .page -}}
+  {{- $href = or .href "" -}}
+  {{- $class = or .class "" -}}
+  {{- if isset . "count" -}}{{- $count = .count -}}{{- end -}}
+{{- end -}}
+{{- $type := partial "func/get-wisdom-type.html" $page -}}
 {{- $label := i18n "wisdom-type-wisdom" -}}
 {{- if eq $type "diaries" -}}
-  {{- $scheme = "green" -}}
   {{- $label = i18n "wisdom-type-diaries" -}}
 {{- else if eq $type "updates" -}}
-  {{- $scheme = "orange" -}}
   {{- $label = i18n "wisdom-type-updates" -}}
 {{- end -}}
-<span class="wisdom-badge {{ $scheme }}">
-  {{- if eq $type "diaries" }}
-  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
-  {{- else if eq $type "updates" }}
-  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
-  {{- else }}
-  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M15.09 14c.18-.98.65-1.74 1.41-2.5A4.65 4.65 0 0 0 18 8 6 6 0 0 0 6 8c0 1 .23 2.23 1.5 3.5A4.61 4.61 0 0 1 8.91 14"/></svg>
-  {{- end }}
-  <span>{{ $label }}</span>
-</span>
+{{- $icon := "" -}}
+{{- if eq $type "diaries" -}}
+  {{- $icon = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.3 3.6c-4.7-.5-9.2 1.3-11.9 4.7-1.7 2.2-2 4.9-1.4 7.5"/><path d="M20.3 3.6c.5 4.5-1 9.1-4.3 11.9-2.3 2-5.3 2.6-8.1 2.1"/><path d="M20.3 3.6c-4.2 4.6-8.7 9.1-13.6 16.5"/><path d="M9.7 14.2c1.7-.1 3.3-.7 4.6-1.9"/></svg>` -}}
+{{- else if eq $type "updates" -}}
+  {{- $icon = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M17.9 9.5c.3-3.1-2-6-5.4-6.3C9 2.9 6.2 5.4 6.2 8.8c0 3-1 4.9-2.2 6.5-.4.5 0 1.3.7 1.3h14.6c.7 0 1.1-.8.7-1.3-.6-.8-1.1-1.7-1.5-2.8"/><path d="M9.7 19.2c.5 1.3 1.5 2 2.6 2 1.1 0 2.2-.8 2.6-2.1"/><path d="M12 2.8V2"/></svg>` -}}
+{{- else -}}
+  {{- $icon = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 17.4c0-.7-.1-1.2-.7-1.9-1.2-1.4-2.1-2.7-2.1-4.8A5.8 5.8 0 0 1 12 4.9a5.8 5.8 0 0 1 5.8 5.8c0 2.1-.9 3.4-2.1 4.8-.6.7-.7 1.2-.7 1.9"/><path d="M9.1 17.5h5.8M10.2 20.5h3.6M10.5 14.6c.3-.7.5-1.5.5-2.3.9.3 1.9.3 2.8 0 .1.8.3 1.6.6 2.3"/></svg>` -}}
+{{- end -}}
+{{- $cls := printf "wisdom-badge %s" $type -}}
+{{- with $class }}{{ $cls = printf "%s %s" $cls . }}{{ end -}}
+{{- $count_html := "" -}}
+{{- if ne (printf "%v" $count) "" -}}{{- $count_html = printf `<span class="wisdom-badge-count">%v</span>` $count -}}{{- end -}}
+{{- if $href -}}
+<a class="{{ $cls }}" href="{{ $href }}">{{ $icon | safeHTML }}<span>{{ $label }}</span>{{ $count_html | safeHTML }}</a>
+{{- else -}}
+<span class="{{ $cls }}">{{ $icon | safeHTML }}<span>{{ $label }}</span>{{ $count_html | safeHTML }}</span>
+{{- end -}}

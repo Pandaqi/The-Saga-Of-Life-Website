@@ -34,12 +34,14 @@
       <header>
         <p class="section-metadata article-metadata">
           {{ partial "wisdom-badge.html" . }}
+          <span>&middot;</span>
           <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format ":date_long" }}</time>
           <span>&middot;</span>
           <span>{{ i18n "wisdom-reading-time" (dict "Minutes" .ReadingTime) }}</span>
         </p>
         <h1>{{ .Title }}</h1>
         {{ with .Description }}<p class="article-description">{{ . }}</p>{{ end }}
+        {{ partial "wisdom-related.html" (dict "context" . "mode" "top") }}
         {{ with .Fragments.Headings }}
           <details class="article-toc article-toc--mobile">
             <summary>{{ i18n "wisdom-toc-heading" }}</summary>
@@ -53,15 +55,16 @@
       </div>
 
       <footer class="article-footer">
+        {{ partial "wisdom-related.html" (dict "context" . "mode" "bottom") }}
         {{ if or $newer $older }}
           <nav class="article-navigation article-navigation--blog" aria-label="{{ i18n "wisdom-more" }}">
             {{ if $newer }}
-              <a class="btn prev p-xl my-xl font-size-base" href="{{ $newer.RelPermalink }}">&laquo; {{ i18n "wisdom-newer" }}<span class="article-nav-title">{{ $newer.Title }}</span></a>
+              <a class="btn prev p-xl my-xl font-size-base" href="{{ $newer.RelPermalink }}">&laquo; {{ i18n "wisdom-newer" }} <span class="article-nav-title">{{ $newer.Title }}</span></a>
             {{ else }}
               <div class="prev-disabled">{{ i18n "wisdom-latest" }}</div>
             {{ end }}
             {{ if $older }}
-              <a class="btn next p-xl my-xl font-size-base" href="{{ $older.RelPermalink }}">{{ i18n "wisdom-older" }}<span class="article-nav-title">{{ $older.Title }}</span> &raquo;</a>
+              <a class="btn next p-xl my-xl font-size-base" href="{{ $older.RelPermalink }}">{{ i18n "wisdom-older" }} <span class="article-nav-title">{{ $older.Title }}</span> &raquo;</a>
             {{ else }}
               <div class="next-disabled">{{ i18n "wisdom-oldest" }}</div>
             {{ end }}
@@ -79,22 +82,14 @@
 
     <aside class="wisdom-sidebar">
       {{ with .Fragments.Headings }}
-        <nav class="article-toc article-toc--sidebar" aria-label="{{ i18n "wisdom-toc-heading" }}">
-          <h2 class="article-toc-heading">{{ i18n "wisdom-toc-heading" }}</h2>
-          {{ partial "article-toc.html" (dict "headings" .) }}
-        </nav>
-      {{ end }}
-      {{ if gt (len $articles) 1 }}
-        <nav class="article-toc wisdom-more" aria-label="{{ i18n "wisdom-more" }}">
-          <h2 class="article-toc-heading">{{ i18n "wisdom-more" }}</h2>
-          <ul class="toc-list">
-            {{ range $articles }}
-              <li class="toc-item{{ if eq .RelPermalink $current.RelPermalink }} toc-current{{ end }}">
-                <a href="{{ .RelPermalink }}"{{ if eq .RelPermalink $current.RelPermalink }} aria-current="page"{{ end }}>{{ .Title }}</a>
-              </li>
-            {{ end }}
-          </ul>
-        </nav>
+        <details class="article-toc article-toc--sidebar" open>
+          <summary class="article-toc-heading">{{ i18n "wisdom-toc-heading" }}</summary>
+          <div class="article-toc-viewport">
+            <nav aria-label="{{ i18n "wisdom-toc-heading" }}">
+              {{ partial "article-toc.html" (dict "headings" .) }}
+            </nav>
+          </div>
+        </details>
       {{ end }}
     </aside>
   </div>

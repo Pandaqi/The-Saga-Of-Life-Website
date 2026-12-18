@@ -40,19 +40,21 @@
         {{ if eq $type "template" }} style="display:none;" id="hidden-summary-template" {{ end }}
         >
 
-  <a href="{{ .RelPermalink }}" class="neutral-link block w-full h-full p-4xl">
+  <a href="{{ .RelPermalink }}" class="neutral-link block w-full h-full p-4xl summary-link">
 
     {{ if $with_cover }}
-      <img class="summary-book-cover" src="{{ $book.cover }}" alt="" width="90" height="135" loading="lazy" decoding="async">
+      <img class="summary-book-cover" src="{{ $book.cover }}" alt="" width="300" height="450" loading="lazy" decoding="async">
     {{ end }}
 
-    {{ partial "section-metadata.html" (dict "context" . "usage" "print" "type" $type) }}
+    <div class="summary-body">
+      {{ partial "section-metadata.html" (dict "context" . "usage" "print" "type" $type "book" $book) }}
 
-    <h2 class="summary-title">{{ partial "func/get-chapter-heading.html" . }}</h2>
-    <div>
-      <p class="summary-blurb">
-        {{ $content }}
-      </p>
+      <h2 class="summary-title">{{ partial "func/get-chapter-heading.html" . }}</h2>
+      <div>
+        <p class="summary-blurb">
+          {{ $content }}
+        </p>
+      </div>
     </div>
 
   </a>

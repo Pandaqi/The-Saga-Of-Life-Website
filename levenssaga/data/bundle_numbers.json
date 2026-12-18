@@ -51,7 +51,7 @@
     },
     "poisonthieves-grainfleas": {
       "number": 7,
-      "title": "Poison Thieves & Grain Fleas",
+      "title": "Poisonthieves & Grainfleas",
       "cycle": "chain-of-food",
       "cycle_title": "The Chain of Food",
       "cycle_number": 2,
@@ -67,7 +67,7 @@
     },
     "polishedpirates-fertilefires": {
       "number": 9,
-      "title": "Polished Pirates & Fertile Fires",
+      "title": "Polishedpirates & Fertilefires",
       "cycle": "chain-of-food",
       "cycle_title": "The Chain of Food",
       "cycle_number": 2,
@@ -75,7 +75,7 @@
     },
     "horrorstables-spacefables": {
       "number": 10,
-      "title": "Horror Stables & Space Fables",
+      "title": "Horrorstables & Spacefables",
       "cycle": "chain-of-food",
       "cycle_title": "The Chain of Food",
       "cycle_number": 2,

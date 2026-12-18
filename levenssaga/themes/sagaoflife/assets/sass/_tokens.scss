@@ -197,6 +197,7 @@ $widths: (
   "book-home-card": 11em,
   "book-home-cover": 9em,
   "book-promo-cover": 10em,
+  "book-promo-showcase-cover": 12em,
   "bundle-card-cover": 9em,
   "bundle-card-cover-mobile": 7em,
   "book-cover-sm": 3em,
@@ -397,6 +398,12 @@ $filter-none: unquote("none");
   --color-font-category-book: #{$color-font-category-book};
   --color-font-category-modern: #{$color-font-category-modern};
   --color-font-category-playful: #{$color-font-category-playful};
+  // House of Wisdom type badges: one bright fill per type, taken from the
+  // time period palette (green, lightblue, orange).
+  --color-wisdom-badge-diaries: #{map.get(map.get($colorschemes, "green"), "bg")};
+  --color-wisdom-badge-wisdom: #{map.get(map.get($colorschemes, "lightblue"), "bg")};
+  --color-wisdom-badge-updates: #{map.get(map.get($colorschemes, "orange"), "bg")};
+  --color-wisdom-badge-text: #{$color-btn-text};
   --color-border-muted: #{$color-border-muted};
   --color-search-text: #{$color-search-text};
   --color-search-primary: #{$color-search-primary};
@@ -448,6 +455,7 @@ $filter-none: unquote("none");
   --image-timeline-mask: url("#{$timeline-mask-url}");
   --image-font-icons: url("#{$font-icons-url}");
   --mask-blurb: linear-gradient(to top, transparent 10%, black 50%);
+  --mask-cover-fade: linear-gradient(to left, black 0%, black 50%, transparent 100%);
 
   // Default scheme (no color scheme class on <body>)
   --scheme-text: #{$color-text};
@@ -532,7 +540,6 @@ $filter-none: unquote("none");
 
   body.#{$name},
   .summary.#{$name},
-  .wisdom-badge.#{$name},
   .timeline-scheme-#{$name} {
     --scheme-text: #{map.get($info, "col")};
     --scheme-bg: #{map.get($info, "bg")};
@@ -684,7 +691,6 @@ $filter-none: unquote("none");
 
   [data-theme="dark"] body.#{$name},
   [data-theme="dark"] .summary.#{$name},
-  [data-theme="dark"] .wisdom-badge.#{$name},
   [data-theme="dark"] .timeline-scheme-#{$name} {
     --scheme-text: #{$dark-text};
     --scheme-bg: #{$dark-bg};
@@ -768,6 +774,7 @@ $filter-none: unquote("none");
   --link-hover-color: #{$color-contrast-text};
   --color-page-bg: #{$color-contrast-page-bg};
   --color-text: #{$color-contrast-text};
+  --color-wisdom-badge-text: #{$color-contrast-text};
   --color-link: #{$color-contrast-link};
   --color-link-hover: #{$color-contrast-link-hover};
   --color-chrome: #{$color-contrast-chrome};
@@ -818,7 +825,6 @@ $filter-none: unquote("none");
 
   [data-theme="contrast"] body.#{$name},
   [data-theme="contrast"] .summary.#{$name},
-  [data-theme="contrast"] .wisdom-badge.#{$name},
   [data-theme="contrast"] .timeline-scheme-#{$name} {
     --scheme-text: #{$color-contrast-text};
     --scheme-bg: #{$color-contrast-page-bg};

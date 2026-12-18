@@ -1,0 +1,59 @@
+{{- /* A short, curated list of other House of Wisdom articles.
+       Input: dict "context" PAGE "mode" "top|bottom".
+       Uses data/related_articles.yaml (keyed by translationKey); falls back
+       to recent articles of the same type when no entry exists. */ -}}
+{{- $context := .context -}}
+{{- $mode := .mode | default "bottom" -}}
+{{- $key := or $context.TranslationKey $context.Params.uniqueID -}}
+{{- $articles := where $context.Site.RegularPages "Type" "wisdom" -}}
+{{- $related := slice -}}
+{{- $seen := slice $context.RelPermalink -}}
+{{- with index hugo.Data "related_articles" -}}
+  {{- $map := . -}}
+  {{- if $key -}}
+    {{- range index $map $key -}}
+      {{- $wanted := . -}}
+      {{- range $articles -}}
+        {{- if and (eq (or .TranslationKey .Params.uniqueID) $wanted) (not (in $seen .RelPermalink)) -}}
+          {{- $related = $related | append . -}}
+          {{- $seen = $seen | append .RelPermalink -}}
+        {{- end -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- if lt (len $related) 2 -}}
+  {{- $type := partial "func/get-wisdom-type.html" $context -}}
+  {{- range $articles.ByDate.Reverse -}}
+    {{- if and (not (in $seen .RelPermalink)) (eq $type (partial "func/get-wisdom-type.html" .)) (lt (len $related) 3) -}}
+      {{- $related = $related | append . -}}
+      {{- $seen = $seen | append .RelPermalink -}}
+    {{- end -}}
+  {{- end -}}
+  {{- range $articles.ByDate.Reverse -}}
+    {{- if and (not (in $seen .RelPermalink)) (lt (len $related) 4) -}}
+      {{- $related = $related | append . -}}
+      {{- $seen = $seen | append .RelPermalink -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- $related = first 4 $related -}}
+{{- with $related -}}
+<nav class="article-related article-related--{{ $mode }}" aria-label="{{ i18n "wisdom-related" }}">
+  {{- if eq $mode "top" }}
+  <p class="article-related-inline"><strong>{{ i18n "wisdom-related" }}:</strong>
+    {{- range $i, $item := . -}}
+      {{- if $i }} <span aria-hidden="true">&middot;</span>{{ end }}
+      <a href="{{ $item.RelPermalink }}">{{ $item.Title }}</a>
+    {{- end -}}
+  </p>
+  {{- else }}
+  <h2 class="article-related-heading">{{ i18n "wisdom-related" }}</h2>
+  <ul class="article-related-list">
+    {{- range . }}
+    <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+    {{- end }}
+  </ul>
+  {{- end }}
+</nav>
+{{- end -}}

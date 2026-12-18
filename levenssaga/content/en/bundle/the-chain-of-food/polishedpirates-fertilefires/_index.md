@@ -3,7 +3,7 @@ type: bundle
 bundle: true
 bundleSlug: "polishedpirates-fertilefires"
 cycle: chain-of-food
-title: "Polished Pirates & Fertile Fires"
+title: "Polishedpirates & Fertilefires"
 weight: 9
 date: 2022-05-05
 translationKey: "polishedpirates-fertilefires"

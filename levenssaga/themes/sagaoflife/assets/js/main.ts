@@ -1,3 +1,4 @@
+import ArticleToc from "./article-toc"
 import Data from "./data"
 import FontSelector from "./font-selector"
 import LanguagePicker from "./language-selector"
@@ -24,6 +25,7 @@ window.addEventListener("load", () => {
     const mobileMenu = new MobileMenu();
     const readingSettings = new ReadingSettings();
     new ReadingProgress();
+    new ArticleToc();
     SelectionLookup.initialize();
     new Shortcuts(readingSettings);
     Search.initialize();

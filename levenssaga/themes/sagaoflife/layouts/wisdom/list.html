@@ -29,10 +29,7 @@
           {{ $type_page := $.Site.GetPage (printf "/%s/%s" (i18n "wisdom-path") .) }}
           {{ with $type_page }}
             {{ $count := len (where .RegularPagesRecursive "Type" "wisdom") }}
-            <a class="wisdom-type-link" href="{{ .RelPermalink }}">
-              {{ partial "wisdom-badge.html" . }}
-              <span class="wisdom-type-count">{{ $count }}</span>
-            </a>
+            {{ partial "wisdom-badge.html" (dict "page" . "href" .RelPermalink "class" "wisdom-badge--lg" "count" $count) }}
           {{ end }}
         {{ end }}
       </nav>
@@ -46,6 +43,7 @@
             <a href="{{ .RelPermalink }}" class="neutral-link block w-full h-full p-4xl wisdom-card-link">
               <p class="section-metadata wisdom-card-meta">
                 {{ partial "wisdom-badge.html" . }}
+                <span>&middot;</span>
                 <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format ":date_long" }}</time>
                 <span>&middot;</span>
                 <span>{{ i18n "wisdom-reading-time" (dict "Minutes" .ReadingTime) }}</span>

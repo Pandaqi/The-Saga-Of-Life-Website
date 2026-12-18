@@ -3,7 +3,7 @@ type: bundle
 bundle: true
 bundleSlug: "horrorstables-spacefables"
 cycle: chain-of-food
-title: "Horror Stables & Space Fables"
+title: "Horrorstables & Spacefables"
 weight: 10
 date: 2022-06-06
 translationKey: "horrorstables-spacefables"

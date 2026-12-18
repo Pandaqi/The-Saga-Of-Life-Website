@@ -3,8 +3,8 @@
 {{ $cycle_page := site.GetPage (printf "/cycle/%s" .Params.cycle) }}
 {{ $book := partial "func/get-book.html" (dict "context" . "bundle" .Params.bundleSlug) }}
 
-<article class="max-w-content mx-auto">
-  <header class="text-center mb-6xl">
+<article class="bundle-page">
+  <header class="text-center mb-6xl max-w-content mx-auto">
     {{ $number := partial "func/bundle-number.html" . }}
     <p class="section-metadata justify-center">
       {{ (i18n "bundle" (dict "Count" 1)) | humanize }} {{ printf "%03d" $number }}
@@ -17,9 +17,7 @@
   </header>
 
   {{ if $book }}
-    <div class="mb-8xl">
-      {{ partial "book-promo.html" (dict "context" . "bundle" .Params.bundleSlug "book" $book "variant" "showcase" "heading" (i18n "buy-book-heading")) }}
-    </div>
+    {{ partial "book-promo.html" (dict "context" . "bundle" .Params.bundleSlug "book" $book "variant" "showcase" "heading" (i18n "buy-book-heading")) }}
   {{ else if .Params.purchaseURL }}
     <p class="text-center mb-6xl">
       <a class="btn inline-block w-auto" href="{{ .Params.purchaseURL }}" target="_blank" rel="noopener">{{ i18n "bundle-buy" }}</a>

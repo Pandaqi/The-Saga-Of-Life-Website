@@ -750,6 +750,9 @@
 [book-badge-available]
   other = "Book available"
 
+[book-badge-coming]
+  other = "Book coming soon"
+
 [opens-new-tab]
   other = "opens in a new tab"
 
@@ -917,6 +920,9 @@
 
 [wisdom-more]
   other = "More from the House of Wisdom"
+
+[wisdom-related]
+  other = "Related Articles"
 
 [wisdom-newer]
   other = "Newer article"

@@ -1,0 +1,127 @@
+# Curated related articles for the House of Wisdom, keyed by translationKey.
+# The same list is used for every language; missing keys fall back to recent
+# articles of the same type.
+
+writing-diary-cycle-0:
+  - writing-diary-cycle-1
+  - the-long-road-to-here
+  - lessons-from-writing-in-two-languages
+
+writing-diary-cycle-1:
+  - writing-diary-cycle-0
+  - writing-diary-cycle-3
+  - what-i-learned-from-editing-ten-stories
+
+writing-diary-cycle-3:
+  - writing-diary-cycle-4
+  - writing-diary-cycle-1
+  - lessons-from-writing-in-two-languages
+
+writing-diary-cycle-4:
+  - writing-diary-cycle-3
+  - lessons-from-writing-in-two-languages
+  - what-i-learned-from-editing-ten-stories
+  - the-future-of-print-media
+
+saga-of-life-now-multilingual:
+  - translating-stories-with-ai
+  - lessons-learned-from-translating-30-stories
+  - lessons-from-writing-in-two-languages
+
+saga-of-life-three-year-anniversary:
+  - saga-of-life-now-multilingual
+  - the-long-road-to-here
+  - saga-of-life-a-shared-universe
+
+a-visual-identity-for-modern-fairy-tales:
+  - how-i-developed-the-saga-of-life-website
+  - how-do-you-design-a-world-that-doesnt-exist
+  - the-future-of-print-media
+
+about-the-saga-of-life-and-dark-stories:
+  - writing-tip-learn-from-folklore
+  - saga-of-life-vs-real-history
+  - the-genre-problem-for-youth
+
+about-the-world-map-part-2:
+  - how-do-you-design-a-world-that-doesnt-exist
+  - how-i-made-the-general-timeline
+  - saga-of-life-vs-real-history
+
+announcement-of-the-saga-of-life:
+  - the-long-road-to-here
+  - how-i-developed-the-saga-of-life-website
+  - writing-diary-cycle-0
+
+how-do-you-design-a-world-that-doesnt-exist:
+  - about-the-world-map-part-2
+  - how-i-made-the-general-timeline
+  - a-visual-identity-for-modern-fairy-tales
+
+how-do-you-make-evolution-exciting:
+  - saga-of-life-vs-real-history
+  - what-i-learned-from-editing-ten-stories
+  - the-genre-problem-for-youth
+
+how-i-developed-the-saga-of-life-website:
+  - saga-of-life-now-multilingual
+  - a-visual-identity-for-modern-fairy-tales
+  - how-i-made-the-general-timeline
+  - the-future-of-print-media
+
+how-i-made-the-general-timeline:
+  - about-the-world-map-part-2
+  - how-do-you-design-a-world-that-doesnt-exist
+  - how-i-developed-the-saga-of-life-website
+
+lessons-from-writing-in-two-languages:
+  - writing-diary-cycle-4
+  - translating-stories-with-ai
+  - lessons-learned-from-translating-30-stories
+  - what-i-learned-from-editing-ten-stories
+
+lessons-learned-from-translating-30-stories:
+  - translating-stories-with-ai
+  - lessons-from-writing-in-two-languages
+  - saga-of-life-now-multilingual
+
+saga-of-life-a-shared-universe:
+  - saga-of-life-three-year-anniversary
+  - the-long-road-to-here
+  - announcement-of-the-saga-of-life
+
+saga-of-life-vs-real-history:
+  - how-do-you-make-evolution-exciting
+  - how-do-you-design-a-world-that-doesnt-exist
+  - about-the-saga-of-life-and-dark-stories
+
+the-future-of-print-media:
+  - how-i-developed-the-saga-of-life-website
+  - a-visual-identity-for-modern-fairy-tales
+  - writing-diary-cycle-4
+
+the-genre-problem-for-youth:
+  - writing-tip-learn-from-folklore
+  - about-the-saga-of-life-and-dark-stories
+  - how-do-you-make-evolution-exciting
+
+the-long-road-to-here:
+  - announcement-of-the-saga-of-life
+  - writing-diary-cycle-0
+  - saga-of-life-a-shared-universe
+  - saga-of-life-three-year-anniversary
+
+translating-stories-with-ai:
+  - lessons-learned-from-translating-30-stories
+  - saga-of-life-now-multilingual
+  - lessons-from-writing-in-two-languages
+
+what-i-learned-from-editing-ten-stories:
+  - writing-diary-cycle-3
+  - writing-tip-learn-from-folklore
+  - how-do-you-make-evolution-exciting
+
+writing-tip-learn-from-folklore:
+  - the-genre-problem-for-youth
+  - about-the-saga-of-life-and-dark-stories
+  - what-i-learned-from-editing-ten-stories

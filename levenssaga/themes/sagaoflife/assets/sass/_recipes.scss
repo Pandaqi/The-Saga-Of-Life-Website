@@ -144,7 +144,7 @@
   min-height: var(--height-full);
   max-width: var(--width-content);
   margin: 0 auto;
-  padding: var(--space-6xl) var(--space-xl);
+  padding: var(--space-5xl) var(--space-xl);
 }
 
 .mobile-menu-close {
@@ -164,29 +164,22 @@
   height: var(--icon-size-sm);
 }
 
-.mobile-menu-heading {
-  margin-top: 0;
-  margin-bottom: var(--space-4xl);
-  font-size: var(--font-size-xl);
-  text-align: center;
-}
-
 .mobile-menu-list {
   display: flex;
   flex-direction: column;
-  gap: var(--space-m);
+  gap: var(--space-s);
 }
 
 .mobile-menu-item {
   display: flex;
   align-items: center;
-  gap: var(--space-xl);
+  gap: var(--space-l);
   width: var(--width-full);
   margin: 0;
-  padding: var(--space-xl);
+  padding: var(--space-m) var(--space-l);
   background-color: var(--btn-chrome-bg);
   color: var(--btn-chrome-text);
-  font-size: var(--font-size-lg);
+  font-size: var(--font-size-btn);
   text-align: left;
   text-decoration: none;
   border-radius: var(--corner-radius-s);
@@ -530,7 +523,7 @@ a:hover .story-icon:not(.inversion-disabled) {
 .summary::after {
   content: "";
   position: absolute;
-  z-index: 1;
+  z-index: 2;
   right: 0;
   bottom: 0;
   left: 0;
@@ -753,13 +746,15 @@ a:hover .story-icon:not(.inversion-disabled) {
   text-indent: var(--space-4xl);
 }
 
-.reader p:first-child,
-.reader hr + p {
+/* Only a paragraph that opens the article gets a drop cap. Direct children
+   keep quotes, notes and other nested paragraphs out of it. */
+.reader > p:first-child,
+.reader > hr + p {
   display: flow-root;
 }
 
-.reader p:first-child::first-letter,
-.reader hr + p::first-letter {
+.reader > p:first-child::first-letter,
+.reader > hr + p::first-letter {
   float: left;
   font-family: var(--font-family-dropcap);
   font-style: normal;
@@ -840,6 +835,28 @@ a:hover .story-icon:not(.inversion-disabled) {
 .article-navigation .middle-message {
   min-width: var(--width-middle-message);
   text-align: center;
+}
+
+/* Book buttons keep the icon and title in one horizontal row and pin the
+   book icon to the outer edge (left for previous, right for next). */
+.article-navigation .btn.flex-btn {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  flex: 1 1 0%;
+  min-width: 0;
+}
+
+.article-navigation .btn.flex-btn.prev {
+  justify-content: flex-start;
+}
+
+.article-navigation .btn.flex-btn.next {
+  justify-content: flex-end;
+}
+
+.article-navigation .btn .story-icon {
+  flex: none;
 }
 
 .prev {
@@ -1349,8 +1366,34 @@ a:hover .story-icon:not(.inversion-disabled) {
   margin-bottom: var(--space-xl);
 }
 
+/* On a bundle page the showcase sits flat on the page (no box around it) and
+   uses the full page width: buy text on the left, a larger cover on the right
+   that matches the height of the text column. */
 .book-promo--showcase {
-  margin-top: 0;
+  display: flex;
+  flex-direction: row-reverse;
+  align-items: stretch;
+  gap: var(--space-6xl);
+  max-width: var(--width-page);
+  margin: 0 auto var(--space-8xl);
+  padding: 0;
+  border: none;
+  border-radius: 0;
+  background-color: transparent;
+}
+
+.book-promo--showcase .book-promo-cover {
+  flex: 0 0 var(--width-book-promo-showcase-cover);
+  width: var(--width-book-promo-showcase-cover);
+  display: flex;
+  align-items: center;
+}
+
+.book-promo--showcase .book-promo-cover img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: var(--aspect-book-cover);
+  object-fit: cover;
 }
 
 .story-lock-card {
@@ -1411,25 +1454,71 @@ a:hover .story-icon:not(.inversion-disabled) {
   .book-promo .buy-buttons {
     justify-content: center;
   }
+
+  /* Narrow screens: the showcase cover takes the full width, the buttons
+     wrap below it and every text line is centered. */
+  .book-promo--showcase {
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-xl);
+    padding: 0;
+    margin: 0 auto var(--space-8xl);
+  }
+
+  .book-promo--showcase .book-promo-cover {
+    flex: none;
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .book-promo--showcase .book-promo-body {
+    width: 100%;
+    text-align: center;
+  }
+
+  .book-promo--showcase .section-metadata {
+    justify-content: center;
+  }
+
+  .book-promo--showcase .book-promo-title {
+    text-align: center;
+  }
 }
 
-// Cover on the book page and story cards
-.summary--with-cover .section-metadata,
-.summary--with-cover .summary-title {
-  padding-right: calc(var(--width-book-cover-sm) + var(--space-m));
+// Story cards with a purchasable book get the cover as a full-height
+// background on the right edge, half cut off and fading into the card.
+.summary-link {
+  position: relative;
+}
+
+.summary-body {
+  position: relative;
+  z-index: 1;
 }
 
 .summary-book-cover {
   position: absolute;
-  top: var(--space-xl);
-  right: var(--space-xl);
-  z-index: 2;
-  width: var(--width-book-cover-sm);
-  height: auto;
+  top: 0;
+  right: 0;
+  z-index: 0;
+  width: auto;
+  height: 100%;
+  max-width: none;
   aspect-ratio: var(--aspect-book-cover);
   object-fit: cover;
-  border-radius: var(--corner-radius-xs);
-  filter: var(--shadow-summary);
+  pointer-events: none;
+  user-select: none;
+  transform: translateX(50%);
+  -webkit-mask-image: var(--mask-cover-fade);
+  mask-image: var(--mask-cover-fade);
+}
+
+[data-theme="contrast"] .summary-book-cover {
+  display: none;
+}
+
+.story-book-available {
+  font-weight: bold;
 }
 
 // Bundle cards in the bundle, cycle and home overviews
@@ -1454,9 +1543,14 @@ a:hover .story-icon:not(.inversion-disabled) {
 
 .bundle-card-body {
   position: relative;
-  z-index: 2;
+  z-index: 1;
   flex: 1 1 0%;
   min-width: 0;
+}
+
+.bundle-card .summary-blurb {
+  font-size: var(--font-size-btn);
+  line-height: var(--line-height-snug);
 }
 
 .bundle-card-badge {
@@ -1591,26 +1685,68 @@ a:hover .story-icon:not(.inversion-disabled) {
   margin-top: var(--space-xl);
 }
 
+/* One bright fill per article type, with dark ink text. No border. */
 .wisdom-badge {
   display: inline-flex;
   align-items: center;
   gap: var(--space-xs);
   padding: var(--space-3xs) var(--space-m);
-  border: var(--border-width-thin) solid var(--scheme-section-text);
+  border: none;
   border-radius: var(--corner-radius-l);
-  background-color: var(--scheme-bg);
-  color: var(--scheme-text);
+  background-color: var(--color-wisdom-badge-wisdom);
+  color: var(--color-wisdom-badge-text);
   font-size: var(--font-size-2xs);
   font-weight: bold;
   line-height: var(--line-height-snug);
+  text-transform: uppercase;
+  text-decoration: none;
   white-space: nowrap;
+  transition: var(--transition-colors);
+}
+
+.wisdom-badge.diaries {
+  background-color: var(--color-wisdom-badge-diaries);
+}
+
+.wisdom-badge.wisdom {
+  background-color: var(--color-wisdom-badge-wisdom);
+}
+
+.wisdom-badge.updates {
+  background-color: var(--color-wisdom-badge-updates);
 }
 
 .wisdom-badge svg {
-  width: 1.1em;
-  height: 1.1em;
+  width: 1.2em;
+  height: 1.2em;
   flex: 0 0 auto;
-  color: var(--scheme-section-text);
+  color: inherit;
+}
+
+a.wisdom-badge:hover {
+  color: var(--color-wisdom-badge-text);
+  filter: brightness(0.92);
+  text-decoration: none;
+}
+
+a.wisdom-badge:focus-visible {
+  outline: var(--focus-outline-width) solid var(--link-color);
+  outline-offset: var(--focus-outline-offset);
+}
+
+[data-theme="contrast"] .wisdom-badge {
+  border: var(--border-width-thin) solid var(--color-contrast-border);
+}
+
+.wisdom-badge--lg {
+  gap: var(--space-xs);
+  padding: var(--space-xs) var(--space-l);
+  font-size: var(--font-size-base);
+}
+
+.wisdom-badge-count {
+  font-weight: normal;
+  opacity: var(--opacity-80);
 }
 
 .wisdom-section-badge {
@@ -1623,34 +1759,6 @@ a:hover .story-icon:not(.inversion-disabled) {
   justify-content: center;
   gap: var(--space-xl);
   margin-bottom: var(--space-6xl);
-}
-
-.wisdom-type-link {
-  display: inline-flex;
-  align-items: center;
-  gap: var(--space-s);
-  padding: var(--space-s) var(--space-l);
-  border: var(--border-width-thin) solid var(--color-border-muted);
-  border-radius: var(--corner-radius-s);
-  background-color: var(--btn-bg);
-  color: var(--scheme-text);
-  text-decoration: none;
-  transition: var(--transition-colors);
-}
-
-.wisdom-type-link:hover {
-  border-color: var(--link-hover-color);
-  text-decoration: none;
-}
-
-.wisdom-type-link:focus-visible {
-  outline: var(--focus-outline-width) solid var(--link-color);
-  outline-offset: var(--focus-outline-offset);
-}
-
-.wisdom-type-count {
-  font-size: var(--font-size-2xs);
-  font-weight: bold;
 }
 
 .wisdom-card-meta {
@@ -1729,8 +1837,7 @@ a:hover .story-icon:not(.inversion-disabled) {
 }
 
 .article-nav-title {
-  display: block;
-  margin-top: var(--space-3xs);
+  display: inline;
   font-size: var(--font-size-s);
   font-weight: normal;
   opacity: var(--opacity-85);
@@ -1757,7 +1864,8 @@ a:hover .story-icon:not(.inversion-disabled) {
   font-size: var(--font-size-btn);
 }
 
-.article-toc--mobile summary {
+.article-toc--mobile summary,
+.article-toc--sidebar summary {
   font-weight: bold;
   cursor: pointer;
 }
@@ -1773,21 +1881,20 @@ a:hover .story-icon:not(.inversion-disabled) {
 }
 
 .article-toc--sidebar {
-  position: sticky;
-  top: var(--space-xl);
   font-size: var(--font-size-btn);
   line-height: var(--line-height-snug);
 }
 
-.wisdom-sidebar .article-toc + .article-toc {
-  margin-top: var(--space-4xl);
-}
-
+/* Every TOC entry uses the same (small) size. Level depth is shown only by
+   indentation; the list content sits slightly away from its left border. */
 .toc-list {
+  position: relative;
   margin: 0;
-  padding: 0 0 0 var(--space-m);
+  padding: 0 0 0 var(--space-l);
   border-left: var(--border-width-thin) solid var(--color-border-muted);
   list-style-type: none;
+  font-size: var(--font-size-2xs);
+  line-height: var(--line-height-snug);
 }
 
 .toc-item {
@@ -1807,18 +1914,48 @@ a:hover .story-icon:not(.inversion-disabled) {
 }
 
 .toc-nested {
-  margin-left: var(--space-s);
-  padding-left: var(--space-s);
-  font-size: var(--font-size-2xs);
+  margin: var(--space-3xs) 0 var(--space-3xs) var(--space-xl);
+  padding-left: 0;
+  border-left: none;
+  font-size: inherit;
 }
 
-.toc-current > a {
+.toc-current > a,
+.toc-item a.toc-current {
+  color: var(--link-hover-color);
   font-weight: bold;
 }
 
-.wisdom-more .toc-list {
-  padding-left: 0;
-  border-left: none;
+// Related articles (top line and bottom list)
+.article-related {
+  margin: var(--space-4xl) 0;
+  font-size: var(--font-size-btn);
+  line-height: var(--line-height-snug);
+}
+
+.article-related--top {
+  margin: var(--space-xl) 0 var(--space-m);
+}
+
+.article-related p {
+  margin: 0;
+}
+
+.article-related-heading {
+  margin: 0 0 var(--space-s);
+  font-size: var(--font-size-btn);
+  text-align: left;
+}
+
+.article-related-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.article-related-list li {
+  margin: 0;
+  padding: var(--space-3xs) 0;
 }
 
 @media (min-width: t.$breakpoint-wide) {
@@ -1826,14 +1963,39 @@ a:hover .story-icon:not(.inversion-disabled) {
     grid-template-columns: minmax(0, 1fr) var(--width-wisdom-sidebar);
   }
 
+  /* The sidebar follows the page as a fixed-height window. It never scrolls
+     on its own: the active entry is centered by shifting the list, and
+     entries beyond the window are clipped. */
   .wisdom-sidebar {
     display: block;
     position: sticky;
-    top: var(--space-xl);
+    top: 0;
     align-self: start;
-    max-height: calc(100vh - var(--space-4xl));
-    overflow-y: auto;
-    overscroll-behavior: contain;
+    height: 100vh;
+    padding: var(--space-4xl) 0;
+    overflow: hidden;
+  }
+
+  .article-toc--sidebar {
+    height: 100%;
+  }
+
+  /* The window starts below the "Contents" summary and fills the rest of
+     the sidebar. The script measures the real summary height and sets
+     --toc-window-top/--toc-window-bottom; the fallback only applies when
+     JavaScript is unavailable. It clips entries outside the viewport. */
+  .article-toc--sidebar .article-toc-viewport {
+    position: absolute;
+    top: var(--toc-window-top, calc(var(--space-4xl) + 1.75em));
+    right: 0;
+    bottom: var(--toc-window-bottom, var(--space-4xl));
+    left: 0;
+    overflow: hidden;
+  }
+
+  .article-toc--sidebar .toc-list {
+    transition: transform 0.25s ease;
+    will-change: transform;
   }
 
   .article-toc--mobile {
