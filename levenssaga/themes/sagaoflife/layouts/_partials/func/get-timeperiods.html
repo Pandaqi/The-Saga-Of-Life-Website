@@ -1,0 +1,14 @@
+{{- /* All time period IDs of a page as a slice.
+       Melodies use one `timeperiod`; harmonies may use one value, a list,
+       or none. */ -}}
+{{- $values := slice -}}
+{{- with .Params.timeperiod -}}
+  {{- if reflect.IsSlice . -}}
+    {{- range . -}}
+      {{- with . -}}{{- $values = $values | append (printf "%v" .) -}}{{- end -}}
+    {{- end -}}
+  {{- else -}}
+    {{- $values = $values | append (printf "%v" .) -}}
+  {{- end -}}
+{{- end -}}
+{{- return $values -}}

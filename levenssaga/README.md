@@ -85,6 +85,7 @@ Set `reviewed: true` in a story's `_index.md` when you finish checking it.
 ```
 content/<lang>/
   melodies/<cycle>/<story>/     # _index.md, chapter-1.md ... notes.md, print.md
+  harmonies/<story>/            # _index.md (harmony: true), any number of chapters, notes.md
   bundle/<cycle>/<bundle>/      # bundle page, grouped by cycle
   characters/<character>.md     # character pages, linked from stories automatically
   cycle/<cycle>/_index.md       # cycle intro
@@ -101,6 +102,30 @@ data/timeline-events.yaml       # optional dated events on the timeline
   `bundle: "<bundle-slug>"`.
 - Old `/oebps/` content paths and old top-level bundle URLs are redirected in
   `static/_redirects`.
+
+## Harmonies (spin-off stories)
+
+Harmonies live in `content/<lang>/harmonies/<story>/`. They are standalone
+spin-offs outside the main cycles and physical books.
+
+- Mark the story's `_index.md` with `harmony: true`. `cycle`, `bundle` and
+  `timeline` are optional; `timeperiod` can hold one or more values, or none
+  (for example `timeperiod: ["first-steps", "second-conflict"]`).
+  A harmony does not need exactly 10 chapters or a target word count.
+- Chapters are still `chapter-1.md`, `chapter-2.md`, ... with a `weight`. The
+  site counts the chapter pages, so progress, percentage and navigation work
+  for any count. A scaffold can add `draft: true` plus a `cascade` block (see
+  `content/en/harmonies/the-moths-and-the-morelight/`).
+- Harmonies get a purple **Harmony** badge on cards and headers, their own
+  overview at `/harmonies/`, a home-page section when published, footer and
+  lookup entries, bookshelf and reading-progress support, and search/prev-next
+  navigation among harmonies.
+- They are left out of cycle listings, the timeline and the physical bundle
+  flow. To print a harmony in a book later, add `bundle: "<bundle-slug>"`;
+  the book lookup, buy buttons, free-release lock and `export-bundle.py` then
+  pick it up like a melody.
+- `scripts/build.py --story <slug>` and the proofreading/readability scripts
+  include harmonies automatically.
 
 ## Themes
 

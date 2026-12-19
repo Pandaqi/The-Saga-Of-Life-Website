@@ -1,0 +1,7 @@
+{{- /* All published harmonies (spin-off stories) in the current language. */ -}}
+{{- $items := slice -}}
+{{- with .Site.GetPage "/harmonies" -}}
+  {{- $items = where .Sections "Params.harmony" true -}}
+  {{- $items = $items.ByWeight -}}
+{{- end -}}
+{{- return $items -}}

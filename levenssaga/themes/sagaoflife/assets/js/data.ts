@@ -40,13 +40,14 @@ export default {
   createEntryIfNeededFor(storyName)
   {
     if(storyName in this.data) { return; }
-    this.data[storyName] = { num: -1, timesRead: 0 };
+    this.data[storyName] = { num: -1, percent: 0, timesRead: 0 };
     this.save();
   },
 
   resetStoryData(storyName)
   {
     this.saveStoryData(storyName, "num", 0, true);
+    this.saveStoryData(storyName, "percent", 0, true);
   },
 
   readStoryData(storyName, key) 
@@ -59,7 +60,7 @@ export default {
   {
     this.createEntryIfNeededFor(storyName);
 
-    const onlyKeepMaximum = (!forced && key == "num");
+    const onlyKeepMaximum = (!forced && (key == "num" || key == "percent"));
     if(onlyKeepMaximum)
     {
       val = Math.max(this.readStoryData(storyName, key), val);

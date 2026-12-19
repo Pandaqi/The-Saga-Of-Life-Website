@@ -16,7 +16,9 @@
   {{- $mode = or $book.mode "demo" -}}
   {{- $demo = int (or $book.demo_chapters 1) -}}
   {{- if eq $mode "locked" -}}{{- $demo = 0 -}}{{- end -}}
-  {{- if and $book.has_cover $book.has_links -}}
+  {{- /* A published book with a release date locks the story until the free
+         release date, even before the buy links are in. */ -}}
+  {{- if and $book.has_cover (or $book.has_links $book.free_release) -}}
     {{- $free_release = $book.free_release -}}
     {{- if $free_release -}}
       {{- $release_time := time.AsTime $free_release -}}

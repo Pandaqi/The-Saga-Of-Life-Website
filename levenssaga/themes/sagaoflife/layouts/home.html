@@ -1,7 +1,7 @@
 {{ define "pre-main" }}
   <div class="welcome-message-container relative z-welcome bg-welcome p-4xl pt-8xl mb-xl">
     <section class="welcome-message flex gap-xl justify-center items-center mx-auto max-w-page">
-      <div class="favicon-logo">
+      <div class="favicon-logo max-medium:hidden">
         <img src="/media/marketing/levenssaga-logo-color-detail-256.webp" srcset="/media/marketing/levenssaga-logo-color-detail-256.webp 256w, /media/marketing/levenssaga-logo-color-detail.webp 512w" sizes="(max-width: 800px) 20vw, 256px" class="filter-logo w-logo h-logo max-tiny:hidden" width="256" height="256" alt="Logo Saga of Life (color, detailed)" decoding="async" loading="eager" fetchpriority="high" />
       </div>
       <div class="logo-and-text flex flex-wrap justify-center items-center">
@@ -33,6 +33,8 @@
   {{ partial "home-starters.html" . }}
 
   {{ partial "home-books.html" . }}
+
+  {{ partial "home-harmonies.html" . }}
 
   <section class="home-latest max-w-page mx-auto mb-10xl" aria-labelledby="home-latest-heading">
     <h2 id="home-latest-heading" class="text-center">{{ i18n "home-latest-heading" }}</h2>

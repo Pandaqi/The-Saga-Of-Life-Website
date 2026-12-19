@@ -327,7 +327,7 @@ body.space .site-header .righthand-buttons img:hover {
 
 .footer-transition-mask {
   z-index: var(--z-footer-mask);
-  margin-bottom: var(--space-neg-5xl);
+  margin-bottom: var(--space-none);
   transform: rotate(180deg);
 }
 
@@ -355,6 +355,7 @@ body.space .site-header .righthand-buttons img:hover {
 }
 
 .metadata-item-count {
+  margin-left: var(--space-xs);
   font-style: italic;
   opacity: var(--opacity-80);
 }
@@ -411,15 +412,21 @@ a:hover .story-icon:not(.inversion-disabled) {
   margin: 0;
 }
 
-// Summary grid ---------------------------------------------------------------
-.summary-grid {
-  display: flex;
-  flex-wrap: wrap;
+// Card grids (story, character, bundle and article cards) --------------------
+.summary-grid,
+.wisdom-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--width-card-min)), 1fr));
   gap: var(--space-4xl);
-  justify-content: center;
-  align-items: center;
-  align-content: center;
+  justify-items: center;
+  align-items: stretch;
   margin-bottom: var(--space-summary-bottom);
+}
+
+/* Messages such as the bookshelf loading line fill the whole row. */
+.summary-grid > li:not(.summary) {
+  grid-column: 1 / -1;
+  justify-self: center;
 }
 
 // Homepage metadata links ----------------------------------------------------
@@ -476,8 +483,8 @@ a:hover .story-icon:not(.inversion-disabled) {
 // Summary cards --------------------------------------------------------------
 .summary {
   position: relative;
-  width: var(--width-summary);
-  max-width: 100%;
+  width: var(--width-full);
+  max-width: var(--width-summary);
   height: var(--height-summary);
   content-visibility: auto;
   contain-intrinsic-block-size: var(--height-summary);
@@ -849,13 +856,19 @@ a:hover .story-icon:not(.inversion-disabled) {
 }
 
 /* Book buttons keep the icon and title in one horizontal row and pin the
-   book icon to the outer edge (left for previous, right for next). */
+   book icon to the outer edge (left for previous, right for next). The title
+   itself may wrap over several lines, but it never drops below the icon. */
 .article-navigation .btn.flex-btn {
   display: flex;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   align-items: center;
   flex: 1 1 0%;
   min-width: 0;
+}
+
+.article-navigation .btn.flex-btn > span {
+  min-width: 0;
+  overflow-wrap: anywhere;
 }
 
 .article-navigation .btn.flex-btn.prev {
@@ -1304,6 +1317,32 @@ a:hover .story-icon:not(.inversion-disabled) {
   border-color: var(--color-contrast-border);
 }
 
+/* On narrow screens buy buttons become full-width, stacked touch targets. */
+@media (max-width: t.$breakpoint-medium) {
+  .buy-buttons,
+  .buy-buttons--compact {
+    flex-direction: column;
+    align-items: stretch;
+    width: var(--width-full);
+  }
+
+  .buy-btn,
+  .buy-buttons--compact .buy-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-m);
+    width: var(--width-full);
+    min-height: var(--height-touch-target);
+    padding: var(--space-l) var(--space-xl);
+    font-size: var(--font-size-base);
+  }
+
+  .buy-btn .buy-btn-format {
+    font-size: var(--font-size-xs);
+  }
+}
+
 .book-promo {
   color: var(--scheme-text);
 }
@@ -1394,7 +1433,7 @@ a:hover .story-icon:not(.inversion-disabled) {
   flex-direction: row;
   align-items: stretch;
   gap: var(--space-6xl);
-  max-width: var(--width-full);
+  max-width: var(--width-timeline-panel);
   margin: 0 auto var(--space-8xl);
   padding: 0;
   border: none;
@@ -1445,21 +1484,41 @@ a:hover .story-icon:not(.inversion-disabled) {
   margin-bottom: 0;
 }
 
+.story-book-promo {
+  margin-top: var(--space-10xl);
+  margin-bottom: var(--space-10xl);
+}
+
+.story-book-promo h2 {
+  margin-top: 0;
+  margin-bottom: var(--space-6xl);
+}
+
 .story-book-promo .book-promo,
 .chapter-book-promo .book-promo {
   margin-top: var(--space-8xl);
 }
 
-.reader-demo-banner {
+.story-book-promo .book-promo--showcase {
+  margin-bottom: 0;
+}
+
+/* Notice banners: the reader demo note and the harmony info line. */
+.reader-demo-banner,
+.harmony-info {
   max-width: var(--width-content);
-  margin: var(--space-xl) 0 var(--space-2xl);
   padding: var(--space-m) var(--space-xl);
   border-left: var(--border-width-wide) solid var(--link-color);
   border-radius: var(--corner-radius-s);
   background-color: var(--btn-bg);
   font-size: var(--font-size-btn);
-  font-style: italic;
+  line-height: var(--line-height-base);
   text-align: center;
+}
+
+.reader-demo-banner {
+  margin: var(--space-5xl) 0;
+  font-style: italic;
 }
 
 /* Stack the showcase on smaller screens: the large cover needs room for the
@@ -1581,12 +1640,6 @@ a:hover .story-icon:not(.inversion-disabled) {
   padding-left: calc(var(--space-4xl) + var(--summary-cover-text-offset));
 }
 
-@media (max-width: t.$breakpoint-medium) {
-  [data-summary-cover-style="move-text"] {
-    --summary-cover-text-offset: var(--summary-cover-text-offset-mobile);
-  }
-}
-
 [data-summary-cover-style="hover-fade"] .summary-book-cover {
   transition: var(--transition-summary-cover);
 }
@@ -1630,10 +1683,6 @@ a:hover .story-icon:not(.inversion-disabled) {
   [data-summary-cover-style="hover-reveal"] .summary-book-cover--left {
     transform: translateX(calc(-1 * var(--summary-cover-shift-shown)));
   }
-}
-
-.story-book-available {
-  font-weight: bold;
 }
 
 // Bundle cards in the bundle, cycle and home overviews
@@ -1841,6 +1890,35 @@ a:hover .story-icon:not(.inversion-disabled) {
   font-size: var(--font-size-2xs);
 }
 
+/* Stacked on narrow screens, covers may grow wider: fill the space nicely
+   but cap the card so the cover does not become enormous on a tablet. */
+@media (max-width: t.$breakpoint-medium) {
+  .home-book-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-5xl);
+  }
+
+  .home-book {
+    max-width: var(--width-book-home-card-mobile);
+  }
+
+  .home-book-cover-link,
+  .home-book-cover {
+    width: var(--width-full);
+  }
+
+  .home-book-title {
+    margin-top: var(--space-l);
+    font-size: var(--font-size-btn);
+  }
+
+  .home-book .buy-btn {
+    min-height: var(--height-touch-target);
+    padding: var(--space-l) var(--space-xl);
+    font-size: var(--font-size-base);
+  }
+}
+
 // -----------------------------------------------------------------------------
 // House of Wisdom (articles)
 // -----------------------------------------------------------------------------
@@ -1868,16 +1946,15 @@ a:hover .story-icon:not(.inversion-disabled) {
   margin-top: var(--space-xl);
 }
 
-/* One bright fill per article type, with dark ink text. No border. */
-.wisdom-badge {
+/* One bright fill per type, with dark ink text. No border. */
+.wisdom-badge,
+.harmony-badge {
   display: inline-flex;
   align-items: center;
   gap: var(--space-xs);
   padding: var(--space-3xs) var(--space-m);
-  border: none;
+  border: var(--border-width-thin) solid transparent;
   border-radius: var(--corner-radius-l);
-  background-color: var(--color-wisdom-badge-wisdom);
-  color: var(--color-wisdom-badge-text);
   font-size: var(--font-size-2xs);
   font-weight: bold;
   line-height: var(--line-height-snug);
@@ -1885,6 +1962,11 @@ a:hover .story-icon:not(.inversion-disabled) {
   text-decoration: none;
   white-space: nowrap;
   transition: var(--transition-colors);
+}
+
+.wisdom-badge {
+  background-color: var(--color-wisdom-badge-wisdom);
+  color: var(--color-wisdom-badge-text);
 }
 
 .wisdom-badge.diaries {
@@ -1899,10 +1981,11 @@ a:hover .story-icon:not(.inversion-disabled) {
   background-color: var(--color-wisdom-badge-updates);
 }
 
-.wisdom-badge svg {
+.wisdom-badge svg,
+.harmony-badge svg {
+  flex: 0 0 auto;
   width: 1.2em;
   height: 1.2em;
-  flex: 0 0 auto;
   color: inherit;
 }
 
@@ -1921,10 +2004,32 @@ a.wisdom-badge:focus-visible {
   border: var(--border-width-thin) solid var(--color-contrast-border);
 }
 
-.wisdom-badge--lg {
-  gap: var(--space-xs);
+.wisdom-badge--lg,
+.harmony-badge--large {
   padding: var(--space-xs) var(--space-l);
   font-size: var(--font-size-base);
+}
+
+.harmony-badge {
+  background-color: var(--color-harmony-badge);
+  color: var(--color-harmony-badge-text);
+}
+
+.harmony-badge:hover {
+  color: var(--color-harmony-badge-text);
+  filter: brightness(1.06);
+  text-decoration: none;
+}
+
+.section-metadata .harmony-badge {
+  padding: var(--space-3xs) var(--space-s);
+  border-radius: var(--corner-radius-xs);
+  font-size: 1em;
+  line-height: var(--line-height-none);
+}
+
+[data-theme="contrast"] .harmony-badge {
+  border-color: var(--color-contrast-border);
 }
 
 .wisdom-badge-count {
@@ -1952,18 +2057,9 @@ a.wisdom-badge:focus-visible {
   margin: 0 0 var(--space-m);
 }
 
-.wisdom-grid {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: stretch;
-  justify-content: center;
-  gap: var(--space-4xl);
-  margin-bottom: var(--space-summary-bottom);
-}
-
 .wisdom-card {
-  width: var(--width-wisdom-card);
-  max-width: 100%;
+  width: var(--width-full);
+  max-width: var(--width-wisdom-card);
   height: auto;
 }
 
@@ -2038,13 +2134,50 @@ a.wisdom-badge:focus-visible {
   margin-bottom: 0;
 }
 
+/* Mobile table of contents. Closed it is a simple "Contents" button-like
+   disclosure in the article header, with room below it before the text.
+   Opened on narrow screens it becomes a full-screen overlay that scrolls on
+   its own; the page behind it stays still (see article-toc.ts). */
 .article-toc--mobile {
-  margin: var(--space-xl) 0;
-  padding: var(--space-m) var(--space-xl);
+  margin: var(--space-xl) 0 var(--space-6xl);
+  padding: 0;
   border: var(--border-width-thin) solid var(--color-border-muted);
   border-radius: var(--corner-radius-s);
   background-color: var(--btn-bg);
-  font-size: var(--font-size-btn);
+  font-size: var(--font-size-base);
+}
+
+.article-toc--mobile > summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-m);
+  padding: var(--space-m) var(--space-xl);
+  list-style: none;
+  cursor: pointer;
+}
+
+.article-toc--mobile > summary::-webkit-details-marker {
+  display: none;
+}
+
+.article-toc--mobile > summary::after {
+  content: "";
+  flex: none;
+  width: 0.55em;
+  height: 0.55em;
+  border-right: var(--border-width-thin) solid currentColor;
+  border-bottom: var(--border-width-thin) solid currentColor;
+  transform: rotate(45deg);
+  transition: var(--transition-transform);
+}
+
+.article-toc--mobile[open] > summary::after {
+  transform: rotate(-135deg);
+}
+
+.article-toc-mobile-panel {
+  display: none;
 }
 
 .article-toc--mobile summary,
@@ -2054,7 +2187,84 @@ a.wisdom-badge:focus-visible {
 }
 
 .article-toc--mobile .toc-list {
-  margin-top: var(--space-m);
+  font-size: var(--font-size-base);
+  line-height: var(--line-height-reader);
+}
+
+.article-toc-mobile-panel .toc-list {
+  margin-top: 0;
+}
+
+/* Bigger touch targets and text for the narrow-screen table of contents. */
+.article-toc--mobile .toc-item a {
+  display: flex;
+  align-items: center;
+  min-height: var(--height-touch-target);
+  padding: var(--space-xs) 0;
+  line-height: var(--line-height-snug);
+}
+
+.article-toc--mobile .toc-item.toc-level-3 > a {
+  padding-left: var(--space-xl);
+}
+
+.article-toc--mobile .toc-item.toc-level-4 > a {
+  padding-left: var(--space-5xl);
+}
+
+.article-toc--mobile .toc-item.toc-level-5 > a {
+  padding-left: var(--space-7xl);
+}
+
+.article-toc--mobile .toc-item.toc-level-6 > a {
+  padding-left: var(--space-9xl);
+}
+
+@media (max-width: #{t.$breakpoint-wide - 1px}) {
+  html.toc-overlay-open,
+  html.toc-overlay-open body {
+    overflow: hidden;
+  }
+
+  .article-toc--mobile[open] {
+    position: fixed;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: var(--z-toc-overlay);
+    display: block;
+    margin: 0;
+    border: none;
+    border-radius: 0;
+    background-color: var(--scheme-bg);
+    color: var(--scheme-text);
+    overflow: hidden;
+  }
+
+  .article-toc--mobile[open] > summary {
+    display: flex;
+    padding: var(--space-xl) var(--space-2xl);
+    border-bottom: var(--border-width-thin) solid var(--color-border-muted);
+    background-color: var(--scheme-bg);
+    font-size: var(--font-size-lg);
+  }
+
+  /* The panel is positioned below the summary (its height is measured in
+     article-toc.ts) so it always fills the rest of the screen and scrolls
+     on its own, whatever the browser does with <details> internals. */
+  .article-toc--mobile[open] .article-toc-mobile-panel {
+    display: block;
+    position: absolute;
+    top: var(--toc-summary-height, 4em);
+    right: 0;
+    bottom: 0;
+    left: 0;
+    padding: var(--space-xl) var(--space-2xl) var(--space-10xl);
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    -webkit-overflow-scrolling: touch;
+  }
 }
 
 .article-toc-heading {
@@ -2128,11 +2338,12 @@ ul.toc-list.toc-nested {
   font-weight: bold;
 }
 
-// Related articles (top line and bottom list)
+// Related articles (top line and bottom list). They use the same generous
+// line height as the article text so links do not sit on top of each other.
 .article-related {
   margin: var(--space-4xl) 0;
   font-size: var(--font-size-btn);
-  line-height: var(--line-height-snug);
+  line-height: var(--line-height-base);
 }
 
 .article-related--top {
@@ -2144,7 +2355,7 @@ ul.toc-list.toc-nested {
 }
 
 .article-related-heading {
-  margin: 0 0 var(--space-s);
+  margin: 0 0 var(--space-m);
   font-size: var(--font-size-btn);
   text-align: left;
 }
@@ -2157,7 +2368,7 @@ ul.toc-list.toc-nested {
 
 .article-related-list li {
   margin: 0;
-  padding: var(--space-3xs) 0;
+  padding: var(--space-2xs) 0;
 }
 
 @media (min-width: t.$breakpoint-wide) {
@@ -2562,10 +2773,116 @@ ul.toc-list.toc-nested {
   text-align: center;
 }
 
+// -----------------------------------------------------------------------------
+// Story page header
+// -----------------------------------------------------------------------------
+
+.story-page-header {
+  gap: var(--space-l);
+}
+
+.story-page-header h1 {
+  margin: 0;
+}
+
+/* Narrow screens: the title is centered and the story icon sits above it,
+   at the same size it has on wide screens where it is beside the title. */
+@media (max-width: t.$breakpoint-medium) {
+  .story-page-header {
+    flex-direction: column;
+    gap: var(--space-m);
+    text-align: center;
+  }
+
+  .story-page-header h1 {
+    text-align: center;
+  }
+}
+
+// -----------------------------------------------------------------------------
+// Summary progress bar
+// -----------------------------------------------------------------------------
+
+/* Minimal reading progress bar across the top of a story card, like the
+   page reading bar. Hidden until the story has been started. */
+.summary-progress {
+  position: absolute;
+  top: 0;
+  right: 0;
+  left: 0;
+  z-index: 3;
+  height: var(--border-width-wide);
+  background-color: var(--color-border-muted);
+  opacity: 0;
+  pointer-events: none;
+  transition: var(--transition-opacity);
+}
+
+.summary-progress.is-visible {
+  opacity: var(--opacity-100);
+}
+
+.summary-progress-fill {
+  display: block;
+  width: var(--width-full);
+  height: var(--height-full);
+  background-color: var(--scheme-text);
+  transform: scaleX(0);
+  transform-origin: 0 50%;
+  transition: var(--transition-transform);
+}
+
+// -----------------------------------------------------------------------------
+// Status icons (fully available vs preview)
+// -----------------------------------------------------------------------------
+
+.story-status {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-xs);
+  white-space: nowrap;
+}
+
+.story-status svg {
+  flex: none;
+  width: 1.3em;
+  height: 1.3em;
+}
+
+// -----------------------------------------------------------------------------
+// Harmonies (spin-off stories)
+// -----------------------------------------------------------------------------
+
+.harmony-page .story-page-header {
+  margin-bottom: var(--space-5xl);
+}
+
+.harmony-info {
+  margin: var(--space-5xl) auto 0;
+  border-left-color: var(--color-harmony-badge-text);
+  background-color: var(--color-harmony-badge);
+  color: var(--color-harmony-badge-text);
+}
+
+.home-harmonies {
+  margin-top: var(--space-5xl);
+  padding-top: var(--space-2xl);
+  border-top: var(--border-width-thin) solid var(--color-border-muted);
+}
+
+.home-harmonies-intro {
+  max-width: var(--width-content);
+  margin: 0 auto var(--space-xl);
+  text-align: center;
+  font-size: var(--font-size-s);
+  line-height: var(--line-height-base);
+}
+
 @media print {
   .reading-progress,
   .lookup-popup,
-  .shortcuts-dialog {
+  .shortcuts-dialog,
+  .summary-progress {
     display: none;
   }
 }

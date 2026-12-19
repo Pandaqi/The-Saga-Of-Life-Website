@@ -161,6 +161,7 @@ $z-layers: (
   "reading-progress": 1050,
   "header": 1000,
   "lookup": 1100,
+  "toc-overlay": 1200,
   "timeline-menu": 20,
 );
 
@@ -183,6 +184,7 @@ $widths: (
   "content": 600px,
   "page": 920px,
   "summary": 600px,
+  "card-min": 17em,
   "footer-nav": 280px,
   "language-picker": 600px,
   "theme-menu": 280px,
@@ -196,6 +198,7 @@ $widths: (
   "wisdom-card": 400px,
   "wisdom-sidebar": 220px,
   "book-home-card": 11em,
+  "book-home-card-mobile": 15em,
   "book-home-cover": 9em,
   "book-promo-showcase-cover": 18em,
   "bundle-card-cover": 9em,
@@ -212,6 +215,7 @@ $heights: (
   "icon-medium": 64px,
   "icon-small-screen": 16px,
   "summary": 400px,
+  "touch-target": 44px,
   "summary-blurb": 200px,
   "mask": 5em,
   "home-mask": 5.8vw,
@@ -260,6 +264,10 @@ $color-footer-copyright: rgba(0, 0, 0, 0.75);
 $color-font-category-book: rgb(232, 163, 163);
 $color-font-category-modern: #eeeeee;
 $color-font-category-playful: #b4d2dd;
+$color-harmony-badge: rgb(242, 212, 255);
+$color-harmony-badge-text: rgb(44, 34, 50);
+$color-dark-harmony-badge: #3a2b47;
+$color-dark-harmony-badge-text: #f4eaff;
 $color-border-muted: rgba(0, 0, 0, 0.2);
 $color-search-text: #393939;
 $color-search-primary: #754e16;
@@ -328,6 +336,7 @@ $transition-filter: color 0.3s, filter 0.3s;
 $transition-opacity: opacity 0.3s;
 $transition-summary: background-color 0.3s, filter 0.3s;
 $transition-summary-cover: opacity 0.45s ease, transform 0.45s ease;
+$transition-transform: transform 0.25s ease;
 $transition-btn: color 0.3s, background-color 0.3s, transform 0.2s ease, box-shadow 0.2s ease, filter 0.3s;
 $filter-invert: unquote("invert()");
 $filter-none: unquote("none");
@@ -407,6 +416,8 @@ $filter-none: unquote("none");
   --color-wisdom-badge-wisdom: #{map.get(map.get($colorschemes, "lightblue"), "bg")};
   --color-wisdom-badge-updates: #{map.get(map.get($colorschemes, "orange"), "bg")};
   --color-wisdom-badge-text: #{$color-btn-text};
+  --color-harmony-badge: #{$color-harmony-badge};
+  --color-harmony-badge-text: #{$color-harmony-badge-text};
   --color-border-muted: #{$color-border-muted};
   --color-search-text: #{$color-search-text};
   --color-search-primary: #{$color-search-primary};
@@ -445,15 +456,18 @@ $filter-none: unquote("none");
   --transition-opacity: #{$transition-opacity};
   --transition-summary: #{$transition-summary};
   --transition-summary-cover: #{$transition-summary-cover};
+  --transition-transform: #{$transition-transform};
   --transition-btn: #{$transition-btn};
 
-  // Summary card cover readability options
+  // Summary card cover readability options. The cover is as tall as the card
+  // (fixed 400px) and shifted half its width off the edge, so the part that
+  // shows is exactly one third of the card height. The text offset uses that
+  // fixed width plus a gap, so it stays clear of the cover at any card width.
   --summary-halo-tight: 0.06em;
   --summary-halo-mid: 0.18em;
   --summary-halo-wide: 0.42em;
   --summary-halo-outline: 0.05em;
-  --summary-cover-text-offset: 3em;
-  --summary-cover-text-offset-mobile: 0.5em;
+  --summary-cover-text-offset: calc(var(--height-summary) / 3 + var(--space-m));
   --summary-cover-shift-shown: 50%;
   --summary-cover-shift-hidden: 68%;
   --transition-theme: #{$transition-theme};
@@ -672,6 +686,8 @@ $filter-none: unquote("none");
   --color-font-category-book: #{$color-dark-font-category-book};
   --color-font-category-modern: #{$color-dark-font-category-modern};
   --color-font-category-playful: #{$color-dark-font-category-playful};
+  --color-harmony-badge: #{$color-dark-harmony-badge};
+  --color-harmony-badge-text: #{$color-dark-harmony-badge-text};
   --color-search-text: #{$color-dark-search-text};
   --color-search-primary: #{$color-dark-search-primary};
   --color-scrollbar-track: #{$color-dark-scrollbar-track};
@@ -792,6 +808,8 @@ $filter-none: unquote("none");
   --color-page-bg: #{$color-contrast-page-bg};
   --color-text: #{$color-contrast-text};
   --color-wisdom-badge-text: #{$color-contrast-text};
+  --color-harmony-badge: #{$color-contrast-page-bg};
+  --color-harmony-badge-text: #{$color-contrast-text};
   --color-link: #{$color-contrast-link};
   --color-link-hover: #{$color-contrast-link-hover};
   --color-chrome: #{$color-contrast-chrome};

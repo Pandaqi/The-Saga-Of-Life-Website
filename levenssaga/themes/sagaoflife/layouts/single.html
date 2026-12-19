@@ -41,12 +41,18 @@
       </div>
     {{ end }}
 
-    {{ if or (eq $chapter_num 1) (eq $chapter_num 10) }}
+    {{ $chapter_count := partial "func/get-chapter-count.html" $story_page }}
+    {{ $is_harmony := partial "func/is-harmony.html" $story_page }}
+    {{ if or (eq $chapter_num 1) (eq $chapter_num $chapter_count) }}
       <div class="reader-container mx-auto max-w-page">
         <div class="book-navigation-container underneath-reader max-w-content mx-auto">
           <h2 class="text-center font-size-h3 my-xl">{{ i18n "chapter-nav" }}</h2>
           <p>{{ i18n "chapter-nav-instruction" }}</p>
-          {{ partial "book-navigation.html" $story_page }}
+          {{ if $is_harmony }}
+            {{ partial "harmony-navigation.html" $story_page }}
+          {{ else }}
+            {{ partial "book-navigation.html" $story_page }}
+          {{ end }}
         </div>
       </div>
     {{ end }}

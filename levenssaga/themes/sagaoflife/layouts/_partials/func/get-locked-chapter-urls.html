@@ -1,7 +1,11 @@
 {{- /* Permalinks of chapter pages whose content is hidden behind the book
        lock right now, so search results can leave them out. */ -}}
 {{- $urls := slice -}}
-{{- range where site.Pages "Params.book" true -}}
+{{- $locked_stories := where site.Pages "Params.book" true -}}
+{{- range where site.Pages "Params.harmony" true -}}
+  {{- $locked_stories = $locked_stories | append . -}}
+{{- end -}}
+{{- range $locked_stories -}}
   {{- $story := . -}}
   {{- $lock := partial "func/get-story-lock.html" $story -}}
   {{- if $lock.locked -}}

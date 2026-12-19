@@ -1,0 +1,46 @@
+{{- /* Light metadata block for a harmony story (bundle and cycle optional; one or more time periods, or none). */ -}}
+{{- $lang := .Language.Lang -}}
+{{- $page := . -}}
+<aside class="book-metadata harmony-metadata max-w-content mx-auto mb-10xl">
+  <h2 class="text-center">{{ i18n "book-metadata" }}</h2>
+  <ul>
+    <li class="m-xs"><strong>{{ (i18n "data" (dict "Count" 1)) | humanize }}: </strong>{{ time.Format "2 January, 2006" .Date }}</li>
+    {{- $words := 0 -}}
+    {{- range .Pages -}}{{ if partial "func/test-if-chapter.html" . }}{{ $words = add $words (countwords .Content) }}{{ end }}{{ end -}}
+    <li class="m-xs"><strong>{{ (i18n "statistic" (dict "Count" 2)) | humanize }}: </strong>{{ $words | lang.FormatNumberCustom 0 }} {{ i18n "word" (dict "Count" 2) }}, {{ i18n "chapter" (dict "Count" 2) }}: {{ partial "func/get-chapter-count.html" . }}</li>
+    {{- with partial "func/get-timeperiods.html" . }}
+    <li class="m-xs"><strong>{{ (i18n "timeperiod" (dict "Count" 1)) | humanize }}: </strong>
+      {{- range . -}}
+        {{- $period_id := . -}}
+        {{- $url := printf "/%s/timeperiod/%s" $lang $period_id -}}
+        {{- $title := $period_id -}}
+        {{- $icon := $period_id -}}
+        {{- with $page.GetPage (printf "/timeperiod/%s" $period_id) -}}
+          {{- $url = .RelPermalink -}}
+          {{- $title = .Title -}}
+          {{- $icon = partial "func/get-shared-id.html" (dict "context" . "type" "timeperiod") -}}
+        {{- end -}}
+        {{ partial "link-with-icon.html" (dict "url" $url "type" "timeperiod" "value" $icon "value_text" $title) }}
+      {{- end -}}
+    </li>
+    {{- end }}
+    {{- with .Params.character }}
+    <li class="m-xs"><strong>{{ (i18n "character" (dict "Count" 2)) | humanize }}: </strong>
+      {{- range . -}}
+        {{- $url := partial "func/get-character-url.html" (dict "context" $page "name" .) -}}
+        {{- if $url }}<a href="{{ $url }}" class="btn inline-block w-auto m-2xs-rem">{{ . }}</a>{{ else }}<span class="non-link-data inline-block p-m">{{ . }}</span>{{ end -}}
+      {{- end -}}
+    </li>
+    {{- end }}
+    {{- with .Params.genre }}
+    <li class="m-xs"><strong>{{ (i18n "genre" (dict "Count" 2)) | humanize }}: </strong>
+      {{- range . }}<a href="{{ printf "/%s/genre/%s" $lang (. | urlize) }}" class="btn inline-block w-auto m-2xs-rem">{{ . }}</a>{{ end -}}
+    </li>
+    {{- end }}
+    {{- with .Params.teaches }}
+    <li class="m-xs"><strong>{{ i18n "teaches" | humanize }}: </strong>
+      {{- range . }}<a href="{{ printf "/%s/teaches/%s" $lang (. | urlize) }}" class="btn inline-block w-auto m-2xs-rem">{{ . }}</a>{{ end -}}
+    </li>
+    {{- end }}
+  </ul>
+</aside>

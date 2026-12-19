@@ -101,9 +101,8 @@
 # HOMEPAGE
 [home-page-intro]
     other = """Welcome to &ldquo;<em>The Saga of Life</em>&rdquo; (<a href="/en/about/">what's that?</a>). 
-    Stories are standalone and can be read in any order. Together they form a bigger saga of life. 
-    New here? Pick a <a href="/en/genre/starter/">starter story</a> below, or read the <a href="/en/melodies/the-creation-of-somnia/the-banished-siblings/">very first story</a>. 
-    Or <a href="#verhalen-zoeken">search a specific story</a>."""
+    Start with the <a href="/en/melodies/the-creation-of-somnia/the-banished-siblings/">first story</a>. 
+    Or read the latest stories below. Or <a href="#verhalen-zoeken">search a specific story</a>."""
 
 # BOOK OVERVIEW
 [front-page]
@@ -987,4 +986,48 @@
 
 [wisdom-browse-types]
   other = "Browse by type"
+
+# STORY STATUS, PROGRESS AND HARMONIES
+[story-status-available]
+  other = "Fully available"
+
+[story-status-preview]
+  other = "Preview"
+
+[story-status-locked]
+  other = "Locked"
+
+[summary-percent-read]
+  other = "{{ . }}% read"
+
+[harmony]
+  one = "harmony"
+  other = "harmonies"
+
+[harmony-badge]
+  other = "Harmony"
+
+[harmony-badge-explanation]
+  other = "Spin-off story outside the main cycles"
+
+[harmony-info]
+  other = "A harmony is a spin-off story beside the main melodies. It falls outside the cycles and the physical books: no fixed length, no set number of chapters and no timeline of its own. Read it on its own."
+
+[harmonies-page-intro]
+  other = "Harmonies are spin-off stories that live beside the main melodies. They fall outside the cycles and the physical books: no fixed length, no set number of chapters, just a story worth telling."
+
+[harmonies-empty]
+  other = "The first harmonies are still being written. Check back soon!"
+
+[home-harmonies-heading]
+  other = "Harmonies"
+
+[home-harmonies-intro]
+  other = "Spin-off stories that fall outside the cycles and the books. Read them on their own."
+
+[harmony-chapters-heading]
+  other = "Chapters"
+
+[harmonies-all]
+  other = "All harmonies"
 

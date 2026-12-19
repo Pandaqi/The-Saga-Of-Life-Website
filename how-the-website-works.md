@@ -16,20 +16,29 @@ Within each, we have
 * `search` => the general search page. (Only provides the interface; Hugo generates the search index and client.)
 * `bookshelf` => the page that generates and displays your personal bookshelf.
 * `translatehelp` => a tool I use for checking word counts, referenced terms, readability, etcetera.
-* `oebps` => contains the ACTUAL STORIES
+* `melodies` => contains the ACTUAL STORIES (grouped by cycle)
+* `harmonies` => contains the spin-off stories (outside the cycles)
 
 And a few miscellaneous standalone articles to explain the website and project to visitors.
 
 ## Saga Structure
 
-As for the actual stories (in `oebps`), their structure is as follows.
+As for the actual stories, their structure is as follows.
 
-* Books
+* Melodies (main stories)
   * Cycle Name
     * Book Name
       * Chapters in Book (`chapter-1` ... `chapter-10`)
       * `notes` => any notes, remarks, extra info about this story
       * `print` => helper page to display/download a nice printable version of the story
+* Harmonies (spin-off stories)
+  * Any number of chapters (`chapter-1` ... `chapter-N`)
+
+Harmonies:
+
+* do not need a cycle, bundle or fixed number of chapters.
+* use `timeperiod` for one or more time periods, or leave it empty.
+* can set `bundle` to join a printed book.
 
 Each layer must have an `_index.md` file, so that it's considered a _section_ and you can visit that specific layer on its own. (Actual articles/chapters themselves are always just `somename.md` files.)
 
@@ -51,8 +60,9 @@ Each book has metadata:
 
 * `weight` = where this book sits _within its cycle_. (So the fifth book of a cycle has weight 5.)
 * `uniqueID` = the ID used to link the different translations of each story and to refer to a story from other metadata, such as `prequel` and a character's `firstAppearance`. Usually the name of the story, lowercase, spaces replaced by hyphens (`-`).
-* `timeperiod` = one of the ten time periods of the saga.
-* `bundle` = the name of its bundle. A bundle always combines two stories, with a fun identifier for each and an ampersand (`&`) between them.
+* `harmony` = `true` for spin-off stories.
+* `timeperiod` = one of the ten time periods of the saga. (Harmonies can list several, or none.)
+* `bundle` = the name of its bundle. A bundle always combines two stories, with a fun identifier for each and an ampersand (`&`) between them. Optional for harmonies.
 * `characters` = a list of all (important) characters in the story.
 * `genre` = a list of genres or tags related to the story.
 * `prequel` = a list of `uniqueID`s of stories you might want to read before reading this one

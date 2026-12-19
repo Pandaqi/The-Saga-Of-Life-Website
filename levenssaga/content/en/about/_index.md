@@ -22,19 +22,23 @@ Although I write "family friendly", life contains many harsh or sad elements. Th
 
 Unsure where to start? Check my page [Where do I start?](/en/where-do-i-start).
 
-## The beta phase (2022-??)
+## The beta phase is over
 
-This project is big and experimental, which is why I decided to give myself some time to figure things out before going "official". A test phase or beta phase.
+The beta phase ran from 2022 to 2026. **As of December 2026, the saga is out of beta:** the final covers and physical books are ready, and the paperback and ebook editions are for sale.
 
-For now, _all_ stories are online, completely free, and no official or physical versions can be purchased yet. The stories might be altered slightly. The website will probably change a few times under the hood.
+Every story is written in Dutch first and then translated manually into English.
 
-_When does this end?_ Once I am certain that the website, the concept, and the first stories are as strong and solid as can be. Once I have enough work to show and publicity to start with printed books. I expect this to happen in 2025.
+## How the stories are released
 
-_What about the different languages?_ I am Dutch, which means each new story is written in that language first. I always, however, translate the stories manually (to English) before adding the final version to this website. Because I did not do that for the first few cycles, some of the oldest stories might be missing a translation---that should be resolved by the end of 2024.
+Stories are **fully available** once their book has been out for six months: then every chapter is free here. **New books start as a preview**: the first chapter is free, the rest is in the book.
+
+## Harmonies
+
+Next to the main stories (the **melodies**), there are **harmonies**: short spin-off fairy tales outside the main cycles. Read them for free in the [Harmonies overview](/en/harmonies/).
 
 ## How does the website work?
 
-This website _is_ the Saga of Life. Any official versions of the stories---which will be available for purchase once that beta phase is over---are a nicely formatted printout of this exact website. 
+This website _is_ the Saga of Life. The official books are a nicely formatted printout of this exact website.
 
 In fact, the website is entirely open source! You can view or download its entire contents and code for free here: [Saga of Life (on GitHub)](https://github.com/Pandaqi/The-Saga-Of-Life-Website).
 
@@ -56,11 +60,11 @@ The full copyright of the Saga of Life is in the hands of Tiamo Pastoor (the aut
 
 Stories (or parts thereof) may not be copied, sold, displayed, or otherwise used without the explicit permission of the copyright holder.
 
-**Interested in publishing The Saga of Life?** I am open to publishing the Sage of Life through a traditional publisher. Send me a message! Hopefully, it marks the start of a beautiful collaboration.
+**Interested in publishing The Saga of Life?** I am open to publishing the Saga of Life through a traditional publisher. Send me a message! Hopefully, it marks the start of a beautiful collaboration.
 
 ## Will the stories change?
 
-Once stories are physically printed, I strive to change nothing at all. It would become an inconsistent mess otherwise. The general story is fixed, but I might fix small things. (Spelling errors, sentences that don't flow as nicely as I want, extra pieces of information or foreshadowing referencing newer stories.) 
+Once stories are physically printed, I strive to change nothing at all. It would become an inconsistent mess otherwise. The general story is fixed, but I might fix small things. (Spelling errors, sentences that don't flow as nicely as I want, extra pieces of information or foreshadowing referencing newer stories.)
 
 While a story is only available digitally, I'm open for any feedback or changes. Each story is like an important LEGO brick in this huge building called The Saga of Life. I'd like to place each brick perfectly, and make it as strong as possible, before placing the next one on top.
 
@@ -68,7 +72,7 @@ While a story is only available digitally, I'm open for any feedback or changes.
 
 This, obviously, doesn't mean that I place half-baked stories. It simply means that I make errors from time to time, and every story can always be improved. With this digital project, I have the luxury of always being able to do so, even after releasing a story years ago.
 
-## Where can I buy it (not yet!)
+## Where can I buy it?
 
 The books can be bought as **paperback** or **ebook**. Search for "The Saga of Life" in your favorite (book) store, or use the links below.
 
@@ -82,7 +86,7 @@ Please support the smaller book stores. Larger stores are _not_ cheaper, yet the
 
 I created and planned the saga precisely to _always_ be able to expand. To tell more stories, to fill in more gaps, to visit more locations. I have no illusions about ever having a story about everything life has to offer.
 
-But there is **a plan**. A timeline, some overarching threads, events or ideas I really want to have turned into a story. I aim to write **one cycle each year**, a few stories per season. 
+But there is **a plan**. A timeline, some overarching threads, events or ideas I really want to have turned into a story. I aim to write **one cycle each year**, a few stories per season, alongside the occasional harmony.
 
 I need at least 10 cycles ( = 100 stories) to tell the bulk of it, but the plan stretches to ~40 cycles.
 

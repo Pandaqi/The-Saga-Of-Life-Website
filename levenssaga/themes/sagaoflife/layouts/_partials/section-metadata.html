@@ -4,8 +4,8 @@
 
   <!-- type is chapter, story or taxonomy -->
   {{ $type := or .type "story" }}
-  {{ $story_id := "" }}{{ if or .context.Params.book (partial "func/test-if-chapter.html" .context) }}{{ $story_id = partial "func/get-shared-id.html" (dict "context" .context "type" "story") }}{{ end }}
-  {{ $template := or .template false }}
+  {{ $template_summary := eq $type "template" }}
+  {{ $story_id := "" }}{{ if or .context.Params.book .context.Params.harmony (partial "func/test-if-chapter.html" .context) }}{{ $story_id = partial "func/get-shared-id.html" (dict "context" .context "type" "story") }}{{ end }}
   {{ $add_navigation := or .add_navigation false }}
 
   {{ $icon_name := partial "func/get-shared-id.html" (dict "context" .context "type" "story") }}
@@ -20,16 +20,36 @@
     <span class="story-name">{{ $book_title_transformed }}</span>
   {{ end }}
 
+  {{ $chapter_count := 0 }}
+  {{ if not $template_summary }}{{ $chapter_count = partial "func/get-chapter-count.html" .context }}{{ end }}
+
   {{ if eq $type "story" }}
-    <span>&middot;</span><span class="dynamic-read-data story-name" story-id="{{ $story_id }}"></span>
+    <span>&middot;</span><span class="dynamic-read-data story-name" story-id="{{ $story_id }}"{{ if gt $chapter_count 0 }} data-chapter-count="{{ $chapter_count }}"{{ end }}></span>
   {{ else if eq $type "chapter" }}
     {{ $chapter_num := partial "func/read-chapter-num.html" .context }}
     <span>&middot;</span><span class="dynamic-read-data chapter-name" story-id="{{ $story_id }}" chapter-num="{{ $chapter_num }}"></span>
   {{ end }}
 
-  {{ with .book }}{{ if .has_cover }}
-    <span>&middot;</span><span class="story-book-available">{{ if .has_links }}{{ i18n "book-badge-available" | upper }}{{ else }}{{ i18n "book-badge-coming" | upper }}{{ end }}</span>
-  {{ end }}{{ end }}
+  {{ $is_harmony := partial "func/is-harmony.html" .context }}
+  {{ if $is_harmony }}
+    <span>&middot;</span>{{ partial "harmony-badge.html" (dict "context" .context) }}
+  {{ else if $template_summary }}
+    <span class="js-harmony-wrap" hidden><span>&middot;</span> {{ partial "harmony-badge.html" (dict "context" .context) }}</span>
+  {{ end }}
+
+  {{ $show_status := and (eq .context.Kind "section") (or .context.Params.book .context.Params.harmony) }}
+  {{ if $template_summary }}
+    {{ range slice "available" "preview" "locked" }}
+      <span class="js-story-status-wrap" data-status="{{ . }}" hidden><span>&middot;</span> {{ partial "story-status.html" (dict "status" .) }}</span>
+    {{ end }}
+  {{ else if $show_status }}
+    {{ $lock := partial "func/get-story-lock.html" .context }}
+    {{ $status := "available" }}
+    {{ if $lock.locked }}
+      {{ if gt $lock.demo_chapters 0 }}{{ $status = "preview" }}{{ else }}{{ $status = "locked" }}{{ end }}
+    {{ end }}
+    <span>&middot;</span>{{ partial "story-status.html" (dict "status" $status) }}
+  {{ end }}
 
   {{ if $add_navigation }}
     {{ partial "article-navigation-pure.html" (dict "context" .context "type" "hoofdstuk") }}

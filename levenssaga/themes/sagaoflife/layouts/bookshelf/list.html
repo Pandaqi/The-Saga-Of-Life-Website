@@ -53,6 +53,8 @@
 
   <span hidden id="hidden-bookshelf-metadata">
     {{ $stories := partial "func/get-flat-story-list.html" . }}
+    {{ $harmonies := partialCached "func/get-harmony-list.html" . }}
+    {{ $stories = $stories | append $harmonies }}
     {{ range $stories }}
       {{ $id := .Params.uniqueID }}
       {{ $color := partial "func/color-scheme.html" . }}
@@ -67,7 +69,7 @@
         {{ $terms = $terms | append . }}
         {{ with site.GetPage (printf "/cycle/%s" .) }}{{ $terms = $terms | append .Title }}{{ end }}
       {{ end }}
-      {{ with .Params.timeperiod }}
+      {{ range partial "func/get-timeperiods.html" . }}
         {{ $terms = $terms | append . }}
         {{ with site.GetPage (printf "/timeperiod/%s" .) }}{{ $terms = $terms | append .Title }}{{ end }}
       {{ end }}
@@ -75,10 +77,20 @@
         {{ $terms = $terms | append . }}
         {{ range first 1 (where site.Pages "Params.bundleSlug" .) }}{{ $terms = $terms | append .Title }}{{ end }}
       {{ end }}
+      {{ $chapter_count := 0 }}
       {{ range .Pages }}
-        {{ if partial "func/test-if-chapter.html" . }}{{ $terms = $terms | append .Title }}{{ end }}
+        {{ if partial "func/test-if-chapter.html" . }}
+          {{ $terms = $terms | append .Title }}
+          {{ $chapter_count = add $chapter_count 1 }}
+        {{ end }}
       {{ end }}
-      <span data-url="{{ .RelPermalink }}" data-story-id="{{ $id }}" data-title="{{ .Title }}" data-content="{{ .Params.blurb | markdownify }}" data-search="{{ delimit $terms " " | plainify }}" data-icon="{{ $icon_url }}" data-timeperiod="{{ $color }}"></span>
+      {{ if .Params.harmony }}{{ $terms = $terms | append (i18n "harmony" (dict "Count" 1)) }}{{ end }}
+      {{ $lock := partial "func/get-story-lock.html" $story }}
+      {{ $status := "available" }}
+      {{ if $lock.locked }}
+        {{ if gt $lock.demo_chapters 0 }}{{ $status = "preview" }}{{ else }}{{ $status = "locked" }}{{ end }}
+      {{ end }}
+      <span data-url="{{ .RelPermalink }}" data-story-id="{{ $id }}" data-title="{{ .Title }}" data-content="{{ .Params.blurb | markdownify }}" data-search="{{ delimit $terms " " | plainify }}" data-icon="{{ $icon_url }}" data-timeperiod="{{ $color }}" data-chapters="{{ $chapter_count }}" data-harmony="{{ if .Params.harmony }}true{{ else }}false{{ end }}" data-status="{{ $status }}"></span>
     {{ end }}
   </span>
 {{ end }}

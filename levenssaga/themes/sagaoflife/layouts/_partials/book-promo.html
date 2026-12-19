@@ -11,6 +11,8 @@
 {{- $intro := .intro | default "" -}}
 {{- $show_free := .show_free | default false -}}
 {{- $compact := .compact | default false -}}
+{{- $show_title := true -}}
+{{- if and (isset . "show_title") (not .show_title) -}}{{- $show_title = false -}}{{- end -}}
 <section class="book-promo book-promo--showcase" aria-label="{{ i18n "buy-book-heading" }}">
   {{- if $book.has_cover -}}
   <a class="book-promo-cover" href="{{ $book.bundle_url }}">
@@ -21,7 +23,7 @@
     <p class="section-metadata">
       {{ (i18n "bundle" (dict "Count" 1)) | humanize }} {{ printf "%03d" (int $book.number) }}
     </p>
-    <h2 class="book-promo-title">{{ $heading }}</h2>
+    {{- if $show_title }}<h2 class="book-promo-title">{{ $heading }}</h2>{{ end -}}
     <p class="book-promo-book">{{- if $book.bundle_url -}}<a href="{{ $book.bundle_url }}">{{ $book.title }}</a>{{- else -}}{{ $book.title }}{{- end -}}</p>
     {{- with $intro }}<div class="book-promo-intro">{{ . | safeHTML }}</div>{{ end -}}
     {{- if $book.has_links -}}
@@ -32,6 +34,9 @@
       {{- end -}}
     {{- else -}}
       <p class="book-promo-coming">{{ i18n "buy-book-coming" }}</p>
+      {{- if and $show_free $book.free_release -}}
+        <p class="book-promo-free">{{ i18n "story-free-return" (dict "Date" (time.AsTime $book.free_release | time.Format ":date_long")) }}</p>
+      {{- end -}}
     {{- end -}}
     {{- if and $book.bundle_url (not $compact) -}}
       <p class="book-promo-more"><a href="{{ $book.bundle_url }}">{{ i18n "bundle-page-link" }} &rarr;</a></p>

@@ -17,7 +17,11 @@
   {{- end -}}
 {{- end -}}
 
-{{- range partialCached "func/get-flat-story-list.html" $context -}}
+{{- $story_lookup := partialCached "func/get-flat-story-list.html" $context -}}
+{{- range partialCached "func/get-harmony-list.html" $context -}}
+  {{- $story_lookup = $story_lookup | append . -}}
+{{- end -}}
+{{- range $story_lookup -}}
   {{- $key := lower (strings.TrimSpace .Title) -}}
   {{- if and $key (not (isset $entries $key)) -}}
     {{- $entries = merge $entries (dict $key (slice .Title .RelPermalink "story")) -}}

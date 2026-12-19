@@ -4,9 +4,9 @@
   {{ $is_book := or .Params.book false }}
   {{ if $is_book }}
 
-    <div class="flex justify-center items-center gap-l mt-4xl">
+    <div class="story-page-header flex justify-center items-center mt-4xl">
       {{ $icon_name := partial "func/get-shared-id.html" (dict "context" . "type" "story") }}
-      {{ partial "story-icon.html" (dict "size" "medium" "value" $icon_name "class" "max-medium:hidden") }}
+      {{ partial "story-icon.html" (dict "size" "medium" "value" $icon_name) }}
       <h1 class="m-0">
         {{ .Title }}
       </h1>
@@ -44,9 +44,10 @@
         {{ partial "quick-read-buttons.html" . }}
         {{ partial "book-chapter-list.html" . }}
         {{ if $lock.has_book }}
-          <div class="story-book-promo">
-            {{ partial "book-promo.html" (dict "context" . "bundle" .Params.bundle "book" $lock.book) }}
-          </div>
+          <section class="story-book-promo">
+            <h2 class="text-center">{{ i18n "buy-book-heading" }}</h2>
+            {{ partial "book-promo.html" (dict "context" . "bundle" .Params.bundle "book" $lock.book "show_title" false) }}
+          </section>
         {{ end }}
       {{ else }}
         <div class="max-w-content mx-auto">
@@ -57,9 +58,10 @@
           <p>{{ (i18n "book-locked-explanation" $bundle_url) | safeHTML }}</p>
         </div>
         {{ if $lock.has_book }}
-          <div class="story-book-promo">
-            {{ partial "book-promo.html" (dict "context" . "bundle" .Params.bundle "book" $lock.book) }}
-          </div>
+          <section class="story-book-promo">
+            <h2 class="text-center">{{ i18n "buy-book-heading" }}</h2>
+            {{ partial "book-promo.html" (dict "context" . "bundle" .Params.bundle "book" $lock.book "show_title" false) }}
+          </section>
         {{ end }}
       {{ end }}
     </article>

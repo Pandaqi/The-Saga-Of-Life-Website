@@ -9,6 +9,9 @@ type ShelfItem = {
   search: string
   icon: string
   timeperiodClass: string
+  chapters: number
+  harmony: boolean
+  status: string
 }
 
 type SectionName = "progress" | "unread" | "read"
@@ -83,6 +86,9 @@ export default {
       search: child.dataset.search || "",
       icon: child.dataset.icon || "",
       timeperiodClass: child.dataset.timeperiod || "",
+      chapters: parseInt(child.dataset.chapters || "10", 10) || 10,
+      harmony: child.dataset.harmony === "true",
+      status: child.dataset.status || "available",
     })).filter((item) => item.url && item.id && item.title)
     for (const item of this.items) { Data.migrateStoryData(item.title, item.id) }
   },
@@ -167,7 +173,7 @@ export default {
 
   statusFor(item: ShelfItem): SectionName {
     const num = Data.readStoryData(item.id, "num")
-    if (num >= 10) { return "read" }
+    if (num >= (item.chapters || 10)) { return "read" }
     if (num >= 0) { return "progress" }
     return "unread"
   },
@@ -263,6 +269,7 @@ export default {
     for (const storyName of storyNames) {
       storyName.innerHTML = story.toUpperCase()
       storyName.setAttribute("story-id", item.id)
+      storyName.setAttribute("data-chapter-count", String(item.chapters || 10))
     }
 
     const chapterNames = Array.from(summaryNode.getElementsByClassName("chapter-name")) as HTMLElement[]
@@ -270,6 +277,12 @@ export default {
       chapterName.innerHTML = story.toUpperCase()
       chapterName.setAttribute("story-id", item.id)
     }
+
+    if (item.harmony) { summaryNode.classList.add("summary--harmony") }
+    const harmonyWrap = summaryNode.querySelector(".js-harmony-wrap") as HTMLElement | null
+    if (harmonyWrap) { harmonyWrap.hidden = !item.harmony }
+    const statusWraps = Array.from(summaryNode.querySelectorAll(".js-story-status-wrap")) as HTMLElement[]
+    for (const wrap of statusWraps) { wrap.hidden = wrap.dataset.status !== item.status }
 
     const heading = summaryNode.getElementsByClassName("summary-title")[0]
     if (heading) { heading.innerHTML = story }

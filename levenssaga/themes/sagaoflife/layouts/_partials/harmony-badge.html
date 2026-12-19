@@ -1,0 +1,15 @@
+{{- /* Harmony label (icon + word). Input: dict "context" PAGE (optional "class" STRING "link" BOOL "hidden" BOOL). */ -}}
+{{- $context := .context -}}
+{{- $class := or .class "" -}}
+{{- $link := or .link false -}}
+{{- $hidden := or .hidden false -}}
+{{- $label := i18n "harmony-badge" -}}
+{{- $title := i18n "harmony-badge-explanation" -}}
+{{- $classes := printf "harmony-badge %s" $class -}}
+{{- if $link -}}
+  {{- $url := "/harmonies/" | relLangURL -}}
+  {{- with $context.Site.GetPage "/harmonies" }}{{ $url = .RelPermalink }}{{ end -}}
+  <a class="{{ $classes }}" href="{{ $url }}" title="{{ $title }}"{{ if $hidden }} hidden{{ end }}>{{ partial "harmony-icon.html" . }}<span>{{ $label }}</span></a>
+{{- else -}}
+  <span class="{{ $classes }}" title="{{ $title }}"{{ if $hidden }} hidden{{ end }}>{{ partial "harmony-icon.html" . }}<span>{{ $label }}</span></span>
+{{- end -}}

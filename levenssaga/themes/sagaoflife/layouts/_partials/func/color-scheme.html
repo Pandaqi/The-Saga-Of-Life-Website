@@ -1,5 +1,9 @@
 {{ $timeperiod_colors := .Site.Params.timeperiodColors }}
-{{ $timeperiod_id := (or .CurrentSection.Params.timeperiod .Params.timeperiod) | default "" }}
+{{ $section := .CurrentSection | default . }}
+{{ $periods := partial "func/get-timeperiods.html" $section }}
+{{ if and (not $periods) (ne $section .) }}{{ $periods = partial "func/get-timeperiods.html" . }}{{ end }}
+{{ $timeperiod_id := "" }}
+{{ with $periods }}{{ $timeperiod_id = index . 0 }}{{ end }}
 {{ $timeperiod := "base" }}
 {{ if $timeperiod_id }}
   {{ $timeperiod_page := .GetPage (printf "/timeperiod/%s" $timeperiod_id) }}

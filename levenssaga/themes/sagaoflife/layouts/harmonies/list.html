@@ -1,0 +1,118 @@
+{{ define "main" }}
+  {{ if .Params.harmony }}
+    {{- /* A single harmony story (spin-off), outside the main cycles. */ -}}
+    {{- $lock := partial "func/get-story-lock.html" . -}}
+    {{- $is_unlocked := not $lock.locked -}}
+    {{- $auto_locked := and $lock.locked (not $lock.manual) -}}
+    {{- $chapter_count := partial "func/get-chapter-count.html" . -}}
+    <article class="harmony-page mx-auto max-w-page">
+      <div class="story-page-header flex justify-center items-center mt-4xl">
+        {{- $icon_name := partial "func/get-shared-id.html" (dict "context" . "type" "story") -}}
+        {{ partial "story-icon.html" (dict "size" "medium" "value" $icon_name) }}
+        <h1 class="m-0">{{ .Title }}</h1>
+      </div>
+
+      <p class="section-metadata flex flex-wrap font-bold gap-sm items-center content-center justify-center mt-xl">
+        {{ partial "harmony-badge.html" (dict "context" . "link" true) }}
+        <span>&middot;</span>
+        <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date | time.Format ":date_long" }}</time>
+        <span>&middot;</span>
+        <span>{{ i18n "chapter" (dict "Count" 2) | humanize }}: {{ $chapter_count }}</span>
+      </p>
+
+      <aside class="harmony-info">{{ i18n "harmony-info" }}</aside>
+
+      {{- if .Content }}
+      <section class="mb-4xl">
+        <div class="start-poem max-w-content mx-auto italic text-center">
+          {{ .Content }}
+        </div>
+      </section>
+      {{- end }}
+
+      {{- if $auto_locked }}
+        {{ partial "story-lock-panel.html" (dict "page" . "story" . "lock" $lock "chapter" 0) }}
+        {{- if gt $lock.demo_chapters 0 }}
+          <section class="mb-8xl">
+            <h2 class="text-center">{{ i18n "story-preview-heading" }}</h2>
+            <nav class="summary-grid">
+              {{- range .Pages }}
+                {{- if not (partial "func/test-if-chapter.html" .) }}{{ continue }}{{ end }}
+                {{- $num := partial "func/read-chapter-num.html" . }}
+                {{- if and (gt $num 0) (le $num $lock.demo_chapters) }}
+                  {{ partial "summary.html" . }}
+                {{- end }}
+              {{- end }}
+            </nav>
+          </section>
+        {{- end }}
+      {{- else if $is_unlocked }}
+        {{ partial "quick-read-buttons.html" . }}
+        <section>
+          <h2 class="text-center">{{ i18n "harmony-chapters-heading" }}</h2>
+          <nav class="summary-grid">
+            {{- range .Pages.ByWeight }}
+              {{- if not (partial "func/test-if-chapter.html" .) }}{{ continue }}{{ end }}
+              {{ partial "summary.html" . }}
+            {{- end }}
+          </nav>
+        </section>
+        {{- if $lock.has_book }}
+          <section class="story-book-promo">
+            <h2 class="text-center">{{ i18n "buy-book-heading" }}</h2>
+            {{ partial "book-promo.html" (dict "context" . "bundle" .Params.bundle "book" $lock.book "show_title" false) }}
+          </section>
+        {{- end }}
+      {{- else }}
+        <div class="max-w-content mx-auto">
+          <h2 class="text-center">{{ i18n "book-locked" }}</h2>
+          {{- $bundle_page := partial "func/get-bundle-page.html" (dict "context" . "input" .Params.bundle) }}
+          {{- $bundle_url := "" }}
+          {{- with $bundle_page }}{{ $bundle_url = .RelPermalink }}{{ end }}
+          <p>{{ (i18n "book-locked-explanation" $bundle_url) | safeHTML }}</p>
+        </div>
+        {{- if $lock.has_book }}
+          <section class="story-book-promo">
+            <h2 class="text-center">{{ i18n "buy-book-heading" }}</h2>
+            {{ partial "book-promo.html" (dict "context" . "bundle" .Params.bundle "book" $lock.book "show_title" false) }}
+          </section>
+        {{- end }}
+      {{- end }}
+    </article>
+
+    {{ if and $is_unlocked (not $auto_locked) }}
+      {{ partial "harmony-metadata.html" . }}
+    {{ end }}
+
+    <div class="book-navigation-container max-w-content mx-auto">
+      <h2 class="text-center">{{ i18n "continue-reading-footer" }}</h2>
+      <p>{{ i18n "continue-reading-hint" }}</p>
+      {{ partial "harmony-navigation.html" . }}
+    </div>
+  {{ else }}
+    {{- /* Overview of all harmonies. */ -}}
+    {{- $harmonies := partial "func/get-harmony-list.html" . -}}
+    <div class="harmony-overview mx-auto max-w-page">
+      <header class="text-center max-w-content mx-auto">
+        <p class="section-metadata flex flex-wrap font-bold gap-sm items-center content-center justify-center">
+          {{ partial "harmony-badge.html" (dict "context" . "class" "harmony-badge--large") }}
+        </p>
+        <h1>{{ .Title }}</h1>
+        {{- if .Content }}
+          <div class="reader max-w-content mx-auto">{{ .Content }}</div>
+        {{- else }}
+          <p>{{ i18n "harmonies-page-intro" }}</p>
+        {{- end }}
+      </header>
+      {{- if $harmonies }}
+        <nav class="summary-grid mt-5xl">
+          {{- range $harmonies }}
+            {{ partial "summary.html" . }}
+          {{- end }}
+        </nav>
+      {{- else }}
+        <p class="text-center mt-5xl">{{ i18n "harmonies-empty" }}</p>
+      {{- end }}
+    </div>
+  {{ end }}
+{{ end }}

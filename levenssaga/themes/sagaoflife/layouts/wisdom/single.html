@@ -45,7 +45,11 @@
         {{ with .Fragments.Headings }}
           <details class="article-toc article-toc--mobile">
             <summary>{{ i18n "wisdom-toc-heading" }}</summary>
-            {{ partial "article-toc.html" (dict "headings" .) }}
+            <div class="article-toc-mobile-panel">
+              <nav aria-label="{{ i18n "wisdom-toc-heading" }}">
+                {{ partial "article-toc.html" (dict "headings" .) }}
+              </nav>
+            </div>
           </details>
         {{ end }}
       </header>

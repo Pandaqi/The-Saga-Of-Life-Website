@@ -37,18 +37,23 @@
 {{ $with_cover := and $book $book.has_cover }}
 {{ $cover_left := false }}
 {{ if $with_cover }}
-  {{ $cover_left = eq (mod (int .Weight) 2) 0 }}
-  {{ if .Params.book }}
-    {{ $siblings := where site.Pages "Params.bundle" $bundle_slug }}
-    {{ range $i, $sibling := $siblings.ByWeight }}
-      {{ if eq $sibling.RelPermalink $.RelPermalink }}{{ $cover_left = eq (mod $i 2) 1 }}{{ end }}
-    {{ end }}
+  {{/* The cover side follows the story's place in the bundle: first story
+       (index 0) on the right, second story (index 1) on the left. Every
+       chapter of a story uses its story's place, so all chapters match. */}}
+  {{ $story_page := . }}
+  {{ if partial "func/test-if-chapter.html" . }}{{ $story_page = .CurrentSection }}{{ end }}
+  {{ $siblings := where site.Pages "Params.bundle" $bundle_slug }}
+  {{ range $i, $sibling := $siblings.ByWeight }}
+    {{ if eq $sibling.RelPermalink $story_page.RelPermalink }}{{ $cover_left = eq (mod $i 2) 1 }}{{ end }}
   {{ end }}
 {{ end }}
 
-<section class="summary {{ $color }}{{ if $with_cover }} summary--with-cover{{ end }}{{ if and $with_cover $cover_left }} summary--cover-left{{ end }}"
+{{ $is_harmony := partial "func/is-harmony.html" . }}
+<section class="summary {{ $color }}{{ if $with_cover }} summary--with-cover{{ end }}{{ if and $with_cover $cover_left }} summary--cover-left{{ end }}{{ if $is_harmony }} summary--harmony{{ end }}"
         {{ if eq $type "template" }} style="display:none;" id="hidden-summary-template" {{ end }}
         >
+
+  <span class="summary-progress" aria-hidden="true"><span class="summary-progress-fill"></span></span>
 
   <a href="{{ .RelPermalink }}" class="neutral-link block w-full h-full p-4xl summary-link">
 

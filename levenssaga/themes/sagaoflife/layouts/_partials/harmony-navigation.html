@@ -1,0 +1,36 @@
+{{- /* Previous/next harmony navigation. Input: current harmony page. */ -}}
+{{- $currentPage := . -}}
+{{- $pages := partialCached "func/get-harmony-list.html" . -}}
+{{- if le (len $pages) 1 -}}
+  <nav class="article-navigation max-w-content">
+    <a class="btn flex-btn prev p-xl my-xl font-size-base" href="{{ with .Site.GetPage "/harmonies" }}{{ .RelPermalink }}{{ else }}{{ "/harmonies/" | relLangURL }}{{ end }}">
+      <span>&laquo; {{ i18n "harmonies-all" }}</span>
+    </a>
+  </nav>
+{{- else -}}
+<nav class="article-navigation max-w-content">
+  {{- range $index, $value := $pages -}}
+    {{- if ne .RelPermalink $currentPage.RelPermalink -}}{{- continue -}}{{- end -}}
+    {{- if gt $index 0 -}}
+      {{- $prev := index $pages (sub $index 1) -}}
+      {{- $prev_icon := partial "func/get-shared-id.html" (dict "context" $prev "type" "story") -}}
+      <a class="btn flex-btn prev p-xl my-xl font-size-base" href="{{ $prev.RelPermalink }}">
+        {{ partial "story-icon.html" (dict "size" "small" "value" $prev_icon) }}
+        <span>{{ $prev.Title }} &laquo;</span>
+      </a>
+    {{- else -}}
+      <div class="prev-disabled">{{ i18n "no-prev-story" }} :( </div>
+    {{- end -}}
+    {{- if lt $index (sub (len $pages) 1) -}}
+      {{- $next := index $pages (add $index 1) -}}
+      {{- $next_icon := partial "func/get-shared-id.html" (dict "context" $next "type" "story") -}}
+      <a class="btn flex-btn next p-xl my-xl font-size-base" href="{{ $next.RelPermalink }}">
+        <span>&raquo; {{ $next.Title }}</span>
+        {{ partial "story-icon.html" (dict "size" "small" "value" $next_icon) }}
+      </a>
+    {{- else -}}
+      <div class="next-disabled">{{ i18n "no-next-story" }} :( </div>
+    {{- end -}}
+  {{- end -}}
+</nav>
+{{- end -}}

@@ -1,0 +1,11 @@
+{{- /* Number of chapter pages in a story section (melody or harmony). */ -}}
+{{- $context := . -}}
+{{- $section := $context.CurrentSection -}}
+{{- if eq $context.Kind "section" -}}{{- $section = $context -}}{{- end -}}
+{{- $count := 0 -}}
+{{- with $section -}}
+  {{- range .Pages -}}
+    {{- if partial "func/test-if-chapter.html" . -}}{{- $count = add $count 1 -}}{{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return $count -}}

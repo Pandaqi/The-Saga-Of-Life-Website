@@ -1,0 +1,6 @@
+{{- /* True when the page is a harmony story or one of its chapters. */ -}}
+{{- $is := or .Params.harmony false -}}
+{{- if and (not $is) .IsPage -}}
+  {{- with .CurrentSection -}}{{- $is = or .Params.harmony false -}}{{- end -}}
+{{- end -}}
+{{- return $is -}}

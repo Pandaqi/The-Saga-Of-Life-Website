@@ -101,9 +101,8 @@
 # HOMEPAGE
 [home-page-intro]
     other = """Welkom bij &ldquo;<em>De Levenssaga</em>&rdquo; (<a href="/nl/over/">wat is dat?</a>). 
-    Verhalen staan op zichzelf en kun je in elke volgorde lezen. Samen vormen ze één grote saga over het leven. 
-    Nieuw hier? Kies hieronder een <a href="/nl/genre/starter/">starterverhaal</a>, of lees het <a href="/nl/melodies/the-creation-of-somnia/the-banished-siblings/">allereerste verhaal</a>. 
-    Of <a href="#verhalen-zoeken">zoek een specifiek verhaal</a>."""
+    Begin bij het <a href="/nl/melodies/the-creation-of-somnia/the-banished-siblings/">allereerste verhaal</a>. 
+    Of lees hieronder de nieuwste verhalen. Of <a href="#verhalen-zoeken">zoek een specifiek verhaal</a>."""
 
 # BOOK OVERVIEW
 [front-page]
@@ -988,4 +987,48 @@
 
 [wisdom-browse-types]
   other = "Blader per soort"
+
+# STORY STATUS, PROGRESS AND HARMONIES
+[story-status-available]
+  other = "Volledig beschikbaar"
+
+[story-status-preview]
+  other = "Voorproefje"
+
+[story-status-locked]
+  other = "Vergrendeld"
+
+[summary-percent-read]
+  other = "{{ . }}% gelezen"
+
+[harmony]
+  one = "harmonie"
+  other = "harmonieën"
+
+[harmony-badge]
+  other = "Harmonie"
+
+[harmony-badge-explanation]
+  other = "Spin-offverhaal buiten de hoofdcycli"
+
+[harmony-info]
+  other = "Een harmonie is een spin-offverhaal naast de hoofdmelodieën. Het valt buiten de cycli en de fysieke boeken: geen vaste lengte, geen vast aantal hoofdstukken en geen eigen tijdlijn. Lees het op zichzelf."
+
+[harmonies-page-intro]
+  other = "Harmonieën zijn spin-offverhalen die naast de hoofdmelodieën staan. Ze vallen buiten de cycli en de fysieke boeken: geen vaste lengte, geen vast aantal hoofdstukken, alleen een verhaal dat verteld moet worden."
+
+[harmonies-empty]
+  other = "De eerste harmonieën worden nog geschreven. Kom snel terug!"
+
+[home-harmonies-heading]
+  other = "Harmonieën"
+
+[home-harmonies-intro]
+  other = "Spin-offverhalen die buiten de cycli en de boeken vallen. Lees ze op zichzelf."
+
+[harmony-chapters-heading]
+  other = "Hoofdstukken"
+
+[harmonies-all]
+  other = "Alle harmonieën"
 

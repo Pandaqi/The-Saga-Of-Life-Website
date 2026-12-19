@@ -1,0 +1,14 @@
+{{- /* Published harmonies (spin-off stories) on the home page, if any. */ -}}
+{{- $harmonies := partialCached "func/get-harmony-list.html" . -}}
+{{- if $harmonies -}}
+<section class="home-harmonies max-w-page mx-auto mb-10xl" aria-labelledby="home-harmonies-heading">
+  <h2 id="home-harmonies-heading" class="text-center">{{ i18n "home-harmonies-heading" }}</h2>
+  <p class="home-harmonies-intro">{{ i18n "home-harmonies-intro" }}</p>
+  <nav class="summary-grid">
+    {{- range $harmonies -}}
+      {{ partial "summary.html" . }}
+    {{- end -}}
+  </nav>
+  <p class="text-center mt-5xl"><a class="btn inline-block w-auto" href="{{ with .Site.GetPage "/harmonies" }}{{ .RelPermalink }}{{ else }}{{ "/harmonies/" | relLangURL }}{{ end }}">{{ i18n "harmonies-all" }}</a></p>
+</section>
+{{- end -}}

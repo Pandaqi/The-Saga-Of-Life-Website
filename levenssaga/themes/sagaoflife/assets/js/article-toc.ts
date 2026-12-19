@@ -14,6 +14,8 @@ export default class ArticleToc {
   sidebarViewport: HTMLElement | null = null
   sidebarList: HTMLElement | null = null
   summaryObserver: ResizeObserver | null = null
+  mobileToc: HTMLDetailsElement | null = null
+  overlayScrollY = 0
   currentId = ""
   ticking = false
 
@@ -23,6 +25,8 @@ export default class ArticleToc {
 
     this.collectHeadings()
     if (!this.headings.length) { return }
+
+    this.setupMobileOverlay()
 
     this.sidebar = document.querySelector<HTMLDetailsElement>("details.article-toc--sidebar")
     this.sidebarSummary = this.sidebar?.querySelector<HTMLElement>("summary") || null
@@ -39,6 +43,73 @@ export default class ArticleToc {
     window.addEventListener("scroll", () => this.schedule(), { passive: true })
     window.addEventListener("resize", () => this.schedule(), { passive: true })
     this.update()
+  }
+
+  setupMobileOverlay() {
+    this.mobileToc = document.querySelector<HTMLDetailsElement>("details.article-toc--mobile")
+    if (!this.mobileToc) { return }
+
+    this.mobileToc.addEventListener("toggle", () => this.syncOverlay())
+    this.mobileToc.querySelectorAll<HTMLAnchorElement>('a[href^="#"]').forEach((link) => {
+      link.addEventListener("click", (event) => this.onMobileLinkClick(event as MouseEvent, link))
+    })
+    window.addEventListener("resize", () => this.syncOverlay(), { passive: true })
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && this.mobileToc?.open) { this.closeOverlay(true) }
+    })
+  }
+
+  isNarrowScreen() {
+    return window.matchMedia("(max-width: 1039px)").matches
+  }
+
+  syncOverlay() {
+    if (!this.mobileToc) { return }
+    const root = document.documentElement
+    const overlayOpen = this.mobileToc.open && this.isNarrowScreen()
+    const wasOpen = root.classList.contains("toc-overlay-open")
+    if (overlayOpen) {
+      if (!wasOpen) { this.overlayScrollY = window.scrollY }
+      root.classList.add("toc-overlay-open")
+      const summary = this.mobileToc.querySelector<HTMLElement>("summary")
+      if (summary) {
+        this.mobileToc.style.setProperty("--toc-summary-height", `${summary.getBoundingClientRect().height}px`)
+      }
+    } else {
+      root.classList.remove("toc-overlay-open")
+      if (wasOpen) {
+        // Switching to a wide screen closes the mobile sheet for good, so it
+        // does not pop back as an overlay when the window narrows again.
+        if (!this.isNarrowScreen() && this.mobileToc.open) { this.mobileToc.open = false }
+        window.scrollTo(0, this.overlayScrollY)
+      }
+    }
+  }
+
+  closeOverlay(restoreScroll: boolean) {
+    if (!this.mobileToc) { return }
+    const root = document.documentElement
+    root.classList.remove("toc-overlay-open")
+    this.mobileToc.open = false
+    if (restoreScroll) { window.scrollTo(0, this.overlayScrollY) }
+  }
+
+  onMobileLinkClick(event: MouseEvent, link: HTMLAnchorElement) {
+    if (!this.isNarrowScreen()) { return }
+    const href = link.getAttribute("href") || ""
+    if (!href.startsWith("#") || href.length < 2) { return }
+    const target = document.getElementById(decodeURIComponent(href.slice(1)))
+    if (!target) { return }
+
+    event.preventDefault()
+    this.closeOverlay(false)
+    if (window.history && window.history.pushState) {
+      window.history.pushState(null, "", "#" + href.slice(1))
+    }
+    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches
+    window.requestAnimationFrame(() => {
+      target.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" })
+    })
   }
 
   collectHeadings() {

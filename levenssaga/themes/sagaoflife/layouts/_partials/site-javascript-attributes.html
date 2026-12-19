@@ -1,10 +1,10 @@
 {{- $chapter_num := partial "func/read-chapter-num.html" . -}}
 {{ if not $chapter_num }}{{ $chapter_num = 0 }}{{ end }}
 
-{{- $is_book := .Params.book }}
+{{- $is_book := or .Params.book .Params.harmony }}
 {{- $book := "" }}
 {{- $book_title := "" }}
-{{- if or .Params.book (partial "func/test-if-chapter.html" .) }}
+{{- if or .Params.book .Params.harmony (partial "func/test-if-chapter.html" .) }}
   {{- $book = partial "func/get-shared-id.html" (dict "context" . "type" "story") }}
   {{- if eq $book "NO-ID" }}{{ $book = "" }}{{ end }}
   {{- $book_title = .CurrentSection.Title }}
@@ -23,6 +23,7 @@
 {{ $unread_text := i18n "bookshelf-unread" }}
 {{ $reading_text := i18n "bookshelf-reading-short" }}
 {{ $progress_text := i18n "bookshelf-reading-progress" }}
+{{ $percent_text := i18n "summary-percent-read" }}
 {{ $empty_text := i18n "bookshelf-section-empty" }}
 
 <!-- this element simply holds attributes readed by JavaScript libraries -->
@@ -30,6 +31,7 @@
     data-lang="{{ $lang }}"
     data-search-url="{{ printf "/%s/%s/" $lang (i18n "search") }}"
     data-chapter="{{ $chapter_num }}" 
+    data-chapter-count="{{ partial "func/get-chapter-count.html" . }}"
     data-book="{{ $book }}"
     {{ if $book }}data-book-title="{{ $book_title }}"{{ end }}
     data-stories="{{ $story_string }}"
@@ -37,6 +39,7 @@
     data-translation-unread="{{ $unread_text }}"
     data-translation-reading="{{ $reading_text }}"
     data-translation-progress="{{ $progress_text }}"
+    data-translation-percent="{{ $percent_text }}"
     data-translation-empty="{{ $empty_text }}"
     data-timeperiod-colors="{{ $timeperiod_colors }}"
 
@@ -63,7 +66,7 @@
 </div>
 {{- end }}
 
-{{- $has_lookup := or (partial "func/test-if-chapter.html" .) (eq .Type "wisdom") (eq .Type "about") (and (eq .Kind "page") (eq .Section "characters")) (and (eq .Kind "page") (in .RelPermalink "/melodies/")) -}}
+{{- $has_lookup := or (partial "func/test-if-chapter.html" .) (eq .Type "wisdom") (eq .Type "about") (and (eq .Kind "page") (eq .Section "characters")) (and (eq .Kind "page") (in .RelPermalink "/melodies/")) (in .RelPermalink "/harmonies/") -}}
 {{- if $has_lookup -}}
   {{- $lookup := partial "func/get-lookup-data.html" . -}}
   {{- $lookup_json := $lookup | jsonify -}}

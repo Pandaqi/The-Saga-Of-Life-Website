@@ -47,6 +47,7 @@
         <li><button class="changeLanguageBtn py-lm">{{ i18n "footer-change-language" }}</button></li>
         <li><a href="{{ $base_url }}/{{ $bookshelf_text }}/" class="btn">{{ i18n "footer-bookshelf" }}</a></li>
         {{ with $wisdom_page }}<li><a href="{{ .RelPermalink }}" class="btn">{{ i18n "menu-wisdom" }}</a></li>{{ end }}
+        {{ with .Site.GetPage "/harmonies" }}<li><a href="{{ .RelPermalink }}" class="btn">{{ i18n "harmonies-all" }}</a></li>{{ end }}
 
         <li>&nbsp;</li>
 
