@@ -20,7 +20,7 @@
               "price": "14.06",
               "currency": "EUR",
               "url": "https://www.amazon.com/dp/B0HWJG54VD",
-              "checked": "2026-12-17"
+              "checked": "2026-12-19"
             },
             {
               "store": "apple",
@@ -29,7 +29,7 @@
               "price": "4.99",
               "currency": "USD",
               "url": "https://books.apple.com/us/book/dreamdinos-animalgods/id6847274318",
-              "checked": "2026-12-17"
+              "checked": "2026-12-19"
             },
             {
               "store": "kobo",
@@ -48,7 +48,7 @@
               "price": "4.99",
               "currency": "USD",
               "url": "https://www.barnesandnoble.com/w/dreamdinos-animalgods-tiamo-pastoor/1152288462?ean=2940167900875",
-              "checked": "2026-12-17"
+              "checked": "2026-12-19"
             },
             {
               "store": "barnesandnoble",
@@ -57,13 +57,13 @@
               "price": "14.99",
               "currency": "USD",
               "url": "https://www.barnesandnoble.com/w/dreamdinos-animalgods-tiamo-pastoor/1152288462?ean=9798237294330",
-              "checked": "2026-12-17"
+              "checked": "2026-12-19"
             }
           ],
           "cover": "/media/covers/dreamdinos-animalgods-en.webp",
           "published": "2026-12-13",
           "free_release": "2027-06-13",
-          "checked": "2026-12-17"
+          "checked": "2026-12-19"
         },
         "nl": {
           "title": "Droomdino's & Knuffelgoden",
@@ -72,10 +72,10 @@
               "store": "amazon",
               "label": "Amazon",
               "format": "paperback",
-              "price": "39.57",
+              "price": "39.00",
               "currency": "EUR",
               "url": "https://www.amazon.nl/dp/B0HWJ8T3HP",
-              "checked": "2026-12-17"
+              "checked": "2026-12-19"
             },
             {
               "store": "apple",
@@ -84,7 +84,7 @@
               "price": "4.99",
               "currency": "EUR",
               "url": "https://books.apple.com/nl/book/droomdinos-knuffelgoden/id6847273901",
-              "checked": "2026-12-17"
+              "checked": "2026-12-19"
             },
             {
               "store": "kobo",
@@ -103,7 +103,7 @@
               "price": "4.99",
               "currency": "USD",
               "url": "https://www.barnesandnoble.com/w/droomdinos-knuffelgoden-tiamo-pastoor/1152288425?ean=2940197467003",
-              "checked": "2026-12-17"
+              "checked": "2026-12-19"
             },
             {
               "store": "barnesandnoble",
@@ -112,7 +112,7 @@
               "price": "14.99",
               "currency": "USD",
               "url": "https://www.barnesandnoble.com/w/droomdinos-knuffelgoden-tiamo-pastoor/1152288425?ean=9798237232585",
-              "checked": "2026-12-17"
+              "checked": "2026-12-19"
             },
             {
               "store": "bol",
@@ -121,13 +121,13 @@
               "price": "4.99",
               "currency": "EUR",
               "url": "https://www.bol.com/nl/nl/p/de-levenssaga-1-droomdino-s-knuffelgoden-ebook/9300000451987770/",
-              "checked": "2026-12-17"
+              "checked": "2026-12-19"
             }
           ],
           "cover": "/media/covers/dreamdinos-animalgods-nl.webp",
           "published": "2026-12-13",
           "free_release": "2027-06-13",
-          "checked": "2026-12-17"
+          "checked": "2026-12-19"
         }
       }
     },
@@ -146,7 +146,7 @@
               "price": "14.06",
               "currency": "EUR",
               "url": "https://www.amazon.com/dp/B0HWJHM6SZ",
-              "checked": "2026-12-17"
+              "checked": "2026-12-19"
             },
             {
               "store": "apple",
@@ -155,7 +155,7 @@
               "price": "4.99",
               "currency": "USD",
               "url": "https://books.apple.com/us/book/wings-traitors/id6847328378",
-              "checked": "2026-12-17"
+              "checked": "2026-12-19"
             },
             {
               "store": "kobo",
@@ -174,7 +174,7 @@
               "price": "4.99",
               "currency": "USD",
               "url": "https://www.barnesandnoble.com/w/wings-traitors-tiamo-pastoor/1152289063?ean=2940197940186",
-              "checked": "2026-12-17"
+              "checked": "2026-12-19"
             },
             {
               "store": "barnesandnoble",
@@ -183,17 +183,35 @@
               "price": "14.99",
               "currency": "USD",
               "url": "https://www.barnesandnoble.com/w/wings-traitors-tiamo-pastoor/1152289063?ean=9798237947410",
-              "checked": "2026-12-17"
+              "checked": "2026-12-19"
             }
           ],
           "cover": "/media/covers/wings-traitors-en.webp",
           "published": "2026-12-14",
           "free_release": "2027-06-14",
-          "checked": "2026-12-17"
+          "checked": "2026-12-19"
         },
         "nl": {
           "title": "Vleugels & Verraders",
           "links": [
+            {
+              "store": "amazon",
+              "label": "Amazon",
+              "format": "paperback",
+              "price": "15.23",
+              "currency": "EUR",
+              "url": "https://www.amazon.nl/dp/B0HWNG1DYY",
+              "checked": "2026-12-19"
+            },
+            {
+              "store": "apple",
+              "label": "Apple Books",
+              "format": "ebook",
+              "price": "4.99",
+              "currency": "EUR",
+              "url": "https://books.apple.com/nl/book/vleugels-verraders/id6848404970",
+              "checked": "2026-12-19"
+            },
             {
               "store": "kobo",
               "label": "Kobo",
@@ -211,11 +229,20 @@
               "price": "4.99",
               "currency": "USD",
               "url": "https://www.barnesandnoble.com/w/vleugels-verraders-tiamo-pastoor/1152306887?ean=2940198034716",
-              "checked": "2026-12-17"
+              "checked": "2026-12-19"
+            },
+            {
+              "store": "barnesandnoble",
+              "label": "Barnes & Noble",
+              "format": "paperback",
+              "price": "14.99",
+              "currency": "USD",
+              "url": "https://www.barnesandnoble.com/w/vleugels-verraders-tiamo-pastoor/1152306887?ean=9798237543285",
+              "checked": "2026-12-19"
             }
           ],
           "cover": "/media/covers/wings-traitors-nl.webp",
-          "checked": "2026-12-17",
+          "checked": "2026-12-19",
           "published": "2026-12-14",
           "free_release": "2027-06-14"
         }
@@ -229,6 +256,24 @@
         "en": {
           "title": "Turtles & Shadowshifters",
           "links": [
+            {
+              "store": "amazon",
+              "label": "Amazon",
+              "format": "paperback",
+              "price": "14.06",
+              "currency": "EUR",
+              "url": "https://www.amazon.com/dp/B0HWN381BK",
+              "checked": "2026-12-19"
+            },
+            {
+              "store": "apple",
+              "label": "Apple Books",
+              "format": "ebook",
+              "price": "4.99",
+              "currency": "USD",
+              "url": "https://books.apple.com/us/book/turtles-shadowshifters/id6848371283",
+              "checked": "2026-12-19"
+            },
             {
               "store": "kobo",
               "label": "Kobo",
@@ -246,17 +291,35 @@
               "price": "4.99",
               "currency": "USD",
               "url": "https://www.barnesandnoble.com/w/turtles-shadowshifters-tiamo-pastoor/1152307786?ean=2940167854680",
-              "checked": "2026-12-17"
+              "checked": "2026-12-19"
+            },
+            {
+              "store": "barnesandnoble",
+              "label": "Barnes & Noble",
+              "format": "paperback",
+              "price": "14.99",
+              "currency": "USD",
+              "url": "https://www.barnesandnoble.com/w/turtles-shadowshifters-tiamo-pastoor/1152307786?ean=9798237589443",
+              "checked": "2026-12-19"
             }
           ],
           "cover": "/media/covers/turtles-shadowshifters-en.webp",
-          "checked": "2026-12-17",
+          "checked": "2026-12-19",
           "published": "2026-12-15",
           "free_release": "2027-06-15"
         },
         "nl": {
           "title": "Schildpadden & Schaduwsluipers",
           "links": [
+            {
+              "store": "apple",
+              "label": "Apple Books",
+              "format": "ebook",
+              "price": "4.99",
+              "currency": "EUR",
+              "url": "https://books.apple.com/nl/book/schildpadden-schaduwsluipers/id6848424974",
+              "checked": "2026-12-19"
+            },
             {
               "store": "kobo",
               "label": "Kobo",
@@ -274,11 +337,29 @@
               "price": "4.99",
               "currency": "USD",
               "url": "https://www.barnesandnoble.com/w/schildpadden-schaduwsluipers-tiamo-pastoor/1152307785?ean=2940197906694",
-              "checked": "2026-12-17"
+              "checked": "2026-12-19"
+            },
+            {
+              "store": "barnesandnoble",
+              "label": "Barnes & Noble",
+              "format": "paperback",
+              "price": "14.99",
+              "currency": "USD",
+              "url": "https://www.barnesandnoble.com/w/schildpadden-schaduwsluipers-tiamo-pastoor/1152307785?ean=9798237600209",
+              "checked": "2026-12-19"
+            },
+            {
+              "store": "bol",
+              "label": "Bol.com",
+              "format": "ebook",
+              "price": "4.99",
+              "currency": "EUR",
+              "url": "https://www.bol.com/nl/nl/p/de-levenssaga-3-schildpadden-schaduwsluipers-ebook/9300000452192905/",
+              "checked": "2026-12-19"
             }
           ],
           "cover": "/media/covers/turtles-shadowshifters-nl.webp",
-          "checked": "2026-12-17",
+          "checked": "2026-12-19",
           "published": "2026-12-15",
           "free_release": "2027-06-15"
         }
@@ -292,6 +373,24 @@
         "en": {
           "title": "Sleepsorcerers & Timefolders",
           "links": [
+            {
+              "store": "amazon",
+              "label": "Amazon",
+              "format": "paperback",
+              "price": "14.06",
+              "currency": "EUR",
+              "url": "https://www.amazon.com/dp/B0HWPPJNSW",
+              "checked": "2026-12-19"
+            },
+            {
+              "store": "apple",
+              "label": "Apple Books",
+              "format": "ebook",
+              "price": "4.99",
+              "currency": "USD",
+              "url": "https://books.apple.com/us/book/sleepsorcerers-timefolders/id6848429545",
+              "checked": "2026-12-19"
+            },
             {
               "store": "kobo",
               "label": "Kobo",
@@ -309,17 +408,44 @@
               "price": "4.99",
               "currency": "USD",
               "url": "https://www.barnesandnoble.com/w/sleepsorcerers-timefolders-tiamo-pastoor/1152317420?ean=2940197811776",
-              "checked": "2026-12-17"
+              "checked": "2026-12-19"
+            },
+            {
+              "store": "barnesandnoble",
+              "label": "Barnes & Noble",
+              "format": "paperback",
+              "price": "14.99",
+              "currency": "USD",
+              "url": "https://www.barnesandnoble.com/w/sleepsorcerers-timefolders-tiamo-pastoor/1152317420?ean=9798237945904",
+              "checked": "2026-12-19"
             }
           ],
           "cover": "/media/covers/sleepsorcerers-timefolders-en.webp",
-          "checked": "2026-12-17",
+          "checked": "2026-12-19",
           "published": "2026-12-16",
           "free_release": "2027-06-16"
         },
         "nl": {
           "title": "Dromenspelers & Tijdverdelers",
           "links": [
+            {
+              "store": "amazon",
+              "label": "Amazon",
+              "format": "paperback",
+              "price": "39.12",
+              "currency": "EUR",
+              "url": "https://www.amazon.nl/dp/B0HWPPZDYY",
+              "checked": "2026-12-19"
+            },
+            {
+              "store": "apple",
+              "label": "Apple Books",
+              "format": "ebook",
+              "price": "4.99",
+              "currency": "EUR",
+              "url": "https://books.apple.com/nl/book/dromenspelers-tijdverdelers/id6848393465",
+              "checked": "2026-12-19"
+            },
             {
               "store": "kobo",
               "label": "Kobo",
@@ -337,11 +463,29 @@
               "price": "4.99",
               "currency": "USD",
               "url": "https://www.barnesandnoble.com/w/dromenspelers-tijdverdelers-tiamo-pastoor/1152317413?ean=2940198174474",
-              "checked": "2026-12-17"
+              "checked": "2026-12-19"
+            },
+            {
+              "store": "barnesandnoble",
+              "label": "Barnes & Noble",
+              "format": "paperback",
+              "price": "14.99",
+              "currency": "USD",
+              "url": "https://www.barnesandnoble.com/w/dromenspelers-tijdverdelers-tiamo-pastoor/1152317413?ean=9798237597653",
+              "checked": "2026-12-19"
+            },
+            {
+              "store": "bol",
+              "label": "Bol.com",
+              "format": "ebook",
+              "price": "4.99",
+              "currency": "EUR",
+              "url": "https://www.bol.com/nl/nl/p/de-levenssaga-4-dromenspelers-tijdverdelers-ebook/9300000452312677/",
+              "checked": "2026-12-19"
             }
           ],
           "cover": "/media/covers/sleepsorcerers-timefolders-nl.webp",
-          "checked": "2026-12-17",
+          "checked": "2026-12-19",
           "published": "2026-12-16",
           "free_release": "2027-06-16"
         }
@@ -355,6 +499,24 @@
         "en": {
           "title": "Rockets & Aliens",
           "links": [
+            {
+              "store": "amazon",
+              "label": "Amazon",
+              "format": "paperback",
+              "price": "14.06",
+              "currency": "EUR",
+              "url": "https://www.amazon.com/dp/B0HWRM9D5Z",
+              "checked": "2026-12-19"
+            },
+            {
+              "store": "apple",
+              "label": "Apple Books",
+              "format": "ebook",
+              "price": "4.99",
+              "currency": "USD",
+              "url": "https://books.apple.com/us/book/rockets-aliens/id6848420375",
+              "checked": "2026-12-19"
+            },
             {
               "store": "kobo",
               "label": "Kobo",
@@ -372,19 +534,395 @@
               "price": "4.99",
               "currency": "USD",
               "url": "https://www.barnesandnoble.com/w/rockets-aliens-tiamo-pastoor/1152317783?ean=2940167853362",
-              "checked": "2026-12-17"
+              "checked": "2026-12-19"
             }
           ],
           "cover": "/media/covers/rockets-aliens-en.webp",
-          "checked": "2026-12-17",
+          "checked": "2026-12-19",
           "published": "2026-12-16",
           "free_release": "2027-06-16"
         },
         "nl": {
           "title": "Raketten & Ruimtewezens",
-          "links": [],
+          "links": [
+            {
+              "store": "apple",
+              "label": "Apple Books",
+              "format": "ebook",
+              "price": "4.99",
+              "currency": "EUR",
+              "url": "https://books.apple.com/nl/book/raketten-ruimtewezens/id6848883388",
+              "checked": "2026-12-19"
+            }
+          ],
           "cover": "/media/covers/rockets-aliens-nl.webp",
-          "checked": "2026-12-17"
+          "checked": "2026-12-19",
+          "published": "2026-12-17",
+          "free_release": "2027-06-17"
+        }
+      }
+    },
+    "planteaters-fleshfeasters": {
+      "number": 6,
+      "title": "Planteaters & Fleshfeasters",
+      "cycle": "chain-of-food",
+      "languages": {
+        "en": {
+          "title": "Planteaters & Fleshfeasters",
+          "links": [
+            {
+              "store": "apple",
+              "label": "Apple Books",
+              "format": "ebook",
+              "price": "4.99",
+              "currency": "USD",
+              "url": "https://books.apple.com/us/book/planteaters-fleshfeasters/id6848883861",
+              "checked": "2026-12-19"
+            },
+            {
+              "store": "barnesandnoble",
+              "label": "Barnes & Noble",
+              "format": "ebook",
+              "price": "4.99",
+              "currency": "USD",
+              "url": "https://www.barnesandnoble.com/w/planteaters-fleshfeasters-tiamo-pastoor/1152330784?ean=2940197014504",
+              "checked": "2026-12-19"
+            }
+          ],
+          "cover": "/media/covers/planteaters-fleshfeasters-en.webp",
+          "published": "2026-12-17",
+          "free_release": "2027-06-17",
+          "checked": "2026-12-19"
+        },
+        "nl": {
+          "title": "Planteneters & Vleesvreters",
+          "links": [
+            {
+              "store": "apple",
+              "label": "Apple Books",
+              "format": "ebook",
+              "price": "4.99",
+              "currency": "EUR",
+              "url": "https://books.apple.com/nl/book/planteneters-vleesvreters/id6848883986",
+              "checked": "2026-12-19"
+            }
+          ],
+          "cover": "/media/covers/planteaters-fleshfeasters-nl.webp",
+          "published": "2026-12-17",
+          "free_release": "2027-06-17",
+          "checked": "2026-12-19"
+        }
+      }
+    },
+    "poisonthieves-grainfleas": {
+      "number": 7,
+      "title": "Poisonthieves & Grainfleas",
+      "cycle": "chain-of-food",
+      "languages": {
+        "en": {
+          "title": "Poisonthieves & Grainfleas",
+          "links": [
+            {
+              "store": "apple",
+              "label": "Apple Books",
+              "format": "ebook",
+              "price": "4.99",
+              "currency": "USD",
+              "url": "https://books.apple.com/us/book/poisonthieves-grainfleas/id6848884230",
+              "checked": "2026-12-19"
+            },
+            {
+              "store": "barnesandnoble",
+              "label": "Barnes & Noble",
+              "format": "ebook",
+              "price": "4.99",
+              "currency": "USD",
+              "url": "https://www.barnesandnoble.com/w/poisonthieves-grainfleas-tiamo-pastoor/1152330779?ean=2940197857460",
+              "checked": "2026-12-19"
+            }
+          ],
+          "cover": "/media/covers/poisonthieves-grainfleas-en.webp",
+          "published": "2026-12-17",
+          "free_release": "2027-06-17",
+          "checked": "2026-12-19"
+        },
+        "nl": {
+          "title": "Gifdieven & Graanvliegen",
+          "links": [
+            {
+              "store": "apple",
+              "label": "Apple Books",
+              "format": "ebook",
+              "price": "4.99",
+              "currency": "EUR",
+              "url": "https://books.apple.com/nl/book/gifdieven-graanvliegen/id6848883999",
+              "checked": "2026-12-19"
+            },
+            {
+              "store": "barnesandnoble",
+              "label": "Barnes & Noble",
+              "format": "ebook",
+              "price": "4.99",
+              "currency": "USD",
+              "url": "https://www.barnesandnoble.com/w/gifdieven-graanvliegen-tiamo-pastoor/1152330781?ean=2940198164277",
+              "checked": "2026-12-19"
+            }
+          ],
+          "cover": "/media/covers/poisonthieves-grainfleas-nl.webp",
+          "published": "2026-12-17",
+          "free_release": "2027-06-17",
+          "checked": "2026-12-19"
+        }
+      }
+    },
+    "himaherders-recipeturners": {
+      "number": 8,
+      "title": "Himaherders & Recipeturners",
+      "cycle": "chain-of-food",
+      "languages": {
+        "en": {
+          "title": "Himaherders & Recipeturners",
+          "links": [
+            {
+              "store": "apple",
+              "label": "Apple Books",
+              "format": "ebook",
+              "price": "4.99",
+              "currency": "USD",
+              "url": "https://books.apple.com/us/book/himaherders-recipeturners/id6848883387",
+              "checked": "2026-12-19"
+            }
+          ],
+          "cover": "/media/covers/himaherders-recipeturners-en.webp",
+          "published": "2026-12-17",
+          "free_release": "2027-06-17",
+          "checked": "2026-12-19"
+        },
+        "nl": {
+          "title": "Himaherders & Receptversnellers",
+          "links": [
+            {
+              "store": "apple",
+              "label": "Apple Books",
+              "format": "ebook",
+              "price": "4.99",
+              "currency": "EUR",
+              "url": "https://books.apple.com/nl/book/himaherders-receptversnellers/id6848883663",
+              "checked": "2026-12-19"
+            },
+            {
+              "store": "barnesandnoble",
+              "label": "Barnes & Noble",
+              "format": "ebook",
+              "price": "4.99",
+              "currency": "USD",
+              "url": "https://www.barnesandnoble.com/w/himaherders-receptversnellers-tiamo-pastoor/1152330788?ean=2940197938992",
+              "checked": "2026-12-19"
+            }
+          ],
+          "cover": "/media/covers/himaherders-recipeturners-nl.webp",
+          "published": "2026-12-17",
+          "free_release": "2027-06-17",
+          "checked": "2026-12-19"
+        }
+      }
+    },
+    "polishedpirates-fertilefires": {
+      "number": 9,
+      "title": "Polishedpirates & Fertilefires",
+      "cycle": "chain-of-food",
+      "languages": {
+        "en": {
+          "title": "Polishedpirates & Fertilefires",
+          "links": [
+            {
+              "store": "apple",
+              "label": "Apple Books",
+              "format": "ebook",
+              "price": "4.99",
+              "currency": "USD",
+              "url": "https://books.apple.com/us/book/polishedpirates-fertilefires/id6848883666",
+              "checked": "2026-12-19"
+            },
+            {
+              "store": "barnesandnoble",
+              "label": "Barnes & Noble",
+              "format": "ebook",
+              "price": "4.99",
+              "currency": "USD",
+              "url": "https://www.barnesandnoble.com/w/polishedpirates-fertilefires-tiamo-pastoor/1152330782?ean=2940197980281",
+              "checked": "2026-12-19"
+            }
+          ],
+          "cover": "/media/covers/polishedpirates-fertilefires-en.webp",
+          "published": "2026-12-17",
+          "free_release": "2027-06-17",
+          "checked": "2026-12-19"
+        },
+        "nl": {
+          "title": "Piraten & Grasgranaten",
+          "links": [
+            {
+              "store": "apple",
+              "label": "Apple Books",
+              "format": "ebook",
+              "price": "4.99",
+              "currency": "EUR",
+              "url": "https://books.apple.com/nl/book/piraten-grasgranaten/id6848884208",
+              "checked": "2026-12-19"
+            }
+          ],
+          "cover": "/media/covers/polishedpirates-fertilefires-nl.webp",
+          "published": "2026-12-17",
+          "free_release": "2027-06-17",
+          "checked": "2026-12-19"
+        }
+      }
+    },
+    "horrorstables-spacefables": {
+      "number": 10,
+      "title": "Horrorstables & Spacefables",
+      "cycle": "chain-of-food",
+      "languages": {
+        "en": {
+          "title": "Horrorstables & Spacefables",
+          "links": [
+            {
+              "store": "apple",
+              "label": "Apple Books",
+              "format": "ebook",
+              "price": "4.99",
+              "currency": "USD",
+              "url": "https://books.apple.com/us/book/horrorstables-spacefables/id6848883648",
+              "checked": "2026-12-19"
+            },
+            {
+              "store": "barnesandnoble",
+              "label": "Barnes & Noble",
+              "format": "ebook",
+              "price": "4.99",
+              "currency": "USD",
+              "url": "https://www.barnesandnoble.com/w/horrorstables-spacefables-tiamo-pastoor/1152330787?ean=2940168019125",
+              "checked": "2026-12-19"
+            }
+          ],
+          "cover": "/media/covers/horrorstables-spacefables-en.webp",
+          "published": "2026-12-17",
+          "free_release": "2027-06-17",
+          "checked": "2026-12-19"
+        },
+        "nl": {
+          "title": "Rampstallen & Ruimteknallen",
+          "links": [
+            {
+              "store": "apple",
+              "label": "Apple Books",
+              "format": "ebook",
+              "price": "4.99",
+              "currency": "EUR",
+              "url": "https://books.apple.com/nl/book/rampstallen-ruimteknallen/id6848893875",
+              "checked": "2026-12-19"
+            }
+          ],
+          "cover": "/media/covers/horrorstables-spacefables-nl.webp",
+          "published": "2026-12-17",
+          "free_release": "2027-06-17",
+          "checked": "2026-12-19"
+        }
+      }
+    },
+    "godseams-tribedreams": {
+      "number": 11,
+      "title": "Godseams & Tribedreams",
+      "cycle": "people-of-promise",
+      "languages": {
+        "en": {
+          "title": "Godseams & Tribedreams",
+          "links": [],
+          "cover": "/media/covers/godseams-tribedreams-en.webp",
+          "checked": "2026-12-19"
+        },
+        "nl": {
+          "title": "Godenzonen & Stamdromen",
+          "links": [],
+          "cover": "/media/covers/godseams-tribedreams-nl.webp",
+          "checked": "2026-12-19"
+        }
+      }
+    },
+    "rivers-conquerers": {
+      "number": 12,
+      "title": "Rivers & Conquerors",
+      "cycle": "people-of-promise",
+      "languages": {
+        "en": {
+          "title": "Rivers & Conquerors",
+          "links": [],
+          "cover": "/media/covers/rivers-conquerers-en.webp",
+          "checked": "2026-12-19"
+        },
+        "nl": {
+          "title": "Rivieren & Koningsdieren",
+          "links": [],
+          "cover": "/media/covers/rivers-conquerers-nl.webp",
+          "checked": "2026-12-19"
+        }
+      }
+    },
+    "barbarians-witchhunts": {
+      "number": 13,
+      "title": "Barbarians & Witchhunts",
+      "cycle": "people-of-promise",
+      "languages": {
+        "en": {
+          "title": "Barbarians & Witchhunts",
+          "links": [],
+          "cover": "/media/covers/barbarians-witchhunts-en.webp",
+          "checked": "2026-12-19"
+        },
+        "nl": {
+          "title": "Barbaren & Hekshaarden",
+          "links": [],
+          "cover": "/media/covers/barbarians-witchhunts-nl.webp",
+          "checked": "2026-12-19"
+        }
+      }
+    },
+    "moonstall-wonderfall": {
+      "number": 14,
+      "title": "Moonstall & Wonderfall",
+      "cycle": "people-of-promise",
+      "languages": {
+        "en": {
+          "title": "Moonstall & Wonderfall",
+          "links": [],
+          "cover": "/media/covers/moonstall-wonderfall-en.webp",
+          "checked": "2026-12-19"
+        },
+        "nl": {
+          "title": "Maanplukken & Wonderdrukken",
+          "links": [],
+          "cover": "/media/covers/moonstall-wonderfall-nl.webp",
+          "checked": "2026-12-19"
+        }
+      }
+    },
+    "memorysins-horrigins": {
+      "number": 15,
+      "title": "Memorysins & Horrigins",
+      "cycle": "people-of-promise",
+      "languages": {
+        "en": {
+          "title": "Memorysins & Horrigins",
+          "links": [],
+          "cover": "/media/covers/memorysins-horrigins-en.webp",
+          "checked": "2026-12-19"
+        },
+        "nl": {
+          "title": "Vergeetverven & Grotsterven",
+          "links": [],
+          "cover": "/media/covers/memorysins-horrigins-nl.webp",
+          "checked": "2026-12-19"
         }
       }
     },
@@ -397,13 +935,13 @@
           "title": "Powerhomes & Toolstones",
           "links": [],
           "cover": "/media/covers/powerhomes-toolstones-en.webp",
-          "checked": "2026-12-17"
+          "checked": "2026-12-19"
         },
         "nl": {
           "title": "Krachtpatsers & Smijtstenen",
           "links": [],
           "cover": "/media/covers/powerhomes-toolstones-nl.webp",
-          "checked": "2026-12-17"
+          "checked": "2026-12-19"
         }
       }
     }
