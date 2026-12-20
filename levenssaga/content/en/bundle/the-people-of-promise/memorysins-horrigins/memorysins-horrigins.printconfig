@@ -1,0 +1,82 @@
+{
+  "formatVersion": 1,
+  "id": "memorysins-horrigins",
+  "author": "Tiamo Pastoor",
+  "source": {
+    "adapter": "saga",
+    "bundle": "memorysins-horrigins"
+  },
+  "languages": {
+    "en": {
+      "slug": "memorysins-horrigins"
+    },
+    "nl": {
+      "slug": "vergeetverven-grotsterven"
+    }
+  },
+  "pdf": {
+    "theme": "saga",
+    "trim": "5.5x8.5in",
+    "frontMatter": [
+      "logo",
+      "copyright",
+      "title",
+      "toc"
+    ],
+    "runningHeaders": {
+      "enabled": true,
+      "show": [
+        "part",
+        "chapter"
+      ],
+      "outside": true
+    },
+    "toc": {
+      "pageNumbers": true,
+      "icons": true
+    },
+    "pageNumbers": true,
+    "rectoStarts": [
+      "title",
+      "toc",
+      "part",
+      "poem",
+      "chapter:first"
+    ],
+    "dropCaps": true,
+    "chapterDividers": true,
+    "sceneBreaks": true,
+    "authorDetails": true,
+    "css": []
+  },
+  "epub": {
+    "theme": "saga",
+    "frontMatter": [
+      "title"
+    ],
+    "toc": {
+      "depth": 2,
+      "visible": true
+    },
+    "cover": true,
+    "embedFonts": true,
+    "splitLevel": 2,
+    "authorDetails": true,
+    "css": []
+  },
+  "cover": {
+    "theme": "saga",
+    "editions": [
+      "front",
+      "paperback",
+      "hardcover"
+    ],
+    "platforms": [
+      "kdp",
+      "d2d"
+    ],
+    "lossless": false
+  },
+  "injections": [],
+  "hooks": {}
+}
