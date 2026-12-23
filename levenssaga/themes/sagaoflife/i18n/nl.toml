@@ -849,6 +849,9 @@
 [print-locked-note]
   other = "Hier staat alleen het gratis voorproefje. Het hele verhaal staat in het boek."
 
+[print-disabled-note]
+  other = "Printen is niet beschikbaar voor dit verhaal."
+
 # READING SIZE
 [reading-size-heading]
   other = "Leesgrootte"

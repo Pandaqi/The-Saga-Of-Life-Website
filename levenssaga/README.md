@@ -127,6 +127,35 @@ spin-offs outside the main cycles and physical books.
 - `scripts/build.py --story <slug>` and the proofreading/readability scripts
   include harmonies automatically.
 
+## Print this book
+
+The story page can link to a printable version (`print.md` in the story folder,
+rendered by `layouts/print/single.html`). The browser bundle of
+`@pandaqi/pq-webprint` paginates the chapters with the CSS in
+`assets/sass/pdf.scss`, opens the print dialog, and cleans up after printing.
+
+The toggle lives under `[params]` in `config.toml`:
+
+```toml
+printStories = "all"      # "all" | "selected" | "off"
+printGenres = ["Starter"] # used when "selected"
+printStoryIDs = []        # uniqueIDs, used when "selected"
+```
+
+- `"all"` shows the print link for every story that has a print page.
+- `"selected"` shows it only for stories with `print: true` in `_index.md`, a
+genre in `printGenres`, or a uniqueID in `printStoryIDs`.
+- `"off"` hides the link everywhere and disables the print page.
+
+The package is a normal NPM dependency in `package.json`. The browser bundle is
+vendored into `themes/sagaoflife/assets/vendor/pq-webprint/` so the Hugo build
+needs no Node installation. After installing or updating the package, run:
+
+```bash
+npm install
+npm run vendor:webprint
+```
+
 ## Themes
 
 The site has three themes: light (default), dark and high contrast. Use the

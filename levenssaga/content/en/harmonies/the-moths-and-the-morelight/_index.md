@@ -10,10 +10,27 @@ draft: true
 cascade:
   draft: true
 genre: ['Myth', 'Mystery', 'Science', 'Funny', 'Educational', 'Discovery']
-character: []
+character: ['Miri', 'Mottimer', 'Pip', 'Wip', 'Wap']
+checkNames: ['Mierlicht']
 teaches: ["Light Pollution", "Moth Navigation", "Compound Eyes", "Evolution"]
 timeperiod: ["first-steps"]
-blurb: "Once upon a time, when the world was lit only by sun and moon, a single bright light appeared in the dark. Every moth flew toward it. None could say why. This is the true story of the Morelight, and of the one moth who finally understood."
+blurb: "Once upon a time, every moth knows how to fly: keep the moon on your back and never look at the light. Then a strange orange light appears on the horizon, and the moths of the Old Bark cannot stop circling it."
 ---
 
-*Once upon a time, when the night still belonged to the moon...*
+Once upon a time, the moths flew by moon
+
+and kept her light behind their wings.
+
+They had no map, they had no tune,
+
+but backs remember simple things.
+
+&nbsp;
+
+Then something orange lit the ground,
+
+and every wing began to turn.
+
+The clever moth who asked around
+
+was first to see, and last to learn.

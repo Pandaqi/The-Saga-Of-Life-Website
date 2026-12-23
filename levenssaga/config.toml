@@ -84,6 +84,14 @@ summaryLength = 20
   # from the cover), "hover-fade" (cover fades out on hover) or
   # "hover-reveal" (cover appears on hover).
   summaryCoverStyle = "move-text"
+  # Print button for stories (and the matching print page):
+  #   "all"      = every story with a print page
+  #   "selected" = only stories with front matter `print: true`, or a genre in
+  #                printGenres, or a uniqueID in printStoryIDs
+  #   "off"      = nothing can be printed
+  printStories = "all"
+  printGenres = ["Starter"]
+  printStoryIDs = []
   exportJavascriptIndexes = false
   timelineVertical = true
   debugCriticalStyle = false

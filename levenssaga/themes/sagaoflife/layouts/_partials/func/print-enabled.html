@@ -1,0 +1,29 @@
+{{- /* True when a story may show its "print this book" button and print page.
+       Config (config.toml [params]):
+         printStories = "all" | "selected" | "off"
+         printGenres  = list of genre names used when "selected"
+         printStoryIDs = list of uniqueIDs used when "selected"
+       A story can also opt in with `print: true` in its _index.md.
+       The story must have a print page (print.md). */ -}}
+{{- $story := . -}}
+{{- $mode := site.Params.printStories | default "all" -}}
+{{- $enabled := false -}}
+{{- if eq $mode "all" -}}
+  {{- $enabled = true -}}
+{{- else if eq $mode "selected" -}}
+  {{- if or $story.Params.print false -}}
+    {{- $enabled = true -}}
+  {{- end -}}
+  {{- $genres := site.Params.printGenres | default (slice) -}}
+  {{- range (or $story.Params.genre (slice)) -}}
+    {{- if in $genres . -}}{{- $enabled = true -}}{{- end -}}
+  {{- end -}}
+  {{- $story_ids := site.Params.printStoryIDs | default (slice) -}}
+  {{- if in $story_ids (or $story.Params.uniqueID "") -}}
+    {{- $enabled = true -}}
+  {{- end -}}
+{{- end -}}
+{{- if and $enabled (not ($story.GetPage "print")) -}}
+  {{- $enabled = false -}}
+{{- end -}}
+{{- return $enabled -}}

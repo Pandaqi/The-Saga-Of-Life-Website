@@ -1,9 +1,11 @@
 {{- /* Starter stories on the home page, oldest first. */ -}}
 {{- $all_stories := partialCached "func/get-flat-story-list.html" . -}}
 {{- $starters := slice -}}
-{{- range $all_stories.Reverse -}}
-  {{- if in .Params.genre "Starter" -}}
-    {{- $starters = $starters | append . -}}
+{{- with $all_stories -}}
+  {{- range .Reverse -}}
+    {{- if in .Params.genre "Starter" -}}
+      {{- $starters = $starters | append . -}}
+    {{- end -}}
   {{- end -}}
 {{- end -}}
 {{- if $starters -}}

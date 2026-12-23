@@ -848,6 +848,9 @@
 [print-locked-note]
   other = "Only the free preview is shown here. The full story is in the book."
 
+[print-disabled-note]
+  other = "Printing is not available for this story."
+
 # READING SIZE
 [reading-size-heading]
   other = "Reading size"

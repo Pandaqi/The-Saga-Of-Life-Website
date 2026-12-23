@@ -9,4 +9,5 @@ Thumbs.db
 levenssaga/.hugo_build.lock
 levenssaga/resources/
 levenssaga/public/
-pagefind/
+/pagefind/
+node_modules/

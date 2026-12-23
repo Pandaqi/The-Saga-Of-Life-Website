@@ -1,0 +1,11 @@
+{
+  "name": "saga-of-life-levenssaga",
+  "private": true,
+  "description": "Hugo site for The Saga of Life. Dependencies are vendored into the theme assets.",
+  "scripts": {
+    "vendor:webprint": "node scripts/vendor-webprint.mjs"
+  },
+  "dependencies": {
+    "@pandaqi/pq-webprint": "^1.0.0"
+  }
+}

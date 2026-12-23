@@ -838,19 +838,48 @@
       "languages": {
         "en": {
           "title": "Godseams & Tribedreams",
-          "links": [],
+          "links": [
+            {
+              "store": "amazon",
+              "label": "Amazon",
+              "format": "paperback",
+              "price": "14.06",
+              "currency": "EUR",
+              "url": "https://www.amazon.com/dp/B0HX7BW9Z3",
+              "checked": "2026-12-23"
+            },
+            {
+              "store": "apple",
+              "label": "Apple Books",
+              "format": "ebook",
+              "price": "4.99",
+              "currency": "USD",
+              "url": "https://books.apple.com/us/book/godseams-tribedreams/id6849389571",
+              "checked": "2026-12-23"
+            }
+          ],
           "cover": "/media/covers/godseams-tribedreams-en.webp",
           "published": "2023-10-03",
           "free_release": "2024-04-03",
-          "checked": "2026-12-19"
+          "checked": "2026-12-23"
         },
         "nl": {
           "title": "Godenzonen & Stamdromen",
-          "links": [],
+          "links": [
+            {
+              "store": "apple",
+              "label": "Apple Books",
+              "format": "ebook",
+              "price": "4.99",
+              "currency": "EUR",
+              "url": "https://books.apple.com/nl/book/godenzonen-stamdromen/id6849390037",
+              "checked": "2026-12-23"
+            }
+          ],
           "cover": "/media/covers/godseams-tribedreams-nl.webp",
           "published": "2023-10-03",
           "free_release": "2024-04-03",
-          "checked": "2026-12-19"
+          "checked": "2026-12-23"
         }
       }
     },
@@ -861,19 +890,84 @@
       "languages": {
         "en": {
           "title": "Rivers & Conquerors",
-          "links": [],
+          "links": [
+            {
+              "store": "apple",
+              "label": "Apple Books",
+              "format": "ebook",
+              "price": "4.99",
+              "currency": "USD",
+              "url": "https://books.apple.com/us/book/rivers-conquerors/id6849389848",
+              "checked": "2026-12-23"
+            },
+            {
+              "store": "barnesandnoble",
+              "label": "Barnes & Noble",
+              "format": "ebook",
+              "price": "4.99",
+              "currency": "USD",
+              "url": "https://www.barnesandnoble.com/w/rivers-conquerors-tiamo-pastoor/1152350215?ean=2940197946416",
+              "checked": "2026-12-23"
+            },
+            {
+              "store": "barnesandnoble",
+              "label": "Barnes & Noble",
+              "format": "paperback",
+              "price": "14.99",
+              "currency": "USD",
+              "url": "https://www.barnesandnoble.com/w/rivers-conquerors-tiamo-pastoor/1152350215?ean=9798237524246",
+              "checked": "2026-12-23"
+            }
+          ],
           "cover": "/media/covers/rivers-conquerers-en.webp",
           "published": "2024-04-12",
           "free_release": "2024-10-12",
-          "checked": "2026-12-19"
+          "checked": "2026-12-23"
         },
         "nl": {
           "title": "Rivieren & Koningsdieren",
-          "links": [],
+          "links": [
+            {
+              "store": "amazon",
+              "label": "Amazon",
+              "format": "paperback",
+              "price": "40.34",
+              "currency": "EUR",
+              "url": "https://www.amazon.nl/dp/B0HX85NYLH",
+              "checked": "2026-12-23"
+            },
+            {
+              "store": "apple",
+              "label": "Apple Books",
+              "format": "ebook",
+              "price": "4.99",
+              "currency": "EUR",
+              "url": "https://books.apple.com/nl/book/rivieren-koningsdieren/id6849405975",
+              "checked": "2026-12-23"
+            },
+            {
+              "store": "barnesandnoble",
+              "label": "Barnes & Noble",
+              "format": "ebook",
+              "price": "4.99",
+              "currency": "USD",
+              "url": "https://www.barnesandnoble.com/w/rivieren-koningsdieren-tiamo-pastoor/1152350292?ean=2940167844544",
+              "checked": "2026-12-23"
+            },
+            {
+              "store": "barnesandnoble",
+              "label": "Barnes & Noble",
+              "format": "paperback",
+              "price": "14.99",
+              "currency": "USD",
+              "url": "https://www.barnesandnoble.com/w/rivieren-koningsdieren-tiamo-pastoor/1152350292?ean=9798237420807",
+              "checked": "2026-12-23"
+            }
+          ],
           "cover": "/media/covers/rivers-conquerers-nl.webp",
           "published": "2024-04-12",
           "free_release": "2024-10-12",
-          "checked": "2026-12-19"
+          "checked": "2026-12-23"
         }
       }
     },
@@ -884,19 +978,75 @@
       "languages": {
         "en": {
           "title": "Barbarians & Witchhunts",
-          "links": [],
+          "links": [
+            {
+              "store": "amazon",
+              "label": "Amazon",
+              "format": "paperback",
+              "price": "14.04",
+              "currency": "EUR",
+              "url": "https://www.amazon.com/dp/B0HX7PB9W4",
+              "checked": "2026-12-23"
+            },
+            {
+              "store": "apple",
+              "label": "Apple Books",
+              "format": "ebook",
+              "price": "4.99",
+              "currency": "USD",
+              "url": "https://books.apple.com/us/book/barbarians-witchhunts/id6849390389",
+              "checked": "2026-12-23"
+            }
+          ],
           "cover": "/media/covers/barbarians-witchhunts-en.webp",
           "published": "2024-06-12",
           "free_release": "2024-12-12",
-          "checked": "2026-12-19"
+          "checked": "2026-12-23"
         },
         "nl": {
           "title": "Barbaren & Hekshaarden",
-          "links": [],
+          "links": [
+            {
+              "store": "amazon",
+              "label": "Amazon",
+              "format": "paperback",
+              "price": "40.34",
+              "currency": "EUR",
+              "url": "https://www.amazon.nl/dp/B0HX7SK97H",
+              "checked": "2026-12-23"
+            },
+            {
+              "store": "apple",
+              "label": "Apple Books",
+              "format": "ebook",
+              "price": "4.99",
+              "currency": "EUR",
+              "url": "https://books.apple.com/nl/book/barbaren-hekshaarden/id6849390214",
+              "checked": "2026-12-23"
+            },
+            {
+              "store": "barnesandnoble",
+              "label": "Barnes & Noble",
+              "format": "ebook",
+              "price": "4.99",
+              "currency": "USD",
+              "url": "https://www.barnesandnoble.com/w/barbaren-hekshaarden-tiamo-pastoor/1152350207?ean=2940197815804",
+              "checked": "2026-12-23"
+            },
+            {
+              "store": "barnesandnoble",
+              "label": "Barnes & Noble",
+              "format": "paperback",
+              "price": "14.99",
+              "currency": "USD",
+              "url": "https://www.barnesandnoble.com/w/barbaren-hekshaarden-tiamo-pastoor/1152350207?ean=9798237012620",
+              "checked": "2026-12-23"
+            }
+          ],
           "cover": "/media/covers/barbarians-witchhunts-nl.webp",
           "published": "2024-06-12",
           "free_release": "2024-12-12",
-          "checked": "2026-12-19"
+          "checked": "2026-12-23"
         }
       }
     },
@@ -907,19 +1057,102 @@
       "languages": {
         "en": {
           "title": "Moonstall & Wonderfall",
-          "links": [],
+          "links": [
+            {
+              "store": "amazon",
+              "label": "Amazon",
+              "format": "paperback",
+              "price": "14.04",
+              "currency": "EUR",
+              "url": "https://www.amazon.com/dp/B0HX7WM6PV",
+              "checked": "2026-12-23"
+            },
+            {
+              "store": "apple",
+              "label": "Apple Books",
+              "format": "ebook",
+              "price": "4.99",
+              "currency": "USD",
+              "url": "https://books.apple.com/us/book/moonstall-wonderfall/id6849389603",
+              "checked": "2026-12-23"
+            },
+            {
+              "store": "barnesandnoble",
+              "label": "Barnes & Noble",
+              "format": "ebook",
+              "price": "4.99",
+              "currency": "USD",
+              "url": "https://www.barnesandnoble.com/w/moonstall-wonderfall-tiamo-pastoor/1152350216?ean=2940198185036",
+              "checked": "2026-12-23"
+            },
+            {
+              "store": "barnesandnoble",
+              "label": "Barnes & Noble",
+              "format": "paperback",
+              "price": "14.99",
+              "currency": "USD",
+              "url": "https://www.barnesandnoble.com/w/moonstall-wonderfall-tiamo-pastoor/1152350216?ean=9798237654585",
+              "checked": "2026-12-23"
+            }
+          ],
           "cover": "/media/covers/moonstall-wonderfall-en.webp",
           "published": "2024-09-12",
           "free_release": "2025-03-12",
-          "checked": "2026-12-19"
+          "checked": "2026-12-23"
         },
         "nl": {
           "title": "Maanplukken & Wonderdrukken",
-          "links": [],
+          "links": [
+            {
+              "store": "amazon",
+              "label": "Amazon",
+              "format": "paperback",
+              "price": "40.34",
+              "currency": "EUR",
+              "url": "https://www.amazon.nl/dp/B0HX7C135L",
+              "checked": "2026-12-23"
+            },
+            {
+              "store": "apple",
+              "label": "Apple Books",
+              "format": "ebook",
+              "price": "4.99",
+              "currency": "EUR",
+              "url": "https://books.apple.com/nl/book/maanplukken-wonderdrukken/id6849389727",
+              "checked": "2026-12-23"
+            },
+            {
+              "store": "barnesandnoble",
+              "label": "Barnes & Noble",
+              "format": "ebook",
+              "price": "4.99",
+              "currency": "USD",
+              "url": "https://www.barnesandnoble.com/w/maanplukken-wonderdrukken-tiamo-pastoor/1152350223?ean=2940197868244",
+              "checked": "2026-12-23"
+            },
+            {
+              "store": "barnesandnoble",
+              "label": "Barnes & Noble",
+              "format": "paperback",
+              "price": "14.99",
+              "currency": "USD",
+              "url": "https://www.barnesandnoble.com/w/maanplukken-wonderdrukken-tiamo-pastoor/1152350223?ean=9798235741461",
+              "checked": "2026-12-23"
+            },
+            {
+              "store": "bol",
+              "label": "Bol.com",
+              "format": "ebook",
+              "price": "4.99",
+              "currency": "EUR",
+              "url": "https://www.bol.com/nl/nl/p/de-levenssaga-14-maanplukken-wonderdrukken-ebook/9300000452617789/",
+              "checked": "2026-12-23"
+            }
+          ],
           "cover": "/media/covers/moonstall-wonderfall-nl.webp",
           "published": "2024-09-12",
           "free_release": "2025-03-12",
-          "checked": "2026-12-19"
+          "checked": "2026-12-23"
         }
       }
     },
@@ -930,19 +1163,66 @@
       "languages": {
         "en": {
           "title": "Memorysins & Horrigins",
-          "links": [],
+          "links": [
+            {
+              "store": "amazon",
+              "label": "Amazon",
+              "format": "paperback",
+              "price": "14.04",
+              "currency": "EUR",
+              "url": "https://www.amazon.com/dp/B0HX8324WD",
+              "checked": "2026-12-23"
+            },
+            {
+              "store": "apple",
+              "label": "Apple Books",
+              "format": "ebook",
+              "price": "4.99",
+              "currency": "USD",
+              "url": "https://books.apple.com/us/book/memorysins-horrigins/id6849943447",
+              "checked": "2026-12-23"
+            }
+          ],
           "cover": "/media/covers/memorysins-horrigins-en.webp",
           "published": "2024-11-26",
           "free_release": "2025-05-26",
-          "checked": "2026-12-19"
+          "checked": "2026-12-23"
         },
         "nl": {
           "title": "Vergeetverven & Grotsterven",
-          "links": [],
+          "links": [
+            {
+              "store": "amazon",
+              "label": "Amazon",
+              "format": "paperback",
+              "price": "40.34",
+              "currency": "EUR",
+              "url": "https://www.amazon.nl/dp/B0HX7MRTJ6",
+              "checked": "2026-12-23"
+            },
+            {
+              "store": "apple",
+              "label": "Apple Books",
+              "format": "ebook",
+              "price": "4.99",
+              "currency": "EUR",
+              "url": "https://books.apple.com/nl/book/vergeetverven-grotsterven/id6849390146",
+              "checked": "2026-12-23"
+            },
+            {
+              "store": "bol",
+              "label": "Bol.com",
+              "format": "ebook",
+              "price": "4.99",
+              "currency": "EUR",
+              "url": "https://www.bol.com/nl/nl/p/de-levenssaga-15-vergeetverven-grotsterven-ebook/9300000452617792/",
+              "checked": "2026-12-23"
+            }
+          ],
           "cover": "/media/covers/memorysins-horrigins-nl.webp",
           "published": "2024-11-26",
           "free_release": "2025-05-26",
-          "checked": "2026-12-19"
+          "checked": "2026-12-23"
         }
       }
     },
@@ -953,19 +1233,57 @@
       "languages": {
         "en": {
           "title": "Powerhomes & Toolstones",
-          "links": [],
+          "links": [
+            {
+              "store": "amazon",
+              "label": "Amazon",
+              "format": "paperback",
+              "price": "14.04",
+              "currency": "EUR",
+              "url": "https://www.amazon.com/dp/B0HXCF47M8",
+              "checked": "2026-12-23"
+            },
+            {
+              "store": "apple",
+              "label": "Apple Books",
+              "format": "ebook",
+              "price": "4.99",
+              "currency": "USD",
+              "url": "https://books.apple.com/us/book/powerhomes-toolstones/id6849628902",
+              "checked": "2026-12-23"
+            }
+          ],
           "cover": "/media/covers/powerhomes-toolstones-en.webp",
           "published": "2025-03-12",
           "free_release": "2025-09-12",
-          "checked": "2026-12-19"
+          "checked": "2026-12-23"
         },
         "nl": {
           "title": "Krachtpatsers & Smijtstenen",
-          "links": [],
+          "links": [
+            {
+              "store": "amazon",
+              "label": "Amazon",
+              "format": "paperback",
+              "price": "15.27",
+              "currency": "EUR",
+              "url": "https://www.amazon.nl/dp/B0HXD74Q1Z",
+              "checked": "2026-12-23"
+            },
+            {
+              "store": "apple",
+              "label": "Apple Books",
+              "format": "ebook",
+              "price": "4.99",
+              "currency": "EUR",
+              "url": "https://books.apple.com/nl/book/krachtpatsers-smijtstenen/id6849625571",
+              "checked": "2026-12-23"
+            }
+          ],
           "cover": "/media/covers/powerhomes-toolstones-nl.webp",
           "published": "2025-03-12",
           "free_release": "2025-09-12",
-          "checked": "2026-12-19"
+          "checked": "2026-12-23"
         }
       }
     },
@@ -976,17 +1294,57 @@
       "languages": {
         "en": {
           "title": "Firebreath & Flametheft",
-          "links": [],
+          "links": [
+            {
+              "store": "amazon",
+              "label": "Amazon",
+              "format": "paperback",
+              "price": "14.04",
+              "currency": "EUR",
+              "url": "https://www.amazon.com/dp/B0HXBFPXN9",
+              "checked": "2026-12-23"
+            },
+            {
+              "store": "apple",
+              "label": "Apple Books",
+              "format": "ebook",
+              "price": "4.99",
+              "currency": "USD",
+              "url": "https://books.apple.com/us/book/firebreath-flametheft/id6849639792",
+              "checked": "2026-12-23"
+            }
+          ],
           "cover": "/media/covers/firebreath-flametheft-en.webp",
           "published": "2026-12-18",
-          "free_release": "2027-06-18"
+          "free_release": "2027-06-18",
+          "checked": "2026-12-23"
         },
         "nl": {
           "title": "Vuurvogels & Vlammendieven",
-          "links": [],
+          "links": [
+            {
+              "store": "amazon",
+              "label": "Amazon",
+              "format": "paperback",
+              "price": "15.27",
+              "currency": "EUR",
+              "url": "https://www.amazon.nl/dp/B0HXCHQ2J1",
+              "checked": "2026-12-23"
+            },
+            {
+              "store": "apple",
+              "label": "Apple Books",
+              "format": "ebook",
+              "price": "4.99",
+              "currency": "EUR",
+              "url": "https://books.apple.com/nl/book/vuurvogels-vlammendieven/id6849640120",
+              "checked": "2026-12-23"
+            }
+          ],
           "cover": "/media/covers/firebreath-flametheft-nl.webp",
           "published": "2026-12-18",
-          "free_release": "2027-06-18"
+          "free_release": "2027-06-18",
+          "checked": "2026-12-23"
         }
       }
     },
@@ -1000,7 +1358,8 @@
           "links": [],
           "cover": "/media/covers/thunderkings-dragonwings-en.webp",
           "published": "2026-12-19",
-          "free_release": "2027-06-19"
+          "free_release": "2027-06-19",
+          "checked": "2026-12-23"
         }
       }
     }
