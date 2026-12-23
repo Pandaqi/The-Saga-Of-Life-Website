@@ -3,103 +3,51 @@ title: "Notes"
 weight: 6
 ---
 
-# The Moths and the Morelight — Notes
+For most of my life I believed the same thing everyone believes: moths are drawn to light. Moths love light. That's why they knock against your lamp until they drop. It's in the language. It's in every cartoon.
 
-**Status:** full first draft, 5 chapters, written December 2026. **Mixed-language draft:** chapters 1, 3 and 5 are in English; chapters 2 and 4 are in Dutch. The translation pass comes later. The story is `draft: true`, `reviewed: false`, and has no `print.md` yet.
+Then I read a study from 2024, and it turned out we had it backwards.
 
-**Form:** a harmony (spin-off), told like a classic fairy tale. It starts with "Once upon a time...", sits outside the cycles and physical books, and varies chapter length on purpose: chapters 1 and 4 are the longest, chapter 5 is the shortest. The spiral in chapter 3 has a short, dizzying rhythm a Melody would never use. Rules live in `writing/stories/harmonies/harmony-bible.md`; the original idea is in `writing/stories/harmonies/ideas.md` ("De Motten en het Mierlicht").
+Moths are not attracted to light. They are trying to keep their **back** turned to the brightest light they can find. That's the whole trick. (The study filmed moths and other insects flying around lights with high-speed cameras. They keep their backs to the light on every turn, which is exactly what makes them circle.)
 
-**Standalone:** yes. For Saga readers there are two small nods: the moon exists (Cosmo made it in *The Banished Siblings*), and the Morelight is a fire the gods forgot to put out.
+## About the science
 
-## Cast and terms
+- Flying insects use the brightest light in the sky as a level. As long as that light sits squarely on their back, their belly hangs down and they fly straight. The sun and the moon are so far away that they never change position. A lamp or a fire is close, so its position changes with every little movement.
+- Near a point light, a moth turns to keep the light on its back, which makes it bank, which makes it curve, which brings it around again. It orbits. Scientists filmed insects orbiting, stalling and even flying upside down around lights, just to keep the light above their backs.
+- Most moths that get stuck in that circle die there: from exhaustion, from forgetting to eat, or as an easy meal for bats and other predators. The story shows the cost plainly: a few moths land and don't get up, and a bat takes what it can.
+- **Compound eyes.** A moth does not have one eye with a pupil. It has thousands of tiny tubes packed side by side, each fixed in place and each seeing one speck of the world. Imagine looking at a few hundred straws in a dark jar: the middle ones look black, because you are looking straight down them, while the ones further out show their color.
+- That is where the fake pupils come from. When a moth looks at you, the tubes pointing straight at you go dark. So you see two black holes, exactly where a pupil should be. The moth can't blink and can't move its eyes; it has to move its whole head or body to look somewhere else. My idea file suggests this trick probably helped insects in evolution, because it makes them look as if they are watching you. In the story it becomes a very old defense: the frog hesitates, the bat flinches, and a whole row of moths becomes a wall of eyes.
+- Real science is messier than a story. The study found insects not just circling but also stalling in mid-air, flipping over and diving. I left that out; a moth flying upside down around a lamp is a step too far for a fairy tale. The circle alone is clean, true, and already strange enough.
+- The last chapter is about **light pollution**. A single lamp is a small thing. Millions of lamps left on all night are not. The Guardian article about the insect apocalypse is the one that stayed with me. The story ends with a request to the reader: you built the lamps, you can dim them too.
 
-- **Miri** — small moth, sharpest eyes in the Old Bark, asks why. Becomes the Elder in chapter 5.
-- **Mottimer** — her older brother. Passed his exam last year and will tell you so. Goes in for Pip; comes back.
-- **Pip** — Miri's friend. Chews his wing. Goes in after Wip and Wap; comes back barely, carried by Miri and Mottimer.
-- **Wip and Wap** — cousin moths, fastest flyers of their year, first to go. Both come back.
-- **The Elder (de Oudste)** — oldest moth in the Old Bark. Says bats are a rumor. Claims she remembers a night without a moon. Hands the rule to Miri after the rescue.
-- **The Old Bark (de Oude Schors)** — the ancient oak where the moths live.
-- **The Great Lantern (de Grote Lantaarn)** — the moths' name for the moon.
-- **The Morelight (het Mierlicht)** — the orange light on the horizon. A campfire left by the gods. In Dutch the name sounds like *meer licht* ("more light"), which is the joke.
-- **The rule** — "Keep the moon on your back." After chapter 4: "Keep the moon on your back. And do not believe everything that comes closer than the moon."
+Sources (from my idea file):
+- <https://www.theguardian.com/science/2024/jan/30/why-are-moths-attracted-to-lights-science-answer>
+- <https://www.nature.com/articles/s41467-024-44785-3>
+- <https://www.theguardian.com/environment/2019/nov/22/light-pollution-insect-apocalypse>
 
-## Science behind the story
+## About the story
 
-- Moths are not attracted to light. Flying insects keep their **back (dorsum)** turned to the brightest light, which under sky light keeps them level (the **dorsal light response**).
-- Near a point light (fire, lamp) the insect turns its back to it, banks, curves, and comes around again: it orbits. Insects have been seen orbiting, stalling and inverting, keeping their backs to the light even when it makes them crash.
-- Exhaustion and easy prey for bats are the real cost. The story keeps the cost plain and short (chapters 3 and 4).
-- **Compound eyes:** thousands of tiny tubes packed side by side, each fixed in place. Where the tubes point straight at a viewer they go dark, so the moth looks as if it has two black pupils. This is the frog beat (chapter 1), the bat beat (chapter 3), the wall of eyes (chapter 4) and the closing image (chapter 5).
-- **The trick:** a nearby light beats the moon only because it is close. Fly away with the moon on your back and the point light shrinks. In the rescue the moths also block the light with a long line of spread wings and smother the fire with wet bark, moss and dewy leaves.
-- Sources (from the idea file): <https://www.theguardian.com/science/2024/jan/30/why-are-moths-attracted-to-lights-science-answer>, <https://www.nature.com/articles/s41467-024-44785-3>, <https://www.theguardian.com/environment/2019/nov/22/light-pollution-insect-apocalypse>.
+This began as a single line in my harmony ideas: a story that explains why moths fly at lights. That's all a harmony needs to be: a small mystery from the real world, told like a fairy tale. I had the science in my notes for years before I found the story around it.
 
-## Beat-for-beat outline (final)
+The title came before anything else. In Dutch the Morelight is the **Mierlicht**, which sounds like _meer licht_ ("more light"). In English the name does the same job out loud: more light. The moths call the moon the **Great Lantern** and mean it with pride. That's the joke underneath the whole story: the light that's closest looks like more, and the biggest light is the one nobody notices.
 
-1. **"When Clocks Still Had Twenty Hours" (English).** Opening line; the Old Bark and its cautious moths; the rule (*keep the Great Lantern on your back*) and how the moon keeps a moth level. The Elder examines the class; Miri asks why "brightest" means "straight". Her sharp eyes are a nuisance, not a talent. Mottimer shows off, Pip misses the stone, Miri watches her shadow and almost misses it too. Frog beat with the compound-eye aside. That evening a low orange light comes up over the hills; Miri feels it on her back and turns to look. "That, dear reader, was her first mistake."
-2. **"Het licht dat er niet hoorde" (Dutch).** The Elder calls a meeting; the moths argue star, fire, giant, gods. Wip and Wap fly out, then Pip, then Mottimer. They reach the light, turn, and are caught in a circle. A bat arrives, hunts by echo ("De echo zei: eten. Eten, eten, eten.") and takes a moth. Miri sees the pattern: they keep turning their backs to the light. The Elder calls it nonsense but keeps watching. The bat strikes a second time.
-3. **"The Endless Circle" (English).** Miri flies out. The Morelight is warm on her back, and that is the trouble. The spiral refrain ("The same oak leaf...") and the narrator aside on the real rule: back to the brightest light, banking, curving, around again. The circle holds hundreds of insects, including Wip, Wap, Mottimer and Pip. Moths drop like gray leaves. Pip cannot be steered out. The bat returns; Miri looks straight at it and it flinches, then comes again. She shuts her eyes. _What would the moon do?_
-4. **"De maan op je rug" (Dutch).** The moon would do nothing. The Morelight is not the biggest light, only the loudest. Miri turns away, holds a star, and flies until the light is small again. She tells the Elder the plan: cover the light with wet bark, moss and dewy leaves. The moths form a corridor of spread wings so trapped moths can feel the moon. Wip and Wap come out, then Pip, half carried by Mottimer and Miri. The bat returns; the whole row looks at it, a wall of fake pupils, and it leaves. The fire goes out. Not every moth makes it home. A new rule goes up on the highest branch: "Houd de maan op je rug. En geloof niet alles wat dichterbij komt dan de maan."
-5. **"Why Moths Chase Lights" (English).** Years later Miri is the Elder. Fires become lanterns and street lamps. A young moth asks why a small light still fools them; Miri explains the old rule in plain words and gives the class a rhyme. She does not laugh at moths circling a lantern. The narrator turns to the reader: "You built the lamps. You can dim them too. The moon is enough." A young moth finds the moon and escapes; a bat thinks better of it. Closing lines: moths come to lamps because a light up close asks their backs to turn, and "their backs always say yes."
+The opening line is a gift from my own harmony rules. For years the example in `harmony-bible.md` was "Once upon a time, when clocks still had twenty hours..." and I never had a story that could use it. A clock with twenty hours is nonsense in the best way: it puts the story somewhere before our time, in a world that is almost ours. Then the moths' flying exam gave me the second half of the opening: everyone passes, because the moon is right there.
 
-## Changes from the first scaffold outline
+**The moths.** Miri is the smallest in her class and the sharpest. She asks "why" when nobody else does, and her eyes are both her talent and her problem: she sees the pattern in chapter 2 because she watches, and in chapter 3 she has to stop looking to get out. Mottimer is her older brother: passed his exam last year, did it in half the time, and will tell you so himself. Pip chews his wing and can't sit still while someone else is stuck. Wip and Wap are cousins, the fastest flyers of their year, and the only ones who laugh at their own jokes. The Elder has taught the flying exam forever, has strong opinions about posture, says bats are a rumor, and claims she remembers a night without a moon. She does: in *The Banished Siblings*, Cosmo makes the moon, so there really was a time before it. The Elder is just old enough to remember. I never explain that in the story; it's a nod for readers who know the Saga.
 
-- **Trap mechanic.** The scaffold had the volunteers try to fly away with the light behind them, and every correction turn them back. Flying straight away from a point light would be an escape. The 2024 study gives the truer mechanism: keep the back to the brightest light, and near a fire that makes the moth bank and orbit. Miri's insight is that the Morelight only wins because it is close.
-- **Rescue.** The scaffold said "cover the Morelight from below with wet bark". A fire in a meadow cannot be covered from below. Replaced with wet bark, moss, leaves and dew dropped from above, plus the shadow corridor of spread wings.
-- **The fire's origin.** Giants, a star and the gods are mentioned by the moths; the narrator quietly confirms it was a fire the gods forgot. No giant is added to the First Steps era.
-- **Who lives.** Mottimer and Pip both come back, which gives chapter 5 its classroom frame. Unnamed moths carry the cost, as the outline asked.
-- **New small additions:** Wip and Wap, the rhyme, the old beetle walking circles on the grass, and the bat's second visit in chapter 4 so the fake pupils pay off on-page.
+**The Morelight.** The moths argue about what the orange light is: a star, a fire, a giant, a god. The narrator quietly admits at the end that it was a fire the gods forgot. I like that much better than a monster. In the Saga, the gods are careless, not evil; they leave things behind all the time. I didn't name a god, so the fire fits anywhere on the timeline.
 
-## Continuity notes
+**Who lives.** I did consider letting the bat take Mottimer in chapter 2. It would have been a hard turn, and it would have given Miri a darker reason to go out there. I didn't do it. The story already has a plain cost: moths fall like small gray leaves, and the bat takes one on the page. Mottimer and Pip both come back because the rescue in chapter 4 needs the two of them, dragging Pip out by his feet, and because chapter 5 needs Miri to become the Elder and teach a class that mostly ignores her the way she once ignored the Elder.
 
-- The moon exists. It was created by Cosmo in *The Banished Siblings* (cycle 1, *The Creation of Somnia*). The Elder "remembers a night without a moon", a quiet nod to that story without retelling it.
-- The gods exist and are careless. No specific god is named as having lit the Morelight, so this pins down no god's timeline.
-- First Steps has early animals, insects, frogs and birds still learning to fly, and no humans, lamps or clocks yet. Chapter 5's lamps and windows belong to the far-future "to this day" frame; Miri's rhyme mentions only "lamp" as a general word for a small light. The narrator's "fire in a stone box / glass jar / pole beside a road" compresses history, which is normal for a harmony.
-- Story-specific facts (not series-wide): the Old Bark, the Great Lantern rule, the Morelight, the shadow corridor, the new rule. No series bible changes were needed.
+**The rescue.** My first sketch had the moths cover the fire "from below" with wet bark. That's impossible, for the obvious reason that a fire in a meadow isn't a lamp under a jar. So they bring wet bark, wet moss and dewy leaves from above, and smother the fire with them. The line of spread wings came from the science: if the problem is a nearby light pulling at a moth's back, then the cure is a dark corridor where the moth can feel the moon again. Wip and Wap come out first, then the beetle, the gnat, the butterfly, and finally Pip, half carried. The bat comes back for a second pass so that the fake pupils pay off in the biggest way: not one moth, but a whole wall of them looking back.
 
-## Translation notes
+**The rule at the end.** The new rule on the branch is a little longer than the old one: _Keep the moon on your back. And do not believe everything that comes closer than the moon._ The young moths think it's long. The old moths think it's nonsense. Everyone learns it by heart. That's how rules work, in a tree or anywhere else.
 
-- English chapters: 1, 3, 5. Dutch chapters: 2, 4.
-- Chapter titles in both languages:
-  1. When Clocks Still Had Twenty Hours / Toen klokken nog twintig uur hadden
-  2. The Light That Did Not Belong / Het licht dat er niet hoorde
-  3. The Endless Circle / De eindeloze cirkel
-  4. The Moon on Your Back / De maan op je rug
-  5. Why Moths Chase Lights / Waarom motten op licht afkomen
-- Names stay the same: Miri, Mottimer, Pip, Wip, Wap. Descriptive terms translate: Old Bark / Oude Schors, the Elder / de Oudste, Great Lantern / Grote Lantaarn, Morelight / Mierlicht.
-- The poem and blurb in `_index.md` are English for now; the Dutch translation pass writes `content/nl/harmonies/the-moths-and-the-morelight/`.
-- While the draft is mixed, chapters 2 and 4 carry `checkLang: nl` in their front matter and `_index.md` lists `Mierlicht` under `checkNames`, so the checkers test each file in the right language. Remove those keys after the translation pass, when each language has its own folder and title.
+## What I left out
 
-## Editor pass
+- Stalling, flipping over and flying upside down around lights. Too strange for this story, though it's in the study.
+- The full story of light pollution. Chapter 5 compresses streetlights into "someone put a fire in a stone box, and after that in a glass jar, and finally on a pole beside a road". The real history is longer and messier, and belongs in a different story.
+- The Elder's memory of a moonless night. I like it better as one line she refuses to explain.
+- How long the moths have lived in the Old Bark. They have been there long enough to have a threshold and an argument about sweeping it, and that's all the history the story needs.
+- Names for the other insects. Only Wip, Wap, Pip and Mottimer get names; everyone else in the circle is a beetle, a gnat, or a small gray leaf. That keeps the circle big and the cast small.
 
-Run with `.agents/skills/editor-skill-sagaoflife/SKILL.md`. Because the draft is mixed-language, each chapter was edited in its own language and checked against its own voice guide.
-
-### Revisions (done)
-
-- [x] **Standalone opening.** The rule and the moon are explained through the exam scene; no series knowledge needed.
-- [x] **Chapter lengths vary on purpose.** About 1,560 / 1,200 / 1,360 / 1,550 / 840 words. Nothing was padded to match.
-- [x] **Science stays consistent.** The "back to the brightest light" rule is stated in the rule (chapter 1), the trouble (chapter 3) and the child's explanation (chapter 5), with the same mechanism each time.
-- [x] **The fake pupils pay off.** Frog (chapter 1), bat (chapter 3), wall of eyes (chapter 4), closing image (chapter 5). "Nobody dares to grab us" and "some things don't sneak" are both tested by the bat.
-- [x] **Thesis line.** "The Morelight did not pull her in. It asked her back to turn, and her back said yes." Planted in chapter 3, repeated in chapter 5.
-- [x] **Miri's eyes.** Her sharp eyes get her in trouble at the exam, help her see the pattern in chapter 2, and are the thing she has to stop using in chapter 3.
-- [x] **Mottimer and Pip.** Both trapped, both brought back. Mottimer's "oud genoeg om te weten dat het dom was" is echoed by "Je hebt het geflikt, zus." Pip's exhaustion is shown.
-- [x] **The cost stays plain.** "Miri saw a moth land on a mushroom and not get up." No gore, no speech.
-- [x] **Dialogue.** One speaker per paragraph checked in both languages.
-- [x] **Clarity and continuity pass.** Tightened phrasing in the classroom scene, the spiral and the rescue. Planted the Elder's "bats were a rumor" in chapter 1 so chapter 3's callback lands; added the circling oak leaf in chapter 3 to anchor the refrain; tied chapter 2's second strike to Miri shouting Mottimer's name; made Pip's rescue grip consistent in chapter 4.
-- [x] **Formatting.** Em dash `---`, italics `_..._`, straight quotes, scene break `___`, zero parentheses, no bold/headings/lists in prose, invented terms capitalised.
-
-### Checks
-
-- **Spelling (passed, 0 hits):** `bash scripts/check-text.sh --story the-moths-and-the-morelight --lang en --no-grammar`. Chapters 2 and 4 carry `checkLang: nl`, so the checker uses the Dutch dictionary for them and the English dictionary for chapters 1, 3, 5 and `_index.md`. `Mierlicht` is allowed through `checkNames`; character names come from `character`.
-- **Grammar (not run):** LanguageTool is not installed on this machine, so the grammar half was skipped.
-- **Forbidden phrases (passed, 0 hits):** `python scripts/forbidden_phrases.py website/levenssaga/content/en/harmonies/the-moths-and-the-morelight`. The gate reads `checkLang`, so chapters 2 and 4 use the Dutch list and the rest the English list.
-- **Tool support:** `scripts/check-text.py` and `scripts/forbidden_phrases.py` now honour per-file `checkLang` and story-level `checkNames`. This story is the first to use them.
-- **Hugo build (passed):** `bash scripts/build.sh --story the-moths-and-the-morelight --lang en --draft` (234 pages) and the same with `--cycle creation-of-somnia` (1,056 pages). The filtered single-story build needed empty-list guards in `home-starters.html` and `characters/single.html`.
-- **Browser check (passed):** served the draft builds locally and opened the home page, harmony page, chapters 1, 2 and 4, and the print page in headless Chrome. The five chapter cards and links, poem, blurb, metadata, `Start reading!` button and `HARMONY` badge render, and the chapter-to-chapter navigation works; no console errors on any harmony page or chapter page. The print page logs one pre-existing 404 (favicon).
-- **Print running header (passed):** `/en/melodies/the-creation-of-somnia/the-banished-siblings/print/` paginates to 60 pages, with "The Banished Siblings" in the top-right margin of all 60 pages, page numbers 1 to 60, and one automatic print call.
-
-### Discarded
-
-- **Opening candidates 1–3.** "Once upon a time, when clocks still had twenty hours, the moths of the Old Bark were the best flyers in the world." (flat boast); "Once upon a time, when the night still belonged to the moon, a small moth asked a question nobody had ever asked." (generic); "Once upon a time, when clocks still had twenty hours and the moon was the only lamp in the sky, the moths held their flying exam." (fine, but the fourth was sharper). Kept: "Once upon a time, when clocks still had twenty hours and the night still belonged to the moon, the moths of the Old Bark sat their flying exam. Everyone passed. In those days, that wasn't considered an achievement. The moon was right there."
-- **The scaffold's "cover the Morelight from below" beat.** A fire in a meadow can't be covered from below. Replaced by wet bark and moss from above, plus the shadow corridor.
-- **The scaffold's "they try to fly away with the light behind them" mechanism.** It contradicts the real science and would let the moths escape by flying straight. Replaced with the dorsal-light/banking mechanism.
-- **Killing Mottimer in chapter 2.** Considered for a darker beat when the bat first strikes, then discarded. The story already has a plain cost in chapters 3 and 4, and Mottimer is needed for the rescue and the classroom echo.
-- **An owl joke in chapter 3.** "There were no owls yet" broke the scene's mood and added a timeline distraction. Cut.
+I hope that the next time a moth bumps into your lamp, you think of Miri. It isn't in love with the light. It's trying to keep its back to something that won't hold still. Dim the lamp. The moon is enough.

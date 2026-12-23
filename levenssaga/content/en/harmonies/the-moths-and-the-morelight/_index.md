@@ -11,7 +11,6 @@ cascade:
   draft: true
 genre: ['Myth', 'Mystery', 'Science', 'Funny', 'Educational', 'Discovery']
 character: ['Miri', 'Mottimer', 'Pip', 'Wip', 'Wap']
-checkNames: ['Mierlicht']
 teaches: ["Light Pollution", "Moth Navigation", "Compound Eyes", "Evolution"]
 timeperiod: ["first-steps"]
 blurb: "Once upon a time, every moth knows how to fly: keep the moon on your back and never look at the light. Then a strange orange light appears on the horizon, and the moths of the Old Bark cannot stop circling it."

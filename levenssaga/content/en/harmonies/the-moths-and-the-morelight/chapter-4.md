@@ -1,159 +1,158 @@
 ---
-title: "De maan op je rug"
+title: "The Moon on Your Back"
 weight: 4
-checkLang: nl
 ---
 
-Wat zou de maan doen?
+What would the moon do?
 
-De maan zou niets doen. De maan hing er gewoon. Ze was groot en stil en ver weg, en ze deed geen enkele moeite om iets naar zich toe te trekken. Ze riep niet. Ze duwde niet. Ze was er alleen, en ze was altijd de grootste.
+The moon would do nothing. The moon just hung there. It was big and quiet and far away, and it made no effort at all to pull anything towards it. It didn't call. It didn't push. It was simply there, and it was always the biggest.
 
-Miri deed haar ogen open.
+Miri opened her eyes.
 
-Het Mierlicht was nog steeds fel. Het was nog steeds dichtbij. Maar ze keek er niet naar. Ze keek omhoog, langs de rand van het oranje, naar de plek waar de maan hoorde te staan. En daar was ze. Bleek en rond en volstrekt onverstoorbaar, alsof ze nooit ergens anders was geweest.
+The Morelight was still bright. It was still close. But she didn't look at it. She looked up, along the edge of the orange, to the place where the moon was supposed to be. And there it was. Pale and round and completely unbothered, as if it had never been anywhere else.
 
-_Misschien is dat het hele geheim,_ dacht Miri. _De maan doet geen moeite. Ze is gewoon het grootste licht. Maar dat ben je alleen als je ver genoeg weg bent._
+_Maybe that's the whole secret,_ thought Miri. _The moon doesn't try. It's just the biggest light. But you're only that if you're far enough away._
 
-Het Mierlicht was niet groot. Het was dichtbij. Als je dichtbij was, was het het felste licht van de wereld. Maar als je eenmaal ver genoeg weg was, werd het weer wat het was: een vuurtje in een weiland.
+The Morelight wasn't big. It was close. When it was close, it was the brightest light in the world. But once you were far enough away, it became what it was again: a little fire in a meadow.
 
-Ze hoefde er alleen maar te komen.
+She only had to get there.
 
-Ze draaide zich om. Niet naar het licht, maar van het licht af. Ze koos een ster boven de heuvels, ver weg van de oranje gloed, en zei tegen zichzelf: die kant op.
+She turned around. Not towards the light, but away from it. She picked a star above the hills, far from the orange glow, and told herself: that way.
 
-Toen vloog ze.
+Then she flew.
 
-Het Mierlicht trok aan haar rug. Niet aan haar vleugels, niet aan haar poten. Aan haar rug, waar het altijd al aan trok. _Kom terug,_ leek het te zeggen. _Ik ben feller. Ik ben dichterbij. Ik ben het felste licht dat je ooit hebt gezien._
+The Morelight tugged at her back. Not at her wings, not at her feet. At her back, where it had always tugged. _Come back,_ it seemed to say. _I'm brighter. I'm closer. I'm the brightest light you've ever seen._
 
-En dat was waar. Maar het was niet het grootste licht. Het was alleen het luidste.
+And that was true. But it wasn't the biggest light. It was only the loudest.
 
-Miri hield haar rug naar de maan en vloog door. Het Mierlicht gleed naar haar linkerkant. Ze wilde draaien. Ze draaide niet. Het gleed naar haar rechterkant. Ze wilde draaien. Ze draaide niet. Haar vleugels stonden stijf. Haar rug voelde als een plank. Ze vloog recht op die ene ster af en bad dat ze niet zou omkijken.
+Miri kept her back to the moon and flew on. The Morelight slid to her left. She wanted to turn. She didn't turn. It slid to her right. She wanted to turn. She didn't turn. Her wings were stiff. Her back felt like a plank. She flew straight at that one star and prayed she wouldn't look back.
 
-Na honderd hartslagen, of duizend, werd het licht achter haar kleiner.
+After a hundred heartbeats, or a thousand, the light behind her got smaller.
 
-Na nog eens duizend was het niet meer dan een oranje vlek achter de heuvels.
+After another thousand, it was nothing more than an orange smear behind the hills.
 
-En de maan lag weer rustig tussen haar vleugels, alsof ze nooit iets anders had toegestaan.
+And the moon lay between her wings again, calm and comfortable, as if it had never allowed anything else.
 
-Miri vloog door tot aan de rand van het weiland, en pas daar durfde ze te landen. Ze viel neer op een blad alsof haar vleugels van papier waren. Ze was moe. Ze had honger. Ze had dorst alsof ze een week niet had gedronken.
+Miri flew on to the edge of the meadow, and only there did she dare to land. She dropped onto a leaf as if her wings were made of paper. She was tired. She was hungry. She was thirsty as if she hadn't had a drink in a week.
 
-Ze dronk drie druppels dauw. Het waren de lekkerste drie druppels van haar leven.
+She drank three drops of dew. They were the best three drops of her life.
 
-Toen begon ze te huilen. Daarna vloog ze naar huis.
-
-___
-
-De Oudste stond nog steeds op dezelfde tak. Miri vroeg zich af of ze überhaupt bewogen had.
-
-"Mottimer is er nog," zei Miri. "Pip ook. Wip en Wap ook. Ze zijn er allemaal nog."
-
-De Oudste keek haar aan. Ze zag er ouder uit dan ooit.
-
-"En jij bent terug," zei ze.
-
-"Ja."
-
-"Dan ben je de eerste."
-
-Miri schudde haar hoofd. "Ik ben niet de eerste. Ik ben alleen de eerste die het snapt."
-
-"Nou," zei de Oudste, "dat is meestal hetzelfde."
-
-Miri vertelde wat ze had geleerd. Ze vertelde het snel en zonder adem te halen, over de rug en de maan en de bochten, en over hoe het Mierlicht niet sterker was dan de maan, maar alleen dichterbij.
-
-"En als het niet het sterkste licht is," zei de Oudste langzaam, "dan moeten we ervoor zorgen dat het niet het sterkste licht lijkt."
-
-"Ja."
-
-"Hoe dan?"
-
-"We bedekken het."
-
-"Waarmee?"
-
-"Met de nacht."
-
-De Oudste keek haar aan of ze iets geks had gezegd. Dat had ze ook.
-
-"Met natte schors," zei Miri. "Met nat mos. Met bladeren vol dauw. Alles wat donker is en zwaar."
-
-"Het is een vuur van een reus," zei de Oudste.
-
-"Reuzen bestaan niet."
-
-De Oudste bleef even stil. "Dan was het een god."
-
-"Die zijn nog erger."
-
-Er ging een rimpeling door de motten op de tak. Iemand lachte zenuwachtig. Iemand anders zei dat hij niet mee wilde doen. Maar niemand ging weg.
-
-"Een mot kan geen emmer tillen," zei de Oudste.
-
-"Een mot kan wel een druppel tillen," zei Miri. "Duizend motten kunnen een plas tillen."
-
-De Oudste keek naar de horizon, waar het oranje licht nog steeds zat als een kooltje dat niemand had opgeruimd. Toen knikte ze.
-
-"Vertel ze wat ze moeten doen."
+Then she started to cry. After that, she flew home.
 
 ___
 
-Het was laat in de nacht toen ze terugkwamen bij het weiland. Het Mierlicht brandde nog steeds, maar het leek kleiner dan gisteren, alsof het zelf ook moe was geworden. De cirkel eromheen was dunner. Een paar motten hingen laag boven het gras, amper nog vliegend.
+The Elder was still standing on the same branch. Miri wondered if she had moved at all.
 
-Miri ging voor de rij vliegen. Achter haar strekten tientallen motten hun vleugels uit, vleugel tegen vleugel, van de rand van het vuur tot aan de donkere rand van het weiland. Samen maakten ze een lange, donkere loper, als de schaduw van een boom die er niet was.
+"Mottimer is still there," said Miri. "Pip too. Wip and Wap too. They're all still there."
 
-"Blijf tussen de vleugels," zei Miri. "Daar is het donker. Daar kun je de maan weer voelen."
+The Elder looked at her. She looked older than ever.
 
-De eerste mot die uit de cirkel kwam, was Wip. Hij zag er verschrikkelijk uit. Zijn vleugels waren rafelig en hij had een oog dat niet meer goed open wilde. Maar hij kwam. Hij vloog tussen de uitgestrekte vleugels door, recht naar de maan, en aan het einde van de rij zakte hij in het gras alsof hij nooit meer omhoog wilde.
+"And you came back," she said.
 
-Wap kwam daarna. Toen een kever. Toen een mug. Toen de vlinder, die er nu spijt van had dat hij ooit was opgebleven.
+"Yes."
 
-En toen Pip.
+"Then you're the first."
 
-Pip kon bijna niet meer vliegen. Hij tolde meer dan hij vloog. Mottimer had hem bij zijn poot en duwde hem vooruit met zijn kop. Samen kwamen ze dichterbij, en Miri vloog hun tegemoet en pakte Pip bij zijn andere poot.
+Miri shook her head. "I'm not the first. I'm only the first who understands it."
 
-"Maan," zei ze. "Kijk niet naar het licht. Rug naar de maan."
+"Well," said the Elder, "that's usually the same thing."
 
-"Ik weet het," zei Pip. "Ik ben alleen vergeten hoe."
+Miri told her what she had learned. She told it fast and without stopping for breath, about the back and the moon and the turns, and about how the Morelight wasn't stronger than the moon, only closer.
 
-"Dat geeft niet. Wij weten het nog."
+"And if it isn't the strongest light," said the Elder slowly, "then we have to make sure it doesn't look like the strongest light."
 
-Met z'n tweeën sleepten ze hem mee, ieder aan een poot, alsof hij een natte boomtak was. Het was langzaam werk. Het was vreselijk werk. Maar ze kregen hem tussen de lijn door, en aan de andere kant lieten ze hem voorzichtig in het gras zakken.
+"Yes."
 
-Miri keek om. De rij hield stand. Het vuur siste waar de natte bladeren op neerkwamen, en de rook die ervan afkwam rook naar natte aarde en iets wat al heel lang brandde.
+"How?"
 
-"Het werkt," zei Mottimer. Hij grijnsde, moe en vrolijk tegelijk. "Je hebt het geflikt, zus."
+"We cover it."
 
-"Het is nog niet klaar."
+"With what?"
 
-Want toen kwam de vleermuis terug.
+"With the night."
+
+The Elder looked at her as if she had said something crazy. She had.
+
+"With wet bark," said Miri. "With wet moss. With leaves full of dew. Everything dark and heavy."
+
+"It's a giant's fire," said the Elder.
+
+"Giants don't exist."
+
+The Elder was quiet for a moment. "Then it was a god."
+
+"Those are worse."
+
+A ripple went through the moths on the branch. Someone laughed nervously. Someone else said he didn't want any part of it. But nobody left.
+
+"A moth can't lift a bucket," said the Elder.
+
+"A moth can lift a drop," said Miri. "A thousand moths can lift a puddle."
+
+The Elder looked at the horizon, where the orange light still sat like a coal nobody had cleaned up. Then she nodded.
+
+"Tell them what to do."
 
 ___
 
-Hij vloog laag over het gras, langs de rand van het licht, en hij zocht. De cirkel was kleiner geworden. De makkelijke maaltijd was bijna op. Maar er waren nog steeds motten bij het vuur, en hij had nog steeds honger.
+It was late in the night when they came back to the meadow. The Morelight was still burning, but it looked smaller than yesterday, as if it had grown tired too. The circle around it was thinner. A few moths hung low over the grass, barely flying.
 
-Hij viel.
+Miri flew at the head of the line. Behind her, dozens of moths spread their wings, wing against wing, from the edge of the fire to the dark edge of the meadow. Together they made a long, dark runner, like the shadow of a tree that wasn't there.
 
-Miri zag hem komen. Ze had geen tijd om na te denken. Ze draaide haar hoofd naar hem toe, en Pip deed hetzelfde, en Mottimer, en Wip, en Wap, en alle motten in de rij deden wat een mot altijd al doet wanneer er iets naar hem kijkt: ze keken terug.
+"Stay between the wings," said Miri. "It's dark there. That's where you can feel the moon again."
 
-Het vuur flitste in hun ogen. Honderden kleine zwarte puntjes verschenen, twee per gezicht, alsof er ineens een muur van ogen in de nacht stond.
+The first moth to come out of the circle was Wip. He looked terrible. His wings were ragged and he had one eye that didn't want to open properly anymore. But he came. He flew between the spread wings, straight towards the moon, and at the end of the line he sank into the grass as if he never wanted to get up again.
 
-De vleermuis remde af. Zo goed als een vleermuis kan remmen in de lucht. Hij maakte een geluid dat niemand kon horen en waarvan hij zelf waarschijnlijk niet wist dat hij het maakte. Toen vloog hij omhoog, over de rij heen, de donkere hemel in.
+Wap came next. Then a beetle. Then a gnat. Then the butterfly, who now regretted ever staying up.
 
-Hij keek niet meer om. Vleermuizen zijn niet laf. Maar ze zijn ook niet gek.
+And then Pip.
 
-De lijn hield stand tot het vuur niet meer te zien was. Het Mierlicht sputterde nog één keer, alsof het er zelf ook niets aan kon doen, en ging toen uit. Het was nooit de lamp van een reus geweest. Het was een vuur dat de goden waren vergeten, en goden zijn daar heel goed in.
+Pip could barely fly anymore. He spun more than he flew. Mottimer had him by one foot and pushed him forward with his head. Together they came closer, and Miri flew out to meet them and took Pip by his other foot.
 
-De motten die over waren vlogen naar huis, langzaam en met hun vleugels laag. Sommigen droegen iemand. Sommigen werden gedragen. Niemand zei veel.
+"Moon," she said. "Don't look at the light. Back to the moon."
 
-Niet alle motten kwamen thuis. Een paar waren te moe geweest om nog te vliegen. Ze waren in het gras blijven liggen, met hun vleugels netjes over hun rug, en ze bewogen niet meer.
+"I know," said Pip. "I just forgot how."
 
-Miri zag ze liggen toen ze vertrok. Ze zei niets. Er was niets te zeggen dat hielp.
+"That's all right. We still remember."
 
-Toen ze bij de Oude Schors aankwamen, werd de lucht grijs. De Oudste telde de motten die terugkwamen. Daarna telde ze ze nog een keer, alsof het de tweede keer meer zouden zijn. Dat waren het niet.
+The two of them dragged him along, each holding a foot, as if he were a wet branch. It was slow work. It was terrible work. But they got him through the line, and on the other side they lowered him gently into the grass.
 
-De volgende ochtend hing de Oudste een nieuwe regel aan de hoogste tak. Hij was iets langer dan de oude. Hij luidde:
+Miri looked back. The line held. The fire hissed where the wet leaves landed on it, and the smoke that came off it smelled of wet earth and something that had been burning for a very long time.
 
-_Houd de maan op je rug. En geloof niet alles wat dichterbij komt dan de maan._
+"It's working," said Mottimer. He grinned, tired and cheerful at once. "You pulled it off, sis."
 
-De jonge motten vonden hem maar lang. De oude motten vonden hem maar niks. Iedereen leerde hem uit zijn hoofd.
+"It isn't over yet."
 
-De maan hing boven de Oude Schors alsof er nooit iets aan de hand was geweest.
+Because then the bat came back.
+
+___
+
+It flew low over the grass, along the edge of the light, and it searched. The circle had gotten smaller. The easy meal was almost gone. But there were still moths at the fire, and it was still hungry.
+
+It dropped.
+
+Miri saw it coming. She had no time to think. She turned her head towards it, and Pip did the same, and Mottimer, and Wip, and Wap, and every moth in the line did what a moth has always done when something looks at it: they looked back.
+
+The fire flashed in their eyes. Hundreds of small black dots appeared, two to a face, as if a wall of eyes had suddenly appeared in the night.
+
+The bat braked. As well as a bat can brake in mid-air. It made a sound nobody could hear and probably didn't know it was making itself. Then it flew up, over the line, into the dark sky.
+
+It didn't look back. Bats aren't cowards. But they aren't crazy either.
+
+The line held until the fire was out of sight. The Morelight sputtered one more time, as if it couldn't help it either, and then went out. It had never been a giant's lamp. It was a fire the gods had forgotten, and gods are very good at that.
+
+The moths that were left flew home, slowly and with their wings low. Some carried someone. Some were carried. Nobody said much.
+
+Not every moth made it home. A few had been too tired to fly anymore. They had stayed in the grass, with their wings folded neatly over their backs, and they didn't move anymore.
+
+Miri saw them lying there when she left. She said nothing. There was nothing to say that helped.
+
+When they got back to the Old Bark, the sky was turning gray. The Elder counted the moths who came back. Then she counted them again, as if the second time there would be more of them. There weren't.
+
+The next morning the Elder hung a new rule on the highest branch. It was a little longer than the old one. It said:
+
+_Keep the moon on your back. And do not believe everything that comes closer than the moon._
+
+The young moths thought it was long. The old moths thought it was nonsense. Everyone learned it by heart.
+
+The moon hung over the Old Bark as if nothing had ever happened.

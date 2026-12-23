@@ -1,151 +1,150 @@
 ---
-title: "Het licht dat er niet hoorde"
+title: "The Light That Did Not Belong"
 weight: 2
-checkLang: nl
 ---
 
-De Oudste riep een vergadering bijeen nog voordat de maan goed en wel op haar plek zat.
+The Elder called a meeting before the moon had even settled into its place.
 
-Iedereen kwam. In de Oude Schors kwam altijd iedereen op vergaderingen af, want er gebeurde nooit iets, en dit was iets.
+Everyone came. In the Old Bark, everyone always came to meetings, because nothing ever happened, and this was something.
 
-"Het is een ster," zei iemand achteraan. "Een ster die gevallen is."
+"It's a star," said someone at the back. "A star that fell."
 
-"Sterren vallen niet," zei de Oudste. "Sterren staan stil. Daar zijn het sterren voor."
+"Stars don't fall," said the Elder. "Stars stay put. That's what stars are for."
 
-"Dan is het een vuur."
+"Then it's a fire."
 
-"Wie steekt er nou een vuur aan in het midden van de nacht?"
+"Who lights a fire in the middle of the night?"
 
-"Misschien een reus."
+"Maybe a giant."
 
-"Reuzen bestaan niet."
+"Giants don't exist."
 
-"Goden dan."
+"Gods, then."
 
-"Alsof goden netter zijn."
+"As if gods clean up after themselves."
 
-Er ging een gemompel door de takken. Want dat was het probleem met goden: iedereen had er weleens een gezien, maar niemand had er ooit een betrapt op opruimen.
+A mutter went through the branches. Because that was the trouble with gods: everyone had seen one at some point, but nobody had ever caught one cleaning up.
 
-"Motten," zei de Oudste, en ze zei het zo dat iedereen stil werd. "We blijven in de boom. We hebben de maan. De maan is genoeg."
+"Moths," said the Elder, and she said it in a way that made everyone go quiet. "We stay in the tree. We have the moon. The moon is enough."
 
-Dat was waar. De maan was er altijd geweest, of in ieder geval lang genoeg dat niemand zich een nacht zonder kon herinneren. Behalve de Oudste dan, die beweerde dat ze het zich nog wel kon herinneren, maar er nooit over wilde praten.
+That was true. The moon had always been there, or at least long enough that nobody could remember a night without it. Except the Elder, who claimed she could still remember one, but never wanted to talk about it.
 
-De jonge motten luisterden niet. Jonge motten luisteren nooit. Ze hingen aan de hoogste takken en tuurden naar de horizon, waar het oranje licht zat als een kooltje dat iemand had laten vallen.
+The young moths didn't listen. Young moths never listen. They hung from the highest branches and stared at the horizon, where the orange light sat like a coal someone had dropped.
 
-Het was laag. Het was fel. Het lag dichterbij dan de maan, wat niet moeilijk was, want de maan lag ver weg en was van niemand, en dit licht leek van iemand te zijn.
+It was low. It was bright. It was closer than the moon, which wasn't hard, because the moon was far away and belonged to nobody, and this light seemed to belong to someone.
 
-Wip en Wap waren de eersten die het niet meer uithielden.
+Wip and Wap were the first to crack.
 
-Ze waren neven. Ze waren de snelste vliegers van hun jaar, en ze waren ook de enigen die hun eigen grapjes grappig vonden. Wip boog naar voren. Wap zei: "Niet doen." Wip zei: "Jij durft niet." En daarmee was de zaak beslist, zoals zoveel zaken in de Oude Schors beslist werden.
+They were cousins. They were the fastest moths on the wing that year, and they were also the only ones who found their own jokes funny. Wip leaned forward. Wap said, "Don't." Wip said, "You don't dare." And that settled it, the way so many things in the Old Bark were settled.
 
-Ze stegen op.
+They took off.
 
-Vanaf de takken was goed te zien wat er gebeurde. In het begin vlogen ze kaarsrecht op het oranje licht af. Dat was logisch. Als je ergens naartoe vliegt, kijk je waar je heen gaat. De Oudste zei nog dat ze hun rug moesten gebruiken, maar op zo'n afstand kon ze niet hard genoeg roepen.
+From the branches, it was easy to see what happened. At first they flew dead straight at the orange light. That made sense. When you fly somewhere, you look where you're going. The Elder did say they should use their backs, but at that distance she couldn't shout loud enough.
 
-Toen ze dichterbij kwamen, gingen ze langzamer.
+When they got closer, they slowed down.
 
-"Ze aarzelen," zei Pip.
+"They're hesitating," said Pip.
 
-"Nee," zei Miri. "Ze draaien."
+"No," said Miri. "They're turning."
 
-Ze draaiden. Eerst een beetje naar links. Toen een beetje naar rechts. Toen maakten ze een rondje, en nog een, en nog een. Het oranje licht bleef precies in het midden.
+They turned. First a little left. Then a little right. Then they made a circle, and another, and another. The orange light stayed exactly in the middle.
 
-De motten op de takken keken zwijgend toe. Het duurde niet lang, of twee rondjes werden vier rondjes, en vier rondjes werden een cirkel die niet meer ophield.
+The moths on the branches watched in silence. It didn't take long before two circles became four circles, and four circles became a circle that didn't stop.
 
-"Ze komen terug," zei iemand hoopvol.
+"They're coming back," someone said hopefully.
 
-"Ze komen niet terug," zei de Oudste.
+"They're not coming back," said the Elder.
 
-Pip keek naar Miri. Miri keek naar Pip.
+Pip looked at Miri. Miri looked at Pip.
 
-"Ze zijn moe," zei Pip. "Ze hebben honger. We moeten ze halen."
+"They're tired," said Pip. "They're hungry. We have to get them."
 
-"De Oudste heeft gezegd dat we moeten blijven."
+"The Elder said we have to stay."
 
-"De Oudste is oud."
+"The Elder is old."
 
-Dat was waar. Maar Miri zei niets. Ze wist dat ze niets kon zeggen dat Pip tegen zou houden. Ze wist ook niet of ze dat wilde.
+That was true. But Miri said nothing. She knew she couldn't say anything that would stop Pip. She also wasn't sure she wanted to.
 
-Pip streek zijn vleugels glad. Hij was geen held. Hij was alleen het soort mot dat niet kon aanzien dat een ander ergens vastzat. Hij stak zijn poot op, zei "Ik ga", en vloog weg voordat iemand hem kon tegenhouden.
+Pip smoothed his wings. He wasn't a hero. He was just the kind of moth who couldn't stand to see someone else stuck somewhere. He raised a foot, said "I'm going," and flew off before anyone could stop him.
 
-De Oudste schreeuwde zijn naam. Pip hoorde het niet, of deed alsof.
+The Elder shouted his name. Pip didn't hear her, or pretended not to.
 
-Miri zag hem naar het licht vliegen. Ze zag hem dichterbij komen en langzamer gaan. Ze zag de eerste bocht, en de tweede. Ze zag hem naast Wip en Wap in de cirkel terechtkomen, alsof hij een plekje zocht in een rij die steeds langer werd.
+Miri watched him fly towards the light. She watched him get closer and slow down. She watched the first bend, and the second. She watched him fall in beside Wip and Wap in the circle, as if he were looking for a spot in a line that kept getting longer.
 
-Naast haar zuchtte iemand. Het was Mottimer.
+Beside her, someone sighed. It was Mottimer.
 
-Miri keek hem aan. "Niet doen," zei ze.
+Miri looked at him. "Don't," she said.
 
-"Ze zijn daar met z'n drieën."
+"There are three of them out there."
 
-"Dat weet ik."
+"I know."
 
-"Pip is mijn vriend."
+"Pip is my friend."
 
-"Dat weet ik."
+"I know."
 
-Mottimer was oud genoeg om te weten dat het dom was. Hij was alleen niet oud genoeg om het te laten. Hij streek zijn vleugels glad, zoals Pip net had gedaan, en dat was hoe Miri wist dat het menens was.
+Mottimer was old enough to know it was stupid. He just wasn't old enough to let it go. He smoothed his wings, the way Pip had just done, and that was how Miri knew he meant it.
 
-"Houd de maan op je rug," zei Miri.
+"Keep the moon on your back," said Miri.
 
-"Ik heb nog nooit iets anders gedaan."
+"I've never done anything else."
 
-Hij stak zijn poot op, alsof hij het nog netjes wilde vragen, en vloog weg.
+He raised a foot, as if he wanted to ask politely, and flew off.
 
-Miri bleef achter op de tak. De Oudste stond naast haar en zei niks, en dat was nog het ergste. De Oudste had altijd iets te zeggen. Als de Oudste zweeg, kwam dat omdat ze geen antwoord meer had.
-
-___
-
-Hoe meer motten erin slaagden om naar het licht te vliegen, hoe drukker het werd. Want zo ging dat. Eerst waren het de twee neven. Toen Pip. Toen Mottimer. Toen een paar jonge motten die niet eens goed hadden nagedacht. En daarna duurde het niet lang meer, of er kwamen ook andere wezens op het oranje licht af.
-
-Kevers. Muggen. Een verdwaalde vlinder die veel te laat was opgebleven en daar nu duidelijk spijt van had.
-
-En een vleermuis.
-
-Die was er als eerste bij. Vleermuizen zijn er altijd als eerste bij, ook al zijn ze klein en donker en moeilijk te zien. Deze hing aan een tak aan de rand van het licht, precies buiten het oranje, en keek toe met zijn ogen dicht. Hij hoefde niet te kijken. Een vleermuis jaagt met geluid. Hij gaf een schreeuw die niemand kon horen, en luisterde naar wat er terugkwam.
-
-De echo zei: eten. Eten, eten, eten. En het bewoog allemaal in hetzelfde rondje.
-
-De vleermuis liet zich van de tak vallen.
+Miri stayed behind on the branch. The Elder stood beside her and said nothing, and that was the worst part. The Elder always had something to say. When the Elder went quiet, it was because she had run out of answers.
 
 ___
 
-In de Oude Schors had niemand nog iets gezegd. De Oudste stond nog steeds naast Miri. Iedereen keek naar de cirkel van oranje licht, die steeds voller werd en steeds stiller.
+The more moths managed to fly to the light, the busier it got. Because that's how it went. First it was the two cousins. Then Pip. Then Mottimer. Then a few young moths who hadn't even thought it through. And after that, it didn't take long before other creatures came for the orange light too.
 
-Miri keek niet naar de cirkel. Ze keek naar wat er bewoog.
+Beetles. Gnats. One stray butterfly that had stayed up far too late and was clearly regretting it now.
 
-"Ze vliegen er niet heen," zei ze zacht.
+And a bat.
 
-De Oudste draaide haar hoofd naar haar toe. "Wat?"
+It was there first. Bats are always there first, even though they're small and dark and hard to see. This one hung from a branch at the edge of the light, just outside the orange, and watched with its eyes shut. It didn't need to look. A bat hunts with sound. It let out a scream nobody could hear, and listened to what came back.
 
-"Ze vliegen er niet heen. Ze draaien er steeds hun rug naartoe. En elke keer dat ze dat doen, maken ze een bocht. En elk bochtje brengt ze terug."
+The echo said: food. Food, food, food. And it was all moving in the same little circle.
 
-De Oudste keek. Ze keek lang.
+The bat let go of the branch.
 
-"Onzin," zei ze.
+___
 
-Maar ze keek wel.
+In the Old Bark, nobody had said a word yet. The Elder still stood beside Miri. Everyone was watching the circle of orange light, which was getting fuller and stiller.
 
-"Als ze gewoon rechtdoor vlogen, waren ze al lang thuis," zei Miri. "Ze willen niet naar het licht toe. Ze willen ervan af. Maar ze kunnen niet."
+Miri wasn't looking at the circle. She was looking at what moved.
 
-"Ze zijn in de war," zei de Oudste. "Het is een fel licht. Felle lichten maken motten in de war."
+"They're not flying to it," she said softly.
 
-"Waarom?"
+The Elder turned her head towards Miri. "What?"
 
-De Oudste gaf geen antwoord.
+"They're not flying to it. They keep turning their backs to it. And every time they do, they make a turn. And every little turn brings them back."
 
-Miri deed haar mond open om iets te zeggen over de maan, die ook een licht was en die toch nooit problemen gaf.
+The Elder looked. She looked for a long time.
 
-Maar dat deed ze niet.
+"Nonsense," she said.
 
-Want op dat moment liet de vleermuis zich vallen. Hij viel dwars door het oranje licht, en de cirkel van motten verstijfde.
+But she kept looking.
 
-Niemand schreeuwde. Niemand had tijd om te schreeuwen.
+"If they just flew straight, they'd have been home long ago," said Miri. "They don't want to go to the light. They want to get away from it. But they can't."
 
-Even later klapperde hij weer omhoog, met iets kleins in zijn klauwen.
+"They're confused," said the Elder. "It's a bright light. Bright lights confuse moths."
 
-De cirkel draaide gewoon door. Mottimer draaide gewoon door. Miri schreeuwde zijn naam, maar hij hoorde het niet. Hij bleef rondjes vliegen.
+"Why?"
 
-De Oudste zei niets.
+The Elder didn't answer.
 
-En de vleermuis viel voor de tweede keer.
+Miri opened her mouth to say something about the moon, which was also a light and never caused any trouble.
+
+But she didn't.
+
+Because at that moment the bat dropped. It fell straight through the orange light, and the circle of moths went rigid.
+
+Nobody screamed. Nobody had time to scream.
+
+A moment later it flapped back up, with something small in its claws.
+
+The circle just kept turning. Mottimer just kept turning. Miri shouted his name, but he didn't hear her. He kept flying in circles.
+
+The Elder said nothing.
+
+And the bat dropped a second time.
