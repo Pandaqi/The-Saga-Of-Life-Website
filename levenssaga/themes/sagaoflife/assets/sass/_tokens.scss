@@ -460,14 +460,15 @@ $filter-none: unquote("none");
   --transition-btn: #{$transition-btn};
 
   // Summary card cover readability options. The cover is as tall as the card
-  // (fixed 400px) and shifted half its width off the edge, so the part that
-  // shows is exactly one third of the card height. The text offset uses that
-  // fixed width plus a gap, so it stays clear of the cover at any card width.
+  // (fixed 400px) and shifted half its width off the edge, so the visible part
+  // is one third of the card height and fades to transparent toward the text.
+  // Clearing the inner quarter plus a gap keeps the text off the cover while
+  // giving the text column more room at any card width.
   --summary-halo-tight: 0.06em;
   --summary-halo-mid: 0.18em;
   --summary-halo-wide: 0.42em;
   --summary-halo-outline: 0.05em;
-  --summary-cover-text-offset: calc(var(--height-summary) / 3 + var(--space-m));
+  --summary-cover-text-offset: calc(var(--height-summary) / 4 + var(--space-l));
   --summary-cover-shift-shown: 50%;
   --summary-cover-shift-hidden: 68%;
   --transition-theme: #{$transition-theme};

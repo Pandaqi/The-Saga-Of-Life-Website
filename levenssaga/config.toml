@@ -89,7 +89,7 @@ summaryLength = 20
   #   "selected" = only stories with front matter `print: true`, or a genre in
   #                printGenres, or a uniqueID in printStoryIDs
   #   "off"      = nothing can be printed
-  printStories = "all"
+  printStories = "selected"
   printGenres = ["Starter"]
   printStoryIDs = []
   exportJavascriptIndexes = false

@@ -48,22 +48,85 @@
     {{ if not $print_enabled }}
         <p class="print-lock-note" style="text-align:center;font-style:italic;">{{ i18n "print-disabled-note" }}</p>
     {{ end }}
+    {{ if $print_enabled }}
+    <div class="print-controls" id="print-controls" hidden>
+        <div class="print-controls-buttons">
+            <button type="button" class="print-controls-button" id="print-download">{{ i18n "print-download-pdf" }}</button>
+            <button type="button" class="print-controls-button" id="print-print">{{ i18n "print-page-button" }}</button>
+        </div>
+        <p class="print-controls-note" id="print-mobile-note" hidden>{{ i18n "print-mobile-note" }}</p>
+        <p class="print-controls-status" id="print-status" role="status" aria-live="polite"></p>
+    </div>
+    {{ end }}
 </article>
 
 {{ if $print_enabled }}
 <script>
-  document.addEventListener("DOMContentLoaded", async function () {
-    var content = document.getElementById("print-content");
+  (async function () {
+    const content = document.getElementById("print-content");
     if (!content || !window.PQ_WEBPRINT) return;
+    const controls = document.getElementById("print-controls");
+    const downloadButton = document.getElementById("print-download");
+    const printButton = document.getElementById("print-print");
+    const note = document.getElementById("print-mobile-note");
+    const status = document.getElementById("print-status");
+    const mobile = /Android|iPhone|iPad|iPod/i.test(navigator.userAgent || "") || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+    const labels = {
+      progress: {{ i18n "print-pdf-progress" | jsonify | safeJS }},
+      done: {{ i18n "print-pdf-done" | jsonify | safeJS }},
+      error: {{ i18n "print-pdf-error" | jsonify | safeJS }},
+    };
+
+    const setStatus = (text) => { if (status) status.textContent = text; };
+    let job;
+    const setProgress = (done) => setStatus(labels.progress.replace("{done}", String(done)).replace("{total}", String(job.pageCount)));
+
+    if (printButton) {
+      printButton.addEventListener("click", function () { window.print(); });
+    }
+
     try {
-      await window.PQ_WEBPRINT.printPaged({
+      job = await window.PQ_WEBPRINT.paginate({
         content: content,
-        isolate: "both",
+        isolate: "print",
       });
     } catch (error) {
-      console.error("pq-webprint could not print this story:", error);
+      console.error("pq-webprint could not paginate this story:", error);
+      return;
     }
-  });
+
+    if (controls) controls.hidden = false;
+    if (mobile) {
+      if (printButton) printButton.hidden = true;
+      if (note) note.hidden = false;
+    } else {
+      try { window.print(); }
+      catch (error) { console.error("Could not open the print dialog:", error); }
+    }
+
+    if (!downloadButton) return;
+    downloadButton.addEventListener("click", async function () {
+      downloadButton.disabled = true;
+      setProgress(0);
+      try {
+        const blob = await window.PQ_WEBPRINT.pagedToPdf(job, {
+          metadata: {
+            title: content.dataset.printTitle || document.title,
+            author: {{ site.Params.author | jsonify | safeJS }},
+          },
+          onProgress: setProgress,
+        });
+        const title = (content.dataset.printTitle || document.title || "story").trim() || "story";
+        window.PQ_WEBPRINT.downloadBlob(blob, title + ".pdf");
+        setStatus(labels.done);
+      } catch (error) {
+        console.error("Could not make the story PDF:", error);
+        setStatus(labels.error);
+      } finally {
+        downloadButton.disabled = false;
+      }
+    });
+  })();
 </script>
 {{ end }}
 

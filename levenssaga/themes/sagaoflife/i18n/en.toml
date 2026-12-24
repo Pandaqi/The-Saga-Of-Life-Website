@@ -130,6 +130,24 @@
 [print-instruction]
   other = "Click here to print the entire story (as one PDF)"
 
+[print-download-pdf]
+  other = "Download PDF (5.5 × 8.5 in)"
+
+[print-page-button]
+  other = "Print"
+
+[print-mobile-note]
+  other = "On a phone, download the PDF and print that file. It keeps the story page size."
+
+[print-pdf-progress]
+  other = "Making PDF ... page {done} of {total}"
+
+[print-pdf-done]
+  other = "PDF downloaded."
+
+[print-pdf-error]
+  other = "Could not make the PDF. Please try again."
+
 [continue-reading-footer]
     other = "Continue reading"
 

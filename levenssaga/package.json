@@ -6,6 +6,6 @@
     "vendor:webprint": "node scripts/vendor-webprint.mjs"
   },
   "dependencies": {
-    "@pandaqi/pq-webprint": "^1.0.0"
+    "@pandaqi/pq-webprint": "^1.0.1"
   }
 }

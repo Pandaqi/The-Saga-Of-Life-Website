@@ -132,7 +132,9 @@ spin-offs outside the main cycles and physical books.
 The story page can link to a printable version (`print.md` in the story folder,
 rendered by `layouts/print/single.html`). The browser bundle of
 `@pandaqi/pq-webprint` paginates the chapters with the CSS in
-`assets/sass/pdf.scss`, opens the print dialog, and cleans up after printing.
+`assets/sass/pdf.scss`. On desktop it opens the print dialog. On every device a
+button downloads the same pages as a PDF with the 5.5 × 8.5 in sheet size, so
+phones do not fall back to A4.
 
 The toggle lives under `[params]` in `config.toml`:
 

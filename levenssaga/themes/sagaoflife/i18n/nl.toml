@@ -130,6 +130,24 @@
 [print-instruction]
   other = "Klik hier om het hele verhaal te printen (als één PDF)"
 
+[print-download-pdf]
+  other = "Download PDF (5,5 × 8,5 inch)"
+
+[print-page-button]
+  other = "Printen"
+
+[print-mobile-note]
+  other = "Download op een telefoon de PDF en print dat bestand. Dan blijft het paginaformaat van het verhaal behouden."
+
+[print-pdf-progress]
+  other = "PDF maken ... pagina {done} van {total}"
+
+[print-pdf-done]
+  other = "PDF gedownload."
+
+[print-pdf-error]
+  other = "De PDF maken is niet gelukt. Probeer het opnieuw."
+
 [continue-reading-footer]
     other = "Verder lezen"
 

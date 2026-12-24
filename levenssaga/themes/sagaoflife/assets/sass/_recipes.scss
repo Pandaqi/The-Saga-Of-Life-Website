@@ -527,8 +527,24 @@ a:hover .story-icon:not(.inversion-disabled) {
   filter: var(--scheme-story-icon-filter);
 }
 
+/* Metadata inside story cards is normal inline text so long story names can
+   wrap inside their words and lines fill up instead of stacking every item.
+   The icon and status badges stay inline boxes, and the middle dots keep the
+   spacing that the flex gap used to provide. */
 .summary .section-metadata {
+  display: block;
   color: var(--scheme-text);
+  line-height: var(--line-height-tight);
+  overflow-wrap: break-word;
+}
+
+.summary .section-metadata .story-icon {
+  vertical-align: middle;
+  margin-right: var(--space-2xs);
+}
+
+.summary .section-metadata > span:not([class]) {
+  margin-right: var(--space-xs);
 }
 
 .summary-blurb {
@@ -1638,6 +1654,15 @@ a:hover .story-icon:not(.inversion-disabled) {
 [data-summary-cover-style="move-text"] .summary--with-cover.summary--cover-left .summary-link {
   padding-right: var(--space-4xl);
   padding-left: calc(var(--space-4xl) + var(--summary-cover-text-offset));
+}
+
+/* Cards that share space with a cover get a slightly smaller text size on
+   narrow screens, so enough text still fits next to the cover. Padding and
+   the cover offset use em and shrink along with it. */
+@media (max-width: t.$breakpoint-small) {
+  .summary--with-cover .summary-link {
+    font-size: 0.9em;
+  }
 }
 
 [data-summary-cover-style="hover-fade"] .summary-book-cover {
